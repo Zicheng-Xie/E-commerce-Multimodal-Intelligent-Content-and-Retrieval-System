@@ -1,0 +1,38 @@
+{
+  "config": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 384,
+    "max_size": 576,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5
+  },
+  "case": {
+    "name": "resolution384",
+    "epochs": 5,
+    "resume_baseline": false,
+    "overrides": {
+      "min_size": 384,
+      "max_size": 576
+    }
+  },
+  "identity": {
+    "parent": {
+      "manifest": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+      "four": "1f531ad0b9fe9f221d60ab6b2c4248126e714c9ce8cfe1fb77db2358d8414693",
+      "subsets": "dc0b2ed70f6159cb070d82e5ea3d5947772bbd9b5abde77207377fb58530d2ab",
+      "weights": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0"
+    },
+    "comparison_config_sha256": "ed4af1a6e37746c53e6702f3f7c33ed9e7aa7bc24ae94cdb9d860261a0739326"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "epoch": 5,
+  "path": "artifacts/module3_freeze_policy_v1/dev_epoch_5/checkpoint.pt",
+  "sha256": "cb4761e564e0543b47ccd852becbc62d25454c63c534be348bcd9de8c6dc2780",
+  "selection": "max mask AP then mask AP50 then earliest epoch; evaluated only on fixed 106-image official validation subset"
+}

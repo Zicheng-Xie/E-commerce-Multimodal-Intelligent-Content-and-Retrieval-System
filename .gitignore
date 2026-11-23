@@ -227,3 +227,6 @@ models/
 /outputs/
 /reports/
 /.idea/
+
+# Module 3 large training states remain local; publish identity manifests instead.
+/artifacts/module3*/**/*.pt

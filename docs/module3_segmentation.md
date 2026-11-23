@@ -1,5 +1,8 @@
 # 模块 3 第一阶段：服饰分割数据与基线
 
+> 当前状态索引（2026-11-24）：四图学习检查已通过；固定开发子集与三组配置对照已完成，候选AP=9.05%、AP50=18.39%；种子7复验预算中断，尚未完成。请先阅读[当前进度](module3_status.md)、[系统与恢复架构](module3_architecture.md)和[README](../README.md)。本文以下按时间保留历史记录，其中旧的“未通过/未同步”不代表最新状态。
+
+
 本阶段先交付可复现的服饰分割数据契约和评测基线。语言引导定位、FashionAI 属性和事实约束问答在此契约之上逐步接入。
 
 ## 数据契约
@@ -111,3 +114,27 @@
 ```
 
 此通用入口默认分辨率仍为128/192；上述256/384的设备对照由 `module3_device_check.py` 单独实现，不能混为同一配置结果。
+
+## 2026-11-23：冻结策略修正通过四图检查，完成五轮开发训练
+
+新增legacy/eval可选冻结策略：参数梯度冻结后，eval策略在每次训练前保持backbone为评估模式，RPN/ROI/预测头保持训练。相同四图、初始化与CPU 256/384、100步，旧组AP50=62.62% / AP=19.02%，修正组AP50=100% / AP=73.76%；RPN框Recall@0.5由4/6提升至6/6。旧组159个BN缓冲区变化，修正组0变化，预测头梯度正常。通过0.8门槛，未延长至500步。
+
+随后从官方权重重新初始化，在固定211张train、106张validation上完成5轮训练。AP50依次为10.31%、12.13%、13.33%、14.47%、14.58%，AP依次为4.48%、4.70%、5.31%、6.10%、6.57%。按照AP/AP50/较早轮次选择第5轮。统计量全程冻结，最优checkpoint恢复训练下一步全部参数一致。317组图片与标注哈希核对通过，23项回归测试通过。
+
+新入口：`scripts/module3_freeze_experiment.py`（读取统一training配置、条件扩容、逐轮评测和checkpoint选择），`scripts/module3_freeze_report.py`（对保存预测做失败分析）。开发评测使用`InstanceAccumulator`逐图处理mask，只累积小型重叠矩阵，避免全量原图mask常驻内存。泛用旧训练/评测入口仍保留历史路径，不应据此宣称全量评测内存问题已全部解决。
+
+`module3_instances.py --freeze-policy`默认eval。旧checkpoint无策略字段时按legacy处理，恢复时需显式选择legacy；新checkpoint绑定策略。旧实验脚本build默认仍为legacy以保留历史可复现性，本轮实验显式使用eval。
+
+详细对照、逐轮结果、失败案例、实现快照及checkpoint见 `artifacts/module3_freeze_policy_v1/progress.md` 和 `best_checkpoint.json`。四图检查已通过，但106张开发验证的AP50仅14.58%，不是完整validation或业务验收成绩。test未读取，未开展全量训练或服务器租用，本轮尚未同步GitHub。
+
+## 2026-11-24：本机30分钟训练配置对照
+
+入口 `scripts/module3_config_comparison.py`，配置 `configs/module3_config_comparison.json`。固定211张train/106张validation、冻结backbone运行统计、CPU、相同初始化和训练顺序，三个主实验均完成。原基线5轮AP=6.57%、AP50=14.58%；延长至10轮最佳为第9轮AP=9.05%、AP50=18.39%；仅改lr=.003的5轮组最佳第4轮AP=5.88%、AP50=11.95%；仅改384/576分辨率的5轮组最佳第3轮AP=7.22%、AP50=16.79%。按AP至少增1个百分点且AP50不降的规则，选择延长训练第9轮；该组有额外训练计算量，不宣称等算力优势。
+
+增加独立的类别无关、按分数排序的一对一mask IoU≥.5诊断；输出混淆矩阵JSON/CSV/HTML和逐类Precision/Recall，独立于正式AP。基线错类104/漏检24/多余849，候选为106/20/675；仍有明显弱类问题。固定弱类可视化按预先指定类别和最小image_id选择，未根据好坏挑图。
+
+总预算1800秒，实测约1800.7秒含最后保存。种子7复验完成7轮，第8轮下一条索引59处保存恢复点，尚未完成9轮，不能宣称稳定收益。实际恢复检查通过，无额外训练；checkpoint绑定配置/数据身份、优化器、RNG和下一索引。新增--resume/--resume-case支持预算中断后在新目录恢复，包括独立种子复验。
+
+30项相关测试通过；317组输入哈希检查通过，跨split无字节相同图片（未核验所有近重复或商品家族重叠）。完整报告、对照CSV、逐类指标、所有epoch与恢复点、失败图及实现快照见 `artifacts/module3_config_comparison_v2/progress.md`。`selected_checkpoint.json`登记long10第9轮checkpoint和哈希。
+
+下一步先补完种子7复验，再决定扩大数据。所有结果仍是开发子集成绩，test未使用，未跑全量训练、未租服务器、未推送GitHub。

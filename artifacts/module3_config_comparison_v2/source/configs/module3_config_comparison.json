@@ -1,0 +1,17 @@
+{
+  "budget_seconds": 1800,
+  "seed": 42,
+  "device": "cpu",
+  "parent": "artifacts/module3_freeze_policy_v1",
+  "subsets": "artifacts/module3_learning_v1/subsets.json",
+  "weights": ".cache/module3/maskrcnn_resnet50_fpn_coco-bf2d0c1e.pth",
+  "cases": [
+    {"name": "long10", "epochs": 10, "resume_baseline": true, "overrides": {}},
+    {"name": "lr003", "epochs": 5, "resume_baseline": false, "overrides": {"lr": 0.003}},
+    {"name": "resolution384", "epochs": 5, "resume_baseline": false, "overrides": {"min_size": 384, "max_size": 576}}
+  ],
+  "minimum_ap_gain": 0.01,
+  "confirmation_seed": 7,
+  "weak_categories": [2, 5, 10, 11, 12, 13],
+  "selection": "mask_map_then_mask_ap50_then_earliest_epoch"
+}

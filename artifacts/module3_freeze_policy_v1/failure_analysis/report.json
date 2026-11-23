@@ -1,0 +1,1912 @@
+{
+  "best_epoch": 5,
+  "images": 106,
+  "object_diagnosis_counts": {
+    "wrong_class": 54,
+    "matched": 84,
+    "boundary_shift": 20,
+    "duplicate": 11,
+    "missed": 4
+  },
+  "per_image": [
+    {
+      "image_id": "validation/004822",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7576133431721958
+        }
+      ]
+    },
+    {
+      "image_id": "validation/031976",
+      "ap50": 0.5,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.8247728582463798
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.40973212389649
+        }
+      ]
+    },
+    {
+      "image_id": "validation/030899",
+      "ap50": 0.5,
+      "ap": 0.3,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.8110365398956003
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6693983958886851
+        }
+      ]
+    },
+    {
+      "image_id": "validation/012903",
+      "ap50": 0.5,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "duplicate",
+          "best_mask_iou": 0.870019123443781
+        },
+        {
+          "object_index": 1,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5443985036424493
+        }
+      ]
+    },
+    {
+      "image_id": "validation/000344",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "matched",
+          "best_mask_iou": 0.7205900380010624
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.85940629049358
+        }
+      ]
+    },
+    {
+      "image_id": "validation/009599",
+      "ap50": 1.0,
+      "ap": 0.7,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "matched",
+          "best_mask_iou": 0.8700517924240886
+        }
+      ]
+    },
+    {
+      "image_id": "validation/028362",
+      "ap50": 1.0,
+      "ap": 0.45,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.7173694331597111
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.8014115082087379
+        }
+      ]
+    },
+    {
+      "image_id": "validation/002479",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "duplicate",
+          "best_mask_iou": 0.8913383641787364
+        }
+      ]
+    },
+    {
+      "image_id": "validation/020466",
+      "ap50": 0.5,
+      "ap": 0.15,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5152394322258618
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "matched",
+          "best_mask_iou": 0.6539668841113113
+        }
+      ]
+    },
+    {
+      "image_id": "validation/006996",
+      "ap50": 0.5,
+      "ap": 0.15,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.49529797409855447
+        },
+        {
+          "object_index": 1,
+          "category": 10,
+          "reason": "matched",
+          "best_mask_iou": 0.6461692149734994
+        }
+      ]
+    },
+    {
+      "image_id": "validation/015131",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7316447964047689
+        }
+      ]
+    },
+    {
+      "image_id": "validation/017072",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.4501510574018127
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8783180905643543
+        }
+      ]
+    },
+    {
+      "image_id": "validation/031290",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.4081737220934488
+        },
+        {
+          "object_index": 1,
+          "category": 12,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6915793250820752
+        }
+      ]
+    },
+    {
+      "image_id": "validation/012173",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 1,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.1815780721147262
+        },
+        {
+          "object_index": 1,
+          "category": 7,
+          "reason": "matched",
+          "best_mask_iou": 0.7457462060756891
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007162",
+      "ap50": 1.0,
+      "ap": 0.5,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "matched",
+          "best_mask_iou": 0.7364804085349842
+        }
+      ]
+    },
+    {
+      "image_id": "validation/014921",
+      "ap50": 1.0,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "duplicate",
+          "best_mask_iou": 0.8603631064785214
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.5821935264633421
+        }
+      ]
+    },
+    {
+      "image_id": "validation/031375",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.25113190461817086
+        },
+        {
+          "object_index": 1,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7220096284409332
+        }
+      ]
+    },
+    {
+      "image_id": "validation/023341",
+      "ap50": 1.0,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 4,
+          "reason": "matched",
+          "best_mask_iou": 0.6713119083411205
+        },
+        {
+          "object_index": 1,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.7168951463505002
+        }
+      ]
+    },
+    {
+      "image_id": "validation/017316",
+      "ap50": 0.5,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "matched",
+          "best_mask_iou": 0.887137989778535
+        },
+        {
+          "object_index": 1,
+          "category": 5,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.45393309738554627
+        }
+      ]
+    },
+    {
+      "image_id": "validation/018645",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.779391115649732
+        }
+      ]
+    },
+    {
+      "image_id": "validation/000717",
+      "ap50": 1.0,
+      "ap": 0.3,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.641373295274342
+        }
+      ]
+    },
+    {
+      "image_id": "validation/018499",
+      "ap50": 0.5,
+      "ap": 0.2,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.39183916407645
+        },
+        {
+          "object_index": 1,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.6753334799179126
+        }
+      ]
+    },
+    {
+      "image_id": "validation/012924",
+      "ap50": 0.5,
+      "ap": 0.1,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.5936308953956757
+        },
+        {
+          "object_index": 1,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7332602154166316
+        }
+      ]
+    },
+    {
+      "image_id": "validation/008777",
+      "ap50": 0.5,
+      "ap": 0.45,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "duplicate",
+          "best_mask_iou": 0.9142565350600813
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7844670296253416
+        }
+      ]
+    },
+    {
+      "image_id": "validation/020817",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.46338441153737625
+        }
+      ]
+    },
+    {
+      "image_id": "validation/028340",
+      "ap50": 1.0,
+      "ap": 0.5,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "duplicate",
+          "best_mask_iou": 0.7071220098431956
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.8161554007178837
+        }
+      ]
+    },
+    {
+      "image_id": "validation/010841",
+      "ap50": 1.0,
+      "ap": 0.7,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "matched",
+          "best_mask_iou": 0.8404445996275606
+        }
+      ]
+    },
+    {
+      "image_id": "validation/017294",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.7133158968758083
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.8326814265254854
+        }
+      ]
+    },
+    {
+      "image_id": "validation/021956",
+      "ap50": 1.0,
+      "ap": 0.6333333333333333,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.8000556366923987
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.8203966508983499
+        },
+        {
+          "object_index": 2,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.7798993763084916
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003180",
+      "ap50": 0.5,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.8207571632309089
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.647119140625
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007482",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8444965526143123
+        }
+      ]
+    },
+    {
+      "image_id": "validation/008473",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.842225765566867
+        }
+      ]
+    },
+    {
+      "image_id": "validation/009238",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 4,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8923719747280031
+        }
+      ]
+    },
+    {
+      "image_id": "validation/023669",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.9107559986754137
+        }
+      ]
+    },
+    {
+      "image_id": "validation/005792",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "missed",
+          "best_mask_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": "validation/031008",
+      "ap50": 1.0,
+      "ap": 0.2,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.5493078576951185
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "matched",
+          "best_mask_iou": 0.6098356414341545
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003024",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.4030384388710628
+        }
+      ]
+    },
+    {
+      "image_id": "validation/019426",
+      "ap50": 1.0,
+      "ap": 0.7,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "matched",
+          "best_mask_iou": 0.8404462701769296
+        }
+      ]
+    },
+    {
+      "image_id": "validation/026708",
+      "ap50": 1.0,
+      "ap": 0.5,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "matched",
+          "best_mask_iou": 0.7351354693126845
+        }
+      ]
+    },
+    {
+      "image_id": "validation/022979",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5856260941675113
+        }
+      ]
+    },
+    {
+      "image_id": "validation/017231",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.1888248391130631
+        },
+        {
+          "object_index": 1,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.700325406758448
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007883",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.37012161195453464
+        },
+        {
+          "object_index": 1,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.814938378484906
+        }
+      ]
+    },
+    {
+      "image_id": "validation/006223",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.8845137689259222
+        }
+      ]
+    },
+    {
+      "image_id": "validation/012221",
+      "ap50": 0.5,
+      "ap": 0.15,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6939270005401651
+        },
+        {
+          "object_index": 1,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.6375402875121502
+        }
+      ]
+    },
+    {
+      "image_id": "validation/015039",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 4,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.874554762812483
+        }
+      ]
+    },
+    {
+      "image_id": "validation/021570",
+      "ap50": 1.0,
+      "ap": 0.425,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "matched",
+          "best_mask_iou": 0.7991956516330126
+        },
+        {
+          "object_index": 1,
+          "category": 3,
+          "reason": "duplicate",
+          "best_mask_iou": 0.6158586841108726
+        }
+      ]
+    },
+    {
+      "image_id": "validation/021793",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "duplicate",
+          "best_mask_iou": 0.700374498118507
+        },
+        {
+          "object_index": 1,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6280487804878049
+        }
+      ]
+    },
+    {
+      "image_id": "validation/020401",
+      "ap50": 0.5,
+      "ap": 0.15,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.6185662987099348
+        },
+        {
+          "object_index": 1,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8142311365807068
+        }
+      ]
+    },
+    {
+      "image_id": "validation/031794",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.4146667302829333
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8430906526005888
+        }
+      ]
+    },
+    {
+      "image_id": "validation/022412",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5325920111634397
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.37573548844778903
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003426",
+      "ap50": 0.5,
+      "ap": 0.2,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.6763130546006875
+        },
+        {
+          "object_index": 1,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7865800575905713
+        }
+      ]
+    },
+    {
+      "image_id": "validation/029157",
+      "ap50": 0.5,
+      "ap": 0.3,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6644837194167057
+        },
+        {
+          "object_index": 1,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.8932410366348437
+        }
+      ]
+    },
+    {
+      "image_id": "validation/023363",
+      "ap50": 0.5,
+      "ap": 0.45,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5338122047498868
+        },
+        {
+          "object_index": 1,
+          "category": 11,
+          "reason": "matched",
+          "best_mask_iou": 0.9149015963084348
+        }
+      ]
+    },
+    {
+      "image_id": "validation/006419",
+      "ap50": 0.5,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8830258960591231
+        },
+        {
+          "object_index": 1,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.8313025921951771
+        }
+      ]
+    },
+    {
+      "image_id": "validation/011079",
+      "ap50": 0.5,
+      "ap": 0.15,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "duplicate",
+          "best_mask_iou": 0.7220738148593457
+        },
+        {
+          "object_index": 1,
+          "category": 5,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.44411089907155266
+        }
+      ]
+    },
+    {
+      "image_id": "validation/029588",
+      "ap50": 0.5,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7565246919569225
+        },
+        {
+          "object_index": 1,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.8416666666666667
+        }
+      ]
+    },
+    {
+      "image_id": "validation/031616",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7066372821202668
+        }
+      ]
+    },
+    {
+      "image_id": "validation/011512",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "missed",
+          "best_mask_iou": 0.0969120853874864
+        },
+        {
+          "object_index": 1,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.9268477115649276
+        }
+      ]
+    },
+    {
+      "image_id": "validation/012972",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "matched",
+          "best_mask_iou": 0.7843379122082245
+        }
+      ]
+    },
+    {
+      "image_id": "validation/004363",
+      "ap50": 1.0,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.5185952451415606
+        },
+        {
+          "object_index": 1,
+          "category": 11,
+          "reason": "matched",
+          "best_mask_iou": 0.7712771115492776
+        }
+      ]
+    },
+    {
+      "image_id": "validation/023299",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6777831125183291
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003498",
+      "ap50": 1.0,
+      "ap": 0.9,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "matched",
+          "best_mask_iou": 0.9222383990504098
+        }
+      ]
+    },
+    {
+      "image_id": "validation/027674",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7447802947598253
+        }
+      ]
+    },
+    {
+      "image_id": "validation/022402",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7035111714503455
+        }
+      ]
+    },
+    {
+      "image_id": "validation/025173",
+      "ap50": 0.5,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 1,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.45855706693255516
+        },
+        {
+          "object_index": 1,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.856436849116876
+        },
+        {
+          "object_index": 2,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.513273703041145
+        }
+      ]
+    },
+    {
+      "image_id": "validation/025831",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6626042780006385
+        }
+      ]
+    },
+    {
+      "image_id": "validation/024471",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8620379260681709
+        },
+        {
+          "object_index": 1,
+          "category": 11,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6446996603842066
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007985",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.32503990235658625
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7335588660865312
+        }
+      ]
+    },
+    {
+      "image_id": "validation/013449",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.30655975992872886
+        },
+        {
+          "object_index": 1,
+          "category": 12,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8176832393644285
+        }
+      ]
+    },
+    {
+      "image_id": "validation/022706",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.6144184414193096
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.581604253269344
+        }
+      ]
+    },
+    {
+      "image_id": "validation/012870",
+      "ap50": 0.5,
+      "ap": 0.05,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "matched",
+          "best_mask_iou": 0.7512324743890074
+        },
+        {
+          "object_index": 1,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7601397777690526
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003699",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.7783671036948748
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.48444444444444446
+        }
+      ]
+    },
+    {
+      "image_id": "validation/020113",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "missed",
+          "best_mask_iou": 0.0
+        },
+        {
+          "object_index": 1,
+          "category": 11,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5525074492297881
+        }
+      ]
+    },
+    {
+      "image_id": "validation/014213",
+      "ap50": 1.0,
+      "ap": 0.44999999999999996,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.7819732902428592
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.7676073798585284
+        }
+      ]
+    },
+    {
+      "image_id": "validation/006692",
+      "ap50": 1.0,
+      "ap": 0.5,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.7880042554415021
+        }
+      ]
+    },
+    {
+      "image_id": "validation/029595",
+      "ap50": 0.5,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7486362408857683
+        },
+        {
+          "object_index": 1,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.8204310363922298
+        }
+      ]
+    },
+    {
+      "image_id": "validation/000552",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.9162636350313004
+        }
+      ]
+    },
+    {
+      "image_id": "validation/006105",
+      "ap50": 1.0,
+      "ap": 0.9,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "matched",
+          "best_mask_iou": 0.9233516105433185
+        }
+      ]
+    },
+    {
+      "image_id": "validation/018860",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8343269028333352
+        }
+      ]
+    },
+    {
+      "image_id": "validation/022983",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8933555173894375
+        }
+      ]
+    },
+    {
+      "image_id": "validation/023845",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.9022775465326317
+        }
+      ]
+    },
+    {
+      "image_id": "validation/006457",
+      "ap50": 1.0,
+      "ap": 0.44999999999999996,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.7842251563585824
+        },
+        {
+          "object_index": 1,
+          "category": 2,
+          "reason": "matched",
+          "best_mask_iou": 0.6468829891838741
+        }
+      ]
+    },
+    {
+      "image_id": "validation/009171",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 10,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8144964928740562
+        }
+      ]
+    },
+    {
+      "image_id": "validation/009320",
+      "ap50": 1.0,
+      "ap": 0.3,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.6267704708209484
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.6384679853740665
+        }
+      ]
+    },
+    {
+      "image_id": "validation/005650",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.8793220338983051
+        }
+      ]
+    },
+    {
+      "image_id": "validation/014769",
+      "ap50": 1.0,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.8219527962949225
+        }
+      ]
+    },
+    {
+      "image_id": "validation/016656",
+      "ap50": 1.0,
+      "ap": 0.5,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.7985080063526292
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.6963457584981434
+        }
+      ]
+    },
+    {
+      "image_id": "validation/001290",
+      "ap50": 0.5,
+      "ap": 0.35,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5423698049279762
+        },
+        {
+          "object_index": 1,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.8253267914969856
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003796",
+      "ap50": 0.5,
+      "ap": 0.15,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 13,
+          "reason": "matched",
+          "best_mask_iou": 0.78228791013893
+        },
+        {
+          "object_index": 1,
+          "category": 1,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7211892356961904
+        }
+      ]
+    },
+    {
+      "image_id": "validation/014743",
+      "ap50": 0.5,
+      "ap": 0.25,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "missed",
+          "best_mask_iou": 0.02928315061051094
+        },
+        {
+          "object_index": 1,
+          "category": 6,
+          "reason": "duplicate",
+          "best_mask_iou": 0.7897012148407574
+        }
+      ]
+    },
+    {
+      "image_id": "validation/017608",
+      "ap50": 0.25,
+      "ap": 0.125,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.9066250470911146
+        },
+        {
+          "object_index": 1,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.7549452250996787
+        }
+      ]
+    },
+    {
+      "image_id": "validation/018852",
+      "ap50": 0.5,
+      "ap": 0.3,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "matched",
+          "best_mask_iou": 0.7845741034530035
+        },
+        {
+          "object_index": 1,
+          "category": 6,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.5595080666490346
+        }
+      ]
+    },
+    {
+      "image_id": "validation/027761",
+      "ap50": 1.0,
+      "ap": 0.8,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.8903298938138658
+        },
+        {
+          "object_index": 1,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.8877349984973453
+        }
+      ]
+    },
+    {
+      "image_id": "validation/010786",
+      "ap50": 1.0,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.7014865870512775
+        }
+      ]
+    },
+    {
+      "image_id": "validation/021497",
+      "ap50": 1.0,
+      "ap": 0.2333333333333333,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 1,
+          "reason": "matched",
+          "best_mask_iou": 0.6144303390647597
+        },
+        {
+          "object_index": 1,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.5315749280385361
+        },
+        {
+          "object_index": 2,
+          "category": 8,
+          "reason": "duplicate",
+          "best_mask_iou": 0.7425393380358112
+        }
+      ]
+    },
+    {
+      "image_id": "validation/030985",
+      "ap50": 0.5,
+      "ap": 0.45,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 3,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.47961763311739614
+        },
+        {
+          "object_index": 1,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.901058311333426
+        }
+      ]
+    },
+    {
+      "image_id": "validation/032015",
+      "ap50": 1.0,
+      "ap": 0.75,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.9175780208055482
+        },
+        {
+          "object_index": 1,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.7929116338207247
+        }
+      ]
+    },
+    {
+      "image_id": "validation/010253",
+      "ap50": 1.0,
+      "ap": 0.3,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.804625129563515
+        }
+      ]
+    },
+    {
+      "image_id": "validation/005306",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 6,
+          "reason": "matched",
+          "best_mask_iou": 0.899235030335004
+        }
+      ]
+    },
+    {
+      "image_id": "validation/011761",
+      "ap50": 1.0,
+      "ap": 0.42500000000000004,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "duplicate",
+          "best_mask_iou": 0.7703574161110504
+        },
+        {
+          "object_index": 1,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.6840445703815753
+        }
+      ]
+    },
+    {
+      "image_id": "validation/011763",
+      "ap50": 1.0,
+      "ap": 0.5,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "matched",
+          "best_mask_iou": 0.7643213318151478
+        },
+        {
+          "object_index": 1,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.6812557383996045
+        }
+      ]
+    },
+    {
+      "image_id": "validation/021007",
+      "ap50": 1.0,
+      "ap": 0.55,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.904470652770159
+        },
+        {
+          "object_index": 1,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.7366953592814371
+        }
+      ]
+    },
+    {
+      "image_id": "validation/008957",
+      "ap50": 1.0,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.6711512030817476
+        }
+      ]
+    },
+    {
+      "image_id": "validation/005644",
+      "ap50": 1.0,
+      "ap": 0.4,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.6504981352625954
+        }
+      ]
+    },
+    {
+      "image_id": "validation/025259",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.7007610636098844
+        },
+        {
+          "object_index": 1,
+          "category": 9,
+          "reason": "matched",
+          "best_mask_iou": 0.8051788805539527
+        }
+      ]
+    },
+    {
+      "image_id": "validation/005646",
+      "ap50": 1.0,
+      "ap": 0.6,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 3,
+          "reason": "matched",
+          "best_mask_iou": 0.7969215378669031
+        }
+      ]
+    }
+  ],
+  "worst_visuals": [
+    {
+      "image_id": "validation/000552",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 5,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.9162636350313004
+        }
+      ]
+    },
+    {
+      "image_id": "validation/003024",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.4030384388710628
+        }
+      ]
+    },
+    {
+      "image_id": "validation/004822",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7576133431721958
+        }
+      ]
+    },
+    {
+      "image_id": "validation/005792",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 11,
+          "reason": "missed",
+          "best_mask_iou": 0.0
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007482",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 7,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.8444965526143123
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007883",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.37012161195453464
+        },
+        {
+          "object_index": 1,
+          "category": 2,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.814938378484906
+        }
+      ]
+    },
+    {
+      "image_id": "validation/007985",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 8,
+          "reason": "boundary_shift",
+          "best_mask_iou": 0.32503990235658625
+        },
+        {
+          "object_index": 1,
+          "category": 4,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.7335588660865312
+        }
+      ]
+    },
+    {
+      "image_id": "validation/008473",
+      "ap50": 0.0,
+      "ap": 0.0,
+      "objects": [
+        {
+          "object_index": 0,
+          "category": 12,
+          "reason": "wrong_class",
+          "best_mask_iou": 0.842225765566867
+        }
+      ]
+    }
+  ],
+  "note": "Rule-based diagnostic labels, not human adjudication; per-image AP is not the dataset AP; worst images do not affect checkpoint selection"
+}

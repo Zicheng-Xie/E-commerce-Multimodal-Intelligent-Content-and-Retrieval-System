@@ -13,6 +13,7 @@ from PIL import Image, ImageDraw
 from torchvision.transforms.functional import to_pil_image
 from module3_instances import build, sample, image_input
 from multimodal_ecommerce.instance_metrics import instance_ap
+from multimodal_ecommerce.backbone_freezing import training_mode
 from multimodal_ecommerce.segmentation_device import (
     move_target,
     cpu_prediction,
@@ -201,7 +202,7 @@ def restore(path, model, opt, identity):
 
 
 def update(model, opt, row):
-    model.train()
+    training_mode(model)
     im, gt = sample(row)
     opt.zero_grad()
     device = next(model.parameters()).device

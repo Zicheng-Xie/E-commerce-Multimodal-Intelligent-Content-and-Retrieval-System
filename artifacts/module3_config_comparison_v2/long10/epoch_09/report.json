@@ -1,0 +1,2197 @@
+{
+  "epoch": 9,
+  "metrics": {
+    "mask_map": 0.09052761924144012,
+    "mask_ap50": 0.18385743956335399,
+    "per_class": {
+      "1": {
+        "ap": 0.08789053051267862,
+        "ap50": 0.19100660066006603,
+        "ground_truth": 21
+      },
+      "2": {
+        "ap": 0.020245817685216792,
+        "ap50": 0.036872652782519624,
+        "ground_truth": 15
+      },
+      "3": {
+        "ap": 0.024819170441634328,
+        "ap50": 0.11714696059769912,
+        "ground_truth": 10
+      },
+      "4": {
+        "ap": 0.08454345434543456,
+        "ap50": 0.23212321232123212,
+        "ground_truth": 10
+      },
+      "5": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ground_truth": 10
+      },
+      "6": {
+        "ap": 0.09818971917312455,
+        "ap50": 0.23675691110358518,
+        "ground_truth": 10
+      },
+      "7": {
+        "ap": 0.09907925696318365,
+        "ap50": 0.21369135393782535,
+        "ground_truth": 13
+      },
+      "8": {
+        "ap": 0.28281991243828314,
+        "ap50": 0.5786289913013636,
+        "ground_truth": 27
+      },
+      "9": {
+        "ap": 0.21490221880308744,
+        "ap50": 0.32940800440394363,
+        "ground_truth": 17
+      },
+      "10": {
+        "ap": 0.09801980198019802,
+        "ap50": 0.10891089108910891,
+        "ground_truth": 10
+      },
+      "11": {
+        "ap": 0.01707111887659354,
+        "ap50": 0.042063029832395,
+        "ground_truth": 10
+      },
+      "12": {
+        "ap": 0.029791967458849006,
+        "ap50": 0.044772620237617286,
+        "ground_truth": 10
+      },
+      "13": {
+        "ap": 0.11948608146043804,
+        "ap50": 0.25876548605624566,
+        "ground_truth": 10
+      }
+    },
+    "protocol": "greedy_class_aware_101_point_no_crowd_no_area_ranges",
+    "status": "completed",
+    "images": 106,
+    "seconds": 12.755112790997373
+  },
+  "training_log": [
+    {
+      "losses": {
+        "loss_classifier": 0.9951033592224121,
+        "loss_box_reg": 0.3391861617565155,
+        "loss_mask": 0.21687914431095123,
+        "loss_objectness": 0.007660385686904192,
+        "loss_rpn_box_reg": 0.0011670126114040613
+      },
+      "classifier_gradient_norm": 3.2617857456207275
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7639476656913757,
+        "loss_box_reg": 0.43338629603385925,
+        "loss_mask": 0.18542876839637756,
+        "loss_objectness": 0.004999608267098665,
+        "loss_rpn_box_reg": 0.004446256905794144
+      },
+      "classifier_gradient_norm": 2.559246778488159
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5680465698242188,
+        "loss_box_reg": 0.5378785133361816,
+        "loss_mask": 0.25108110904693604,
+        "loss_objectness": 0.007479911670088768,
+        "loss_rpn_box_reg": 0.007849244400858879
+      },
+      "classifier_gradient_norm": 2.7867326736450195
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6388813257217407,
+        "loss_box_reg": 0.33611753582954407,
+        "loss_mask": 0.2418716847896576,
+        "loss_objectness": 0.0006318175583146513,
+        "loss_rpn_box_reg": 0.0062717534601688385
+      },
+      "classifier_gradient_norm": 2.305095911026001
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.34766721725463867,
+        "loss_box_reg": 0.21503156423568726,
+        "loss_mask": 0.29581308364868164,
+        "loss_objectness": 0.015754472464323044,
+        "loss_rpn_box_reg": 0.0006447905907407403
+      },
+      "classifier_gradient_norm": 2.4995157718658447
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.46583014726638794,
+        "loss_box_reg": 0.23076102137565613,
+        "loss_mask": 0.2868794798851013,
+        "loss_objectness": 0.012960599735379219,
+        "loss_rpn_box_reg": 0.00468485988676548
+      },
+      "classifier_gradient_norm": 2.487363338470459
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2289862334728241,
+        "loss_box_reg": 0.19319108128547668,
+        "loss_mask": 0.21400222182273865,
+        "loss_objectness": 0.008963638916611671,
+        "loss_rpn_box_reg": 0.0033587042707949877
+      },
+      "classifier_gradient_norm": 1.4000402688980103
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4048002362251282,
+        "loss_box_reg": 0.2139337956905365,
+        "loss_mask": 0.3657935559749603,
+        "loss_objectness": 0.009322653524577618,
+        "loss_rpn_box_reg": 0.003784030908718705
+      },
+      "classifier_gradient_norm": 2.3988351821899414
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.12511959671974182,
+        "loss_box_reg": 0.2070166915655136,
+        "loss_mask": 0.24561266601085663,
+        "loss_objectness": 0.0006201185169629753,
+        "loss_rpn_box_reg": 0.002841873560100794
+      },
+      "classifier_gradient_norm": 0.9327867031097412
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.33693426847457886,
+        "loss_box_reg": 0.2866300642490387,
+        "loss_mask": 0.16854561865329742,
+        "loss_objectness": 0.02176598459482193,
+        "loss_rpn_box_reg": 0.004394092597067356
+      },
+      "classifier_gradient_norm": 1.8112519979476929
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7071489691734314,
+        "loss_box_reg": 0.43800681829452515,
+        "loss_mask": 0.4030073285102844,
+        "loss_objectness": 0.03249789774417877,
+        "loss_rpn_box_reg": 0.00442512659355998
+      },
+      "classifier_gradient_norm": 2.808250665664673
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5741247534751892,
+        "loss_box_reg": 0.3335074186325073,
+        "loss_mask": 0.457937091588974,
+        "loss_objectness": 0.0024705203250050545,
+        "loss_rpn_box_reg": 0.001888631610199809
+      },
+      "classifier_gradient_norm": 2.264871597290039
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7016493082046509,
+        "loss_box_reg": 0.4414322078227997,
+        "loss_mask": 0.20984236896038055,
+        "loss_objectness": 0.003204152686521411,
+        "loss_rpn_box_reg": 0.007115561980754137
+      },
+      "classifier_gradient_norm": 3.0659356117248535
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.36553555727005005,
+        "loss_box_reg": 0.24939796328544617,
+        "loss_mask": 0.1639084666967392,
+        "loss_objectness": 0.0008089217590168118,
+        "loss_rpn_box_reg": 0.0011242690961807966
+      },
+      "classifier_gradient_norm": 2.347433090209961
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5857415795326233,
+        "loss_box_reg": 0.5650538206100464,
+        "loss_mask": 0.2628094553947449,
+        "loss_objectness": 0.001047912403009832,
+        "loss_rpn_box_reg": 0.003380558220669627
+      },
+      "classifier_gradient_norm": 2.180459499359131
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.33035874366760254,
+        "loss_box_reg": 0.35434073209762573,
+        "loss_mask": 0.1708431988954544,
+        "loss_objectness": 0.009237268008291721,
+        "loss_rpn_box_reg": 0.005106096621602774
+      },
+      "classifier_gradient_norm": 1.6756694316864014
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6763021349906921,
+        "loss_box_reg": 0.3181767165660858,
+        "loss_mask": 0.46765005588531494,
+        "loss_objectness": 0.012001030147075653,
+        "loss_rpn_box_reg": 0.004078119993209839
+      },
+      "classifier_gradient_norm": 2.351243019104004
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4105299413204193,
+        "loss_box_reg": 0.2876695692539215,
+        "loss_mask": 0.2641851305961609,
+        "loss_objectness": 0.012657073326408863,
+        "loss_rpn_box_reg": 0.0018443939043208957
+      },
+      "classifier_gradient_norm": 1.6176851987838745
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4951415956020355,
+        "loss_box_reg": 0.282065212726593,
+        "loss_mask": 0.39486441016197205,
+        "loss_objectness": 0.01465882733464241,
+        "loss_rpn_box_reg": 0.010665900073945522
+      },
+      "classifier_gradient_norm": 2.5915894508361816
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.34404316544532776,
+        "loss_box_reg": 0.4672200083732605,
+        "loss_mask": 0.3274070620536804,
+        "loss_objectness": 0.005654003471136093,
+        "loss_rpn_box_reg": 0.012743671424686909
+      },
+      "classifier_gradient_norm": 1.965303897857666
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5901978611946106,
+        "loss_box_reg": 0.1386605203151703,
+        "loss_mask": 0.15690310299396515,
+        "loss_objectness": 0.017775848507881165,
+        "loss_rpn_box_reg": 0.00135790032800287
+      },
+      "classifier_gradient_norm": 2.199192523956299
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5124354362487793,
+        "loss_box_reg": 0.31472474336624146,
+        "loss_mask": 0.3093298077583313,
+        "loss_objectness": 0.013191835954785347,
+        "loss_rpn_box_reg": 0.0004895234014838934
+      },
+      "classifier_gradient_norm": 1.9781097173690796
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.15696673095226288,
+        "loss_box_reg": 0.08794871717691422,
+        "loss_mask": 0.17857392132282257,
+        "loss_objectness": 0.0003941859758924693,
+        "loss_rpn_box_reg": 0.0012235513422638178
+      },
+      "classifier_gradient_norm": 0.8373408913612366
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3322228491306305,
+        "loss_box_reg": 0.31056076288223267,
+        "loss_mask": 0.1585194319486618,
+        "loss_objectness": 0.006668710149824619,
+        "loss_rpn_box_reg": 0.004320200067013502
+      },
+      "classifier_gradient_norm": 2.6762406826019287
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7802090644836426,
+        "loss_box_reg": 0.48194727301597595,
+        "loss_mask": 0.27322840690612793,
+        "loss_objectness": 0.004447815474122763,
+        "loss_rpn_box_reg": 0.002147822640836239
+      },
+      "classifier_gradient_norm": 2.998513698577881
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.35017478466033936,
+        "loss_box_reg": 0.2987024188041687,
+        "loss_mask": 0.2839992642402649,
+        "loss_objectness": 0.008696397766470909,
+        "loss_rpn_box_reg": 0.003943715710192919
+      },
+      "classifier_gradient_norm": 1.4568735361099243
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.285167932510376,
+        "loss_box_reg": 0.12965098023414612,
+        "loss_mask": 0.2336866706609726,
+        "loss_objectness": 0.016412269324064255,
+        "loss_rpn_box_reg": 0.0022651762701570988
+      },
+      "classifier_gradient_norm": 1.5234370231628418
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3980698585510254,
+        "loss_box_reg": 0.187271386384964,
+        "loss_mask": 0.17611415684223175,
+        "loss_objectness": 0.004656128119677305,
+        "loss_rpn_box_reg": 0.006853577680885792
+      },
+      "classifier_gradient_norm": 2.1781651973724365
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.715681791305542,
+        "loss_box_reg": 0.6272392272949219,
+        "loss_mask": 0.3499182164669037,
+        "loss_objectness": 0.015973318368196487,
+        "loss_rpn_box_reg": 0.002127093728631735
+      },
+      "classifier_gradient_norm": 3.600440502166748
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4816930890083313,
+        "loss_box_reg": 0.20673412084579468,
+        "loss_mask": 0.1250891536474228,
+        "loss_objectness": 0.001435906277038157,
+        "loss_rpn_box_reg": 0.0014704775530844927
+      },
+      "classifier_gradient_norm": 1.4455621242523193
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.45759591460227966,
+        "loss_box_reg": 0.22153034806251526,
+        "loss_mask": 0.3259064853191376,
+        "loss_objectness": 0.005518137477338314,
+        "loss_rpn_box_reg": 0.004510574042797089
+      },
+      "classifier_gradient_norm": 2.9974780082702637
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.328952819108963,
+        "loss_box_reg": 0.39041098952293396,
+        "loss_mask": 0.3694903552532196,
+        "loss_objectness": 0.001757935038767755,
+        "loss_rpn_box_reg": 0.004048310220241547
+      },
+      "classifier_gradient_norm": 1.7485499382019043
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3416924476623535,
+        "loss_box_reg": 0.4310540556907654,
+        "loss_mask": 0.27519750595092773,
+        "loss_objectness": 0.03196736425161362,
+        "loss_rpn_box_reg": 0.005477640777826309
+      },
+      "classifier_gradient_norm": 1.4959616661071777
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.15322871506214142,
+        "loss_box_reg": 0.1062328889966011,
+        "loss_mask": 0.0869239941239357,
+        "loss_objectness": 0.00016789653454907238,
+        "loss_rpn_box_reg": 0.0005061622941866517
+      },
+      "classifier_gradient_norm": 1.450543761253357
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.41572555899620056,
+        "loss_box_reg": 0.11269532889127731,
+        "loss_mask": 0.20328345894813538,
+        "loss_objectness": 0.016568681225180626,
+        "loss_rpn_box_reg": 0.008090432733297348
+      },
+      "classifier_gradient_norm": 1.4322723150253296
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.9054742455482483,
+        "loss_box_reg": 0.22461867332458496,
+        "loss_mask": 0.253170907497406,
+        "loss_objectness": 0.0252433642745018,
+        "loss_rpn_box_reg": 0.004098240751773119
+      },
+      "classifier_gradient_norm": 3.3571646213531494
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5198953747749329,
+        "loss_box_reg": 0.08642107993364334,
+        "loss_mask": 0.13121385872364044,
+        "loss_objectness": 0.004392342641949654,
+        "loss_rpn_box_reg": 0.0005467927549034357
+      },
+      "classifier_gradient_norm": 2.3262250423431396
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5641205906867981,
+        "loss_box_reg": 0.20305193960666656,
+        "loss_mask": 0.11871591955423355,
+        "loss_objectness": 0.0015427668113261461,
+        "loss_rpn_box_reg": 0.0002570156066212803
+      },
+      "classifier_gradient_norm": 1.9721999168395996
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.623346209526062,
+        "loss_box_reg": 0.48866143822669983,
+        "loss_mask": 0.31516599655151367,
+        "loss_objectness": 0.0013637904776260257,
+        "loss_rpn_box_reg": 0.008019962348043919
+      },
+      "classifier_gradient_norm": 3.1008481979370117
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5077192783355713,
+        "loss_box_reg": 0.42303168773651123,
+        "loss_mask": 0.29179057478904724,
+        "loss_objectness": 0.011645826511085033,
+        "loss_rpn_box_reg": 0.005826294422149658
+      },
+      "classifier_gradient_norm": 2.644989490509033
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6748806238174438,
+        "loss_box_reg": 0.397531121969223,
+        "loss_mask": 0.46560126543045044,
+        "loss_objectness": 0.0014502126723527908,
+        "loss_rpn_box_reg": 0.003198330756276846
+      },
+      "classifier_gradient_norm": 2.8350696563720703
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44899892807006836,
+        "loss_box_reg": 0.13858729600906372,
+        "loss_mask": 0.17574217915534973,
+        "loss_objectness": 0.0037174762692302465,
+        "loss_rpn_box_reg": 0.0021696211770176888
+      },
+      "classifier_gradient_norm": 2.227372407913208
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5394134521484375,
+        "loss_box_reg": 0.17187614738941193,
+        "loss_mask": 0.15569867193698883,
+        "loss_objectness": 0.002659639110788703,
+        "loss_rpn_box_reg": 0.00022276838717516512
+      },
+      "classifier_gradient_norm": 2.390875816345215
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.11967737227678299,
+        "loss_box_reg": 0.225948765873909,
+        "loss_mask": 0.18337169289588928,
+        "loss_objectness": 0.0016197303775697947,
+        "loss_rpn_box_reg": 0.0019793957471847534
+      },
+      "classifier_gradient_norm": 0.7212837338447571
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.22211623191833496,
+        "loss_box_reg": 0.17787690460681915,
+        "loss_mask": 0.24799618124961853,
+        "loss_objectness": 0.019163677468895912,
+        "loss_rpn_box_reg": 0.0009507972281426191
+      },
+      "classifier_gradient_norm": 0.848423957824707
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.30163925886154175,
+        "loss_box_reg": 0.10058264434337616,
+        "loss_mask": 0.1828436702489853,
+        "loss_objectness": 0.0016696653328835964,
+        "loss_rpn_box_reg": 0.0008760780328884721
+      },
+      "classifier_gradient_norm": 1.6629979610443115
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4601310193538666,
+        "loss_box_reg": 0.15881596505641937,
+        "loss_mask": 0.1226554811000824,
+        "loss_objectness": 0.034292399883270264,
+        "loss_rpn_box_reg": 0.0006059347069822252
+      },
+      "classifier_gradient_norm": 2.1363940238952637
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3787532150745392,
+        "loss_box_reg": 0.11782445013523102,
+        "loss_mask": 0.10433384031057358,
+        "loss_objectness": 0.0014195004478096962,
+        "loss_rpn_box_reg": 8.012844045879319e-05
+      },
+      "classifier_gradient_norm": 1.9022713899612427
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5080330967903137,
+        "loss_box_reg": 0.36998802423477173,
+        "loss_mask": 0.24055449664592743,
+        "loss_objectness": 0.004914598073810339,
+        "loss_rpn_box_reg": 0.006338322535157204
+      },
+      "classifier_gradient_norm": 2.7278645038604736
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6115195751190186,
+        "loss_box_reg": 0.644336462020874,
+        "loss_mask": 0.3065580129623413,
+        "loss_objectness": 0.01423928514122963,
+        "loss_rpn_box_reg": 0.003990441560745239
+      },
+      "classifier_gradient_norm": 3.276479959487915
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3661872148513794,
+        "loss_box_reg": 0.13291239738464355,
+        "loss_mask": 0.16222897171974182,
+        "loss_objectness": 0.0023869480937719345,
+        "loss_rpn_box_reg": 0.0012736067874357104
+      },
+      "classifier_gradient_norm": 1.8087639808654785
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2998550832271576,
+        "loss_box_reg": 0.27229395508766174,
+        "loss_mask": 0.16178980469703674,
+        "loss_objectness": 0.009660158306360245,
+        "loss_rpn_box_reg": 0.0013811830431222916
+      },
+      "classifier_gradient_norm": 1.327067494392395
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2200780212879181,
+        "loss_box_reg": 0.3381485939025879,
+        "loss_mask": 0.2599852383136749,
+        "loss_objectness": 0.012542866170406342,
+        "loss_rpn_box_reg": 0.004403797909617424
+      },
+      "classifier_gradient_norm": 1.1050047874450684
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.41535189747810364,
+        "loss_box_reg": 0.5088964104652405,
+        "loss_mask": 0.2678951919078827,
+        "loss_objectness": 0.022914092987775803,
+        "loss_rpn_box_reg": 0.007050331681966782
+      },
+      "classifier_gradient_norm": 1.80949068069458
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2930954098701477,
+        "loss_box_reg": 0.2525585889816284,
+        "loss_mask": 0.29320621490478516,
+        "loss_objectness": 0.01884310692548752,
+        "loss_rpn_box_reg": 0.009764417074620724
+      },
+      "classifier_gradient_norm": 1.2938505411148071
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44626715779304504,
+        "loss_box_reg": 0.4807063937187195,
+        "loss_mask": 0.22429844737052917,
+        "loss_objectness": 0.0021333463955670595,
+        "loss_rpn_box_reg": 0.0009238273487426341
+      },
+      "classifier_gradient_norm": 1.6686038970947266
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5633121132850647,
+        "loss_box_reg": 0.22797565162181854,
+        "loss_mask": 0.1653323471546173,
+        "loss_objectness": 0.007151956669986248,
+        "loss_rpn_box_reg": 0.0028666947036981583
+      },
+      "classifier_gradient_norm": 2.240412712097168
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.21766625344753265,
+        "loss_box_reg": 0.17317454516887665,
+        "loss_mask": 0.18157647550106049,
+        "loss_objectness": 0.013053830713033676,
+        "loss_rpn_box_reg": 0.002865383867174387
+      },
+      "classifier_gradient_norm": 1.2638623714447021
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.38460773229599,
+        "loss_box_reg": 0.35597848892211914,
+        "loss_mask": 0.25906839966773987,
+        "loss_objectness": 0.015990309417247772,
+        "loss_rpn_box_reg": 0.006786774843931198
+      },
+      "classifier_gradient_norm": 1.7990609407424927
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3842433989048004,
+        "loss_box_reg": 0.18515485525131226,
+        "loss_mask": 0.13627783954143524,
+        "loss_objectness": 0.00825152825564146,
+        "loss_rpn_box_reg": 0.003912889398634434
+      },
+      "classifier_gradient_norm": 1.9554328918457031
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.41062411665916443,
+        "loss_box_reg": 0.29904353618621826,
+        "loss_mask": 0.1596652865409851,
+        "loss_objectness": 0.01010515820235014,
+        "loss_rpn_box_reg": 0.005366697907447815
+      },
+      "classifier_gradient_norm": 1.7775193452835083
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4467812478542328,
+        "loss_box_reg": 0.5246582627296448,
+        "loss_mask": 0.273938924074173,
+        "loss_objectness": 0.0018062449526041746,
+        "loss_rpn_box_reg": 0.015788709744811058
+      },
+      "classifier_gradient_norm": 2.4797918796539307
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.34859442710876465,
+        "loss_box_reg": 0.3175848126411438,
+        "loss_mask": 0.18148034811019897,
+        "loss_objectness": 0.005403020419180393,
+        "loss_rpn_box_reg": 0.0021293056197464466
+      },
+      "classifier_gradient_norm": 2.349587917327881
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4122191369533539,
+        "loss_box_reg": 0.30798599123954773,
+        "loss_mask": 0.14945417642593384,
+        "loss_objectness": 0.00890227872878313,
+        "loss_rpn_box_reg": 0.0021859470289200544
+      },
+      "classifier_gradient_norm": 2.83066987991333
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.38346922397613525,
+        "loss_box_reg": 0.18835359811782837,
+        "loss_mask": 0.14347019791603088,
+        "loss_objectness": 0.019127171486616135,
+        "loss_rpn_box_reg": 0.002036589663475752
+      },
+      "classifier_gradient_norm": 2.2774014472961426
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7845011949539185,
+        "loss_box_reg": 0.11703363806009293,
+        "loss_mask": 0.1525488942861557,
+        "loss_objectness": 0.0025834578555077314,
+        "loss_rpn_box_reg": 0.00034138243063353
+      },
+      "classifier_gradient_norm": 4.4599528312683105
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44627296924591064,
+        "loss_box_reg": 0.5188730955123901,
+        "loss_mask": 0.1876026839017868,
+        "loss_objectness": 0.007369530852884054,
+        "loss_rpn_box_reg": 0.002201070310547948
+      },
+      "classifier_gradient_norm": 1.956480622291565
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44956842064857483,
+        "loss_box_reg": 0.12305673211812973,
+        "loss_mask": 0.2223518341779709,
+        "loss_objectness": 0.007047563325613737,
+        "loss_rpn_box_reg": 0.0020964592695236206
+      },
+      "classifier_gradient_norm": 2.6037020683288574
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.46147146821022034,
+        "loss_box_reg": 0.46126148104667664,
+        "loss_mask": 0.23542863130569458,
+        "loss_objectness": 0.0007762315217405558,
+        "loss_rpn_box_reg": 0.0007808313239365816
+      },
+      "classifier_gradient_norm": 2.104386329650879
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.26374098658561707,
+        "loss_box_reg": 0.22906428575515747,
+        "loss_mask": 0.16422349214553833,
+        "loss_objectness": 0.005947847850620747,
+        "loss_rpn_box_reg": 0.00660659559071064
+      },
+      "classifier_gradient_norm": 2.002443552017212
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3545660376548767,
+        "loss_box_reg": 0.3725588321685791,
+        "loss_mask": 0.2952488660812378,
+        "loss_objectness": 0.006475446745753288,
+        "loss_rpn_box_reg": 0.0054668947122991085
+      },
+      "classifier_gradient_norm": 1.6383252143859863
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.31789544224739075,
+        "loss_box_reg": 0.36916831135749817,
+        "loss_mask": 0.2644450068473816,
+        "loss_objectness": 0.034659482538700104,
+        "loss_rpn_box_reg": 0.009009948000311852
+      },
+      "classifier_gradient_norm": 1.6022638082504272
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7178889513015747,
+        "loss_box_reg": 0.39218011498451233,
+        "loss_mask": 0.191799134016037,
+        "loss_objectness": 0.0032778712920844555,
+        "loss_rpn_box_reg": 0.004240524023771286
+      },
+      "classifier_gradient_norm": 2.569201946258545
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5244511365890503,
+        "loss_box_reg": 0.3175543248653412,
+        "loss_mask": 0.32842937111854553,
+        "loss_objectness": 0.006905445363372564,
+        "loss_rpn_box_reg": 0.0016250194748863578
+      },
+      "classifier_gradient_norm": 1.9739246368408203
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5113404989242554,
+        "loss_box_reg": 0.13337072730064392,
+        "loss_mask": 0.13701274991035461,
+        "loss_objectness": 0.0002152607194148004,
+        "loss_rpn_box_reg": 0.00061064213514328
+      },
+      "classifier_gradient_norm": 2.4805397987365723
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.37636327743530273,
+        "loss_box_reg": 0.12677617371082306,
+        "loss_mask": 0.3556022346019745,
+        "loss_objectness": 0.002273180056363344,
+        "loss_rpn_box_reg": 0.002190538914874196
+      },
+      "classifier_gradient_norm": 1.8925493955612183
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2292829006910324,
+        "loss_box_reg": 0.11314263939857483,
+        "loss_mask": 0.1263982355594635,
+        "loss_objectness": 0.004169450141489506,
+        "loss_rpn_box_reg": 0.0023140544071793556
+      },
+      "classifier_gradient_norm": 1.3418474197387695
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3867087662220001,
+        "loss_box_reg": 0.1383448839187622,
+        "loss_mask": 0.15735185146331787,
+        "loss_objectness": 0.0074262674897909164,
+        "loss_rpn_box_reg": 0.0036736493930220604
+      },
+      "classifier_gradient_norm": 1.8269920349121094
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3379014730453491,
+        "loss_box_reg": 0.08794306963682175,
+        "loss_mask": 0.23965802788734436,
+        "loss_objectness": 0.015600835904479027,
+        "loss_rpn_box_reg": 0.002919113263487816
+      },
+      "classifier_gradient_norm": 1.3257031440734863
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4067322611808777,
+        "loss_box_reg": 0.36084744334220886,
+        "loss_mask": 0.2709008455276489,
+        "loss_objectness": 0.024749333038926125,
+        "loss_rpn_box_reg": 0.005719555541872978
+      },
+      "classifier_gradient_norm": 1.973818302154541
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.12094061076641083,
+        "loss_box_reg": 0.2806532084941864,
+        "loss_mask": 0.14049527049064636,
+        "loss_objectness": 0.014410614967346191,
+        "loss_rpn_box_reg": 0.0024726069532334805
+      },
+      "classifier_gradient_norm": 1.3052409887313843
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.38278236985206604,
+        "loss_box_reg": 0.11690564453601837,
+        "loss_mask": 0.1506023108959198,
+        "loss_objectness": 0.0011229250812903047,
+        "loss_rpn_box_reg": 0.00018255501345265657
+      },
+      "classifier_gradient_norm": 1.6321808099746704
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3314806818962097,
+        "loss_box_reg": 0.10931059718132019,
+        "loss_mask": 0.14470970630645752,
+        "loss_objectness": 0.0014277822338044643,
+        "loss_rpn_box_reg": 0.00309795793145895
+      },
+      "classifier_gradient_norm": 1.6280062198638916
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5153794884681702,
+        "loss_box_reg": 0.22479693591594696,
+        "loss_mask": 0.202540785074234,
+        "loss_objectness": 0.013001259416341782,
+        "loss_rpn_box_reg": 0.0013794369297102094
+      },
+      "classifier_gradient_norm": 1.9048980474472046
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4848839342594147,
+        "loss_box_reg": 0.23567470908164978,
+        "loss_mask": 0.2335517257452011,
+        "loss_objectness": 0.010138124227523804,
+        "loss_rpn_box_reg": 0.0024721878580749035
+      },
+      "classifier_gradient_norm": 3.2498316764831543
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.20103518664836884,
+        "loss_box_reg": 0.14287713170051575,
+        "loss_mask": 0.1935521811246872,
+        "loss_objectness": 0.03289952501654625,
+        "loss_rpn_box_reg": 0.0031415834091603756
+      },
+      "classifier_gradient_norm": 1.1994191408157349
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.32094016671180725,
+        "loss_box_reg": 0.2796020209789276,
+        "loss_mask": 0.20019109547138214,
+        "loss_objectness": 0.052076444029808044,
+        "loss_rpn_box_reg": 0.004000082612037659
+      },
+      "classifier_gradient_norm": 2.192023277282715
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6548004746437073,
+        "loss_box_reg": 0.3540220856666565,
+        "loss_mask": 0.2641923427581787,
+        "loss_objectness": 0.0036601400934159756,
+        "loss_rpn_box_reg": 0.002629975089803338
+      },
+      "classifier_gradient_norm": 2.588130235671997
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.39371246099472046,
+        "loss_box_reg": 0.15750880539417267,
+        "loss_mask": 0.22839924693107605,
+        "loss_objectness": 0.0009967703372240067,
+        "loss_rpn_box_reg": 0.0013189021265134215
+      },
+      "classifier_gradient_norm": 1.8671774864196777
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.33697548508644104,
+        "loss_box_reg": 0.3858640193939209,
+        "loss_mask": 0.2441188246011734,
+        "loss_objectness": 0.07086940109729767,
+        "loss_rpn_box_reg": 0.006823591887950897
+      },
+      "classifier_gradient_norm": 1.4971896409988403
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.37164998054504395,
+        "loss_box_reg": 0.4723052978515625,
+        "loss_mask": 0.3139550983905792,
+        "loss_objectness": 0.013057488016784191,
+        "loss_rpn_box_reg": 0.0045153372921049595
+      },
+      "classifier_gradient_norm": 1.8890585899353027
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2896033227443695,
+        "loss_box_reg": 0.15219612419605255,
+        "loss_mask": 0.1514102667570114,
+        "loss_objectness": 0.010246861726045609,
+        "loss_rpn_box_reg": 0.0027030366472899914
+      },
+      "classifier_gradient_norm": 1.8002580404281616
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44249096512794495,
+        "loss_box_reg": 0.5483381152153015,
+        "loss_mask": 0.3140646815299988,
+        "loss_objectness": 0.011456594802439213,
+        "loss_rpn_box_reg": 0.0028678826056420803
+      },
+      "classifier_gradient_norm": 1.8190646171569824
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4617045223712921,
+        "loss_box_reg": 0.34484291076660156,
+        "loss_mask": 0.48145362734794617,
+        "loss_objectness": 0.021049538627266884,
+        "loss_rpn_box_reg": 0.005169819109141827
+      },
+      "classifier_gradient_norm": 1.7387081384658813
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.43699103593826294,
+        "loss_box_reg": 0.41578352451324463,
+        "loss_mask": 0.1712576001882553,
+        "loss_objectness": 0.025621993467211723,
+        "loss_rpn_box_reg": 0.0027298456989228725
+      },
+      "classifier_gradient_norm": 2.7052323818206787
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4532333314418793,
+        "loss_box_reg": 0.13291718065738678,
+        "loss_mask": 0.1347208470106125,
+        "loss_objectness": 0.01596963219344616,
+        "loss_rpn_box_reg": 0.0012358680833131075
+      },
+      "classifier_gradient_norm": 1.904852032661438
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6090624332427979,
+        "loss_box_reg": 0.47656965255737305,
+        "loss_mask": 0.20169253647327423,
+        "loss_objectness": 0.0003712980542331934,
+        "loss_rpn_box_reg": 0.0049569131806492805
+      },
+      "classifier_gradient_norm": 2.2826576232910156
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6327910423278809,
+        "loss_box_reg": 0.34659236669540405,
+        "loss_mask": 0.1804485321044922,
+        "loss_objectness": 0.0017398926429450512,
+        "loss_rpn_box_reg": 0.0025562401860952377
+      },
+      "classifier_gradient_norm": 2.6447062492370605
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5300164222717285,
+        "loss_box_reg": 0.34536615014076233,
+        "loss_mask": 0.18918149173259735,
+        "loss_objectness": 0.0011035007191821933,
+        "loss_rpn_box_reg": 0.004616433288902044
+      },
+      "classifier_gradient_norm": 3.069207191467285
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3733723759651184,
+        "loss_box_reg": 0.18320304155349731,
+        "loss_mask": 0.22982627153396606,
+        "loss_objectness": 0.013902394101023674,
+        "loss_rpn_box_reg": 0.00029007249395363033
+      },
+      "classifier_gradient_norm": 2.327275037765503
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6005709171295166,
+        "loss_box_reg": 0.14730976521968842,
+        "loss_mask": 0.14372050762176514,
+        "loss_objectness": 0.008738485164940357,
+        "loss_rpn_box_reg": 0.00021682516671717167
+      },
+      "classifier_gradient_norm": 2.81542706489563
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4023672640323639,
+        "loss_box_reg": 0.28931188583374023,
+        "loss_mask": 0.290686696767807,
+        "loss_objectness": 0.00261708814650774,
+        "loss_rpn_box_reg": 0.00458130519837141
+      },
+      "classifier_gradient_norm": 2.172584056854248
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.41233038902282715,
+        "loss_box_reg": 0.16038545966148376,
+        "loss_mask": 0.16075904667377472,
+        "loss_objectness": 0.001808382454328239,
+        "loss_rpn_box_reg": 0.0010818492155522108
+      },
+      "classifier_gradient_norm": 1.9498754739761353
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.26343008875846863,
+        "loss_box_reg": 0.14837674796581268,
+        "loss_mask": 0.16254302859306335,
+        "loss_objectness": 0.0037750527262687683,
+        "loss_rpn_box_reg": 0.00015265302499756217
+      },
+      "classifier_gradient_norm": 1.580578088760376
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4356711208820343,
+        "loss_box_reg": 0.37204644083976746,
+        "loss_mask": 0.2940276861190796,
+        "loss_objectness": 0.016018353402614594,
+        "loss_rpn_box_reg": 0.0051758443005383015
+      },
+      "classifier_gradient_norm": 2.002026319503784
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5367522835731506,
+        "loss_box_reg": 0.3892155885696411,
+        "loss_mask": 0.14335551857948303,
+        "loss_objectness": 0.0013632012996822596,
+        "loss_rpn_box_reg": 0.002352809999138117
+      },
+      "classifier_gradient_norm": 2.676210641860962
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6618179082870483,
+        "loss_box_reg": 0.2819695770740509,
+        "loss_mask": 0.3013156056404114,
+        "loss_objectness": 0.012434866279363632,
+        "loss_rpn_box_reg": 0.004066839814186096
+      },
+      "classifier_gradient_norm": 3.03602933883667
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.507627546787262,
+        "loss_box_reg": 0.5326919555664062,
+        "loss_mask": 0.2822517454624176,
+        "loss_objectness": 0.018798092380166054,
+        "loss_rpn_box_reg": 0.003325838828459382
+      },
+      "classifier_gradient_norm": 1.7293747663497925
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.8634999394416809,
+        "loss_box_reg": 0.36705783009529114,
+        "loss_mask": 0.2609921991825104,
+        "loss_objectness": 0.0013976097106933594,
+        "loss_rpn_box_reg": 0.0032316409051418304
+      },
+      "classifier_gradient_norm": 3.7250020503997803
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.1993676871061325,
+        "loss_box_reg": 0.30760663747787476,
+        "loss_mask": 0.13204385340213776,
+        "loss_objectness": 0.013054227456450462,
+        "loss_rpn_box_reg": 0.014431167393922806
+      },
+      "classifier_gradient_norm": 1.8149571418762207
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5823380947113037,
+        "loss_box_reg": 0.4558325409889221,
+        "loss_mask": 0.18037810921669006,
+        "loss_objectness": 0.016878334805369377,
+        "loss_rpn_box_reg": 0.00737340934574604
+      },
+      "classifier_gradient_norm": 2.9917209148406982
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4065653085708618,
+        "loss_box_reg": 0.2542801797389984,
+        "loss_mask": 0.374934583902359,
+        "loss_objectness": 0.011581812985241413,
+        "loss_rpn_box_reg": 0.0022852628026157618
+      },
+      "classifier_gradient_norm": 1.7661274671554565
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4548945426940918,
+        "loss_box_reg": 0.18424057960510254,
+        "loss_mask": 0.20910485088825226,
+        "loss_objectness": 0.0006810426712036133,
+        "loss_rpn_box_reg": 0.0017271433025598526
+      },
+      "classifier_gradient_norm": 2.3186960220336914
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.16343827545642853,
+        "loss_box_reg": 0.11682026088237762,
+        "loss_mask": 0.12245339900255203,
+        "loss_objectness": 0.004428609274327755,
+        "loss_rpn_box_reg": 0.0017623389139771461
+      },
+      "classifier_gradient_norm": 1.020284652709961
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3774398863315582,
+        "loss_box_reg": 0.09536506235599518,
+        "loss_mask": 0.18931081891059875,
+        "loss_objectness": 0.0060649449005723,
+        "loss_rpn_box_reg": 0.0002535101375542581
+      },
+      "classifier_gradient_norm": 2.048614978790283
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.25486335158348083,
+        "loss_box_reg": 0.19565081596374512,
+        "loss_mask": 0.17546270787715912,
+        "loss_objectness": 0.015404287725687027,
+        "loss_rpn_box_reg": 0.0003550309920683503
+      },
+      "classifier_gradient_norm": 1.6208021640777588
+    },
+    {
+      "losses": {
+        "loss_classifier": 1.0690582990646362,
+        "loss_box_reg": 0.7302848696708679,
+        "loss_mask": 0.3670268654823303,
+        "loss_objectness": 0.0006950026145204902,
+        "loss_rpn_box_reg": 0.0021219574846327305
+      },
+      "classifier_gradient_norm": 3.358366012573242
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.242079958319664,
+        "loss_box_reg": 0.1875736117362976,
+        "loss_mask": 0.1489919275045395,
+        "loss_objectness": 0.0022489437833428383,
+        "loss_rpn_box_reg": 0.0005858646472916007
+      },
+      "classifier_gradient_norm": 1.8108556270599365
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.43585193157196045,
+        "loss_box_reg": 0.14319853484630585,
+        "loss_mask": 0.17916348576545715,
+        "loss_objectness": 0.007042160723358393,
+        "loss_rpn_box_reg": 0.00307931425049901
+      },
+      "classifier_gradient_norm": 2.249932289123535
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.38660648465156555,
+        "loss_box_reg": 0.41294005513191223,
+        "loss_mask": 0.3583216965198517,
+        "loss_objectness": 0.00783050712198019,
+        "loss_rpn_box_reg": 0.002080086851492524
+      },
+      "classifier_gradient_norm": 2.0109472274780273
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3590869605541229,
+        "loss_box_reg": 0.13742810487747192,
+        "loss_mask": 0.1694371998310089,
+        "loss_objectness": 0.008010750636458397,
+        "loss_rpn_box_reg": 0.0003161116619594395
+      },
+      "classifier_gradient_norm": 2.205282688140869
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2328242063522339,
+        "loss_box_reg": 0.17589782178401947,
+        "loss_mask": 0.12841437757015228,
+        "loss_objectness": 0.0007740174769423902,
+        "loss_rpn_box_reg": 0.0035944420378655195
+      },
+      "classifier_gradient_norm": 1.639122486114502
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.20265962183475494,
+        "loss_box_reg": 0.08677176386117935,
+        "loss_mask": 0.18143761157989502,
+        "loss_objectness": 0.00431252084672451,
+        "loss_rpn_box_reg": 0.0016417696606367826
+      },
+      "classifier_gradient_norm": 1.4398084878921509
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3600144386291504,
+        "loss_box_reg": 0.08468763530254364,
+        "loss_mask": 0.20940403640270233,
+        "loss_objectness": 0.02043713442981243,
+        "loss_rpn_box_reg": 0.00017609218775760382
+      },
+      "classifier_gradient_norm": 1.4171448945999146
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2544862627983093,
+        "loss_box_reg": 0.15712426602840424,
+        "loss_mask": 0.134978249669075,
+        "loss_objectness": 0.0013081022771075368,
+        "loss_rpn_box_reg": 0.001669007819145918
+      },
+      "classifier_gradient_norm": 1.5202916860580444
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.17560337483882904,
+        "loss_box_reg": 0.11689356714487076,
+        "loss_mask": 0.09149215370416641,
+        "loss_objectness": 0.00302042905241251,
+        "loss_rpn_box_reg": 0.00028471715631894767
+      },
+      "classifier_gradient_norm": 1.3509036302566528
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2084028571844101,
+        "loss_box_reg": 0.11171114444732666,
+        "loss_mask": 0.13291068375110626,
+        "loss_objectness": 0.0014183605089783669,
+        "loss_rpn_box_reg": 0.0014790919376537204
+      },
+      "classifier_gradient_norm": 1.4952131509780884
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.465270459651947,
+        "loss_box_reg": 0.35771483182907104,
+        "loss_mask": 0.2777797281742096,
+        "loss_objectness": 0.0034116145689040422,
+        "loss_rpn_box_reg": 0.005168164148926735
+      },
+      "classifier_gradient_norm": 2.0713298320770264
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2672601342201233,
+        "loss_box_reg": 0.1257796734571457,
+        "loss_mask": 0.1313161998987198,
+        "loss_objectness": 0.005395467393100262,
+        "loss_rpn_box_reg": 0.0007155392086133361
+      },
+      "classifier_gradient_norm": 1.499375820159912
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2336045503616333,
+        "loss_box_reg": 0.246526837348938,
+        "loss_mask": 0.16220515966415405,
+        "loss_objectness": 0.006541577633470297,
+        "loss_rpn_box_reg": 0.006970087997615337
+      },
+      "classifier_gradient_norm": 1.3292299509048462
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2865140438079834,
+        "loss_box_reg": 0.06478653848171234,
+        "loss_mask": 0.15324538946151733,
+        "loss_objectness": 0.012561239302158356,
+        "loss_rpn_box_reg": 7.722478767391294e-05
+      },
+      "classifier_gradient_norm": 1.4843171834945679
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.36996886134147644,
+        "loss_box_reg": 0.24562932550907135,
+        "loss_mask": 0.47651803493499756,
+        "loss_objectness": 0.06277794390916824,
+        "loss_rpn_box_reg": 0.0016191614558920264
+      },
+      "classifier_gradient_norm": 1.5343906879425049
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7198624610900879,
+        "loss_box_reg": 0.4871003329753876,
+        "loss_mask": 0.2768891453742981,
+        "loss_objectness": 0.008140960708260536,
+        "loss_rpn_box_reg": 0.009680231101810932
+      },
+      "classifier_gradient_norm": 2.902158260345459
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5704788565635681,
+        "loss_box_reg": 0.27185994386672974,
+        "loss_mask": 0.20419983565807343,
+        "loss_objectness": 0.0020226133055984974,
+        "loss_rpn_box_reg": 0.0011401441879570484
+      },
+      "classifier_gradient_norm": 2.3606526851654053
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5454675555229187,
+        "loss_box_reg": 0.10960537195205688,
+        "loss_mask": 0.11681955307722092,
+        "loss_objectness": 0.0011058161035180092,
+        "loss_rpn_box_reg": 0.008358048275113106
+      },
+      "classifier_gradient_norm": 2.446579933166504
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4508892893791199,
+        "loss_box_reg": 0.2138650119304657,
+        "loss_mask": 0.14607593417167664,
+        "loss_objectness": 0.0005646985955536366,
+        "loss_rpn_box_reg": 0.0029821242205798626
+      },
+      "classifier_gradient_norm": 2.3407161235809326
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3081700801849365,
+        "loss_box_reg": 0.3938281536102295,
+        "loss_mask": 0.2367938905954361,
+        "loss_objectness": 0.0038324021734297276,
+        "loss_rpn_box_reg": 0.005008989945054054
+      },
+      "classifier_gradient_norm": 1.1179388761520386
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3505154550075531,
+        "loss_box_reg": 0.21299919486045837,
+        "loss_mask": 0.22762587666511536,
+        "loss_objectness": 0.03241724520921707,
+        "loss_rpn_box_reg": 0.0031608943827450275
+      },
+      "classifier_gradient_norm": 1.7131930589675903
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5700047016143799,
+        "loss_box_reg": 0.7204582095146179,
+        "loss_mask": 0.15612860023975372,
+        "loss_objectness": 0.007723773829638958,
+        "loss_rpn_box_reg": 0.006846124771982431
+      },
+      "classifier_gradient_norm": 3.3909189701080322
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.13385547697544098,
+        "loss_box_reg": 0.16423888504505157,
+        "loss_mask": 0.10636939108371735,
+        "loss_objectness": 0.00966191478073597,
+        "loss_rpn_box_reg": 0.0022128913551568985
+      },
+      "classifier_gradient_norm": 1.2693120241165161
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.570540189743042,
+        "loss_box_reg": 0.3451749086380005,
+        "loss_mask": 0.20387685298919678,
+        "loss_objectness": 0.004155454225838184,
+        "loss_rpn_box_reg": 0.0030633187852799892
+      },
+      "classifier_gradient_norm": 2.862687110900879
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.333001047372818,
+        "loss_box_reg": 0.11531873047351837,
+        "loss_mask": 0.1738612949848175,
+        "loss_objectness": 0.0031643195543438196,
+        "loss_rpn_box_reg": 0.0007750560762360692
+      },
+      "classifier_gradient_norm": 1.9463332891464233
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5792328119277954,
+        "loss_box_reg": 0.2849868834018707,
+        "loss_mask": 0.46474307775497437,
+        "loss_objectness": 0.019352663308382034,
+        "loss_rpn_box_reg": 0.005743709392845631
+      },
+      "classifier_gradient_norm": 2.2690069675445557
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2580794394016266,
+        "loss_box_reg": 0.29862529039382935,
+        "loss_mask": 0.10987026989459991,
+        "loss_objectness": 0.0005185788031667471,
+        "loss_rpn_box_reg": 0.007190481759607792
+      },
+      "classifier_gradient_norm": 1.5442543029785156
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.33995696902275085,
+        "loss_box_reg": 0.1856701821088791,
+        "loss_mask": 0.3080971837043762,
+        "loss_objectness": 0.019944487139582634,
+        "loss_rpn_box_reg": 0.0013369505759328604
+      },
+      "classifier_gradient_norm": 1.544682502746582
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6645782589912415,
+        "loss_box_reg": 0.3272842466831207,
+        "loss_mask": 0.3384857177734375,
+        "loss_objectness": 0.006304013542830944,
+        "loss_rpn_box_reg": 0.0036026579327881336
+      },
+      "classifier_gradient_norm": 3.1018226146698
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6088093519210815,
+        "loss_box_reg": 0.2111900895833969,
+        "loss_mask": 0.5208067297935486,
+        "loss_objectness": 0.01169782504439354,
+        "loss_rpn_box_reg": 0.003762319916859269
+      },
+      "classifier_gradient_norm": 2.189903736114502
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2907562553882599,
+        "loss_box_reg": 0.1114707738161087,
+        "loss_mask": 0.2224246710538864,
+        "loss_objectness": 0.002160127740353346,
+        "loss_rpn_box_reg": 0.0006648545386269689
+      },
+      "classifier_gradient_norm": 1.9482152462005615
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4894655644893646,
+        "loss_box_reg": 0.2763745188713074,
+        "loss_mask": 0.2469417303800583,
+        "loss_objectness": 0.0013472617138177156,
+        "loss_rpn_box_reg": 0.00331893190741539
+      },
+      "classifier_gradient_norm": 2.6536638736724854
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3009795844554901,
+        "loss_box_reg": 0.14340685307979584,
+        "loss_mask": 0.13243448734283447,
+        "loss_objectness": 0.010820248164236546,
+        "loss_rpn_box_reg": 0.0021790890023112297
+      },
+      "classifier_gradient_norm": 2.252188205718994
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6425906419754028,
+        "loss_box_reg": 0.26309332251548767,
+        "loss_mask": 0.23883190751075745,
+        "loss_objectness": 0.000940062862355262,
+        "loss_rpn_box_reg": 0.0016123387031257153
+      },
+      "classifier_gradient_norm": 2.6904523372650146
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3290855884552002,
+        "loss_box_reg": 0.2370884120464325,
+        "loss_mask": 0.38707804679870605,
+        "loss_objectness": 0.009565825574100018,
+        "loss_rpn_box_reg": 0.002121098106727004
+      },
+      "classifier_gradient_norm": 2.117358446121216
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3328004777431488,
+        "loss_box_reg": 0.34735146164894104,
+        "loss_mask": 0.3133242428302765,
+        "loss_objectness": 0.021386105567216873,
+        "loss_rpn_box_reg": 0.001051523955538869
+      },
+      "classifier_gradient_norm": 1.7439779043197632
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4038189649581909,
+        "loss_box_reg": 0.17552073299884796,
+        "loss_mask": 0.3027760982513428,
+        "loss_objectness": 0.007554289419203997,
+        "loss_rpn_box_reg": 0.0013309227069839835
+      },
+      "classifier_gradient_norm": 2.0693416595458984
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.18618471920490265,
+        "loss_box_reg": 0.0867089033126831,
+        "loss_mask": 0.10520029813051224,
+        "loss_objectness": 0.0011512853670865297,
+        "loss_rpn_box_reg": 0.0003529764071572572
+      },
+      "classifier_gradient_norm": 1.5306719541549683
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2970910668373108,
+        "loss_box_reg": 0.1525743454694748,
+        "loss_mask": 0.131465882062912,
+        "loss_objectness": 0.0020794556476175785,
+        "loss_rpn_box_reg": 0.000254808779573068
+      },
+      "classifier_gradient_norm": 2.331890106201172
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.28518781065940857,
+        "loss_box_reg": 0.12583070993423462,
+        "loss_mask": 0.15871651470661163,
+        "loss_objectness": 0.0012951190583407879,
+        "loss_rpn_box_reg": 0.0006320806569419801
+      },
+      "classifier_gradient_norm": 2.1889476776123047
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.17578810453414917,
+        "loss_box_reg": 0.11597181856632233,
+        "loss_mask": 0.14212876558303833,
+        "loss_objectness": 0.004317991901189089,
+        "loss_rpn_box_reg": 0.0009938336443156004
+      },
+      "classifier_gradient_norm": 1.2489562034606934
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.41899099946022034,
+        "loss_box_reg": 0.35481059551239014,
+        "loss_mask": 0.40794485807418823,
+        "loss_objectness": 0.018565544858574867,
+        "loss_rpn_box_reg": 0.0023717153817415237
+      },
+      "classifier_gradient_norm": 2.0024795532226562
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.24251070618629456,
+        "loss_box_reg": 0.119475819170475,
+        "loss_mask": 0.133636474609375,
+        "loss_objectness": 0.0025889547541737556,
+        "loss_rpn_box_reg": 0.0007794313132762909
+      },
+      "classifier_gradient_norm": 1.692638874053955
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5631862878799438,
+        "loss_box_reg": 0.43934354186058044,
+        "loss_mask": 0.1614188253879547,
+        "loss_objectness": 0.009159546345472336,
+        "loss_rpn_box_reg": 0.0026384559459984303
+      },
+      "classifier_gradient_norm": 2.639925718307495
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2732347846031189,
+        "loss_box_reg": 0.21349766850471497,
+        "loss_mask": 0.15633301436901093,
+        "loss_objectness": 0.018005486577749252,
+        "loss_rpn_box_reg": 0.003965403884649277
+      },
+      "classifier_gradient_norm": 2.5937206745147705
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3981398046016693,
+        "loss_box_reg": 0.7183617949485779,
+        "loss_mask": 0.3660414516925812,
+        "loss_objectness": 0.0015814293874427676,
+        "loss_rpn_box_reg": 0.00545875821262598
+      },
+      "classifier_gradient_norm": 2.3892722129821777
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.41928747296333313,
+        "loss_box_reg": 0.3019377291202545,
+        "loss_mask": 0.20434176921844482,
+        "loss_objectness": 0.002761333016678691,
+        "loss_rpn_box_reg": 0.0032253554090857506
+      },
+      "classifier_gradient_norm": 2.9955317974090576
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.12586429715156555,
+        "loss_box_reg": 0.1552312821149826,
+        "loss_mask": 0.1520700305700302,
+        "loss_objectness": 0.006080781575292349,
+        "loss_rpn_box_reg": 0.00018665364768821746
+      },
+      "classifier_gradient_norm": 1.267170786857605
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6677861213684082,
+        "loss_box_reg": 0.5443340539932251,
+        "loss_mask": 0.22497768700122833,
+        "loss_objectness": 0.0012876391410827637,
+        "loss_rpn_box_reg": 0.014084071852266788
+      },
+      "classifier_gradient_norm": 3.074965000152588
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.8881354928016663,
+        "loss_box_reg": 0.2913789451122284,
+        "loss_mask": 0.29492881894111633,
+        "loss_objectness": 0.03575941547751427,
+        "loss_rpn_box_reg": 0.0023532132618129253
+      },
+      "classifier_gradient_norm": 2.8776333332061768
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.22714833915233612,
+        "loss_box_reg": 0.12350533902645111,
+        "loss_mask": 0.1279657632112503,
+        "loss_objectness": 0.0005864806589670479,
+        "loss_rpn_box_reg": 0.0013855919241905212
+      },
+      "classifier_gradient_norm": 1.3327010869979858
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.07977848500013351,
+        "loss_box_reg": 0.10900095850229263,
+        "loss_mask": 0.15579737722873688,
+        "loss_objectness": 0.0011492404155433178,
+        "loss_rpn_box_reg": 0.001240351004526019
+      },
+      "classifier_gradient_norm": 0.6353816986083984
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.16762028634548187,
+        "loss_box_reg": 0.0669798031449318,
+        "loss_mask": 0.12499117106199265,
+        "loss_objectness": 0.012646812945604324,
+        "loss_rpn_box_reg": 0.0007581717800348997
+      },
+      "classifier_gradient_norm": 1.0226447582244873
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4593987464904785,
+        "loss_box_reg": 0.2887911796569824,
+        "loss_mask": 0.35615047812461853,
+        "loss_objectness": 0.012207625433802605,
+        "loss_rpn_box_reg": 0.007449521217495203
+      },
+      "classifier_gradient_norm": 2.0175623893737793
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.23315297067165375,
+        "loss_box_reg": 0.17222145199775696,
+        "loss_mask": 0.16077308356761932,
+        "loss_objectness": 0.0029320232570171356,
+        "loss_rpn_box_reg": 0.0027633188292384148
+      },
+      "classifier_gradient_norm": 1.6714065074920654
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44963353872299194,
+        "loss_box_reg": 0.14589670300483704,
+        "loss_mask": 0.1649494171142578,
+        "loss_objectness": 0.004654368851333857,
+        "loss_rpn_box_reg": 0.0007752460660412908
+      },
+      "classifier_gradient_norm": 2.5091352462768555
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.42835232615470886,
+        "loss_box_reg": 0.3537052273750305,
+        "loss_mask": 0.23395273089408875,
+        "loss_objectness": 0.003353074425831437,
+        "loss_rpn_box_reg": 0.004703952930867672
+      },
+      "classifier_gradient_norm": 2.7390620708465576
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3327517509460449,
+        "loss_box_reg": 0.2288060337305069,
+        "loss_mask": 0.1607297956943512,
+        "loss_objectness": 0.009730774909257889,
+        "loss_rpn_box_reg": 0.0008684073109179735
+      },
+      "classifier_gradient_norm": 2.0031659603118896
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.21213914453983307,
+        "loss_box_reg": 0.38297539949417114,
+        "loss_mask": 0.188215434551239,
+        "loss_objectness": 0.002718531060963869,
+        "loss_rpn_box_reg": 0.004073497839272022
+      },
+      "classifier_gradient_norm": 1.2201811075210571
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.44179368019104004,
+        "loss_box_reg": 0.23160704970359802,
+        "loss_mask": 0.20468056201934814,
+        "loss_objectness": 0.026279788464307785,
+        "loss_rpn_box_reg": 0.004675719887018204
+      },
+      "classifier_gradient_norm": 2.0437991619110107
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3443833887577057,
+        "loss_box_reg": 0.2352125346660614,
+        "loss_mask": 0.09905430674552917,
+        "loss_objectness": 0.0002280716726090759,
+        "loss_rpn_box_reg": 0.00030354352202266455
+      },
+      "classifier_gradient_norm": 2.375831127166748
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.26052287220954895,
+        "loss_box_reg": 0.21287940442562103,
+        "loss_mask": 0.14745396375656128,
+        "loss_objectness": 0.0008465910796076059,
+        "loss_rpn_box_reg": 0.0010574369225651026
+      },
+      "classifier_gradient_norm": 1.7022473812103271
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.8003277778625488,
+        "loss_box_reg": 0.36719781160354614,
+        "loss_mask": 0.2644174098968506,
+        "loss_objectness": 0.016140146180987358,
+        "loss_rpn_box_reg": 0.0013882070779800415
+      },
+      "classifier_gradient_norm": 2.7350621223449707
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7524673342704773,
+        "loss_box_reg": 0.3175368309020996,
+        "loss_mask": 0.2111690640449524,
+        "loss_objectness": 0.006258636713027954,
+        "loss_rpn_box_reg": 0.0052269198931753635
+      },
+      "classifier_gradient_norm": 2.7345521450042725
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.760043203830719,
+        "loss_box_reg": 0.5992990136146545,
+        "loss_mask": 0.36023882031440735,
+        "loss_objectness": 0.015199004672467709,
+        "loss_rpn_box_reg": 0.0010894427541643381
+      },
+      "classifier_gradient_norm": 2.3281970024108887
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6579321026802063,
+        "loss_box_reg": 0.5189350843429565,
+        "loss_mask": 0.2882682681083679,
+        "loss_objectness": 0.014410413801670074,
+        "loss_rpn_box_reg": 0.006022865418344736
+      },
+      "classifier_gradient_norm": 2.954519271850586
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4642561078071594,
+        "loss_box_reg": 0.40451619029045105,
+        "loss_mask": 0.22427430748939514,
+        "loss_objectness": 0.001962532289326191,
+        "loss_rpn_box_reg": 0.0035771147813647985
+      },
+      "classifier_gradient_norm": 2.478982448577881
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.6549287438392639,
+        "loss_box_reg": 0.4192389249801636,
+        "loss_mask": 0.32328277826309204,
+        "loss_objectness": 0.004620060324668884,
+        "loss_rpn_box_reg": 0.002102629514411092
+      },
+      "classifier_gradient_norm": 3.010913610458374
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7378170490264893,
+        "loss_box_reg": 0.23892581462860107,
+        "loss_mask": 0.34439924359321594,
+        "loss_objectness": 0.006713805720210075,
+        "loss_rpn_box_reg": 0.004087745677679777
+      },
+      "classifier_gradient_norm": 3.118896484375
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4427439868450165,
+        "loss_box_reg": 0.3160967528820038,
+        "loss_mask": 0.2690061032772064,
+        "loss_objectness": 0.020423687994480133,
+        "loss_rpn_box_reg": 0.003503220621496439
+      },
+      "classifier_gradient_norm": 2.270838975906372
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7365056872367859,
+        "loss_box_reg": 0.6025146842002869,
+        "loss_mask": 0.24415802955627441,
+        "loss_objectness": 0.005784704815596342,
+        "loss_rpn_box_reg": 0.0028364895842969418
+      },
+      "classifier_gradient_norm": 2.5736048221588135
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3657567501068115,
+        "loss_box_reg": 0.22383351624011993,
+        "loss_mask": 0.42204299569129944,
+        "loss_objectness": 0.03567858040332794,
+        "loss_rpn_box_reg": 0.0034294291399419308
+      },
+      "classifier_gradient_norm": 1.9592946767807007
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3926365375518799,
+        "loss_box_reg": 0.40434810519218445,
+        "loss_mask": 0.36483150720596313,
+        "loss_objectness": 0.0011220942251384258,
+        "loss_rpn_box_reg": 0.00191298290155828
+      },
+      "classifier_gradient_norm": 2.174894094467163
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.8682031035423279,
+        "loss_box_reg": 0.40906932950019836,
+        "loss_mask": 0.32174035906791687,
+        "loss_objectness": 0.008073421195149422,
+        "loss_rpn_box_reg": 0.0030710711143910885
+      },
+      "classifier_gradient_norm": 2.640305280685425
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.46694663166999817,
+        "loss_box_reg": 0.40233319997787476,
+        "loss_mask": 0.4808938503265381,
+        "loss_objectness": 0.0008325563976541162,
+        "loss_rpn_box_reg": 0.001551444991491735
+      },
+      "classifier_gradient_norm": 2.0231966972351074
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.11572279781103134,
+        "loss_box_reg": 0.11523344367742538,
+        "loss_mask": 0.19059281051158905,
+        "loss_objectness": 0.00014525098958984017,
+        "loss_rpn_box_reg": 0.0002816620981320739
+      },
+      "classifier_gradient_norm": 1.2273714542388916
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5090886950492859,
+        "loss_box_reg": 0.26749730110168457,
+        "loss_mask": 0.19165879487991333,
+        "loss_objectness": 0.0028902138583362103,
+        "loss_rpn_box_reg": 0.005277187563478947
+      },
+      "classifier_gradient_norm": 2.1106526851654053
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.7419377565383911,
+        "loss_box_reg": 0.5469170212745667,
+        "loss_mask": 0.38481423258781433,
+        "loss_objectness": 0.010731787420809269,
+        "loss_rpn_box_reg": 0.007497624959796667
+      },
+      "classifier_gradient_norm": 2.40204119682312
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4785620868206024,
+        "loss_box_reg": 0.4797394573688507,
+        "loss_mask": 0.3081830143928528,
+        "loss_objectness": 0.00507939700037241,
+        "loss_rpn_box_reg": 0.0018395059742033482
+      },
+      "classifier_gradient_norm": 1.9049651622772217
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3339702785015106,
+        "loss_box_reg": 0.412738174200058,
+        "loss_mask": 0.3242608606815338,
+        "loss_objectness": 0.002155292546376586,
+        "loss_rpn_box_reg": 0.002892669988796115
+      },
+      "classifier_gradient_norm": 1.509454369544983
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.26931706070899963,
+        "loss_box_reg": 0.32850754261016846,
+        "loss_mask": 0.39438050985336304,
+        "loss_objectness": 0.006089420989155769,
+        "loss_rpn_box_reg": 0.007060745730996132
+      },
+      "classifier_gradient_norm": 1.4389044046401978
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.12049581855535507,
+        "loss_box_reg": 0.13624359667301178,
+        "loss_mask": 0.18519648909568787,
+        "loss_objectness": 0.008150422014296055,
+        "loss_rpn_box_reg": 0.0006861814181320369
+      },
+      "classifier_gradient_norm": 1.1857184171676636
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2519710659980774,
+        "loss_box_reg": 0.09846383333206177,
+        "loss_mask": 0.25976741313934326,
+        "loss_objectness": 0.011277611367404461,
+        "loss_rpn_box_reg": 0.0007668226608075202
+      },
+      "classifier_gradient_norm": 1.3600431680679321
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5188113451004028,
+        "loss_box_reg": 0.2851119935512543,
+        "loss_mask": 0.39215609431266785,
+        "loss_objectness": 0.006275730673223734,
+        "loss_rpn_box_reg": 0.0017132419161498547
+      },
+      "classifier_gradient_norm": 2.4683895111083984
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.35871976613998413,
+        "loss_box_reg": 0.16499510407447815,
+        "loss_mask": 0.30167123675346375,
+        "loss_objectness": 0.018370063975453377,
+        "loss_rpn_box_reg": 0.003006675746291876
+      },
+      "classifier_gradient_norm": 1.5908318758010864
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3825186491012573,
+        "loss_box_reg": 0.13272544741630554,
+        "loss_mask": 0.14980025589466095,
+        "loss_objectness": 9.880842117127031e-05,
+        "loss_rpn_box_reg": 0.0011792138684540987
+      },
+      "classifier_gradient_norm": 3.3162434101104736
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.4122892916202545,
+        "loss_box_reg": 0.3572070896625519,
+        "loss_mask": 0.32886219024658203,
+        "loss_objectness": 0.035013530403375626,
+        "loss_rpn_box_reg": 0.00857648067176342
+      },
+      "classifier_gradient_norm": 2.0031917095184326
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.420361191034317,
+        "loss_box_reg": 0.34508222341537476,
+        "loss_mask": 0.38781699538230896,
+        "loss_objectness": 0.020224586129188538,
+        "loss_rpn_box_reg": 0.004990072455257177
+      },
+      "classifier_gradient_norm": 1.8558499813079834
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.284694105386734,
+        "loss_box_reg": 0.3292803168296814,
+        "loss_mask": 0.3723812997341156,
+        "loss_objectness": 0.0017925575375556946,
+        "loss_rpn_box_reg": 0.008580878376960754
+      },
+      "classifier_gradient_norm": 1.386698842048645
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.5087993741035461,
+        "loss_box_reg": 0.3398358225822449,
+        "loss_mask": 0.32514098286628723,
+        "loss_objectness": 0.007678512018173933,
+        "loss_rpn_box_reg": 0.0028293663635849953
+      },
+      "classifier_gradient_norm": 2.4453444480895996
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3539324998855591,
+        "loss_box_reg": 0.27663570642471313,
+        "loss_mask": 0.2890166640281677,
+        "loss_objectness": 0.0024557504802942276,
+        "loss_rpn_box_reg": 0.006209781393408775
+      },
+      "classifier_gradient_norm": 1.5808093547821045
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3095119893550873,
+        "loss_box_reg": 0.22847804427146912,
+        "loss_mask": 0.39321988821029663,
+        "loss_objectness": 0.04949045553803444,
+        "loss_rpn_box_reg": 0.002983061596751213
+      },
+      "classifier_gradient_norm": 1.4984843730926514
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.3406951427459717,
+        "loss_box_reg": 0.20826895534992218,
+        "loss_mask": 0.2805839478969574,
+        "loss_objectness": 0.03381689637899399,
+        "loss_rpn_box_reg": 0.005662732291966677
+      },
+      "classifier_gradient_norm": 2.0769553184509277
+    },
+    {
+      "losses": {
+        "loss_classifier": 0.2667175531387329,
+        "loss_box_reg": 0.23250553011894226,
+        "loss_mask": 0.376261442899704,
+        "loss_objectness": 0.0036050472408533096,
+        "loss_rpn_box_reg": 0.003609513398259878
+      },
+      "classifier_gradient_norm": 1.4166631698608398
+    }
+  ],
+  "training_seconds": 56.436937749997014,
+  "batchnorm": {
+    "buffers": 159,
+    "changed_buffers": [],
+    "unchanged": true
+  },
+  "process_max_rss_bytes": 2794536960
+}

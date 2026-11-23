@@ -1,0 +1,63 @@
+{
+  "history": {
+    "legacy": [
+      {
+        "step": 100,
+        "ap": 0.19022277227722773,
+        "ap50": 0.6262376237623762,
+        "batchnorm_unchanged": false
+      }
+    ],
+    "eval": [
+      {
+        "step": 100,
+        "ap": 0.7376237623762376,
+        "ap50": 1.0,
+        "batchnorm_unchanged": true
+      }
+    ]
+  },
+  "gate_step": 100,
+  "gate_passed": true,
+  "development_started": true,
+  "test_used": false,
+  "epochs": [
+    {
+      "epoch": 1,
+      "ap": 0.044786843839049705,
+      "ap50": 0.10307151546436545,
+      "training_seconds": 42.09455708300811,
+      "evaluation_seconds": 17.177627541997936
+    },
+    {
+      "epoch": 2,
+      "ap": 0.046978317251531856,
+      "ap50": 0.12132007900269987,
+      "training_seconds": 47.72644162501092,
+      "evaluation_seconds": 16.712514915998327
+    },
+    {
+      "epoch": 3,
+      "ap": 0.0531348269892512,
+      "ap50": 0.13329010093624755,
+      "training_seconds": 50.1076980420039,
+      "evaluation_seconds": 13.007195709011285
+    },
+    {
+      "epoch": 4,
+      "ap": 0.060961863398602816,
+      "ap50": 0.14471767399361216,
+      "training_seconds": 51.26585270802025,
+      "evaluation_seconds": 12.345160917000612
+    },
+    {
+      "epoch": 5,
+      "ap": 0.06567308195388306,
+      "ap50": 0.14581388190326183,
+      "training_seconds": 53.364809708000394,
+      "evaluation_seconds": 12.003548667009454
+    }
+  ],
+  "best_epoch": 5,
+  "best_checkpoint_sha256": "cb4761e564e0543b47ccd852becbc62d25454c63c534be348bcd9de8c6dc2780"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 2,
+  "task": "fashion_segmentation",
+  "data_contract": "segmentation_record_v2",
+  "source_root": "Alibaba阿里算法实习/服饰分割",
+  "splits": {
+    "train": "train.jsonl",
+    "validation": "validation.jsonl",
+    "test": "test.jsonl"
+  },
+  "test_policy": "inference_only_unlabeled",
+  "model_baseline": {
+    "supervised": "torchvision_maskrcnn_resnet50_fpn_13_classes",
+    "zero_shot": "groundingdino_plus_sam2",
+    "num_classes": 14
+  },
+  "metrics": [
+    "mask_iou",
+    "dice",
+    "bbox_iou",
+    "per_category",
+    "by_occlusion",
+    "by_viewpoint",
+    "by_scale",
+    "latency_ms"
+  ],
+  "quality_policy": {
+    "reject_out_of_bounds_polygon": true,
+    "preserve_source_coordinates": true,
+    "require_image_annotation_pair": true,
+    "record_sha256": true
+  },
+  "data_release": "data/module3_segmentation_official_v2",
+  "learning_check": {
+    "seed": 42,
+    "max_updates": 100,
+    "save_every": 20,
+    "gate_ap50": 0.8,
+    "train_instances_per_class": 20,
+    "validation_instances_per_class": 10,
+    "development_epochs": 5,
+    "checkpoint_selection": [
+      "mask_map",
+      "mask_ap50",
+      "earliest_epoch"
+    ]
+  },
+  "training": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5
+  }
+}

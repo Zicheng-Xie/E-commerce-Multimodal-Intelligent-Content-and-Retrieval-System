@@ -13,6 +13,7 @@ from torchvision.models.detection.mask_rcnn import MaskRCNNPredictor
 from torchvision.transforms.functional import to_tensor
 from multimodal_ecommerce.segmentation import polygon_mask, sha256_file
 from multimodal_ecommerce.instance_metrics import instance_ap
+from multimodal_ecommerce.backbone_freezing import training_mode, POLICIES
 from multimodal_ecommerce.segmentation_device import (
     select_device,
     move_target,
@@ -65,12 +66,14 @@ def sample(row):
     )
 
 
-def build(weights=None):
+def build(weights=None, freeze_policy="legacy", min_size=128, max_size=192):
+    if freeze_policy not in POLICIES:
+        raise ValueError("Unknown freeze policy")
     model = maskrcnn_resnet50_fpn(
         weights=None,
         weights_backbone=None,
-        min_size=128,
-        max_size=192,
+        min_size=min_size,
+        max_size=max_size,
         rpn_pre_nms_top_n_train=200,
         rpn_post_nms_top_n_train=100,
         rpn_pre_nms_top_n_test=100,
@@ -90,6 +93,7 @@ def build(weights=None):
     )
     for param in model.backbone.parameters():
         param.requires_grad = False
+    model.freeze_policy = freeze_policy
     return model
 
 
@@ -99,7 +103,9 @@ def main(a):
     device = select_device(a.device)
     a.output.mkdir(parents=True, exist_ok=False)
     digest = sha256_file(a.data / "manifest.json")
-    model = build(a.weights if not a.checkpoint else None)
+    model = build(
+        a.weights if not a.checkpoint else None, freeze_policy=a.freeze_policy
+    )
     model.to(device)
     opt = torch.optim.SGD(
         [p for p in model.parameters() if p.requires_grad], lr=0.001, momentum=0.9
@@ -109,6 +115,8 @@ def main(a):
         state = torch.load(a.checkpoint, map_location="cpu", weights_only=True)
         if state["manifest_sha256"] != digest:
             raise ValueError("Dataset mismatch")
+        if state.get("freeze_policy", "legacy") != a.freeze_policy:
+            raise ValueError("Checkpoint freeze policy mismatch")
         model.load_state_dict(state["model"])
         opt.load_state_dict(state["optimizer"])
         epoch = state["epoch"]
@@ -121,7 +129,7 @@ def main(a):
     started = time.perf_counter()
     if a.command == "train":
         for _ in range(a.epochs):
-            model.train()
+            training_mode(model)
             for row in load_rows(a.data, "train", a.limit):
                 im, target = sample(row)
                 opt.zero_grad()
@@ -136,6 +144,7 @@ def main(a):
         torch.save(
             dict(
                 model=model.state_dict(),
+                freeze_policy=a.freeze_policy,
                 optimizer=opt.state_dict(),
                 epoch=epoch,
                 rng=torch.get_rng_state(),
@@ -218,6 +227,7 @@ def main(a):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--freeze-policy", choices=POLICIES, default="eval")
     p.add_argument("--device", choices=["cpu", "mps"], default="cpu")
     p.add_argument("command", choices=["train", "predict"])
     p.add_argument("--data", type=Path, required=True)

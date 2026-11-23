@@ -1,0 +1,108 @@
+{
+  "name": "long10",
+  "status": "completed",
+  "config": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "ap": 0.044786843839049705,
+      "ap50": 0.10307151546436545,
+      "checkpoint": "artifacts/module3_freeze_policy_v1/dev_epoch_1/checkpoint.pt",
+      "inherited": true
+    },
+    {
+      "epoch": 2,
+      "ap": 0.046978317251531856,
+      "ap50": 0.12132007900269987,
+      "checkpoint": "artifacts/module3_freeze_policy_v1/dev_epoch_2/checkpoint.pt",
+      "inherited": true
+    },
+    {
+      "epoch": 3,
+      "ap": 0.0531348269892512,
+      "ap50": 0.13329010093624755,
+      "checkpoint": "artifacts/module3_freeze_policy_v1/dev_epoch_3/checkpoint.pt",
+      "inherited": true
+    },
+    {
+      "epoch": 4,
+      "ap": 0.060961863398602816,
+      "ap50": 0.14471767399361216,
+      "checkpoint": "artifacts/module3_freeze_policy_v1/dev_epoch_4/checkpoint.pt",
+      "inherited": true
+    },
+    {
+      "epoch": 5,
+      "ap": 0.06567308195388306,
+      "ap50": 0.14581388190326183,
+      "checkpoint": "artifacts/module3_freeze_policy_v1/dev_epoch_5/checkpoint.pt",
+      "inherited": true
+    },
+    {
+      "epoch": 6,
+      "ap": 0.07430622448184782,
+      "ap50": 0.16125156387751172,
+      "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_06/checkpoint.pt",
+      "training_seconds": 53.74647629199899,
+      "evaluation_seconds": 11.783516958996188
+    },
+    {
+      "epoch": 7,
+      "ap": 0.08026430357554754,
+      "ap50": 0.16804663233758077,
+      "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_07/checkpoint.pt",
+      "training_seconds": 56.16432549999445,
+      "evaluation_seconds": 11.59846245800145
+    },
+    {
+      "epoch": 8,
+      "ap": 0.08378211238893239,
+      "ap50": 0.17702531667155375,
+      "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_08/checkpoint.pt",
+      "training_seconds": 54.47882487499737,
+      "evaluation_seconds": 10.853918541019084
+    },
+    {
+      "epoch": 9,
+      "ap": 0.09052761924144012,
+      "ap50": 0.18385743956335399,
+      "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_09/checkpoint.pt",
+      "training_seconds": 56.436937749997014,
+      "evaluation_seconds": 12.755112790997373
+    },
+    {
+      "epoch": 10,
+      "ap": 0.09022576634593091,
+      "ap50": 0.18195140591399722,
+      "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_10/checkpoint.pt",
+      "training_seconds": 57.488402084010886,
+      "evaluation_seconds": 10.891629083023872
+    }
+  ],
+  "best": {
+    "epoch": 9,
+    "ap": 0.09052761924144012,
+    "ap50": 0.18385743956335399,
+    "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_09/checkpoint.pt",
+    "training_seconds": 56.436937749997014,
+    "evaluation_seconds": 12.755112790997373
+  },
+  "process_max_rss_bytes": 2816065536
+}

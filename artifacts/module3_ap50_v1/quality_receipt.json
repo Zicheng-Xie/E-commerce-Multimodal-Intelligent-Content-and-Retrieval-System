@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "validation_images": 500,
+  "all_original_masks_boxes_labels_and_auxiliary_outputs_exact": true,
+  "changed_upper_lower_scores": 1071,
+  "dress_instances_exact": 355,
+  "batch_inference": [
+    {
+      "image_id": "validation/000068",
+      "mask_and_geometry_exact": true,
+      "score_max_abs_error": 0.0,
+      "gt_input": false
+    },
+    {
+      "image_id": "validation/000044",
+      "mask_and_geometry_exact": true,
+      "score_max_abs_error": 0.0,
+      "gt_input": false
+    }
+  ],
+  "normalization_train_only": true,
+  "checkpoints": 8,
+  "losses_decreased": 8,
+  "related_tests_source_unchanged": true,
+  "original_word_sha256": "e6641c02e2284f33eb2c6499893311e53e32511f4c6e316415e5a70937f9ac0c",
+  "historical_results_fingerprint": "a023ef50f88b42fdfe9a892d38ef237bf3d436981bbe0ff3f1d59611ad0f779f",
+  "automatic_adoption": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "candidate_sha256": "e6641c02e2284f33eb2c6499893311e53e32511f4c6e316415e5a70937f9ac0c",
+  "results_fingerprint": "a023ef50f88b42fdfe9a892d38ef237bf3d436981bbe0ff3f1d59611ad0f779f",
+  "page_sha256": {
+    "page-1.png": "bd816d5f4add55ac606bb26cf3ac2c9af4a67ab683a2e7bfdf122bcda7bafe83",
+    "page-2.png": "5a9321671bc3e648633e188b0f7b12be37aa59262bb0b420aec52f605637b452",
+    "page-3.png": "dc83f88ca54f98c07c61325fadd580b2b62d2be79e3a9167c0f1aaea294ffc28",
+    "page-4.png": "88177556ae14a40e0297204319a1d724f4f30861ff205cc77d6c83793e3d8967",
+    "page-5.png": "9bdff5f67c27f496965fd1c74506e6ba85f8ce40cfde0d92f8c41b2145261574"
+  },
+  "reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "results_reviewed": true,
+  "conclusion": "同5000图，新链路AP提高1.31个百分点，AP50下降2.11个百分点，尚不能认定全面优于旧方案。连衣裙改善，上装AP50和下装成绩退步。522个目标无覆盖框，504个有框但类别冲突，两者接近；固定案例还显示套装与连衣裙混淆、裁切服饰类别难辨及遮挡、叠穿处的轮廓差异。建议下一轮只改变检测文本提示，重点观察上装和下装的完整覆盖及其与连衣裙的冲突，保持HQ-SAM、阈值、缩放和候选清理不变，先在固定开发集对照。本轮未执行该实验。",
+  "reviewer": "Codex",
+  "client_date": "2026-11-26",
+  "client_timezone": "Asia/Shanghai",
+  "visual_findings": "Opened all five rendered page images. New two-lane architecture uses actual validation/000030 image and saved mask predictions; image sharing, box-to-mask flow and class/score bypass are explicit, and GT enters scoring only. No overlapping labels, clipped arrows, page overflow or missing glyphs. Pages 3-5 pixel hashes match the previous report. Word font, spacing and indent contract validated; scientific content and conclusion retained."
+}

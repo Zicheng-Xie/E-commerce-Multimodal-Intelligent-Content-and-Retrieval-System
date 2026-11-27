@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "related_tests": 30,
+  "failures": 0,
+  "errors": 0,
+  "black": "passed",
+  "isort": "passed",
+  "flake8": "passed",
+  "mypy": "passed",
+  "pylint_errors_only": "passed",
+  "coding_rules_mandatory_errors": 0,
+  "source_sha256": {
+    "src/multimodal_ecommerce/segmentation_release.py": "52d9d86c89c4757e8260ff7adc5ee3cdb43b6efb503cb8f76e9b25eca85c48ec",
+    "src/multimodal_ecommerce/ap50_batch.py": "0b746bdc668dcf7ae76fe1c342642d57ebfafd586f7bf300945b6caa0bcd961b",
+    "src/multimodal_ecommerce/ap50_batch_report.py": "ffc65ec5a693aee87d67529baa8a4ffd808ebf436f56df7be82e8050601c0a51",
+    "scripts/module3_selected.py": "5a21dd8c6474e74e3f249d9108c75aa60616b282498291ac678e61613d93f440",
+    "scripts/module3_ap50_formal.py": "b15d2dac1049ce632b9e3f9e919fc4c2e1cbc34a40aa88230903962099033f54",
+    "tests/test_module3_adopted.py": "8ab0ab58171278d238a63890c0098587792a551556c2c14f5f3971cc1044caa0"
+  }
+}

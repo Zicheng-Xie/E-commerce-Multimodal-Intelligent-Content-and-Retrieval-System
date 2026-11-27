@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "purpose": "descriptive_score_audit_no_candidate_selection",
+  "source_sha256": "205763fc0637fe326cad1a17663310b26b3bc49a17bb7f7d3f42ae8ade6f9805",
+  "prediction_hash_list_sha256": "b8a4fc41648828b4a23ae37dd52bf88865d9a74f0878cac66fbe249572fa3793",
+  "images": 5000,
+  "per_class": {
+    "1": {
+      "predictions": 6758,
+      "detection_score_spearman_with_same_class_mask_iou": 0.3901645718954825,
+      "native_quality_spearman_with_same_class_mask_iou": 0.28774696039832875,
+      "native_quality_min": 0.31488239765167236,
+      "native_quality_max": 1.1029765605926514,
+      "native_quality_outside_probability_range": 436
+    },
+    "2": {
+      "predictions": 4016,
+      "detection_score_spearman_with_same_class_mask_iou": 0.4551579654252984,
+      "native_quality_spearman_with_same_class_mask_iou": 0.334813516180695,
+      "native_quality_min": 0.4561002850532532,
+      "native_quality_max": 1.0224167108535767,
+      "native_quality_outside_probability_range": 437
+    },
+    "3": {
+      "predictions": 3475,
+      "detection_score_spearman_with_same_class_mask_iou": 0.44897273858015596,
+      "native_quality_spearman_with_same_class_mask_iou": 0.29786356207942943,
+      "native_quality_min": 0.35559365153312683,
+      "native_quality_max": 1.080633282661438,
+      "native_quality_outside_probability_range": 223
+    }
+  },
+  "notes": "Spearman uses average ranks for ties; descriptive prediction-level association, not causal evidence or statistical significance. Native quality is not assumed to be a calibrated probability. No scores, geometry, labels or original predictions changed."
+}

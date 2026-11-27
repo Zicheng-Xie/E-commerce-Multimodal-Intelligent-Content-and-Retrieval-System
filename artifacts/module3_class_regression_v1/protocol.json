@@ -1,0 +1,39 @@
+{
+  "purpose": "cached_regression_diagnosis",
+  "files": {
+    "data/module3_grounded_official_v1/formal.jsonl": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_class_regression.py": "1d079aaae9e9ac57a516f90108d956ee789840847f9146de0e3ec5097fc2ec00",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/regression_metrics.py": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983",
+    "scripts/module3_regression_report.py": "4920178a66ef5600edef8de202ce06af93aef7a7cb7937127c9ad94daba6f20f",
+    "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "src/multimodal_ecommerce/grounded_diagnostics.py": "1f1bcde9b188defcf680141781d5cb8671608d3a4d24cec24dbd5f9afc4c62a6",
+    "src/multimodal_ecommerce/segmentation.py": "c06505deb77341f3254b9b4b90e6a4586e4031c02f9d2628c6717342462e2649",
+    "scripts/module3_grounded.py": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2",
+    "scripts/module3_grounded_prompt.py": "bae2ad61fdf9a71cfec9e2304aa8f4281fedcba129819652e2919b37e82db895",
+    "artifacts/module3_grounded_v1/legacy_formal/protocol.json": "3521e73ff4d55fec24746f403f86547f757302df024b2144a80370ef2363b93a",
+    "artifacts/module3_grounded_v1/legacy_formal/run_summary.json": "11b84bd4995c82282920238d90dac6948da67871542e78a51774b17e9446ce03",
+    "artifacts/module3_grounded_v1/legacy_evaluation/metrics.json": "78b22ded2490e093a6ebe425f0e9a8ff9063236076acd7e0021e6905f0c978a0",
+    "artifacts/module3_grounded_v1/grounded_formal/protocol.json": "14c83652278b848f7d84180adf4ab80544546aa9d8649530730ea3eb10575fa3",
+    "artifacts/module3_grounded_v1/grounded_formal/run_summary.json": "88e055316d1cd866965e2e7697364b37d107ad9a77087ce3802206e8609977c2",
+    "artifacts/module3_grounded_v1/grounded_evaluation/metrics.json": "e26b855ab2b661c95a389ac822344a295c1343241520edcfdcac7e8a31cfe3dc"
+  },
+  "models": {
+    "legacy": "artifacts/module3_grounded_v1/legacy_formal",
+    "grounded": "artifacts/module3_grounded_v1/grounded_formal"
+  },
+  "images": 5000,
+  "confirmation_images": 0,
+  "model_inference_images": 0,
+  "training_performed": false,
+  "test_used": false,
+  "auxiliary_variants": [
+    "label_oracle",
+    "rank_oracle",
+    "duplicate_oracle"
+  ],
+  "classification_oracle": "nearest mask IoU >= .5 assigns its GT class; other labels unchanged",
+  "ranking_oracle": "same-class max mask IoU, original score breaks ties; geometry and class fixed",
+  "duplicate_oracle": "remove class-aware .5 duplicate after original-score greedy matching; other FP remain",
+  "limitations": "Auxiliary variants are separate non-additive diagnostics, not complete TIDE or achievable model results.",
+  "group_rule": "image contains attribute value; entire image retained; groups overlap"
+}

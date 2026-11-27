@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "base_config": "configs/module3_grounded_v1.json",
+  "prompt_config": "configs/module3_grounded_prompt_v1.json",
+  "development_manifest": "data/module3_grounded_official_v1/development.jsonl",
+  "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+  "historical_cases": "artifacts/module3_grounded_v1/phase2/development_diagnostics/case_selection.json",
+  "references": {
+    "B0": "artifacts/module3_grounded_v1/phase2/development_run",
+    "B2": "artifacts/module3_grounded_prompt_v1/development/B2"
+  },
+  "historical_metrics": {
+    "B0": "artifacts/module3_grounded_v1/phase2/development_evaluation/metrics.json",
+    "B2": "artifacts/module3_grounded_prompt_v1/development/B2_evaluation/metrics.json"
+  },
+  "candidates": {"S0": "B0", "S2": "B2"},
+  "policy": "span_normalized",
+  "positive_map_epsilon": 0.000001,
+  "rules": {"minimum_ap_gain": 0.01, "minimum_ap50_gain": 0.0, "maximum_class_drop": 0.02},
+  "confirmation_allowed": false,
+  "sam3": {
+    "repository": "https://github.com/facebookresearch/sam3",
+    "revision": "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+    "weight_repository": "facebook/sam3",
+    "checkpoint_path": ".cache/module3_grounded/sam3/sam3.pt",
+    "checkpoint_sha256": null,
+    "source_path": ".cache/module3_grounded/sam3_source",
+    "weight_access": "not_requested_this_round",
+    "confidence_threshold": 0.5,
+    "enabled": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pid": 31119,
+  "started_unix": 1795509199.480741,
+  "deadline_unix": 1795509799.480741,
+  "budget_seconds": 600,
+  "budget_kind": "separate_authorized_completion_window",
+  "prior_root": "artifacts/module3_scale1000_resume_v1",
+  "initial_step": 8415,
+  "initial_index": 415,
+  "args": [
+    ".venv-mac/bin/python",
+    "-u",
+    "scripts/module3_config_comparison.py",
+    "--config",
+    "configs/module3_scale1000_60min.json",
+    "--resume",
+    "artifacts/module3_scale1000_resume_v1/scale1000/resume.pt",
+    "--resume-case",
+    "scale1000",
+    "--deadline-unix",
+    "1795509799.480741",
+    "--output",
+    "artifacts/module3_scale1000_completion_v1"
+  ]
+}

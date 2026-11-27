@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_top3_diagnostics.py",
+    "cached",
+    "--manifest",
+    "data/module3_grounded_official_v1/formal.jsonl",
+    "--predictions",
+    "artifacts/module3_grounded_v1/legacy_formal",
+    "--output",
+    "artifacts/module3_grounded_v1/phase2/legacy_diagnostics",
+    "--reference",
+    "artifacts/module3_grounded_v1/legacy_evaluation/metrics.json"
+  ],
+  "started_unix": 1795630620.9347131,
+  "completed_unix": 1795630660.953527
+}

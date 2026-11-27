@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "config": {
+    "schema_version": 1,
+    "base_config": "configs/module3_grounded_v1.json",
+    "official_data": "data/module3_segmentation_official_v2",
+    "historical_data": "data/module3_grounded_official_v1",
+    "historical_run": "artifacts/module3_grounded_v1/phase2/development_run",
+    "historical_evaluation": "artifacts/module3_grounded_v1/phase2/development_evaluation",
+    "historical_cases": "artifacts/module3_grounded_v1/phase2/development_diagnostics/case_selection.json",
+    "confirmation_images": 1000,
+    "selection_namespace": "module3-grounded-prompt-v1:",
+    "rules": {
+      "minimum_ap_gain": 0.01,
+      "minimum_ap50_gain": 0.0,
+      "maximum_class_drop": 0.02
+    },
+    "candidates": {
+      "B0": [
+        [
+          "shirt",
+          1
+        ],
+        [
+          "jacket",
+          1
+        ],
+        [
+          "coat",
+          1
+        ],
+        [
+          "sweater",
+          1
+        ],
+        [
+          "vest",
+          1
+        ],
+        [
+          "camisole",
+          1
+        ],
+        [
+          "pants",
+          2
+        ],
+        [
+          "shorts",
+          2
+        ],
+        [
+          "skirt",
+          2
+        ],
+        [
+          "dress",
+          3
+        ]
+      ],
+      "B1": [
+        [
+          "shirt",
+          1
+        ],
+        [
+          "jacket",
+          1
+        ],
+        [
+          "coat",
+          1
+        ],
+        [
+          "sweater",
+          1
+        ],
+        [
+          "vest",
+          1
+        ],
+        [
+          "camisole",
+          1
+        ],
+        [
+          "pants",
+          2
+        ],
+        [
+          "shorts",
+          2
+        ],
+        [
+          "skirt",
+          2
+        ],
+        [
+          "dress",
+          3
+        ],
+        [
+          "blouse",
+          1
+        ],
+        [
+          "tank top",
+          1
+        ],
+        [
+          "trousers",
+          2
+        ]
+      ],
+      "B2": [
+        [
+          "short sleeve top",
+          1
+        ],
+        [
+          "long sleeve top",
+          1
+        ],
+        [
+          "short sleeve jacket",
+          1
+        ],
+        [
+          "long sleeve jacket",
+          1
+        ],
+        [
+          "vest",
+          1
+        ],
+        [
+          "camisole",
+          1
+        ],
+        [
+          "shorts",
+          2
+        ],
+        [
+          "trousers",
+          2
+        ],
+        [
+          "skirt",
+          2
+        ],
+        [
+          "short sleeve dress",
+          3
+        ],
+        [
+          "long sleeve dress",
+          3
+        ],
+        [
+          "sleeveless dress",
+          3
+        ],
+        [
+          "camisole dress",
+          3
+        ]
+      ]
+    }
+  },
+  "base_config": {
+    "schema_version": 1,
+    "device": "cpu",
+    "threads": 2,
+    "dino_path": ".cache/module3_grounded/dino",
+    "sam_path": ".cache/module3_grounded/hqsam_native",
+    "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+    "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+    "box_threshold": 0.25,
+    "text_threshold": 0.25,
+    "nms_threshold": 0.5,
+    "max_detections": 20,
+    "box_batch_size": 4,
+    "hq_token_only": false,
+    "multimask_output": false,
+    "formal_images": 5000,
+    "seed_tag": "module3-grounded-v1",
+    "test_used": false,
+    "sam_backend": "native",
+    "sam_source": "vendor/hq_sam",
+    "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+  },
+  "config_sha256": "b5ebf2e1d9668f454a22013a072cce5df0716992f6fc45588fd5bf6bde1169aa",
+  "source_sha256": {
+    "scripts/module3_grounded_prompt.py": "bae2ad61fdf9a71cfec9e2304aa8f4281fedcba129819652e2919b37e82db895",
+    "src/multimodal_ecommerce/grounded_prompt.py": "7056d511c8b127de24b6b17764bc9bd5bab93d556b0175dcf862b3e83887c2a1",
+    "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "src/multimodal_ecommerce/grounded_diagnostics.py": "1f1bcde9b188defcf680141781d5cb8671608d3a4d24cec24dbd5f9afc4c62a6",
+    "src/multimodal_ecommerce/instance_accumulator.py": "d48a2d76cbe00b8afc19d2de479daf977a368d989c1812fd3bc54e16ff8cb957",
+    "src/multimodal_ecommerce/instance_confusion.py": "52d4755940de54aff5fbee89bb04a2304f1da0b71d3e453e6f5165fd4c2b9ea7",
+    "src/multimodal_ecommerce/segmentation.py": "c06505deb77341f3254b9b4b90e6a4586e4031c02f9d2628c6717342462e2649",
+    "scripts/module3_grounded.py": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2"
+  },
+  "source_manifests": {
+    "data/module3_grounded_official_v1/manifest.json": "03f51f37227413d56ff69129df0fe64bf1a23dc5991400feceecb29e7ea26ecb",
+    "data/module3_grounded_official_v1/formal.jsonl": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "data/module3_segmentation_official_v2/manifest.json": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+    "artifacts/module3_grounded_v1/phase2/development_run/protocol.json": "860e55660d67ccca1a42a666d4a241c41a2bae0f6480e6be08829108f96a5190",
+    "artifacts/module3_grounded_v1/phase2/development_evaluation/metrics.json": "33a7f662f3534cc36d55d9be576d14045fac644a60d5da0c7f6a4974230c1553",
+    "artifacts/module3_grounded_v1/phase2/development_diagnostics/case_selection.json": "e97372501100fd6fc90843a825af8b3fa67cdbe23ecbc6455220a94e24ad18c3"
+  },
+  "files": {
+    "development.jsonl": "364c335b923012b3294ca40e876995c1c759b43f33ddf20d3abf2fff1e7a96ec",
+    "confirmation.jsonl": "c31b7a7470765ba9c9cd50f0c6d1081ec13a344edca8eabdcaf381ffb6508c14"
+  },
+  "distributions": {
+    "development": {
+      "images": 106,
+      "objects": 173,
+      "top_instances": {
+        "1": 76,
+        "2": 57,
+        "3": 40
+      },
+      "leaf_instances": {
+        "2": 15,
+        "8": 27,
+        "1": 21,
+        "7": 13,
+        "5": 10,
+        "9": 17,
+        "4": 10,
+        "10": 10,
+        "12": 10,
+        "11": 10,
+        "13": 10,
+        "3": 10,
+        "6": 10
+      },
+      "multi_object_images": 64,
+      "attributes": {
+        "occlusion": {
+          "1": 85,
+          "2": 73,
+          "3": 15
+        },
+        "viewpoint": {
+          "2": 134,
+          "3": 22,
+          "1": 17
+        },
+        "scale": {
+          "3": 56,
+          "2": 79,
+          "1": 38
+        },
+        "zoom_in": {
+          "2": 48,
+          "1": 109,
+          "3": 16
+        }
+      }
+    },
+    "confirmation": {
+      "images": 1000,
+      "objects": 1640,
+      "top_instances": {
+        "1": 720,
+        "2": 633,
+        "3": 287
+      },
+      "leaf_instances": {
+        "2": 189,
+        "8": 309,
+        "1": 411,
+        "10": 109,
+        "5": 58,
+        "13": 33,
+        "9": 191,
+        "4": 48,
+        "12": 99,
+        "7": 133,
+        "11": 46,
+        "3": 9,
+        "6": 5
+      },
+      "multi_object_images": 612,
+      "attributes": {
+        "occlusion": {
+          "1": 781,
+          "2": 757,
+          "3": 102
+        },
+        "viewpoint": {
+          "3": 264,
+          "2": 1259,
+          "1": 117
+        },
+        "scale": {
+          "2": 834,
+          "1": 407,
+          "3": 399
+        },
+        "zoom_in": {
+          "2": 333,
+          "1": 1078,
+          "3": 229
+        }
+      }
+    }
+  },
+  "official_split_unchanged": true,
+  "test_used": false,
+  "training_performed": false,
+  "historical_5000_is_unseen": false
+}

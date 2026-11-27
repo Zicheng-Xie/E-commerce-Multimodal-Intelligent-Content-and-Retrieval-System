@@ -1,0 +1,19 @@
+{
+  "pid": 35087,
+  "started_unix": 1795512639.093206,
+  "deadline_unix": 1795516239.093206,
+  "budget_seconds": 3600,
+  "seed": 7,
+  "fresh_official_initialization": true,
+  "args": [
+    ".venv-mac/bin/python",
+    "-u",
+    "scripts/module3_config_comparison.py",
+    "--config",
+    "configs/module3_scale1000_seed7_60min.json",
+    "--deadline-unix",
+    "1795516239.093206",
+    "--output",
+    "artifacts/module3_scale1000_seed7_v1"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "fixed_comparison": {
+    "status": "incomplete",
+    "epoch": 9
+  },
+  "vest_ap50": null,
+  "next_step": "resume_with_separate_budget",
+  "best": {
+    "epoch": 8,
+    "ap": 0.14681540675385066,
+    "ap50": 0.25740984926129545,
+    "checkpoint": "artifacts/module3_scale1000_resume_v1/scale1000/epoch_08/checkpoint.pt",
+    "training_seconds": 354.1639942080001,
+    "evaluation_seconds": 15.391084750001028
+  },
+  "reference": {
+    "epoch": 9,
+    "train_images": 211,
+    "validation_images": 106,
+    "checkpoint_sha256": "6030725bf0f5955ef2fd121b17f94d079b3a2c0b33a4a7e5ed3b64b3953e97e2",
+    "report_sha256": "053f5c1039643ca4289ed61cd8c92f58d8493198095dcada56073ce0217d4eed",
+    "subsets_sha256": "dc0b2ed70f6159cb070d82e5ea3d5947772bbd9b5abde77207377fb58530d2ab"
+  },
+  "test_used": false,
+  "claim": "development_effect_of_more_data_and_more_updates"
+}

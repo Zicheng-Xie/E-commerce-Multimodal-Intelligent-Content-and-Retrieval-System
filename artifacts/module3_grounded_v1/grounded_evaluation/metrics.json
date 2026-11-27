@@ -1,0 +1,38 @@
+{
+  "mask_map": 0.3803805634302934,
+  "mask_ap50": 0.5988511758577284,
+  "per_class": {
+    "1": {
+      "ap": 0.3900102636897817,
+      "ap50": 0.5775111279570747,
+      "ground_truth": 3637,
+      "mean_mask_iou": 0.7468242947477379,
+      "mean_dice": 0.7969200280188463,
+      "box_recall_50": 0.9051416002199615
+    },
+    "2": {
+      "ap": 0.3820498760994709,
+      "ap50": 0.6872627273477095,
+      "ground_truth": 3157,
+      "mean_mask_iou": 0.6632027143251176,
+      "mean_dice": 0.7241010075614048,
+      "box_recall_50": 0.8517579980994615
+    },
+    "3": {
+      "ap": 0.3690815505016277,
+      "ap50": 0.531779672268401,
+      "ground_truth": 1398,
+      "mean_mask_iou": 0.7208203667450567,
+      "mean_dice": 0.7746250686639254,
+      "box_recall_50": 0.8476394849785408
+    }
+  },
+  "protocol": "greedy_class_aware_101_point_no_crowd_no_area_ranges",
+  "images": 5000,
+  "iou_dice_matching": "class-aware confidence-ordered one-to-one mask IoU>=0.5; unmatched GT=0",
+  "mean_mask_iou": 0.7101608644813853,
+  "mean_dice": 0.7650525962851644,
+  "box_recall_50": 0.874755859375,
+  "matched_gt": 6872,
+  "test_used": false
+}

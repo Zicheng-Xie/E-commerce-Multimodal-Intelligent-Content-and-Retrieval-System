@@ -1,0 +1,58 @@
+{
+  "matrix": [
+    [
+      0,
+      3467,
+      1660,
+      1741
+    ],
+    [
+      382,
+      2888,
+      4,
+      363
+    ],
+    [
+      381,
+      134,
+      2294,
+      348
+    ],
+    [
+      48,
+      269,
+      58,
+      1023
+    ]
+  ],
+  "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+  "iou_threshold": 0.5,
+  "matching": "class_agnostic_score_descending_greedy_one_to_one",
+  "per_class": {
+    "1": {
+      "true_positive": 2888,
+      "ground_truth": 3637,
+      "predictions": 6758,
+      "precision": 0.4273453684522048,
+      "recall": 0.7940610393181193
+    },
+    "2": {
+      "true_positive": 2294,
+      "ground_truth": 3157,
+      "predictions": 4016,
+      "precision": 0.5712151394422311,
+      "recall": 0.7266392144440925
+    },
+    "3": {
+      "true_positive": 1023,
+      "ground_truth": 1398,
+      "predictions": 3475,
+      "precision": 0.2943884892086331,
+      "recall": 0.7317596566523605
+    }
+  },
+  "wrong_class": 1176,
+  "missed": 811,
+  "extra_predictions": 6868,
+  "note": "Diagnostic counts at saved score threshold; separate from class-aware AP"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_grounded.py",
+    "evaluate",
+    "--manifest",
+    "data/module3_grounded_official_v1/development.jsonl",
+    "--predictions",
+    "artifacts/module3_grounded_v1/phase2/development_run",
+    "--output",
+    "artifacts/module3_grounded_v1/phase2/development_evaluation"
+  ],
+  "started_unix": 1795631281.3035488,
+  "completed_unix": 1795631291.3111098
+}

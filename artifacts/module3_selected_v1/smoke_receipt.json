@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "image_id": "validation/024630",
+  "pixel_only_standalone_inference": true,
+  "compared_to": "committed 500-image H1 prediction",
+  "mask_pixel_difference": 0,
+  "errors": {
+    "boxes": 0.0,
+    "scores": 0.0,
+    "alias_scores": 0.0,
+    "sam_quality": 0.0
+  },
+  "selection_config_sha256": "28db53cd148450495bf83f2e304f954a6f4c65cd5f07924c2c04765a342ea111",
+  "source_sha256": {
+    "src/multimodal_ecommerce/selected_segmentation.py": "ca5341762a1f80c54975bf6541be453ac9dd463747012fefb58651d854d10b67",
+    "scripts/module3_selected.py": "57b763bfbfca708a511a543c950d71ab8ee41011942cb4946a43c1202fedcc9a",
+    "tests/test_module3_selected.py": "8eb06c23d30bf904d79e58a4fa7ae46ec5b0366baec0d15975f9f67246fa827e"
+  },
+  "original_prediction_sha256": "848059fdb0aa81b93102019b0dbea1e8d73d2c439eb59eb274fa551bc62c4ce4",
+  "selected_prediction_sha256": "848059fdb0aa81b93102019b0dbea1e8d73d2c439eb59eb274fa551bc62c4ce4",
+  "tests_new": 4,
+  "tests_with_related_core": 11,
+  "training_performed": false,
+  "confirmation_inference_images": 0,
+  "test_used": false
+}

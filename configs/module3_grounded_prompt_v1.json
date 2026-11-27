@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "base_config": "configs/module3_grounded_v1.json",
+  "official_data": "data/module3_segmentation_official_v2",
+  "historical_data": "data/module3_grounded_official_v1",
+  "historical_run": "artifacts/module3_grounded_v1/phase2/development_run",
+  "historical_evaluation": "artifacts/module3_grounded_v1/phase2/development_evaluation",
+  "historical_cases": "artifacts/module3_grounded_v1/phase2/development_diagnostics/case_selection.json",
+  "confirmation_images": 1000,
+  "selection_namespace": "module3-grounded-prompt-v1:",
+  "rules": {"minimum_ap_gain": 0.01, "minimum_ap50_gain": 0.0, "maximum_class_drop": 0.02},
+  "candidates": {
+    "B0": [["shirt",1],["jacket",1],["coat",1],["sweater",1],["vest",1],["camisole",1],["pants",2],["shorts",2],["skirt",2],["dress",3]],
+    "B1": [["shirt",1],["jacket",1],["coat",1],["sweater",1],["vest",1],["camisole",1],["pants",2],["shorts",2],["skirt",2],["dress",3],["blouse",1],["tank top",1],["trousers",2]],
+    "B2": [["short sleeve top",1],["long sleeve top",1],["short sleeve jacket",1],["long sleeve jacket",1],["vest",1],["camisole",1],["shorts",2],["trousers",2],["skirt",2],["short sleeve dress",3],["long sleeve dress",3],["sleeveless dress",3],["camisole dress",3]]
+  }
+}

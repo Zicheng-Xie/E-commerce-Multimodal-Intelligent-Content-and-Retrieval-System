@@ -1,0 +1,89 @@
+{
+  "status": "completed",
+  "benchmark_only": true,
+  "candidate": false,
+  "updates": 55,
+  "initialization_seconds": 0.40369529199961107,
+  "training": {
+    "data_seconds": {
+      "mean": 0.004868906720221275,
+      "p50": 0.004593000001477776,
+      "p95": 0.008495574998960365,
+      "total": 0.24344533601106377
+    },
+    "compute_seconds": {
+      "mean": 0.22056624503966304,
+      "p50": 0.17942779149962007,
+      "p95": 0.35813797094742766,
+      "total": 11.028312251983152
+    },
+    "total_seconds": {
+      "mean": 0.22543515175988432,
+      "p50": 0.18701045800116844,
+      "p95": 0.36525600435015804,
+      "total": 11.271757587994216
+    }
+  },
+  "weighted_training_seconds_per_image": 0.2036864130861645,
+  "train_stratum_means": {
+    "area2_objects2": 0.22346329150362484,
+    "area0_objects2": 0.20931693083305922,
+    "area1_objects1": 0.21207178499753354,
+    "area1_objects2": 0.1622425250010565,
+    "area2_objects1": 0.21145185019850032,
+    "area0_objects1": 0.19441829866627813,
+    "area1_objects3": 0.2551006919980864,
+    "area2_objects3": 0.24858844999980648,
+    "area0_objects3": 0.3082030276673322
+  },
+  "inference": {
+    "data_seconds": {
+      "mean": 0.0038079067802755163,
+      "p50": 0.0034890834976977203,
+      "p95": 0.006597779202638775,
+      "total": 0.1903953390137758
+    },
+    "compute_seconds": {
+      "mean": 0.19232270407970645,
+      "p50": 0.212724666496797,
+      "p95": 0.24394302280124974,
+      "total": 9.616135203985323
+    },
+    "total_seconds": {
+      "mean": 0.19613061085998196,
+      "p50": 0.21679220849910052,
+      "p95": 0.24784268125149536,
+      "total": 9.806530542999099
+    }
+  },
+  "validation_images": 106,
+  "streaming_validation_seconds": 24.354441417002818,
+  "checkpoint_seconds": 0.2697062500010361,
+  "checkpoint_bytes": 245265006,
+  "validation_npz_bytes": 6260050,
+  "estimate_9epochs": {
+    "raw_seconds": 2054.795046778515,
+    "planning_seconds": 2671.2335608120693,
+    "safety_factor": 1.3,
+    "training_images": 1000,
+    "validation_images": 106,
+    "epochs": 9,
+    "updates": 9000
+  },
+  "storage_9epochs_bytes": 2263725504,
+  "fits_30_minute_cpu_training_budget": false,
+  "batchnorm": {
+    "buffers": 159,
+    "changed_buffers": [],
+    "unchanged": true
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "torch": "2.8.0",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "cpu_threads": 2,
+  "batch_size": 1,
+  "process_max_rss_bytes": 1731936256,
+  "elapsed_seconds": 49.1896448135376,
+  "shared_budget_elapsed_seconds": 284.6948537826538,
+  "test_used": false
+}

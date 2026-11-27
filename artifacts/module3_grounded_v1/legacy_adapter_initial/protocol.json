@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "config": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "f906a2e3f60fda2f12eb717cef18614f66c43124",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 20,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false
+    },
+    "subset_sha256": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "backend": "legacy",
+    "schema_version": 1,
+    "legacy_checkpoint_sha256": "1a71c6fa327db7bc913d8692d983b99e27dd64d07d0bd9d01f3e36c9a6d6ac4d"
+  },
+  "identity_sha256": "a172232d8ed19a9d045ac6e55370f421cce0b9606b2599233ed30e67027194cf",
+  "prompt": "shirt. jacket. coat. sweater. vest. camisole. pants. shorts. skirt. dress.",
+  "top_names": {
+    "1": "上装",
+    "2": "下装",
+    "3": "连衣裙"
+  },
+  "created_unix": 1795583612.6924758,
+  "test_used": false
+}

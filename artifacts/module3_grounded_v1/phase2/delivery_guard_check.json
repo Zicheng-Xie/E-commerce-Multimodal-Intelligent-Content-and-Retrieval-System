@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "frozen_sources_unchanged": {
+    "src/multimodal_ecommerce/grounded_segmentation.py": true,
+    "scripts/module3_grounded.py": true,
+    "scripts/module3_grounded_diagnostic.py": true,
+    "scripts/module3_grounded_download.py": true,
+    "scripts/module3_grounded_fetch_native.py": true,
+    "scripts/module3_grounded_native_assets.py": true,
+    "scripts/module3_grounded_native_check.py": true,
+    "scripts/module3_grounded_pipeline.py": true,
+    "scripts/module3_grounded_report.py": true,
+    "configs/module3_grounded_v1.json": true
+  },
+  "previous_word_unchanged": true,
+  "previous_word_sha256": "ebb8b0c7f09a0104561089f14cd91460ebcf553eb30584c3effe06d280e082ee",
+  "commands": {
+    "verify": {
+      "returncode": 2,
+      "result": {
+        "status": "not_ready",
+        "reason": "Formal/phase2 analysis is not complete (1230/5000)"
+      }
+    },
+    "rebuild": {
+      "returncode": 2,
+      "result": {
+        "status": "not_ready",
+        "reason": "Analysis/document controller still owns the output"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "gt_counts": {
+    "covered": 129,
+    "mask_below_threshold": 17,
+    "box_not_covered": 17,
+    "class_confusion": 10
+  },
+  "prediction_counts": {
+    "matched": 129,
+    "other_unmatched": 124,
+    "wrong_class_overlap": 59
+  },
+  "per_class": {
+    "2": {
+      "covered": 42,
+      "box_not_covered": 12,
+      "class_confusion": 2,
+      "mask_below_threshold": 1
+    },
+    "1": {
+      "covered": 53,
+      "mask_below_threshold": 14,
+      "class_confusion": 5,
+      "box_not_covered": 4
+    },
+    "3": {
+      "covered": 34,
+      "box_not_covered": 1,
+      "class_confusion": 3,
+      "mask_below_threshold": 2
+    }
+  },
+  "prediction_numbers": {
+    "1": 147,
+    "2": 89,
+    "3": 76
+  },
+  "mean_bbox_iou": 0.7194459789750204,
+  "bbox_iou_matching": "class-aware score-ordered one-to-one box IoU>=.5; unmatched GT=0",
+  "per_class_bbox_iou": {
+    "1": 0.731393323917138,
+    "2": 0.6515302197975025,
+    "3": 0.7935259804129601
+  }
+}

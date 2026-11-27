@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "device": "cpu",
+  "threads": 2,
+  "dino_path": ".cache/module3_grounded/dino",
+  "sam_path": ".cache/module3_grounded/hqsam",
+  "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "sam_revision": "f906a2e3f60fda2f12eb717cef18614f66c43124",
+  "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+  "box_threshold": 0.25,
+  "text_threshold": 0.25,
+  "nms_threshold": 0.5,
+  "max_detections": 20,
+  "box_batch_size": 4,
+  "hq_token_only": false,
+  "multimask_output": false,
+  "formal_images": 5000,
+  "seed_tag": "module3-grounded-v1",
+  "test_used": false
+}

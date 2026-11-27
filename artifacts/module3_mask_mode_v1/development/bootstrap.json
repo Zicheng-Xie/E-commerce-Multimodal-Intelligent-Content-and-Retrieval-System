@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "repetitions": 200,
+  "unit": "paired image bootstrap; original image order preserves score ties",
+  "intervals": {
+    "1_ap": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.0014869915660650965,
+        0.022693524135787305
+      ],
+      "lower_bound_positive": true
+    },
+    "1_ap50": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.002793911845336889,
+        0.04066668050096621
+      ],
+      "lower_bound_positive": true
+    },
+    "1_ap75": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.011698555004347097,
+        0.06826849355660362
+      ],
+      "lower_bound_positive": true
+    },
+    "2_ap": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.009017216256618905,
+        0.021075714791679176
+      ],
+      "lower_bound_positive": true
+    },
+    "2_ap50": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.0,
+        0.027729895793275117
+      ],
+      "lower_bound_positive": false
+    },
+    "2_ap75": {
+      "valid_replicates": 200,
+      "interval95": [
+        -0.00970250408248414,
+        0.04293824668234617
+      ],
+      "lower_bound_positive": false
+    },
+    "3_ap": {
+      "valid_replicates": 200,
+      "interval95": [
+        -0.0027397430730018682,
+        0.021237150043180414
+      ],
+      "lower_bound_positive": false
+    },
+    "3_ap50": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.0,
+        0.013558204190721505
+      ],
+      "lower_bound_positive": false
+    },
+    "3_ap75": {
+      "valid_replicates": 200,
+      "interval95": [
+        -0.04510601554720344,
+        0.03723866597464521
+      ],
+      "lower_bound_positive": false
+    }
+  },
+  "used_for_candidate_selection": false
+}

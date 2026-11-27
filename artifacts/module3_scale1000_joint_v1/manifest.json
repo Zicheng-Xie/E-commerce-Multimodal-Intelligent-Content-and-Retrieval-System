@@ -1,0 +1,78 @@
+{
+  "scope": "two_seed_expansion_summary",
+  "files": [
+    {
+      "path": "confusion_counts.csv",
+      "bytes": 217,
+      "sha256": "c0d8f07fa5c842ee944903a97450954460c18ab4a7b45c8a3d8ef791bb330176"
+    },
+    {
+      "path": "fixed_comparisons.csv",
+      "bytes": 303,
+      "sha256": "79274c2d920679dd3cfda43ea4ccbbcd43843c41368e5775838be7e414c6a84d"
+    },
+    {
+      "path": "per_class.csv",
+      "bytes": 2207,
+      "sha256": "9727def9f09a061fbada20eaf5b31ae187d67ca91b7d4b1cc3432f8d627af82a"
+    },
+    {
+      "path": "progress.md",
+      "bytes": 2336,
+      "sha256": "e4683685f9bec05e5f0d723732ee9284e0c4a482c5cbfc94bfd0a5e933d920d6"
+    },
+    {
+      "path": "receipt.json",
+      "bytes": 1113,
+      "sha256": "4a9f74c3b99c088cf01e8d80f3bcf1f23ada7c0c0bf92a6b465afeda48de5b19"
+    },
+    {
+      "path": "source/scripts/module3_scale_pair_report.py",
+      "bytes": 10713,
+      "sha256": "4adce77440ae890230f5c5c8d3982493e5de71d7d901b18a4eb6e835838c22ad"
+    },
+    {
+      "path": "source/scripts/module3_scale_training_report.py",
+      "bytes": 12926,
+      "sha256": "ed9b10adc13eab717c1482626c9ff6596fcd8bd4e6614bf6481abfae9a648b68"
+    },
+    {
+      "path": "source/tests/test_module3_scale_seed7.py",
+      "bytes": 4641,
+      "sha256": "12eb82c3f307fdc3d611770a9933818c360a7542709b77c40de700147fd44144"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 2845,
+      "sha256": "66ae951f540d06e647b57e6e9c2e1d667de5f549a750288f32b49ec4a60a0a73"
+    },
+    {
+      "path": "tests.json",
+      "bytes": 175,
+      "sha256": "43ba525bb1981034c20b7fd39e70ddedbea8beddb83298b5ea73efd6524ab5e4"
+    },
+    {
+      "path": "weak_class_diagnosis.json",
+      "bytes": 733,
+      "sha256": "18c64b21ae7f5e7d3d4b6bab971478509dccb4b08aa8716a4fe7bafebe17ccfe"
+    },
+    {
+      "path": "weak_class_review.md",
+      "bytes": 1210,
+      "sha256": "ee3678b5be8c34a5b7174f88c0029479b6c67fde1ec8d1e17dc89cb9bf358a9e"
+    }
+  ],
+  "links_checked": 44,
+  "test_used": false,
+  "github_uploaded": false,
+  "external_inputs": {
+    "artifacts/module3_scale1000_seed7_v1/manifest.json": "bebf210767e7741013ac517969ddee0bf19bf4abadd27a719eebd175de456fc3",
+    "artifacts/module3_scale1000_completion_v1/manifest.json": "aa1f65db324b8189edaeb5229a3712ee574a7adee9f0404fae56c1d170a7e9ce"
+  },
+  "docs": {
+    "docs/module3_status.md": "d5b11c91df8449cd5c9e6e8437e35f71aa0a86896dc009dea06909d46cb0c44a",
+    "docs/module3_architecture.md": "0bad792f105a74dabc1d0297b74f748cac4c1d07f557ae67c04a6041bdf3a2a0",
+    "docs/module3_segmentation.md": "46cb52b764a9d3cb7f4a15c60fa5ce9ce552b2d3ac3135fdcc6be91bb8b5f141",
+    "docs/module3_git_handoff.md": "435728ba9dc6f18a75d7985da7e6eb220d6a1c9726a377e4c330ec8efb1a73a0"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "repetitions": 200,
+  "unit": "paired image bootstrap; original image order preserves score ties",
+  "intervals": {
+    "1_ap": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.07622239939775993,
+        0.13245648785287925
+      ],
+      "lower_bound_positive": true
+    },
+    "1_ap50": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.09404546312890083,
+        0.1647534087037703
+      ],
+      "lower_bound_positive": true
+    },
+    "1_ap75": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.08798975319391716,
+        0.15242002901542406
+      ],
+      "lower_bound_positive": true
+    },
+    "2_ap": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.03892418085406465,
+        0.0723103903881904
+      ],
+      "lower_bound_positive": true
+    },
+    "2_ap50": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.031661527278930374,
+        0.07724302552622157
+      ],
+      "lower_bound_positive": true
+    },
+    "2_ap75": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.04468101682717029,
+        0.08666026269937642
+      ],
+      "lower_bound_positive": true
+    },
+    "3_ap": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.0,
+        0.0
+      ],
+      "lower_bound_positive": false
+    },
+    "3_ap50": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.0,
+        0.0
+      ],
+      "lower_bound_positive": false
+    },
+    "3_ap75": {
+      "valid_replicates": 200,
+      "interval95": [
+        0.0,
+        0.0
+      ],
+      "lower_bound_positive": false
+    }
+  },
+  "used_for_candidate_selection": false
+}

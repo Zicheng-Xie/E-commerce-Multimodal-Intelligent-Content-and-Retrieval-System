@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="410" viewBox="0 0 1320 410">
+<rect width="1320" height="410" fill="white"/>
+<text x="30" y="24" font-family="Arial,sans-serif" font-size="15" fill="#273444">Mask AP by matching IoU | same 5,000 historical validation images</text>
+<polyline points="890.000,20.000 920.000,20.000" stroke="#C77735" stroke-width="3" fill="none"/>
+<text x="926" y="24" font-family="Arial,sans-serif" font-size="15" fill="#C77735">Old Mask R-CNN</text>
+<polyline points="1080.000,20.000 1110.000,20.000" stroke="#2877A8" stroke-width="3" fill="none"/>
+<text x="1116" y="24" font-family="Arial,sans-serif" font-size="15" fill="#2877A8">DINO + HQ-SAM</text>
+<text x="55" y="63" font-family="Arial,sans-serif" font-size="15" fill="#273444">Upper garments</text>
+<polyline points="55.000,335.000 405.000,335.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="20" y="341.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.0</text>
+<text x="45.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.50</text>
+<polyline points="55.000,285.000 405.000,285.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="20" y="291.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.2</text>
+<text x="115.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.59</text>
+<polyline points="55.000,235.000 405.000,235.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="20" y="241.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.4</text>
+<text x="185.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.68</text>
+<polyline points="55.000,185.000 405.000,185.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="20" y="191.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.6</text>
+<text x="255.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.77</text>
+<polyline points="55.000,135.000 405.000,135.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="20" y="141.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.8</text>
+<text x="325.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.86</text>
+<polyline points="55.000,85.000 405.000,85.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="20" y="91.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">1.0</text>
+<text x="395.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.95</text>
+<polyline points="55.000,85.000 55.000,335.000 405.000,335.000" stroke="#758195" stroke-width="1" fill="none"/>
+<text x="160" y="385" font-family="Arial,sans-serif" font-size="15" fill="#273444">Matching mask IoU</text>
+<polyline points="55.000,164.915 93.889,171.362 132.778,181.766 171.667,195.228 210.556,213.458 249.444,237.159 288.333,267.854 327.222,300.661 366.111,329.035 405.000,334.974" stroke="#C77735" stroke-width="3" fill="none"/>
+<polyline points="55.000,190.622 93.889,194.163 132.778,200.034 171.667,208.214 210.556,217.025 249.444,230.059 288.333,247.844 327.222,271.551 366.111,296.145 405.000,319.317" stroke="#2877A8" stroke-width="3" fill="none"/>
+<text x="490" y="63" font-family="Arial,sans-serif" font-size="15" fill="#273444">Lower garments</text>
+<polyline points="490.000,335.000 840.000,335.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="455" y="341.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.0</text>
+<text x="480.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.50</text>
+<polyline points="490.000,285.000 840.000,285.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="455" y="291.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.2</text>
+<text x="550.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.59</text>
+<polyline points="490.000,235.000 840.000,235.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="455" y="241.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.4</text>
+<text x="620.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.68</text>
+<polyline points="490.000,185.000 840.000,185.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="455" y="191.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.6</text>
+<text x="690.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.77</text>
+<polyline points="490.000,135.000 840.000,135.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="455" y="141.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.8</text>
+<text x="760.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.86</text>
+<polyline points="490.000,85.000 840.000,85.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="455" y="91.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">1.0</text>
+<text x="830.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.95</text>
+<polyline points="490.000,85.000 490.000,335.000 840.000,335.000" stroke="#758195" stroke-width="1" fill="none"/>
+<text x="595" y="385" font-family="Arial,sans-serif" font-size="15" fill="#273444">Matching mask IoU</text>
+<polyline points="490.000,153.963 528.889,158.089 567.778,166.454 606.667,178.623 645.556,195.041 684.444,214.235 723.333,243.530 762.222,290.542 801.111,329.031 840.000,334.986" stroke="#C77735" stroke-width="3" fill="none"/>
+<polyline points="490.000,163.184 528.889,173.432 567.778,188.032 606.667,203.749 645.556,224.077 684.444,242.720 723.333,265.957 762.222,288.766 801.111,314.577 840.000,330.381" stroke="#2877A8" stroke-width="3" fill="none"/>
+<text x="925" y="63" font-family="Arial,sans-serif" font-size="15" fill="#273444">Dresses</text>
+<polyline points="925.000,335.000 1275.000,335.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="890" y="341.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.0</text>
+<text x="915.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.50</text>
+<polyline points="925.000,285.000 1275.000,285.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="890" y="291.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.2</text>
+<text x="985.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.59</text>
+<polyline points="925.000,235.000 1275.000,235.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="890" y="241.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.4</text>
+<text x="1055.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.68</text>
+<polyline points="925.000,185.000 1275.000,185.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="890" y="191.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.6</text>
+<text x="1125.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.77</text>
+<polyline points="925.000,135.000 1275.000,135.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="890" y="141.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.8</text>
+<text x="1195.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.86</text>
+<polyline points="925.000,85.000 1275.000,85.000" stroke="#E6EAF0" stroke-width="1" fill="none"/>
+<text x="890" y="91.0" font-family="Arial,sans-serif" font-size="15" fill="#273444">1.0</text>
+<text x="1265.0" y="359" font-family="Arial,sans-serif" font-size="15" fill="#273444">0.95</text>
+<polyline points="925.000,85.000 925.000,335.000 1275.000,335.000" stroke="#758195" stroke-width="1" fill="none"/>
+<text x="1030" y="385" font-family="Arial,sans-serif" font-size="15" fill="#273444">Matching mask IoU</text>
+<polyline points="925.000,221.163 963.889,222.627 1002.778,225.604 1041.667,229.178 1080.556,237.163 1119.444,250.717 1158.333,272.363 1197.222,308.633 1236.111,331.954 1275.000,334.998" stroke="#C77735" stroke-width="3" fill="none"/>
+<polyline points="925.000,202.055 963.889,203.434 1002.778,206.324 1041.667,211.025 1080.556,217.934 1119.444,228.876 1158.333,247.646 1197.222,275.879 1236.111,305.038 1275.000,329.087" stroke="#2877A8" stroke-width="3" fill="none"/>
+<text x="30" y="403" font-family="Arial,sans-serif" font-size="15" fill="#273444">AP/precision range: 0-1. Project evaluator; 101-point interpolation; not the full COCO protocol.</text>
+</svg>

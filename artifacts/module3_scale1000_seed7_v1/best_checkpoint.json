@@ -1,0 +1,33 @@
+{
+  "checkpoint": "artifacts/module3_scale1000_seed7_v1/scale1000/epoch_09/checkpoint.pt",
+  "sha256": "e625522d4c9275a4bb4e0b07b8f038d8d7fcdafa3a5efd9a45edfdc26a061126",
+  "metrics": {
+    "epoch": 9,
+    "ap": 0.1556657488287039,
+    "ap50": 0.278878755925902,
+    "checkpoint": "artifacts/module3_scale1000_seed7_v1/scale1000/epoch_09/checkpoint.pt",
+    "training_seconds": 359.85160308299965,
+    "evaluation_seconds": 12.982103583002754
+  },
+  "provisional_development_only": true,
+  "fixed_comparison_status": "passed",
+  "substitutes_for_fixed_epoch": false,
+  "config": {
+    "seed": 7,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5
+  }
+}

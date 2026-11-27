@@ -1,0 +1,34 @@
+{
+  "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+  "sha256": "1a71c6fa327db7bc913d8692d983b99e27dd64d07d0bd9d01f3e36c9a6d6ac4d",
+  "metrics": {
+    "epoch": 9,
+    "ap": 0.18742712026579406,
+    "ap50": 0.3230589148605322,
+    "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+    "training_seconds": 355.0768981250003,
+    "evaluation_seconds": 16.427519624994602
+  },
+  "provisional_development_only": true,
+  "fixed_comparison_status": "passed",
+  "substitutes_for_fixed_epoch": false,
+  "config": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5,
+    "order_policy": "epoch_hash_shuffle_v1"
+  }
+}

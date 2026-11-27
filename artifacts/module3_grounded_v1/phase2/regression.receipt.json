@@ -1,0 +1,29 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "-m",
+    "pytest",
+    "tests/test_segmentation.py",
+    "tests/test_instance_metrics.py",
+    "tests/test_module3_learning.py",
+    "tests/test_segmentation_device.py",
+    "tests/test_module3_freezing.py",
+    "tests/test_instance_confusion.py",
+    "tests/test_module3_comparison.py",
+    "tests/test_module3_seed_confirmation.py",
+    "tests/test_module3_scale_preflight.py",
+    "tests/test_module3_scale_training.py",
+    "tests/test_module3_scale_seed7.py",
+    "tests/test_module3_class3_probe.py",
+    "tests/test_module3_epoch_order.py",
+    "tests/test_module3_grounded.py",
+    "tests/test_module3_top3_diagnostics.py",
+    "-q",
+    "--junitxml",
+    "artifacts/module3_grounded_v1/phase2/tests.xml"
+  ],
+  "started_unix": 1795631621.525837,
+  "completed_unix": 1795631631.536821
+}

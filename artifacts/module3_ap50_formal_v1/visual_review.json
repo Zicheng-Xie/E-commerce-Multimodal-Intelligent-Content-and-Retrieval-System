@@ -1,0 +1,16 @@
+{
+  "status": "reviewed",
+  "reviewed_image": "cases/validation_000030.png",
+  "scope": "same HQ-only masks with original and adopted scores; score changes and clothing/GT panels inspected",
+  "case_selection": {
+    "rule": "first six lexicographic historical image IDs, independent of scores or outcomes",
+    "image_ids": [
+      "validation/000008",
+      "validation/000030",
+      "validation/000040",
+      "validation/000050",
+      "validation/000063",
+      "validation/000064"
+    ]
+  }
+}

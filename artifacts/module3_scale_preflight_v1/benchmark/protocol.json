@@ -1,0 +1,34 @@
+{
+  "config": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5
+  },
+  "benchmark_only": true,
+  "candidate": false,
+  "shared_budget": {
+    "started_unix": 1795496459.4376462,
+    "budget_seconds": 1800,
+    "purpose": "data_expansion_and_cpu_preflight_only",
+    "test_used": false
+  },
+  "subset_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef",
+  "config_sha256": "9c68364a340d7b001b00be2056bfb9b2a922261583a576062fff3ba10a6688e9",
+  "test_used": false,
+  "source_sha256": "cb2f2f1d4e2c4feaf42c1c04359b9e168e18a1c61c2ce865ee73a678673c4e79",
+  "warmup_updates": 5,
+  "measured_updates": 50
+}

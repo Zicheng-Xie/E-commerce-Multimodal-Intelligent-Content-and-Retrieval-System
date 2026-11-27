@@ -1,0 +1,19 @@
+{
+  "pid": 55064,
+  "args": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.runtime/mac-python/cpython-3.12.16-macos-aarch64-none/bin/python3.12",
+    "-u",
+    "scripts/module3_config_comparison.py",
+    "--config",
+    "configs/module3_order_shuffle_seed42.json",
+    "--output",
+    "artifacts/module3_order_shuffle_v1",
+    "--deadline-unix",
+    "1795536029.4921548"
+  ],
+  "started_unix": 1795532429.493819,
+  "deadline_unix": 1795536029.4921548,
+  "budget_seconds": 3600,
+  "test_used": false,
+  "detached": true
+}

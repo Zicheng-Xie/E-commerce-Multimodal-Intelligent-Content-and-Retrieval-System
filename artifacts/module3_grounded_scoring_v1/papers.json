@@ -1,0 +1,57 @@
+[
+  {
+    "path": "Module Three参考论文/06319.pdf",
+    "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+    "publication": "ECCV 2024",
+    "local_version": "user-supplied PDF identified by SHA-256",
+    "pages": 18,
+    "sha256": "7de5928a4e894a40065a1e5848716d02a4cdb49729e0d5d9459d053cc9334a5a",
+    "official_repository": "https://github.com/IDEA-Research/GroundingDINO",
+    "code_revision": "856dde20aee659246248e20734ef9ba5214f5e44",
+    "role": "检测与短语聚合核查；固定权重，参考官方指定短语模式，保留项目既有筛框规则。"
+  },
+  {
+    "path": "Module Three参考论文/NeurIPS-2023-segment-anything-in-high-quality-Paper-Conference.pdf",
+    "title": "Segment Anything in High Quality",
+    "publication": "NeurIPS 2023",
+    "local_version": "user-supplied PDF identified by SHA-256",
+    "pages": 21,
+    "sha256": "b9631bb00c612e86cf72e46f112a9274189cef48d14632dbb3e090dd1df34dd1",
+    "official_repository": "https://github.com/SysCV/sam-hq",
+    "code_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+    "role": "当前原生ViT-B分割后端；保持权重、坐标变换和单mask模式不变。"
+  },
+  {
+    "path": "Module Three参考论文/06014.pdf",
+    "title": "Open-Vocabulary SAM: Segment and Recognize Twenty-thousand Classes Interactively",
+    "publication": "ECCV 2024",
+    "local_version": "user-supplied PDF identified by SHA-256",
+    "pages": 19,
+    "sha256": "af498c611970e6897e97bea4fb2cc4526fcd86273ec8aa40b7a643cb5633b5a4",
+    "official_repository": "https://github.com/HarborYuan/ovsam",
+    "code_revision": null,
+    "role": "识别与分割连接的参考；本轮不接入该模型，未绑定执行代码版本。"
+  },
+  {
+    "path": "Module Three参考论文/ICLR-2026-sam-3-segment-anything-with-concepts-Paper-Conference.pdf",
+    "title": "SAM 3: Segment Anything with Concepts",
+    "publication": "ICLR 2026",
+    "local_version": "user-supplied PDF identified by SHA-256",
+    "pages": 78,
+    "sha256": "b8dfc88bab9a499598923715b0bf90b544acfe52a5ee9e499d9b5009279c6331",
+    "official_repository": "https://github.com/facebookresearch/sam3",
+    "code_revision": "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+    "role": "仅准备图像/短概念适配接口与环境探测；第18页局限指出细粒度领域外概念仍可能需要适配。本轮不实测。"
+  },
+  {
+    "path": "Module Three参考论文/YOLOE.pdf",
+    "title": "YOLOE: Real-Time Seeing Anything",
+    "publication": "ICCV 2025",
+    "local_version": "user-supplied PDF identified by SHA-256",
+    "pages": 15,
+    "sha256": "9fe0f64b542e215df1c869e14870c9d6c0bff5b05292f63c613fb2af8f6a675f",
+    "official_repository": "https://github.com/THU-MIG/yoloe",
+    "code_revision": null,
+    "role": "后续高效检测、分割及分类头适配参考；本轮不安装或训练，未绑定执行版本。"
+  }
+]

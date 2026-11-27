@@ -1,0 +1,38 @@
+{
+  "scope": "1000_image_manifest_and_cpu_preflight",
+  "test_used": false,
+  "cloud_rented": false,
+  "github_uploaded": false,
+  "expanded_nine_epoch_training_started": false,
+  "temporary_benchmark_updates": 55,
+  "preflight_elapsed_seconds": 601.3204076290131,
+  "preflight_budget_seconds": 1800,
+  "training_manifest_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef",
+  "original_211_retained": true,
+  "validation_106_unchanged": true,
+  "selected_image_annotation_pairs_verified": 1106,
+  "reproducibility": {
+    "same_input_repeat_hashes_match": {
+      "subsets.json": true,
+      "distribution.json": true,
+      "exclusions.json": true,
+      "weak_audit_candidates.json": true
+    },
+    "train_manifest_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef"
+  },
+  "legacy_input_identity_unchanged": true,
+  "core_tests": {
+    "passed": 38,
+    "failed": 0,
+    "seconds": 2.09
+  },
+  "visual_audit": {
+    "images": 12,
+    "suspected_boundary_cases": 3,
+    "labels_changed": false
+  },
+  "estimated_cpu_minutes": 34.24658411297525,
+  "planning_cpu_minutes": 44.52055934686782,
+  "recommended_next_cpu_budget_seconds": 3600,
+  "benchmark_only_checkpoint_sha256": "849c3d166f8b822c9d50089d7a41ecb486c16f928496e234db4eee9cbdf3bae0"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "base_config": "configs/module3_grounded_v1.json",
+  "official_validation": "data/module3_segmentation_official_v2/validation.jsonl",
+  "development_manifest": "data/module3_grounded_official_v1/development.jsonl",
+  "historical_manifest": "data/module3_grounded_official_v1/formal.jsonl",
+  "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+  "historical_run": "artifacts/module3_grounded_v1/phase2/development_run",
+  "historical_metrics": "artifacts/module3_grounded_v1/phase2/development_evaluation/metrics.json",
+  "mask_modes": {"B0": "sam_hq_sum", "H1": "hq_only"},
+  "new_development_images": 500,
+  "minimum_gt_per_class": 20,
+  "selection_namespace": "module3-mask-mode-v1:",
+  "minimum_mean_ap_gain": 0.01,
+  "bootstrap_repetitions": 200,
+  "bootstrap_seed": 42,
+  "confirmation_allowed": false,
+  "training_allowed": false,
+  "default_candidate": "B0"
+}

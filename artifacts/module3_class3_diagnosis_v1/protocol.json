@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "name": "seed42_train211",
+      "seed": 42,
+      "train_images": 211,
+      "checkpoint": "artifacts/module3_config_comparison_v2/long10/epoch_09/checkpoint.pt",
+      "sha256": "6030725bf0f5955ef2fd121b17f94d079b3a2c0b33a4a7e5ed3b64b3953e97e2"
+    },
+    {
+      "name": "seed42_train1000",
+      "seed": 42,
+      "train_images": 1000,
+      "checkpoint": "artifacts/module3_scale1000_completion_v1/scale1000/epoch_09/checkpoint.pt",
+      "sha256": "ccaf12756727bd3255fa5e615bff36bcbbd44171c595c5035a6e9289db3cfe65"
+    },
+    {
+      "name": "seed7_train211",
+      "seed": 7,
+      "train_images": 211,
+      "checkpoint": "artifacts/module3_seed7_confirmation_v1/confirmation_seed7/epoch_09/checkpoint.pt",
+      "sha256": "b3369493c4984f7e94701832d38514fce48d99fc3e2adec451cefc559be4e346"
+    },
+    {
+      "name": "seed7_train1000",
+      "seed": 7,
+      "train_images": 1000,
+      "checkpoint": "artifacts/module3_scale1000_seed7_v1/scale1000/epoch_09/checkpoint.pt",
+      "sha256": "e625522d4c9275a4bb4e0b07b8f038d8d7fcdafa3a5efd9a45edfdc26a061126"
+    }
+  ],
+  "diagnostic_images": 196,
+  "train_images": 90,
+  "validation_images": 106,
+  "gt_input_to_model": false,
+  "training": false,
+  "thresholds_changed": false,
+  "test_used": false,
+  "source_sha256": "8e4b618fe999cc4ac773167e7c5751abc1286b87a865cd4191ea96252612dac2"
+}

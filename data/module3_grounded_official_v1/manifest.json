@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "selection": "sha256(module3-grounded-v1:+image_id), then image_id",
+  "files": {
+    "formal.jsonl": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "development.jsonl": "364c335b923012b3294ca40e876995c1c759b43f33ddf20d3abf2fff1e7a96ec",
+    "pilot.jsonl": "80fc91ee00ff6bff3ba8b3c0c97754e694da370f4448283c7878fa5a4062fbac"
+  },
+  "official_manifest_sha256": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+  "excluded_development_ids": [
+    "validation/000344",
+    "validation/000552",
+    "validation/000717",
+    "validation/001290",
+    "validation/002479",
+    "validation/003024",
+    "validation/003180",
+    "validation/003426",
+    "validation/003498",
+    "validation/003699",
+    "validation/003796",
+    "validation/004363",
+    "validation/004822",
+    "validation/005306",
+    "validation/005644",
+    "validation/005646",
+    "validation/005650",
+    "validation/005792",
+    "validation/006105",
+    "validation/006223",
+    "validation/006419",
+    "validation/006457",
+    "validation/006692",
+    "validation/006996",
+    "validation/007162",
+    "validation/007482",
+    "validation/007883",
+    "validation/007985",
+    "validation/008473",
+    "validation/008777",
+    "validation/008957",
+    "validation/009171",
+    "validation/009238",
+    "validation/009320",
+    "validation/009599",
+    "validation/010253",
+    "validation/010786",
+    "validation/010841",
+    "validation/011079",
+    "validation/011512",
+    "validation/011761",
+    "validation/011763",
+    "validation/012173",
+    "validation/012221",
+    "validation/012870",
+    "validation/012903",
+    "validation/012924",
+    "validation/012972",
+    "validation/013449",
+    "validation/014213",
+    "validation/014743",
+    "validation/014769",
+    "validation/014921",
+    "validation/015039",
+    "validation/015131",
+    "validation/016656",
+    "validation/017072",
+    "validation/017231",
+    "validation/017294",
+    "validation/017316",
+    "validation/017608",
+    "validation/018499",
+    "validation/018645",
+    "validation/018852",
+    "validation/018860",
+    "validation/019426",
+    "validation/020113",
+    "validation/020401",
+    "validation/020466",
+    "validation/020817",
+    "validation/021007",
+    "validation/021497",
+    "validation/021570",
+    "validation/021793",
+    "validation/021956",
+    "validation/022402",
+    "validation/022412",
+    "validation/022706",
+    "validation/022979",
+    "validation/022983",
+    "validation/023299",
+    "validation/023341",
+    "validation/023363",
+    "validation/023669",
+    "validation/023845",
+    "validation/024471",
+    "validation/025173",
+    "validation/025259",
+    "validation/025831",
+    "validation/026708",
+    "validation/027674",
+    "validation/027761",
+    "validation/028340",
+    "validation/028362",
+    "validation/029157",
+    "validation/029588",
+    "validation/029595",
+    "validation/030899",
+    "validation/030985",
+    "validation/031008",
+    "validation/031290",
+    "validation/031375",
+    "validation/031616",
+    "validation/031794",
+    "validation/031976",
+    "validation/032015"
+  ],
+  "distributions": {
+    "formal": {
+      "images": 5000,
+      "objects": 8192,
+      "top_instances": {
+        "1": 3637,
+        "2": 3157,
+        "3": 1398
+      },
+      "leaf_instances": {
+        "2": 919,
+        "8": 1484,
+        "1": 1970,
+        "5": 352,
+        "9": 999,
+        "12": 531,
+        "10": 461,
+        "7": 674,
+        "4": 337,
+        "11": 212,
+        "6": 41,
+        "13": 194,
+        "3": 18
+      },
+      "multi_object_images": 3065,
+      "attributes": {
+        "occlusion": {
+          "1": 3874,
+          "2": 3783,
+          "3": 535
+        },
+        "viewpoint": {
+          "1": 668,
+          "2": 6347,
+          "3": 1177
+        },
+        "scale": {
+          "3": 2031,
+          "2": 4148,
+          "1": 2013
+        },
+        "zoom_in": {
+          "2": 1768,
+          "3": 1155,
+          "1": 5269
+        }
+      }
+    },
+    "development": {
+      "images": 106,
+      "objects": 173,
+      "top_instances": {
+        "1": 76,
+        "2": 57,
+        "3": 40
+      },
+      "leaf_instances": {
+        "2": 15,
+        "8": 27,
+        "1": 21,
+        "7": 13,
+        "5": 10,
+        "9": 17,
+        "4": 10,
+        "10": 10,
+        "12": 10,
+        "11": 10,
+        "13": 10,
+        "3": 10,
+        "6": 10
+      },
+      "multi_object_images": 64,
+      "attributes": {
+        "occlusion": {
+          "1": 85,
+          "2": 73,
+          "3": 15
+        },
+        "viewpoint": {
+          "2": 134,
+          "3": 22,
+          "1": 17
+        },
+        "scale": {
+          "3": 56,
+          "2": 79,
+          "1": 38
+        },
+        "zoom_in": {
+          "2": 48,
+          "1": 109,
+          "3": 16
+        }
+      }
+    },
+    "pilot": {
+      "images": 30,
+      "objects": 52,
+      "top_instances": {
+        "1": 21,
+        "2": 24,
+        "3": 7
+      },
+      "leaf_instances": {
+        "2": 3,
+        "8": 10,
+        "1": 13,
+        "7": 8,
+        "5": 3,
+        "9": 6,
+        "4": 2,
+        "10": 2,
+        "12": 2,
+        "11": 2,
+        "13": 1
+      },
+      "multi_object_images": 21,
+      "attributes": {
+        "occlusion": {
+          "1": 27,
+          "2": 19,
+          "3": 6
+        },
+        "viewpoint": {
+          "2": 41,
+          "3": 8,
+          "1": 3
+        },
+        "scale": {
+          "3": 13,
+          "2": 23,
+          "1": 16
+        },
+        "zoom_in": {
+          "2": 11,
+          "1": 35,
+          "3": 6
+        }
+      }
+    }
+  },
+  "test_used": false
+}

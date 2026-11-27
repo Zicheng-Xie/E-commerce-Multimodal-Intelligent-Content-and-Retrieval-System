@@ -9,6 +9,10 @@ from multimodal_ecommerce.segmentation import sha256_file
 
 def main(root):
     summary = json.loads((root / "summary.json").read_text())
+    if "fixed_comparisons" in summary:
+        from module3_scale_training_report import main as fixed_report
+
+        return fixed_report(root)
     protocol = json.loads((root / "protocol.json").read_text())
     categories = json.loads(
         Path("data/module3_segmentation_official_v2/categories.json").read_text()

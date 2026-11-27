@@ -1,0 +1,16 @@
+{
+  "selection_config": "configs/module3_selected_v1.json",
+  "selection_config_sha256": "28db53cd148450495bf83f2e304f954a6f4c65cd5f07924c2c04765a342ea111",
+  "basis": "explicit_user_acceptance",
+  "date": "2026-11-27",
+  "nine_metric_gate_passed": false,
+  "improved_metrics": 8,
+  "mean_ap_gain": 0.011256514095836945,
+  "dress_ap75_delta": -0.004403355845491452,
+  "confirmation_status": "not_run",
+  "previous_candidate": "B0",
+  "reason": "User accepts overall +1.13 percentage points AP and 8/9 improved metrics with disclosed dress AP75 regression.",
+  "current_candidate": "H1",
+  "effective_mask_mode": "hq_only",
+  "historical_gate_result_unchanged": true
+}

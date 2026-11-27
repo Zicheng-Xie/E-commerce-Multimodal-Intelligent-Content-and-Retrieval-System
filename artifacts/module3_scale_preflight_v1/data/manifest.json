@@ -1,0 +1,22 @@
+{
+  "spec": {
+    "train_images": 1000,
+    "validation_images": 106,
+    "min_train_instances": 50,
+    "min_validation_instances": 10
+  },
+  "release_manifest_sha256": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+  "parent_subsets_sha256": "dc0b2ed70f6159cb070d82e5ea3d5947772bbd9b5abde77207377fb58530d2ab",
+  "files": {
+    "distribution.json": "a646483066eb6a171479fdc0053253e6cf3b9f1e7e9f9c04f6acc55d63d9b2d0",
+    "exclusions.json": "e9b66044d000c17e55fd218e096224448079aa62af2547da95015506e2c8beec",
+    "subsets.json": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef",
+    "weak_audit_candidates.json": "15d9c5c13a87cc5a71b64a387dc7dd8f3d33bc8ec6baec851e7e9f1d38a8278d"
+  },
+  "selection": "retain_211_then_hash_order_class_coverage_then_hash_fill; one image per byte hash",
+  "source_rows": 191961,
+  "eligible_unique_candidates": 189170,
+  "selected_files_verified": 1106,
+  "test_used": false,
+  "elapsed_seconds": 8.028070211410522
+}

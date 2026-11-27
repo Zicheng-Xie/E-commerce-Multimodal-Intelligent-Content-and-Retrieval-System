@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "pairs": [
+    {
+      "seed": 42,
+      "comparison": {
+        "status": "passed",
+        "epoch": 9,
+        "ap": 0.14881490524128244,
+        "ap50": 0.26016386354937554,
+        "ap_gain": 0.058287285999842314,
+        "ap50_gain": 0.07630642398602155
+      }
+    },
+    {
+      "seed": 7,
+      "comparison": {
+        "status": "passed",
+        "epoch": 9,
+        "ap": 0.1556657488287039,
+        "ap50": 0.278878755925902,
+        "ap_gain": 0.07945022272208171,
+        "ap50_gain": 0.120206118905264
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "seed": 42,
+      "training_config": {
+        "seed": 42,
+        "device": "cpu",
+        "min_size": 256,
+        "max_size": 384,
+        "freeze_policy": "eval",
+        "lr": 0.001,
+        "momentum": 0.9,
+        "gate_ap50": 0.8,
+        "check_steps": [
+          100,
+          200,
+          300,
+          400,
+          500
+        ],
+        "development_epochs": 5
+      },
+      "subsets_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef",
+      "validation_sha256": "37ab2b741efe4d28d5554fd4a1ae2689d5378f625d5bdba0358be58307959b42",
+      "weights_sha256": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0",
+      "release_sha256": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+      "root": "artifacts/module3_scale1000_completion_v1",
+      "comparison": {
+        "status": "passed",
+        "epoch": 9,
+        "ap": 0.14881490524128244,
+        "ap50": 0.26016386354937554,
+        "ap_gain": 0.058287285999842314,
+        "ap50_gain": 0.07630642398602155
+      }
+    },
+    {
+      "seed": 7,
+      "training_config": {
+        "seed": 7,
+        "device": "cpu",
+        "min_size": 256,
+        "max_size": 384,
+        "freeze_policy": "eval",
+        "lr": 0.001,
+        "momentum": 0.9,
+        "gate_ap50": 0.8,
+        "check_steps": [
+          100,
+          200,
+          300,
+          400,
+          500
+        ],
+        "development_epochs": 5
+      },
+      "subsets_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef",
+      "validation_sha256": "37ab2b741efe4d28d5554fd4a1ae2689d5378f625d5bdba0358be58307959b42",
+      "weights_sha256": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0",
+      "release_sha256": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+      "root": "artifacts/module3_scale1000_seed7_v1",
+      "comparison": {
+        "status": "passed",
+        "epoch": 9,
+        "ap": 0.1556657488287039,
+        "ap50": 0.278878755925902,
+        "ap_gain": 0.07945022272208171,
+        "ap50_gain": 0.120206118905264
+      }
+    }
+  ],
+  "next_step": "weak_class_diagnosis",
+  "test_used": false,
+  "statistical_significance_claimed": false,
+  "automatic_expansion": false
+}

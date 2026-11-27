@@ -1,31 +1,53 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimodal-ecommerce"
+version = "0.1.0"
+description = "Local Qwen baseline and read-only e-commerce data preparation"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+  "httpx==0.28.1",
+  "ijson==3.5.1",
+  "numpy==2.5.3",
+  "pillow==12.3.0",
+]
+
+[project.optional-dependencies]
+retrieval = ["torch==2.8.0", "torchvision==0.23.0", "transformers==4.57.1", "qwen-vl-utils==0.0.14", "accelerate==1.12.0"]
+grounded = ["torch==2.8.0", "torchvision==0.23.0", "transformers==4.57.1", "timm==1.0.22"]
+dev = ["pytest==9.1.1", "black==26.5.1", "isort==9.0.1", "flake8==7.3.0", "mypy==2.3.1", "pylint==4.0.8", "pypdf==6.19.0"]
+
+[project.scripts]
+multimodal = "multimodal_ecommerce.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]
+addopts = "-ra"
+
 [tool.black]
 line-length = 88
-target-version = ["py311"]
+target-version = ["py312"]
 
 [tool.isort]
 profile = "black"
 line_length = 88
+src_paths = ["src", "scripts", "tests"]
+known_first_party = ["multimodal_ecommerce"]
 
 [tool.mypy]
-python_version = "3.11"
-files = [
-    "scripts/test_copywriting_batch.py",
-    "scripts/evaluate_copywriting.py",
-    "tests/unit/test_copywriting_logic.py",
-]
-follow_imports = "skip"
+python_version = "3.12"
 ignore_missing_imports = true
-warn_unused_configs = true
+check_untyped_defs = true
+warn_unused_ignores = true
 
-# Model dependencies are loaded lazily. Check the application's own types without
-# requiring GPU wheels in the style-check environment.
 [tool.pylint.main]
-py-version = "3.11"
-
-[tool.pylint.messages_control]
-# Gradual adoption: errors are blocking; design/refactoring suggestions are reviewed.
-disable = ["all"]
-enable = ["E", "F"]
-
-[tool.pylint.typecheck]
-ignored-modules = ["torch", "transformers"]
+# NumPy's compiled and generated members have incomplete astroid inference.
+ignored-modules = ["numpy", "numpy.*"]
+extension-pkg-allow-list = ["numpy"]
+persistent = false

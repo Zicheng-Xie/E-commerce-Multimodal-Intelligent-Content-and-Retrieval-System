@@ -1,0 +1,22 @@
+{
+  "selection": "configs/module3_selected_v1.json",
+  "official_data": "data/module3_segmentation_official_v2",
+  "development_manifest": "artifacts/module3_mask_mode_v1/subsets/development.jsonl",
+  "development_predictions": "artifacts/module3_mask_mode_v1/development/H1",
+  "development_compact": "artifacts/module3_mask_mode_v1/development/compact.json",
+  "development_curves": "artifacts/module3_mask_mode_v1/development/curves.json",
+  "train_images": 512,
+  "train_namespace": "module3-ap50-v1:",
+  "seeds": [42, 7],
+  "architectures": ["linear", "mlp16"],
+  "epochs": 100,
+  "batch_size": 128,
+  "learning_rate": {"linear": 0.01, "mlp16": 0.001},
+  "weight_decay": 0.0001,
+  "score_blend": 0.5,
+  "minimum_positive_and_negative": 20,
+  "threads": 2,
+  "confirmation_allowed": false,
+  "test_allowed": false,
+  "automatic_adoption": false
+}

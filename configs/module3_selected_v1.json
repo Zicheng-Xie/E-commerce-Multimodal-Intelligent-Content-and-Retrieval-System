@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "selected_candidate": "H1",
+  "effective_mask_mode": "hq_only",
+  "base_config": "configs/module3_grounded_v1.json",
+  "base_config_sha256": "95bc9aa1e0de59cdd4c1e6e69872b26c04b71560ed5641c37d2fa7aa1650d6c6",
+  "evidence": {
+    "artifacts/module3_mask_mode_v1/protocol.json": "b93b632572cae078c742df3788e790d7351e0f50bb9bb9f92e0aa6264bf94da2",
+    "artifacts/module3_mask_mode_v1/development/curves.json": "aefd2f3e8ad0e70f672fc1e1a5b90daec666d129d044e3a109aaf7b4610c341d",
+    "artifacts/module3_mask_mode_v1/development/decision.json": "de565e046397bfa237a40ae0487ee100c0e82f291228a36b2cf8258badf89f39"
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "date": "2026-11-27",
+    "nine_metric_gate_passed": false,
+    "improved_metrics": 8,
+    "mean_ap_gain": 0.011256514095836945,
+    "dress_ap75_delta": -0.004403355845491452,
+    "confirmation_status": "not_run",
+    "previous_candidate": "B0",
+    "reason": "User accepts overall +1.13 percentage points AP and 8/9 improved metrics with disclosed dress AP75 regression."
+  }
+}

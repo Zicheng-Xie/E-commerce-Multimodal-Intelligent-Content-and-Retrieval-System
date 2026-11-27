@@ -1,0 +1,30 @@
+{
+  "initial_checkpoint": "artifacts/module3_config_comparison_v2/confirmation_seed7/resume.pt",
+  "initial_sha256": "7388be890f58cb2fe41aa95a67fab03810561320e6c1e6fed18ecc38d000a265",
+  "final_checkpoint": "artifacts/module3_seed7_confirmation_v1/confirmation_seed7/epoch_09/checkpoint.pt",
+  "final_sha256": "b3369493c4984f7e94701832d38514fce48d99fc3e2adec451cefc559be4e346",
+  "configuration_and_identity_unchanged": true,
+  "initial_completed_epochs": 7,
+  "initial_next_epoch": 8,
+  "initial_next_index": 59,
+  "initial_steps": 1536,
+  "final_completed_epochs": 9,
+  "final_next_index": 0,
+  "final_steps": 1899,
+  "additional_updates": 363,
+  "unchanged_backbone_bn_buffers": 159,
+  "changed_trainable_tensors": 26,
+  "optimizer_lr": 0.001,
+  "complete_epoch_history": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "runner_source_matches_protocol": true
+}

@@ -1,0 +1,8077 @@
+{
+  "status": "completed",
+  "purpose": "fixed_candidates_diagnostic_not_ap",
+  "geometry_and_order_unchanged": true,
+  "masks_unchanged": true,
+  "original_scores_used": true,
+  "metrics": {
+    "max_token": {
+      "matrix": [
+        [
+          0,
+          130,
+          28,
+          56
+        ],
+        [
+          3,
+          35,
+          0,
+          38
+        ],
+        [
+          13,
+          2,
+          14,
+          28
+        ],
+        [
+          1,
+          3,
+          0,
+          36
+        ]
+      ],
+      "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+      "iou_threshold": 0.5,
+      "matching": "class_agnostic_score_descending_greedy_one_to_one",
+      "per_class": {
+        "1": {
+          "true_positive": 35,
+          "ground_truth": 76,
+          "predictions": 170,
+          "precision": 0.20588235294117646,
+          "recall": 0.4605263157894737
+        },
+        "2": {
+          "true_positive": 14,
+          "ground_truth": 57,
+          "predictions": 42,
+          "precision": 0.3333333333333333,
+          "recall": 0.24561403508771928
+        },
+        "3": {
+          "true_positive": 36,
+          "ground_truth": 40,
+          "predictions": 158,
+          "precision": 0.22784810126582278,
+          "recall": 0.9
+        }
+      },
+      "wrong_class": 71,
+      "missed": 17,
+      "extra_predictions": 214,
+      "note": "Diagnostic counts at saved score threshold; separate from class-aware AP",
+      "matched_boxes": 156,
+      "matched_class_accuracy": 0.5448717948717948
+    },
+    "span_normalized": {
+      "matrix": [
+        [
+          0,
+          130,
+          28,
+          56
+        ],
+        [
+          3,
+          35,
+          0,
+          38
+        ],
+        [
+          13,
+          2,
+          14,
+          28
+        ],
+        [
+          1,
+          3,
+          0,
+          36
+        ]
+      ],
+      "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+      "iou_threshold": 0.5,
+      "matching": "class_agnostic_score_descending_greedy_one_to_one",
+      "per_class": {
+        "1": {
+          "true_positive": 35,
+          "ground_truth": 76,
+          "predictions": 170,
+          "precision": 0.20588235294117646,
+          "recall": 0.4605263157894737
+        },
+        "2": {
+          "true_positive": 14,
+          "ground_truth": 57,
+          "predictions": 42,
+          "precision": 0.3333333333333333,
+          "recall": 0.24561403508771928
+        },
+        "3": {
+          "true_positive": 36,
+          "ground_truth": 40,
+          "predictions": 158,
+          "precision": 0.22784810126582278,
+          "recall": 0.9
+        }
+      },
+      "wrong_class": 71,
+      "missed": 17,
+      "extra_predictions": 214,
+      "note": "Diagnostic counts at saved score threshold; separate from class-aware AP",
+      "matched_boxes": 156,
+      "matched_class_accuracy": 0.5448717948717948
+    }
+  },
+  "records": [
+    {
+      "image_id": "validation/000344",
+      "query_ids": [
+        2,
+        1,
+        0,
+        4,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          7,
+          2,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          7,
+          0,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/000552",
+      "query_ids": [
+        0,
+        1,
+        6
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          5,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          5,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/000717",
+      "query_ids": [
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/001290",
+      "query_ids": [
+        6,
+        0,
+        8,
+        3
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          0,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          0,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/002479",
+      "query_ids": [
+        0,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/003024",
+      "query_ids": [
+        0,
+        1,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          5,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          5,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/003180",
+      "query_ids": [
+        0,
+        2,
+        3,
+        5,
+        13
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1,
+          1,
+          2
+        ],
+        "phrases": [
+          12,
+          10,
+          2,
+          5,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1,
+          1,
+          2
+        ],
+        "phrases": [
+          12,
+          10,
+          2,
+          5,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/003426",
+      "query_ids": [
+        1,
+        3,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          2,
+          1
+        ],
+        "phrases": [
+          10,
+          7,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          2,
+          1
+        ],
+        "phrases": [
+          10,
+          7,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/003498",
+      "query_ids": [
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/003699",
+      "query_ids": [
+        1,
+        3,
+        0,
+        2,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          2,
+          1
+        ],
+        "phrases": [
+          4,
+          10,
+          5,
+          7,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          2,
+          1
+        ],
+        "phrases": [
+          4,
+          10,
+          5,
+          7,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/003796",
+      "query_ids": [
+        0,
+        3,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          1,
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          1,
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/004363",
+      "query_ids": [
+        0,
+        2,
+        14,
+        1,
+        11,
+        3,
+        8
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          1,
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          3,
+          2,
+          10,
+          5,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          1,
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          3,
+          2,
+          10,
+          5,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/004822",
+      "query_ids": [
+        0,
+        1,
+        7
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          2
+        ],
+        "phrases": [
+          10,
+          12,
+          8
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          2
+        ],
+        "phrases": [
+          10,
+          12,
+          8
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/005306",
+      "query_ids": [
+        1,
+        0,
+        2,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          0,
+          12,
+          1,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          0,
+          12,
+          1,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/005644",
+      "query_ids": [
+        0,
+        1,
+        21,
+        3,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          2,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          7,
+          0,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          2,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          7,
+          0,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/005646",
+      "query_ids": [
+        0,
+        3,
+        2,
+        1,
+        126
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          0,
+          12,
+          7,
+          5,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          0,
+          12,
+          7,
+          5,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/005650",
+      "query_ids": [
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1
+        ],
+        "phrases": [
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1
+        ],
+        "phrases": [
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/005792",
+      "query_ids": [
+        0,
+        1,
+        3
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          5,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          5,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/006105",
+      "query_ids": [
+        1,
+        2,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/006223",
+      "query_ids": [
+        0,
+        1,
+        15
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          3
+        ],
+        "phrases": [
+          7,
+          10,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          3
+        ],
+        "phrases": [
+          7,
+          10,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/006419",
+      "query_ids": [
+        0,
+        3,
+        5,
+        9
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "phrases": [
+          0,
+          10,
+          3,
+          8
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 1,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "phrases": [
+          0,
+          10,
+          3,
+          8
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 1,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/006457",
+      "query_ids": [
+        0,
+        3,
+        9,
+        8
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          2,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          7,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          2,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          7,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/006692",
+      "query_ids": [
+        1,
+        0,
+        2
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          5,
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          5,
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/006996",
+      "query_ids": [
+        2,
+        5,
+        1,
+        7,
+        22,
+        12
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          1,
+          2
+        ],
+        "phrases": [
+          7,
+          10,
+          5,
+          10,
+          3,
+          6
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          1,
+          2
+        ],
+        "phrases": [
+          7,
+          10,
+          5,
+          10,
+          2,
+          6
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/007162",
+      "query_ids": [
+        7
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/007482",
+      "query_ids": [
+        0,
+        3,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/007883",
+      "query_ids": [
+        0,
+        1,
+        2,
+        5,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          7,
+          4,
+          10,
+          5,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          7,
+          4,
+          10,
+          5,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/007985",
+      "query_ids": [
+        0,
+        3,
+        2,
+        16,
+        11
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          1,
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          3,
+          0,
+          5,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          1,
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          3,
+          0,
+          5,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/008473",
+      "query_ids": [
+        0,
+        3
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/008777",
+      "query_ids": [
+        2,
+        0,
+        1,
+        9
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          12,
+          3,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          12,
+          3,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/008957",
+      "query_ids": [
+        1
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/009171",
+      "query_ids": [
+        3,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/009238",
+      "query_ids": [
+        3,
+        2,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          3,
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          3,
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/009320",
+      "query_ids": [
+        0,
+        1,
+        3
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          3,
+          9,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          3,
+          9,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/009599",
+      "query_ids": [
+        0,
+        1,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          0,
+          10,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          0,
+          10,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/010253",
+      "query_ids": [
+        2,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/010786",
+      "query_ids": [
+        0,
+        2
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          0,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          0,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/010841",
+      "query_ids": [
+        0,
+        13
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/011079",
+      "query_ids": [
+        0,
+        3
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3
+        ],
+        "phrases": [
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3
+        ],
+        "phrases": [
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/011512",
+      "query_ids": [
+        0,
+        29,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          1,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          1,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/011761",
+      "query_ids": [
+        1,
+        0,
+        3,
+        49,
+        12
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          2,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          7,
+          10,
+          1,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          2,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          7,
+          10,
+          1,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/011763",
+      "query_ids": [
+        0,
+        3,
+        1,
+        9
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          3,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/012173",
+      "query_ids": [
+        1,
+        0,
+        7
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          12,
+          1,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          12,
+          1,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/012221",
+      "query_ids": [
+        0,
+        3,
+        8,
+        14
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3,
+          2
+        ],
+        "phrases": [
+          12,
+          2,
+          10,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3,
+          2
+        ],
+        "phrases": [
+          12,
+          2,
+          10,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/012870",
+      "query_ids": [
+        0,
+        10,
+        2,
+        12,
+        1,
+        8
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1,
+          1,
+          3,
+          2
+        ],
+        "phrases": [
+          12,
+          12,
+          5,
+          1,
+          12,
+          8
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1,
+          1,
+          3,
+          2
+        ],
+        "phrases": [
+          12,
+          12,
+          5,
+          1,
+          12,
+          8
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/012903",
+      "query_ids": [
+        2,
+        5,
+        0,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          12,
+          1,
+          12,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          11,
+          1,
+          12,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/012924",
+      "query_ids": [
+        0,
+        3,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          2,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          2,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/012972",
+      "query_ids": [
+        1,
+        0,
+        17
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/013449",
+      "query_ids": [
+        3,
+        1,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          1,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          1,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/014213",
+      "query_ids": [
+        0,
+        3,
+        2,
+        8,
+        36
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          10,
+          3,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          10,
+          3,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/014743",
+      "query_ids": [
+        0,
+        2
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/014769",
+      "query_ids": [
+        0,
+        2,
+        8,
+        18
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/014921",
+      "query_ids": [
+        2,
+        25,
+        1,
+        8
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          1,
+          5,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          1,
+          5,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/015039",
+      "query_ids": [
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/015131",
+      "query_ids": [
+        1,
+        0,
+        23
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/016656",
+      "query_ids": [
+        2,
+        1,
+        0,
+        14
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          5,
+          3,
+          12,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          5,
+          3,
+          12,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/017072",
+      "query_ids": [
+        4,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3
+        ],
+        "phrases": [
+          12,
+          9
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3
+        ],
+        "phrases": [
+          12,
+          9
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/017231",
+      "query_ids": [
+        0,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/017294",
+      "query_ids": [
+        0,
+        7,
+        4,
+        44
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          2,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          7,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          2,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          7,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/017316",
+      "query_ids": [
+        4,
+        14,
+        5,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          0,
+          3,
+          10,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          0,
+          3,
+          10,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/017608",
+      "query_ids": [
+        2
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/018499",
+      "query_ids": [
+        0,
+        3
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          11,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          11,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/018645",
+      "query_ids": [
+        0,
+        2,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/018852",
+      "query_ids": [
+        0,
+        1,
+        2,
+        12
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          5,
+          1,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          1,
+          3
+        ],
+        "phrases": [
+          3,
+          5,
+          1,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/018860",
+      "query_ids": [
+        0,
+        3,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          10,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/019426",
+      "query_ids": [
+        0,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/020113",
+      "query_ids": [
+        1,
+        2,
+        15,
+        9,
+        6,
+        19
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3,
+          1,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          0,
+          12,
+          4,
+          2,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3,
+          1,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          0,
+          12,
+          4,
+          2,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/020401",
+      "query_ids": [
+        0,
+        4,
+        3,
+        1,
+        6,
+        20
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          1,
+          1,
+          3,
+          3,
+          3
+        ],
+        "phrases": [
+          7,
+          4,
+          2,
+          10,
+          12,
+          9
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          1,
+          1,
+          3,
+          3,
+          3
+        ],
+        "phrases": [
+          7,
+          4,
+          2,
+          10,
+          12,
+          9
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/020466",
+      "query_ids": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          2,
+          1,
+          3
+        ],
+        "phrases": [
+          0,
+          7,
+          0,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 1,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          2,
+          1,
+          3
+        ],
+        "phrases": [
+          0,
+          7,
+          0,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 1,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/020817",
+      "query_ids": [
+        0,
+        1,
+        3,
+        25
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1,
+          2
+        ],
+        "phrases": [
+          10,
+          1,
+          5,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1,
+          2
+        ],
+        "phrases": [
+          10,
+          1,
+          5,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/021007",
+      "query_ids": [
+        3,
+        5,
+        0,
+        65
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          2,
+          10,
+          4,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          2,
+          10,
+          4,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/021497",
+      "query_ids": [
+        0,
+        1,
+        12,
+        3,
+        10
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          7,
+          10,
+          1,
+          12,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 2,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          7,
+          10,
+          1,
+          12,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 2,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/021570",
+      "query_ids": [
+        3,
+        2,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          3,
+          10,
+          11
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          3,
+          10,
+          11
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/021793",
+      "query_ids": [
+        0,
+        1,
+        9
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          3,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          3,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/021956",
+      "query_ids": [
+        0,
+        2,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          3,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 2,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          3,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 2,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/022402",
+      "query_ids": [
+        0,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          5,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          5,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/022412",
+      "query_ids": [
+        1,
+        0,
+        23,
+        6
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          5,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          5,
+          2,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/022706",
+      "query_ids": [
+        1,
+        8,
+        0,
+        4,
+        47
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          7,
+          3,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          7,
+          3,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/022979",
+      "query_ids": [
+        0,
+        3,
+        2
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/022983",
+      "query_ids": [
+        1,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/023299",
+      "query_ids": [
+        0,
+        17,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          1,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          10,
+          1,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/023341",
+      "query_ids": [
+        1,
+        0,
+        2,
+        5,
+        11,
+        14,
+        15
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          7,
+          10,
+          0,
+          10,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          7,
+          10,
+          0,
+          10,
+          1
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/023363",
+      "query_ids": [
+        1,
+        0,
+        2,
+        4,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          2,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          3,
+          6,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          2,
+          3
+        ],
+        "phrases": [
+          7,
+          12,
+          3,
+          6,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/023669",
+      "query_ids": [
+        0,
+        2,
+        1,
+        6
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "phrases": [
+          5,
+          12,
+          5,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1,
+          2
+        ],
+        "phrases": [
+          5,
+          12,
+          5,
+          7
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/023845",
+      "query_ids": [
+        10,
+        0,
+        1,
+        9
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          8,
+          3,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          8,
+          3,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/024471",
+      "query_ids": [
+        0,
+        5,
+        4,
+        3,
+        7,
+        9
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          1,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          3,
+          5,
+          10,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          1,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          3,
+          5,
+          10,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/025173",
+      "query_ids": [
+        1,
+        2,
+        0,
+        5,
+        6,
+        35,
+        21
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          1,
+          5,
+          10,
+          7,
+          3,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 2,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          1,
+          5,
+          10,
+          7,
+          3,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": 2,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/025259",
+      "query_ids": [
+        1,
+        3,
+        0,
+        5
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          4,
+          2,
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          3,
+          3
+        ],
+        "phrases": [
+          4,
+          3,
+          10,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 1,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/025831",
+      "query_ids": [
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/026708",
+      "query_ids": [
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/027674",
+      "query_ids": [
+        3,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3
+        ],
+        "phrases": [
+          2,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/027761",
+      "query_ids": [
+        3,
+        1,
+        2,
+        15,
+        11
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          2,
+          2,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          6,
+          7,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          2,
+          2,
+          1
+        ],
+        "phrases": [
+          12,
+          10,
+          6,
+          7,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/028340",
+      "query_ids": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          11,
+          5,
+          9
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          7,
+          11,
+          5,
+          9
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/028362",
+      "query_ids": [
+        5,
+        8,
+        11,
+        7,
+        3,
+        12,
+        29
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          1,
+          3,
+          7,
+          12,
+          10,
+          5,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          1,
+          2,
+          3,
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          1,
+          3,
+          7,
+          12,
+          10,
+          5,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 5,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 6,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/029157",
+      "query_ids": [
+        0,
+        1,
+        7
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          3,
+          12,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/029588",
+      "query_ids": [
+        0,
+        1,
+        19,
+        2,
+        23
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          7,
+          10,
+          3,
+          10,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          7,
+          10,
+          3,
+          10,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/029595",
+      "query_ids": [
+        0,
+        5,
+        4
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          2,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1
+        ],
+        "phrases": [
+          12,
+          2,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/030899",
+      "query_ids": [
+        4,
+        1,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          2,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          2,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": 0,
+            "reason": "wrong_class"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/030985",
+      "query_ids": [
+        0,
+        2
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 0,
+            "reason": "correct"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/031008",
+      "query_ids": [
+        5,
+        0,
+        2,
+        12,
+        26
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          7,
+          10,
+          0,
+          9,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          3,
+          1
+        ],
+        "phrases": [
+          7,
+          10,
+          0,
+          9,
+          3
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/031290",
+      "query_ids": [
+        2,
+        1,
+        0
+      ],
+      "max_token": {
+        "classes": [
+          1,
+          2,
+          3
+        ],
+        "phrases": [
+          3,
+          7,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          1,
+          2,
+          3
+        ],
+        "phrases": [
+          3,
+          7,
+          12
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/031375",
+      "query_ids": [
+        2
+      ],
+      "max_token": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3
+        ],
+        "phrases": [
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/031616",
+      "query_ids": [
+        0,
+        4,
+        1,
+        26,
+        2
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          1,
+          2,
+          1
+        ],
+        "phrases": [
+          12,
+          3,
+          5,
+          7,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          1,
+          2,
+          1
+        ],
+        "phrases": [
+          12,
+          3,
+          5,
+          7,
+          5
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "correct"
+          },
+          {
+            "prediction": 1,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/031794",
+      "query_ids": [
+        0,
+        4,
+        2,
+        15,
+        14
+      ],
+      "max_token": {
+        "classes": [
+          2,
+          3,
+          1,
+          2,
+          1
+        ],
+        "phrases": [
+          7,
+          10,
+          0,
+          7,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          2,
+          3,
+          1,
+          2,
+          1
+        ],
+        "phrases": [
+          7,
+          10,
+          0,
+          7,
+          2
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 4,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": null,
+            "target": 0,
+            "reason": "missed"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/031976",
+      "query_ids": [
+        0,
+        1,
+        8
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          0,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          1,
+          3
+        ],
+        "phrases": [
+          10,
+          0,
+          10
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "correct"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/032015",
+      "query_ids": [
+        0,
+        4,
+        2,
+        11
+      ],
+      "max_token": {
+        "classes": [
+          3,
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          12,
+          0
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      },
+      "span_normalized": {
+        "classes": [
+          3,
+          3,
+          3,
+          1
+        ],
+        "phrases": [
+          12,
+          12,
+          12,
+          4
+        ],
+        "events": [
+          {
+            "prediction": 0,
+            "target": 0,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 1,
+            "target": 1,
+            "reason": "wrong_class"
+          },
+          {
+            "prediction": 2,
+            "target": null,
+            "reason": "extra_prediction"
+          },
+          {
+            "prediction": 3,
+            "target": null,
+            "reason": "extra_prediction"
+          }
+        ]
+      }
+    }
+  ]
+}

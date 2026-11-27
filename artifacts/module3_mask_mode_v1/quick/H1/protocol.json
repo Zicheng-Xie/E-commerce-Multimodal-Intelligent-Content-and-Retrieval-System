@@ -1,0 +1,170 @@
+{
+  "identity": {
+    "config": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam_native",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 20,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false,
+      "sam_backend": "native",
+      "sam_source": "vendor/hq_sam",
+      "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+    },
+    "subset_sha256": "364c335b923012b3294ca40e876995c1c759b43f33ddf20d3abf2fff1e7a96ec",
+    "backend": "grounded",
+    "schema_version": 1,
+    "predictor_source_sha256": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "prompt": "shirt. jacket. coat. sweater. vest. camisole. pants. shorts. skirt. dress.",
+    "taxonomy": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "13": 3
+    },
+    "models": {
+      "dino": {
+        "repository": "IDEA-Research/grounding-dino-tiny",
+        "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+        "origin": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+        "transport": "https://hf-mirror.com",
+        "files": {
+          "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+          "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+          "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+          "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+          "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+          "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+        },
+        "published_lfs_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+      },
+      "sam": {
+        "repository": "https://github.com/SysCV/sam-hq",
+        "revision": "e696978d60352dc9a26b12631cd91781502c6546",
+        "weight_repository": "https://huggingface.co/lkeab/hq-sam",
+        "weight_revision": "09b02a333b37772133eff3997bdba997867374b7",
+        "published_lfs_sha256": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57",
+        "files": {
+          "sam_hq_vit_b.pth": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57"
+        },
+        "source_dir": "vendor/hq_sam",
+        "source_files": {
+          "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "segment_anything/__init__.py": "d5765077c2f040ced187f309717d5233b387ab98",
+          "segment_anything/automatic_mask_generator.py": "427ebebd831f848dfff219f695c45302228e449a",
+          "segment_anything/build_sam.py": "8de5898f6987c0da311179fcbad6df4567fd1f9e",
+          "segment_anything/build_sam_baseline.py": "b1d34d702821ef49dd451daa20bb3897e76357f2",
+          "segment_anything/modeling/__init__.py": "aa0a07c7f8b75a3d1882bd4e7a4a3bc83e9da51c",
+          "segment_anything/modeling/common.py": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+          "segment_anything/modeling/image_encoder.py": "7048651eb05d44bb427601be26963d6232ce812a",
+          "segment_anything/modeling/mask_decoder.py": "242ecb769555913252ee8d60cdc88af5d1cdfb16",
+          "segment_anything/modeling/mask_decoder_hq.py": "1e365e33a0a34290645309a7df69acb51636fd41",
+          "segment_anything/modeling/prompt_encoder.py": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+          "segment_anything/modeling/sam.py": "b928dfd40507b059908ef8676ac35b90779366ad",
+          "segment_anything/modeling/tiny_vit_sam.py": "65f04aa374599f6bb70fe69c81660df9d4e786e1",
+          "segment_anything/modeling/transformer.py": "28fafea52288603fea275f3a100790471825c34a",
+          "segment_anything/predictor.py": "31458fbe31d92947896a662c0664c2e83def44e1",
+          "segment_anything/utils/__init__.py": "5277f46157403e47fd830fc519144b97ef69d4ae",
+          "segment_anything/utils/amg.py": "be064071ef399fea96c673ad173689656c23534a",
+          "segment_anything/utils/onnx.py": "8013dc43d0373f1d84cd7ff7950822ff12b82a82",
+          "segment_anything/utils/transforms.py": "c08ba1e3db751f3a5483a003be38c69c2cf2df85"
+        }
+      }
+    },
+    "aliases": [
+      [
+        "shirt",
+        1
+      ],
+      [
+        "jacket",
+        1
+      ],
+      [
+        "coat",
+        1
+      ],
+      [
+        "sweater",
+        1
+      ],
+      [
+        "vest",
+        1
+      ],
+      [
+        "camisole",
+        1
+      ],
+      [
+        "pants",
+        2
+      ],
+      [
+        "shorts",
+        2
+      ],
+      [
+        "skirt",
+        2
+      ],
+      [
+        "dress",
+        3
+      ]
+    ],
+    "candidate": "H1",
+    "experiment_protocol_sha256": "3a5039882f94dc3986818bc14ae3f8e3bd786fd10973122e3c93809d0e540fd4",
+    "experiment_source_sha256": {
+      "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/mask_mode_run.py": "6fcc46b759c136f1845982c38d85c4b35c5576b9727cdf2695c552d130cb9ead",
+      "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/mask_mode.py": "2508087bf726e68551b223f131aacbdbb271cabfebf29ba2f0980aba6266d6c5",
+      "src/multimodal_ecommerce/mask_mode_report.py": "3946ecf727ae64076848cc7b15a074a926aa7fb85109ec06858d0b5ad55acf79",
+      "src/multimodal_ecommerce/mask_mode_pairs.py": "bef4cced34c4ba9130f14334a3436fb686e643252678bf90c5b7b02bc1397459",
+      "src/multimodal_ecommerce/mask_mode_analysis.py": "5103e39e4bd7974b418194f51de9c0378cb7ffa44e6e9782d9feab0837602e80",
+      "scripts/module3_mask_mode.py": "926457687ee4d1f7a8b137cc6236bb25927f44b496b2bd7d0bc8494b2cb06bdc",
+      "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+      "src/multimodal_ecommerce/grounded_scoring.py": "e9803e2833b879b355ffca0857fd79809e2f6a00f0e2730e010f975f80589235",
+      "src/multimodal_ecommerce/grounded_prompt.py": "7056d511c8b127de24b6b17764bc9bd5bab93d556b0175dcf862b3e83887c2a1",
+      "src/multimodal_ecommerce/grounded_diagnostics.py": "1f1bcde9b188defcf680141781d5cb8671608d3a4d24cec24dbd5f9afc4c62a6",
+      "src/multimodal_ecommerce/instance_accumulator.py": "d48a2d76cbe00b8afc19d2de479daf977a368d989c1812fd3bc54e16ff8cb957",
+      "src/multimodal_ecommerce/instance_confusion.py": "52d4755940de54aff5fbee89bb04a2304f1da0b71d3e453e6f5165fd4c2b9ea7",
+      "src/multimodal_ecommerce/segmentation.py": "c06505deb77341f3254b9b4b90e6a4586e4031c02f9d2628c6717342462e2649",
+      "src/multimodal_ecommerce/regression_metrics.py": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983",
+      "src/multimodal_ecommerce/grounded_scoring_report.py": "cc13fe12d27b0397c4e84b2ccfda285634f63d15f9e8a901a892b2ad748c8b37",
+      "scripts/module3_grounded.py": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2",
+      "scripts/module3_grounded_prompt.py": "bae2ad61fdf9a71cfec9e2304aa8f4281fedcba129819652e2919b37e82db895"
+    }
+  },
+  "identity_sha256": "d56a255f12c87b5ce56ea5372e07567317b2a93cee17785d458d3f0663e3bcc2",
+  "purpose": "end_to_end",
+  "prompt": "shirt. jacket. coat. sweater. vest. camisole. pants. shorts. skirt. dress.",
+  "top_names": {
+    "1": "上装",
+    "2": "下装",
+    "3": "连衣裙"
+  },
+  "test_used": false
+}

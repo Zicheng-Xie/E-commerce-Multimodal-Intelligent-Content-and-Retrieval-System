@@ -1,0 +1,59 @@
+{
+  "winner": null,
+  "gates": {
+    "S0": {
+      "passed": false,
+      "reasons": [
+        "insufficient_ap_gain"
+      ],
+      "ap_gain": 0.0004014553772206386,
+      "ap50_gain": 0.000856001662726813,
+      "class_changes": {
+        "1": {
+          "ap": 0.0012043661316619714,
+          "ap50": 0.002568004988180328
+        },
+        "2": {
+          "ap": 0.0,
+          "ap50": 0.0
+        },
+        "3": {
+          "ap": 0.0,
+          "ap50": 0.0
+        }
+      }
+    },
+    "S2": {
+      "passed": false,
+      "reasons": [
+        "insufficient_ap_gain",
+        "ap50_declined",
+        "class_1_ap_drop",
+        "class_1_ap50_drop",
+        "class_2_ap_drop",
+        "class_2_ap50_drop",
+        "class_3_ap_drop",
+        "class_3_ap50_drop"
+      ],
+      "ap_gain": -0.19585948698358271,
+      "ap50_gain": -0.2825821068970529,
+      "class_changes": {
+        "1": {
+          "ap": -0.2092017879773173,
+          "ap50": -0.29267936596595634
+        },
+        "2": {
+          "ap": -0.25299435538546,
+          "ap50": -0.36746346969875854
+        },
+        "3": {
+          "ap": -0.12538231758797075,
+          "ap50": -0.18760348502644364
+        }
+      }
+    }
+  },
+  "development_only": true,
+  "default_candidate": "B0",
+  "confirmation_deferred_until_sam3_comparison": true
+}

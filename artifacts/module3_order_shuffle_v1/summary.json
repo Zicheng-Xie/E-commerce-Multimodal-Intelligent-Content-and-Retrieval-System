@@ -1,0 +1,140 @@
+{
+  "baseline": {
+    "ap": 0.14881490524128244,
+    "ap50": 0.26016386354937554
+  },
+  "experiments": [
+    {
+      "name": "order_shuffle",
+      "status": "completed",
+      "config": {
+        "seed": 42,
+        "device": "cpu",
+        "min_size": 256,
+        "max_size": 384,
+        "freeze_policy": "eval",
+        "lr": 0.001,
+        "momentum": 0.9,
+        "gate_ap50": 0.8,
+        "check_steps": [
+          100,
+          200,
+          300,
+          400,
+          500
+        ],
+        "development_epochs": 5,
+        "order_policy": "epoch_hash_shuffle_v1"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "ap": 0.11663288488443443,
+          "ap50": 0.21773985954541464,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_01/checkpoint.pt",
+          "training_seconds": 286.98459545799415,
+          "evaluation_seconds": 19.14088224999432
+        },
+        {
+          "epoch": 2,
+          "ap": 0.11778510196688254,
+          "ap50": 0.208822102113816,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_02/checkpoint.pt",
+          "training_seconds": 337.9366057909938,
+          "evaluation_seconds": 13.71022795799945
+        },
+        {
+          "epoch": 3,
+          "ap": 0.1317951495196642,
+          "ap50": 0.25848976151737885,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_03/checkpoint.pt",
+          "training_seconds": 345.5453502080054,
+          "evaluation_seconds": 17.603499042001204
+        },
+        {
+          "epoch": 4,
+          "ap": 0.1419487827526789,
+          "ap50": 0.26640745902353785,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_04/checkpoint.pt",
+          "training_seconds": 340.84436470799847,
+          "evaluation_seconds": 17.00514579200535
+        },
+        {
+          "epoch": 5,
+          "ap": 0.1634943668714755,
+          "ap50": 0.28237121484029076,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_05/checkpoint.pt",
+          "training_seconds": 349.0764086660056,
+          "evaluation_seconds": 17.727802416993654
+        },
+        {
+          "epoch": 6,
+          "ap": 0.14605409762801086,
+          "ap50": 0.275442792482657,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_06/checkpoint.pt",
+          "training_seconds": 353.3074023329973,
+          "evaluation_seconds": 17.215613084001234
+        },
+        {
+          "epoch": 7,
+          "ap": 0.17870465713186243,
+          "ap50": 0.3132696441477349,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_07/checkpoint.pt",
+          "training_seconds": 363.2073778329941,
+          "evaluation_seconds": 13.834495582996169
+        },
+        {
+          "epoch": 8,
+          "ap": 0.17748379571828377,
+          "ap50": 0.32279980793507157,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_08/checkpoint.pt",
+          "training_seconds": 369.8272538339952,
+          "evaluation_seconds": 17.6404474160081
+        },
+        {
+          "epoch": 9,
+          "ap": 0.18742712026579406,
+          "ap50": 0.3230589148605322,
+          "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+          "training_seconds": 355.0768981250003,
+          "evaluation_seconds": 16.427519624994602
+        }
+      ],
+      "best": {
+        "epoch": 9,
+        "ap": 0.18742712026579406,
+        "ap50": 0.3230589148605322,
+        "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+        "training_seconds": 355.0768981250003,
+        "evaluation_seconds": 16.427519624994602
+      },
+      "process_max_rss_bytes": 1699905536
+    }
+  ],
+  "winner": "order_shuffle",
+  "confirmation": null,
+  "selection_gain": 0.01,
+  "elapsed_seconds": 3259.293538500002,
+  "budget_seconds": 3600,
+  "resume_scope": null,
+  "test_used": false,
+  "process_max_rss_bytes": 1699905536,
+  "fixed_comparisons": {
+    "order_shuffle": {
+      "status": "passed",
+      "epoch": 9,
+      "ap": 0.18742712026579406,
+      "ap50": 0.3230589148605322,
+      "ap_gain": 0.03861221502451162,
+      "ap50_gain": 0.06289505131115664
+    }
+  },
+  "reference": {
+    "epoch": 9,
+    "train_images": 1000,
+    "validation_images": 106,
+    "checkpoint_sha256": "ccaf12756727bd3255fa5e615bff36bcbbd44171c595c5035a6e9289db3cfe65",
+    "report_sha256": "28f59aef7eefcff97c6ef31a86b88a93a03676b1760203f5cb40537942d4c49e",
+    "subsets_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef"
+  }
+}

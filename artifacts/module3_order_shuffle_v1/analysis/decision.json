@@ -1,0 +1,36 @@
+{
+  "fixed_comparison": {
+    "status": "passed",
+    "epoch": 9,
+    "ap": 0.18742712026579406,
+    "ap50": 0.3230589148605322,
+    "ap_gain": 0.03861221502451162,
+    "ap50_gain": 0.06289505131115664
+  },
+  "comparison_policy": "class3_recovery_no_overall_drop",
+  "required_ap": 0.14881490524128244,
+  "required_ap50": 0.26016386354937554,
+  "class3_ap50_must_be_positive": true,
+  "seed": 42,
+  "vest_ap50": 0.06873528401951268,
+  "class3_ap50": 0.09054300952483309,
+  "next_step": "order_seed7_confirmation",
+  "best": {
+    "epoch": 9,
+    "ap": 0.18742712026579406,
+    "ap50": 0.3230589148605322,
+    "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+    "training_seconds": 355.0768981250003,
+    "evaluation_seconds": 16.427519624994602
+  },
+  "reference": {
+    "epoch": 9,
+    "train_images": 1000,
+    "validation_images": 106,
+    "checkpoint_sha256": "ccaf12756727bd3255fa5e615bff36bcbbd44171c595c5035a6e9289db3cfe65",
+    "report_sha256": "28f59aef7eefcff97c6ef31a86b88a93a03676b1760203f5cb40537942d4c49e",
+    "subsets_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef"
+  },
+  "test_used": false,
+  "claim": "single_seed_development_effect_of_epoch_order"
+}

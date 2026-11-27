@@ -1,0 +1,29 @@
+{
+  "rule": "first sorted image with original H1 upper+lower predictions, then first distinct image with dress prediction; no GT input",
+  "images": [
+    {
+      "image_id": "validation/000068",
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000068.jpg",
+      "image_sha256": "b89cdb833baa6b225fb00277464e50828854a3b416daee9cd3062180aceae147",
+      "selection": "upper_and_lower",
+      "base_prediction": "artifacts/module3_mask_mode_v1/development/H1/predictions/validation_000068.npz"
+    },
+    {
+      "image_id": "validation/000044",
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000044.jpg",
+      "image_sha256": "a0830f8f645ff50f906f9e4aebc690f56eb524ae9e11d870d39dee92b9d23155",
+      "selection": "dress",
+      "base_prediction": "artifacts/module3_mask_mode_v1/development/H1/predictions/validation_000044.npz"
+    }
+  ],
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_ap50.py",
+    "predict",
+    "--prediction-output",
+    "artifacts/module3_ap50_v1/smoke/predictions",
+    "--images",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000068.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000044.jpg"
+  ]
+}

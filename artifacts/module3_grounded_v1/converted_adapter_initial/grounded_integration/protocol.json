@@ -1,0 +1,65 @@
+{
+  "identity": {
+    "config": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "f906a2e3f60fda2f12eb717cef18614f66c43124",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 20,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false
+    },
+    "subset_sha256": "80fc91ee00ff6bff3ba8b3c0c97754e694da370f4448283c7878fa5a4062fbac",
+    "backend": "grounded",
+    "schema_version": 1,
+    "models": {
+      "dino": {
+        "repository": "IDEA-Research/grounding-dino-tiny",
+        "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+        "origin": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+        "transport": "https://hf-mirror.com",
+        "files": {
+          "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+          "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+          "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+          "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+          "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+          "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+          "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+        }
+      },
+      "sam": {
+        "repository": "syscv-community/sam-hq-vit-base",
+        "revision": "f906a2e3f60fda2f12eb717cef18614f66c43124",
+        "origin": "https://huggingface.co/syscv-community/sam-hq-vit-base",
+        "transport": "https://hf-mirror.com",
+        "files": {
+          "config.json": "3cbf6aa7445e19224e9f3d47faefcdb8c0efa015107de9527eef85be87879939",
+          "preprocessor_config.json": "4d68d8d8ff5a3d813f02a1baef859d9ee82217998acd225b793fb6e9bd867bbc",
+          "model.safetensors": "b3a4c62fa9ebff888b3a891010392b32233ec3dce12d2ece8e19c746ca71cb64"
+        }
+      }
+    }
+  },
+  "identity_sha256": "aed344f737d5c95d2373ee6d5e7595fd06ad8e9aed9b12f1fcdb5feda5c3668d",
+  "prompt": "shirt. jacket. coat. sweater. vest. camisole. pants. shorts. skirt. dress.",
+  "top_names": {
+    "1": "上装",
+    "2": "下装",
+    "3": "连衣裙"
+  },
+  "created_unix": 1795583745.561594,
+  "test_used": false
+}

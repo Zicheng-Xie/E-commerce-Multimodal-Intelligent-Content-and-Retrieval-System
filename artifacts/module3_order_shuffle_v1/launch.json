@@ -1,0 +1,20 @@
+{
+  "pid": 55073,
+  "args": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "-u",
+    "scripts/module3_config_comparison.py",
+    "--config",
+    "configs/module3_order_shuffle_seed42.json",
+    "--output",
+    "artifacts/module3_order_shuffle_v1",
+    "--deadline-unix",
+    "1795536029.4921548"
+  ],
+  "started_unix": 1795532443.769087,
+  "deadline_unix": 1795536029.4921548,
+  "budget_seconds": 3600,
+  "test_used": false,
+  "detached": true,
+  "bootstrap_failure": "Resolved Python symlink bypassed virtualenv; failed before model/data initialization. Relaunched using venv path with original deadline."
+}

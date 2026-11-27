@@ -1,0 +1,47 @@
+{
+  "config": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5,
+    "order_policy": "epoch_hash_shuffle_v1"
+  },
+  "case": {
+    "name": "order_shuffle",
+    "epochs": 9,
+    "resume_baseline": false,
+    "overrides": {
+      "order_policy": "epoch_hash_shuffle_v1"
+    }
+  },
+  "identity": {
+    "parent": {
+      "manifest": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+      "four": "1f531ad0b9fe9f221d60ab6b2c4248126e714c9ce8cfe1fb77db2358d8414693",
+      "subsets": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef",
+      "weights": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0"
+    },
+    "comparison_config_sha256": "4f8d0f9436696bae9fbb92aba747ee4bd71b8e0433ac6e9161192c8c9bcae3af",
+    "expanded_manifest_sha256": "2253d7c7e832ea1f8e5fe400eaf5e988bcb772ebe98995107b5f14b20fc59ff1",
+    "reference": {
+      "epoch": 9,
+      "train_images": 1000,
+      "validation_images": 106,
+      "checkpoint_sha256": "ccaf12756727bd3255fa5e615bff36bcbbd44171c595c5035a6e9289db3cfe65",
+      "report_sha256": "28f59aef7eefcff97c6ef31a86b88a93a03676b1760203f5cb40537942d4c49e",
+      "subsets_sha256": "29aa2804c64a94e0253b693e28e64ff5934c938aa7a59a6fffaf286828fd1fef"
+    }
+  }
+}

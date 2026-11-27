@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "tests": 74,
+  "seconds": 2.8,
+  "command": "pytest module3 core suites (14 files) -q",
+  "native_check": {
+    "image_id": "validation/004822",
+    "prompts": 2,
+    "pixel_difference": 0,
+    "quality_max_abs_diff": 2.384185791015625e-06,
+    "all_parameters_frozen": true,
+    "both_models_eval": true,
+    "image_cache_reset": true,
+    "gt_prompted": true,
+    "not_end_to_end": true
+  },
+  "test_split_used": false
+}

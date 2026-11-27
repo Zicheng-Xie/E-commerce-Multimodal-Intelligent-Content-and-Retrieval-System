@@ -1,0 +1,58 @@
+{
+  "selected_architectures": {
+    "1": "mlp16",
+    "2": "mlp16"
+  },
+  "replication_checks": {
+    "linear_1": {
+      "ap50_by_seed": {
+        "42": 0.6690825891595723,
+        "7": 0.6681596706427628
+      },
+      "deltas": [
+        0.11154929633178001,
+        0.11062637781497053
+      ],
+      "repeatable_gain": true
+    },
+    "mlp16_1": {
+      "ap50_by_seed": {
+        "42": 0.6920354349277527,
+        "7": 0.6915686951806183
+      },
+      "deltas": [
+        0.13450214209996036,
+        0.13403540235282596
+      ],
+      "repeatable_gain": true
+    },
+    "linear_2": {
+      "ap50_by_seed": {
+        "42": 0.7448251693571796,
+        "7": 0.7449738057880044
+      },
+      "deltas": [
+        0.047893373758915114,
+        0.04804201018973997
+      ],
+      "repeatable_gain": true
+    },
+    "mlp16_2": {
+      "ap50_by_seed": {
+        "42": 0.7524494514495929,
+        "7": 0.7533823107481313
+      },
+      "deltas": [
+        0.055517655851328396,
+        0.056450515149866876
+      ],
+      "repeatable_gain": true
+    }
+  },
+  "upper_improved_both_seeds": true,
+  "lower_improved_both_seeds": true,
+  "status": "upper_candidate",
+  "export_seed": 42,
+  "current_adopted_candidate": "H1",
+  "automatic_adoption": false
+}

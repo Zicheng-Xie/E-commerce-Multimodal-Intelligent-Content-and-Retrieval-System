@@ -1,0 +1,19 @@
+{
+  "status": "reviewed",
+  "reviewed_images": [
+    "cases/validation_000044.png",
+    "cases/validation_000068.png"
+  ],
+  "scope": "two fixed-ID panels inspected; masks unchanged and score legends differ; residual wrong-class cases retained",
+  "case_selection": {
+    "rule": "first six image IDs with changed scores; fixed geometry",
+    "image_ids": [
+      "validation/000044",
+      "validation/000068",
+      "validation/000091",
+      "validation/000104",
+      "validation/000106",
+      "validation/000122"
+    ]
+  }
+}

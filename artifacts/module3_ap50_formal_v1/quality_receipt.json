@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "images": 5000,
+  "predictions": 14249,
+  "dress_scores_exact": 3475,
+  "changed_upper_lower_scores": 10774,
+  "all_detector_boxes_labels_phrases_and_original_scores_exact": true,
+  "all_mask_shapes_original_image_size": true,
+  "all_predictions_native_hq_only": true,
+  "all_historical_B0_prediction_hashes_unchanged": true,
+  "previous_500_image_experiment_files_unchanged": 4125,
+  "word_sha256": "e6641c02e2284f33eb2c6499893311e53e32511f4c6e316415e5a70937f9ac0c",
+  "main_default_runtime_compatibility": {
+    "status": "passed",
+    "image_id": "validation/000068",
+    "all_outputs_exact": true,
+    "default_entry": "scripts/module3_selected.py",
+    "default_release": "configs/module3_selected_v2.json",
+    "gt_inputs": false,
+    "release_sha256": "82db3cf28bc29527d6c4583f086350264fcd758470e957826291c13796e80d5c"
+  },
+  "cached_vs_full_runtime": {
+    "status": "passed",
+    "image_id": "validation/000030",
+    "cached_detection_vs_full_pipeline_all_arrays_exact": true,
+    "gt_used": false,
+    "rule": "first lexicographic already committed historical prediction"
+  },
+  "confirmation_images": 0,
+  "test_used": false,
+  "training_repeated": false
+}

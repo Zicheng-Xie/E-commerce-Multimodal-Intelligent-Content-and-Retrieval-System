@@ -1,0 +1,34 @@
+{
+  "results_fingerprint": "a023ef50f88b42fdfe9a892d38ef237bf3d436981bbe0ff3f1d59611ad0f779f",
+  "conclusion": "同5000图，新链路AP提高1.31个百分点，AP50下降2.11个百分点，尚不能认定全面优于旧方案。连衣裙改善，上装AP50和下装成绩退步。522个目标无覆盖框，504个有框但类别冲突，两者接近；固定案例还显示套装与连衣裙混淆、裁切服饰类别难辨及遮挡、叠穿处的轮廓差异。建议下一轮只改变检测文本提示，重点观察上装和下装的完整覆盖及其与连衣裙的冲突，保持HQ-SAM、阈值、缩放和候选清理不变，先在固定开发集对照。本轮未执行该实验。",
+  "basis": {
+    "overall": "same official validation 5000 images, 8192 instances; AP 0.3672923904093575 -> 0.3803805634302934; AP50 0.6199442771502494 -> 0.5988511758577284",
+    "per_class": "upper AP50 68.03 -> 57.75; lower AP/AP50 43.42/72.41 -> 38.20/68.73; dress AP/AP50 28.62/45.53 -> 36.91/53.18; no claim of uniform improvement",
+    "gt_stages": "522 box_not_covered, 504 class_confusion, 333 mask_below_threshold, 6833 covered; independent GT coverage is not one-to-one AP",
+    "prediction_errors": "40 duplicate, 2811 wrong_class_overlap, 4526 other_unmatched, 6872 matched; these differ from class-agnostic confusion counts. Score thresholds and NMS granularity differ across schemes; candidate-count differences do not isolate HQ-SAM effects",
+    "configuration": "legacy 256/384, score .05, leaf-class NMS then coarse mapping; native DINO 800/1333, score .25, top-class NMS .5, HQ-SAM native1024; max20; same images/classes/evaluator, not equal-config ablation",
+    "oracle": "106 disjoint development images / 173 objects; end-to-end AP/AP50 .330499/.503027; GT-box IoU .785027, Dice .862191; oracle is not end-to-end AP and no subtraction is presented as causal detection loss",
+    "groups": "All saved image-level overlapping occlusion/viewpoint/scale/zoom and target-count groups reviewed. Do not sum groups or equate image groups to instance-specific AP",
+    "fixed_cases": {
+      "validation/000008": "GT dress; predicted overlapping alternative top-class candidates on the same garment",
+      "validation/000030": "upper and lower outlines broadly align with GT",
+      "validation/000050": "small two-piece target; full outfit predicted as dress and upper GT lacks a qualifying candidate",
+      "validation/000121": "official GT upper/skirt plus small background upper; dress-like visual ambiguity, retain official labels",
+      "validation/000063": "cropped dark garment officially long-sleeve dress, predicted upper, plus hat/logo candidates; do not relabel from crop appearance",
+      "validation/000096": "two laid-out garments; white GT dress predicted upper, black upper matched",
+      "validation/000219": "occluded lower garment mask differs from GT region",
+      "validation/000313": "layered upper garment; candidate masks split the garment region and add dress label",
+      "validation/000154": "overlapping lower candidates and unrelated broad low-score region",
+      "validation/001783": "overlapping same/top-class and cross-class hypotheses on upper/lower outfit",
+      "validation/000040": "image shows additional lower region but official record only contains upper; unmatched prediction is not automatically background error"
+    },
+    "boundary": "no label edits; test untouched; no training, rented server, GitHub upload, or optimization experiment; business threshold unspecified"
+  },
+  "reviewer": "Codex",
+  "client_date": "2026-11-26",
+  "client_timezone": "Asia/Shanghai",
+  "visual_revision": {
+    "client_date": "2026-11-26",
+    "scope": "Architecture figure and caption only; measured results, prediction files and conclusion unchanged. Prior test receipt remains bound to the code revision actually tested."
+  }
+}

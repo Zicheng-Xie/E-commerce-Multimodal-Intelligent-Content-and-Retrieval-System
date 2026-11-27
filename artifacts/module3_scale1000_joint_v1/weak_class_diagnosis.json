@@ -1,0 +1,32 @@
+{
+  "category_id": 3,
+  "category": "short sleeve outwear",
+  "observations": [
+    {
+      "seed": 42,
+      "gt": 10,
+      "correct": 0,
+      "unmatched": 1,
+      "wrong": {
+        "1": 9
+      },
+      "expanded_AP50": 0.0,
+      "reference_AP50": 0.11714696059769912
+    },
+    {
+      "seed": 7,
+      "gt": 10,
+      "correct": 0,
+      "unmatched": 1,
+      "wrong": {
+        "1": 8,
+        "2": 1
+      },
+      "expanded_AP50": 0.0,
+      "reference_AP50": 0.06074028941355675
+    }
+  ],
+  "inference": "Observed overlapping regions are predominantly classified as tops; inspect category discrimination first. Counts do not establish a root cause.",
+  "labels_changed": false,
+  "additional_training_started": false
+}

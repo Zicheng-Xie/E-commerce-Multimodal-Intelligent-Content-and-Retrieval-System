@@ -1,0 +1,241 @@
+{
+  "analysis_status": "completed",
+  "formal_images": 5000,
+  "development_images": 106,
+  "formal_diagnostics": {
+    "legacy": {
+      "status": "completed",
+      "images": 5000,
+      "objects": 8192,
+      "gt_counts": {
+        "covered": 7708,
+        "box_not_covered": 260,
+        "class_confusion": 51,
+        "mask_below_threshold": 173
+      },
+      "prediction_counts": {
+        "matched": 7769,
+        "other_unmatched": 11922,
+        "duplicate": 14766,
+        "wrong_class_overlap": 12884
+      },
+      "per_class": {
+        "3": {
+          "covered": 1363,
+          "class_confusion": 16,
+          "box_not_covered": 10,
+          "mask_below_threshold": 9
+        },
+        "2": {
+          "covered": 2929,
+          "box_not_covered": 145,
+          "class_confusion": 21,
+          "mask_below_threshold": 62
+        },
+        "1": {
+          "covered": 3416,
+          "mask_below_threshold": 102,
+          "box_not_covered": 105,
+          "class_confusion": 14
+        }
+      },
+      "metrics_recomputed": {
+        "mask_map": 0.3672923904093575,
+        "mask_ap50": 0.6199442771502494,
+        "per_class": {
+          "1": {
+            "ap": 0.3814351823059412,
+            "ap50": 0.680338340698214,
+            "ground_truth": 3637
+          },
+          "2": {
+            "ap": 0.4342022945433496,
+            "ap50": 0.7241478252985691,
+            "ground_truth": 3157
+          },
+          "3": {
+            "ap": 0.2862396943787818,
+            "ap50": 0.45534666545396507,
+            "ground_truth": 1398
+          }
+        },
+        "protocol": "greedy_class_aware_101_point_no_crowd_no_area_ranges"
+      },
+      "reference_ap_unchanged": true,
+      "gt_coverage_is_not_one_to_one_ap": true,
+      "primary_stage": "box_not_covered",
+      "ranked_gt_failures": [
+        [
+          "box_not_covered",
+          260
+        ],
+        [
+          "mask_below_threshold",
+          173
+        ],
+        [
+          "class_confusion",
+          51
+        ]
+      ],
+      "seconds": 29.731956005096436,
+      "test_used": false
+    },
+    "grounded": {
+      "status": "completed",
+      "images": 5000,
+      "objects": 8192,
+      "gt_counts": {
+        "covered": 6833,
+        "box_not_covered": 522,
+        "class_confusion": 504,
+        "mask_below_threshold": 333
+      },
+      "prediction_counts": {
+        "wrong_class_overlap": 2811,
+        "matched": 6872,
+        "other_unmatched": 4526,
+        "duplicate": 40
+      },
+      "per_class": {
+        "3": {
+          "covered": 1176,
+          "class_confusion": 190,
+          "mask_below_threshold": 9,
+          "box_not_covered": 23
+        },
+        "2": {
+          "covered": 2537,
+          "class_confusion": 211,
+          "box_not_covered": 257,
+          "mask_below_threshold": 152
+        },
+        "1": {
+          "covered": 3120,
+          "box_not_covered": 242,
+          "class_confusion": 103,
+          "mask_below_threshold": 172
+        }
+      },
+      "metrics_recomputed": {
+        "mask_map": 0.3803805634302934,
+        "mask_ap50": 0.5988511758577284,
+        "per_class": {
+          "1": {
+            "ap": 0.3900102636897817,
+            "ap50": 0.5775111279570747,
+            "ground_truth": 3637
+          },
+          "2": {
+            "ap": 0.3820498760994709,
+            "ap50": 0.6872627273477095,
+            "ground_truth": 3157
+          },
+          "3": {
+            "ap": 0.3690815505016277,
+            "ap50": 0.531779672268401,
+            "ground_truth": 1398
+          }
+        },
+        "protocol": "greedy_class_aware_101_point_no_crowd_no_area_ranges"
+      },
+      "reference_ap_unchanged": true,
+      "gt_coverage_is_not_one_to_one_ap": true,
+      "primary_stage": "box_not_covered",
+      "ranked_gt_failures": [
+        [
+          "box_not_covered",
+          522
+        ],
+        [
+          "class_confusion",
+          504
+        ],
+        [
+          "mask_below_threshold",
+          333
+        ]
+      ],
+      "seconds": 12.056987762451172,
+      "test_used": false
+    }
+  },
+  "development": {
+    "end_to_end": {
+      "mask_map": 0.33049918845290943,
+      "mask_ap50": 0.5030269629384578,
+      "per_class": {
+        "1": {
+          "ap": 0.3158586739654663,
+          "ap50": 0.45536290544709285,
+          "ground_truth": 76,
+          "mean_mask_iou": 0.6039379746145952,
+          "mean_dice": 0.644619733193557,
+          "box_recall_50": 0.881578947368421
+        },
+        "2": {
+          "ap": 0.32679963308478144,
+          "ap50": 0.5287259857843495,
+          "ground_truth": 57,
+          "mean_mask_iou": 0.6157453736169466,
+          "mean_dice": 0.6673107514971254,
+          "box_recall_50": 0.7543859649122807
+        },
+        "3": {
+          "ap": 0.3488392583084805,
+          "ap50": 0.5249919975839312,
+          "ground_truth": 40,
+          "mean_mask_iou": 0.7206862122176435,
+          "mean_dice": 0.7773515945898207,
+          "box_recall_50": 0.9
+        }
+      },
+      "protocol": "greedy_class_aware_101_point_no_crowd_no_area_ranges",
+      "images": 106,
+      "iou_dice_matching": "class-aware confidence-ordered one-to-one mask IoU>=0.5; unmatched GT=0",
+      "mean_mask_iou": 0.63482208587041,
+      "mean_dice": 0.682785412379418,
+      "box_recall_50": 0.8439306358381503,
+      "matched_gt": 129,
+      "test_used": false
+    },
+    "oracle": {
+      "status": "completed",
+      "images": 106,
+      "objects": 173,
+      "mean_iou": 0.785026600766159,
+      "mean_dice": 0.8621911949612182,
+      "per_class": {
+        "1": {
+          "objects": 76,
+          "mean_iou": 0.7695463306460291
+        },
+        "2": {
+          "objects": 57,
+          "mean_iou": 0.7578262536665437
+        },
+        "3": {
+          "objects": 40,
+          "mean_iou": 0.8531996086113584
+        }
+      },
+      "gt_boxes_used": true,
+      "gt_classes_used": true,
+      "not_end_to_end": true,
+      "manifest_sha256": "364c335b923012b3294ca40e876995c1c759b43f33ddf20d3abf2fff1e7a96ec",
+      "segmentation_seconds": 308.7283726618916
+    }
+  },
+  "recommendation": "优先进行一轮检测提示覆盖对照，保持HQ-SAM和其他参数不变，观察漏框是否减少。",
+  "test_receipt": {
+    "status": "passed",
+    "tests": 95,
+    "failures": 0,
+    "errors": 0
+  },
+  "recommendation_basis": "largest independent GT-stage deficit; prediction errors reported separately, not proven root cause",
+  "word_report_status": "awaiting_visual_review",
+  "test_used": false,
+  "training_performed": false,
+  "github_uploaded": false
+}

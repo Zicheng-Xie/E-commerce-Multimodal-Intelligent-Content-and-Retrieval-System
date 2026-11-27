@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "tests": 93,
+  "failures": 0,
+  "errors": 0,
+  "seconds": 1.847,
+  "source_sha256": {
+    "scripts/module3_grounded_prompt.py": "bae2ad61fdf9a71cfec9e2304aa8f4281fedcba129819652e2919b37e82db895",
+    "src/multimodal_ecommerce/grounded_prompt.py": "7056d511c8b127de24b6b17764bc9bd5bab93d556b0175dcf862b3e83887c2a1",
+    "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "src/multimodal_ecommerce/grounded_diagnostics.py": "1f1bcde9b188defcf680141781d5cb8671608d3a4d24cec24dbd5f9afc4c62a6",
+    "src/multimodal_ecommerce/instance_accumulator.py": "d48a2d76cbe00b8afc19d2de479daf977a368d989c1812fd3bc54e16ff8cb957",
+    "src/multimodal_ecommerce/instance_confusion.py": "52d4755940de54aff5fbee89bb04a2304f1da0b71d3e453e6f5165fd4c2b9ea7",
+    "src/multimodal_ecommerce/segmentation.py": "c06505deb77341f3254b9b4b90e6a4586e4031c02f9d2628c6717342462e2649",
+    "scripts/module3_grounded.py": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2"
+  },
+  "test_sha256": {
+    "tests/test_module3_grounded_prompt.py": "3c2dafc34755109c3e694e078c7995027b528fb2a89b7abad12e12a5f7f5063e",
+    "tests/test_module3_grounded.py": "e2013a3dea26e9c08bf41084f96ca631a01d03fc1b589414c5d0472b4e853f51",
+    "tests/test_module3_top3_diagnostics.py": "be4b276ae1534fd87000c6402c89cc30c0b47a552dcc2215fc58bf2d1fc8625c",
+    "tests/test_module3_delivery.py": "4a2d612b84c0de3c3f42a915cfff49c8e73ab8b069f6486081d847cc5aad661e",
+    "tests/test_instance_metrics.py": "7e61ffcb02558bdfeb32d52c48e543bffdbab690cd243d315815db2b84c2f951",
+    "tests/test_instance_confusion.py": "dc903095aa010a8acd0ff3e2f2e005b1e33fea79bd991a30901538cf6e8c7a84"
+  },
+  "command": "PYTHONPATH=src:scripts .venv-mac/bin/python -m pytest -q tests/test_module3_grounded_prompt.py tests/test_module3_grounded.py tests/test_module3_top3_diagnostics.py tests/test_module3_delivery.py tests/test_instance_metrics.py tests/test_instance_confusion.py --junitxml=artifacts/module3_grounded_prompt_v1/tests.xml"
+}

@@ -1,0 +1,7 @@
+{
+  "passed": 31,
+  "failed": 0,
+  "seconds": 1.85,
+  "scope": "module3 core including five fixed-epoch confirmation checks",
+  "command": ".venv-mac/bin/python -m pytest tests/test_segmentation.py tests/test_instance_metrics.py tests/test_module3_learning.py tests/test_segmentation_device.py tests/test_module3_freezing.py tests/test_instance_confusion.py tests/test_module3_comparison.py tests/test_module3_seed_confirmation.py -q"
+}

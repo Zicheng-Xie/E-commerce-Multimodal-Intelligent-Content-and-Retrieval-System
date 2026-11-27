@@ -1,0 +1,23 @@
+{
+  "pid": 26317,
+  "deadline_unix": 1795505976.660418,
+  "remaining_seconds": 1249.1779499053955,
+  "args": [
+    ".venv-mac/bin/python",
+    "-u",
+    "scripts/module3_config_comparison.py",
+    "--config",
+    "configs/module3_scale1000_60min.json",
+    "--resume",
+    "artifacts/module3_scale1000_v1/scale1000/epoch_05/checkpoint.pt",
+    "--resume-case",
+    "scale1000",
+    "--deadline-unix",
+    "1795505976.660418",
+    "--output",
+    "artifacts/module3_scale1000_resume_v1"
+  ],
+  "prior_root": "artifacts/module3_scale1000_v1",
+  "new_root": "artifacts/module3_scale1000_resume_v1",
+  "reason": "Original process stopped after epoch 5 training; resume pending validation without extending original deadline"
+}

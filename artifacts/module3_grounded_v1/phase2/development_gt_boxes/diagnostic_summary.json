@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "images": 106,
+  "objects": 173,
+  "mean_iou": 0.785026600766159,
+  "mean_dice": 0.8621911949612182,
+  "per_class": {
+    "1": {
+      "objects": 76,
+      "mean_iou": 0.7695463306460291
+    },
+    "2": {
+      "objects": 57,
+      "mean_iou": 0.7578262536665437
+    },
+    "3": {
+      "objects": 40,
+      "mean_iou": 0.8531996086113584
+    }
+  },
+  "gt_boxes_used": true,
+  "gt_classes_used": true,
+  "not_end_to_end": true,
+  "manifest_sha256": "364c335b923012b3294ca40e876995c1c759b43f33ddf20d3abf2fff1e7a96ec",
+  "segmentation_seconds": 308.7283726618916
+}

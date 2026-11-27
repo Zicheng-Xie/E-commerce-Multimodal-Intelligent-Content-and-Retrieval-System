@@ -1,0 +1,17 @@
+{
+  "pid": 9430,
+  "args": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "-u",
+    "scripts/module3_grounded.py",
+    "predict",
+    "--backend",
+    "legacy",
+    "--manifest",
+    "data/module3_grounded_official_v1/formal.jsonl",
+    "--output",
+    "artifacts/module3_grounded_v1/legacy_formal"
+  ],
+  "start_unix": 1795584558.238114,
+  "mode": "inference_only"
+}

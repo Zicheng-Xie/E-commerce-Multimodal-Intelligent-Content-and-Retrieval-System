@@ -1,0 +1,14 @@
+{
+  "release": "configs/module3_selected_v2.json",
+  "manifest": "data/module3_grounded_official_v1/formal.jsonl",
+  "historical_predictions": "artifacts/module3_grounded_v1/grounded_formal",
+  "historical_analysis": "artifacts/module3_class_regression_v1",
+  "images": 5000,
+  "workers": 4,
+  "threads_per_worker": 2,
+  "mask_mode": "hq_only",
+  "training_allowed": false,
+  "confirmation_allowed": false,
+  "test_allowed": false,
+  "github_upload": false
+}

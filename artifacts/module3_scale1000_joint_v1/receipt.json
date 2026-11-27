@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "trials": {
+    "42": {
+      "root": "artifacts/module3_scale1000_completion_v1",
+      "receipt_sha256": "1d6f4513e5d45191a7294dba16977f65b4d763eb097520c0ecff5de09dfd157f",
+      "checkpoint": "artifacts/module3_scale1000_completion_v1/scale1000/epoch_09/checkpoint.pt",
+      "checkpoint_sha256": "ccaf12756727bd3255fa5e615bff36bcbbd44171c595c5035a6e9289db3cfe65"
+    },
+    "7": {
+      "root": "artifacts/module3_scale1000_seed7_v1",
+      "receipt_sha256": "6fec497ef0b448b94b3b0502e8fe4ca14aebdd103e8fcf0f0b294be7cbd4fd2a",
+      "checkpoint": "artifacts/module3_scale1000_seed7_v1/scale1000/epoch_09/checkpoint.pt",
+      "checkpoint_sha256": "e625522d4c9275a4bb4e0b07b8f038d8d7fcdafa3a5efd9a45edfdc26a061126"
+    }
+  },
+  "shared_train_images": 1000,
+  "shared_validation_images": 106,
+  "epochs": 9,
+  "updates_per_expanded_trial": 9000,
+  "shared_model_settings_except_seed": true,
+  "tests_passed": 49,
+  "next_step": "short_sleeve_outwear_classification_diagnosis",
+  "test_used": false,
+  "github_uploaded": false,
+  "cloud_rented": false,
+  "automatic_expansion": false
+}

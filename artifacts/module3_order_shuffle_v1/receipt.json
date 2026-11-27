@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "train_images": 1000,
+  "validation_images": 106,
+  "verified_image_annotation_pairs": 1106,
+  "epochs": 9,
+  "updates": 9000,
+  "checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+  "checkpoint_sha256": "1a71c6fa327db7bc913d8692d983b99e27dd64d07d0bd9d01f3e36c9a6d6ac4d",
+  "frozen_backbone_tensors_unchanged_vs_reference": 334,
+  "batchnorm_buffers_unchanged_vs_reference": 159,
+  "fixed_comparison": {
+    "status": "passed",
+    "epoch": 9,
+    "ap": 0.18742712026579406,
+    "ap50": 0.3230589148605322,
+    "ap_gain": 0.03861221502451162,
+    "ap50_gain": 0.06289505131115664
+  },
+  "elapsed_seconds": 3259.293538500002,
+  "budget_seconds": 3600,
+  "test_used": false,
+  "github_uploaded": false,
+  "cloud_training": false,
+  "tests_passed": 60,
+  "diagnostic_images": 196,
+  "diagnostic_objects": 332,
+  "fixed_class3_regions": 60,
+  "class3_ap50": 0.09054300952483309,
+  "stage_receipt_sha256": "77d56cdcd6992ea0c9251d66aaf4e55912b053a6675fca4d23b3dff07807dbb6",
+  "visual_validation_cases_redrawn": 18
+}

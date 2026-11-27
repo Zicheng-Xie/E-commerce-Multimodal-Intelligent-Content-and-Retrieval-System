@@ -1,0 +1,51 @@
+{
+  "pages_reviewed": [
+    "page_01.png",
+    "page_02.png",
+    "page_03.png",
+    "page_04.png",
+    "page_05.png",
+    "page_06.png",
+    "page_07.png",
+    "page_08.png",
+    "page_09.png",
+    "page_10.png"
+  ],
+  "images_reviewed": 60,
+  "labels_changed": false,
+  "semantic_validation": "Unresolved cases retained; no authoritative fine-grained boundary inferred from appearance alone.",
+  "observations": [
+    {
+      "image_ids": [
+        "train/100583",
+        "train/118506"
+      ],
+      "issue": "rolled_sleeve_or_partial_view",
+      "status": "uncertain_not_confirmed_mislabel"
+    },
+    {
+      "image_ids": [
+        "train/016954",
+        "train/016962"
+      ],
+      "issue": "visually_similar_product_views_candidate",
+      "status": "not_a_verified_duplicate_group"
+    },
+    {
+      "image_ids": [
+        "validation/011761",
+        "validation/011763"
+      ],
+      "issue": "visually_similar_product_views_candidate",
+      "status": "not_a_verified_duplicate_group"
+    },
+    {
+      "image_ids": [
+        "train/014822",
+        "train/146520"
+      ],
+      "issue": "top_vs_outwear_semantic_boundary",
+      "status": "needs_dataset_definition_or_human_adjudication"
+    }
+  ]
+}

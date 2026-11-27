@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "returncode": 0,
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_top3_diagnostics.py",
+    "oracle",
+    "--manifest",
+    "data/module3_grounded_official_v1/development.jsonl",
+    "--output",
+    "artifacts/module3_grounded_v1/phase2/development_gt_boxes"
+  ],
+  "started_unix": 1795631301.3255382,
+  "completed_unix": 1795631621.522819
+}

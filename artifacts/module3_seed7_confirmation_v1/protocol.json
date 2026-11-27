@@ -1,0 +1,77 @@
+{
+  "configuration": {
+    "budget_seconds": 1800,
+    "seed": 42,
+    "device": "cpu",
+    "parent": "artifacts/module3_freeze_policy_v1",
+    "subsets": "artifacts/module3_learning_v1/subsets.json",
+    "weights": ".cache/module3/maskrcnn_resnet50_fpn_coco-bf2d0c1e.pth",
+    "cases": [
+      {
+        "name": "long10",
+        "epochs": 10,
+        "resume_baseline": true,
+        "overrides": {}
+      },
+      {
+        "name": "lr003",
+        "epochs": 5,
+        "resume_baseline": false,
+        "overrides": {
+          "lr": 0.003
+        }
+      },
+      {
+        "name": "resolution384",
+        "epochs": 5,
+        "resume_baseline": false,
+        "overrides": {
+          "min_size": 384,
+          "max_size": 576
+        }
+      }
+    ],
+    "minimum_ap_gain": 0.01,
+    "confirmation_seed": 7,
+    "weak_categories": [
+      2,
+      5,
+      10,
+      11,
+      12,
+      13
+    ],
+    "selection": "mask_map_then_mask_ap50_then_earliest_epoch"
+  },
+  "base": {
+    "seed": 42,
+    "device": "cpu",
+    "min_size": 256,
+    "max_size": 384,
+    "freeze_policy": "eval",
+    "lr": 0.001,
+    "momentum": 0.9,
+    "gate_ap50": 0.8,
+    "check_steps": [
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "development_epochs": 5
+  },
+  "identity": {
+    "parent": {
+      "manifest": "ba12f32954b821ab507235877c877388964195897fdbcc98b742c5276c6f5f29",
+      "four": "1f531ad0b9fe9f221d60ab6b2c4248126e714c9ce8cfe1fb77db2358d8414693",
+      "subsets": "dc0b2ed70f6159cb070d82e5ea3d5947772bbd9b5abde77207377fb58530d2ab",
+      "weights": "bf2d0c1efbc936eeee2bc95a48e80ebc86b891f61b0106485937fc29f9315fc0"
+    },
+    "comparison_config_sha256": "ed4af1a6e37746c53e6702f3f7c33ed9e7aa7bc24ae94cdb9d860261a0739326"
+  },
+  "source_sha256": "a0699dfaea3abc48122a0288a5cf6a5e28c323207e092f18eba345752fc5bf53",
+  "test_used": false,
+  "start_unix": 1795493751.8367538,
+  "scope": "development_only_fixed_211_106"
+}

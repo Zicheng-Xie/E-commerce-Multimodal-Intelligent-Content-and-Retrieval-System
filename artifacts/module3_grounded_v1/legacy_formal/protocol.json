@@ -1,0 +1,54 @@
+{
+  "identity": {
+    "config": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "f906a2e3f60fda2f12eb717cef18614f66c43124",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 20,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false
+    },
+    "subset_sha256": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "backend": "legacy",
+    "schema_version": 1,
+    "predictor_source_sha256": "13eb9080ff0134024d2c54f2b1a0c30b82ba1bd0bc9b28de4c515951c6a873a4",
+    "prompt": "shirt. jacket. coat. sweater. vest. camisole. pants. shorts. skirt. dress.",
+    "taxonomy": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1,
+      "6": 1,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 3,
+      "11": 3,
+      "12": 3,
+      "13": 3
+    },
+    "legacy_checkpoint_sha256": "1a71c6fa327db7bc913d8692d983b99e27dd64d07d0bd9d01f3e36c9a6d6ac4d"
+  },
+  "identity_sha256": "f48e2ee973d92943b5a85faed6a11e80b9ed41c17026b17d9debcfca5baddd2f",
+  "prompt": "shirt. jacket. coat. sweater. vest. camisole. pants. shorts. skirt. dress.",
+  "top_names": {
+    "1": "上装",
+    "2": "下装",
+    "3": "连衣裙"
+  },
+  "created_unix": 1795584558.929966,
+  "test_used": false
+}

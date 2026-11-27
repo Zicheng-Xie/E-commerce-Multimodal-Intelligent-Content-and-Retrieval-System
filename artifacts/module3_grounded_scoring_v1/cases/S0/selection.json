@@ -1,0 +1,60 @@
+{
+  "covered": [
+    "validation/000344",
+    "validation/000552",
+    "validation/000717",
+    "validation/001290",
+    "validation/002479",
+    "validation/003180"
+  ],
+  "matched": [
+    "validation/000344",
+    "validation/000552",
+    "validation/000717",
+    "validation/001290",
+    "validation/002479",
+    "validation/003180"
+  ],
+  "other_unmatched": [
+    "validation/000344",
+    "validation/000552",
+    "validation/000717",
+    "validation/001290",
+    "validation/002479",
+    "validation/003024"
+  ],
+  "mask_below_threshold": [
+    "validation/001290",
+    "validation/003024",
+    "validation/003796",
+    "validation/004822",
+    "validation/007985",
+    "validation/009320"
+  ],
+  "wrong_class_overlap": [
+    "validation/001290",
+    "validation/003180",
+    "validation/003498",
+    "validation/003796",
+    "validation/004822",
+    "validation/005306"
+  ],
+  "box_not_covered": [
+    "validation/003426",
+    "validation/003699",
+    "validation/004363",
+    "validation/006996",
+    "validation/011512",
+    "validation/013449"
+  ],
+  "class_confusion": [
+    "validation/006457",
+    "validation/007482",
+    "validation/009320",
+    "validation/010786",
+    "validation/010841",
+    "validation/015039"
+  ],
+  "coverage_improved": [],
+  "coverage_regressed": []
+}

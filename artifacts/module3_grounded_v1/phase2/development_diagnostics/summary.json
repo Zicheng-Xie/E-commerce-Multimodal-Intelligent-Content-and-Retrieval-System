@@ -1,0 +1,77 @@
+{
+  "status": "completed",
+  "images": 106,
+  "objects": 173,
+  "gt_counts": {
+    "covered": 129,
+    "mask_below_threshold": 17,
+    "box_not_covered": 17,
+    "class_confusion": 10
+  },
+  "prediction_counts": {
+    "matched": 129,
+    "other_unmatched": 125,
+    "wrong_class_overlap": 59
+  },
+  "per_class": {
+    "2": {
+      "covered": 42,
+      "box_not_covered": 12,
+      "class_confusion": 2,
+      "mask_below_threshold": 1
+    },
+    "1": {
+      "covered": 53,
+      "mask_below_threshold": 14,
+      "class_confusion": 5,
+      "box_not_covered": 4
+    },
+    "3": {
+      "covered": 34,
+      "box_not_covered": 1,
+      "class_confusion": 3,
+      "mask_below_threshold": 2
+    }
+  },
+  "metrics_recomputed": {
+    "mask_map": 0.33049918845290943,
+    "mask_ap50": 0.5030269629384578,
+    "per_class": {
+      "1": {
+        "ap": 0.3158586739654663,
+        "ap50": 0.45536290544709285,
+        "ground_truth": 76
+      },
+      "2": {
+        "ap": 0.32679963308478144,
+        "ap50": 0.5287259857843495,
+        "ground_truth": 57
+      },
+      "3": {
+        "ap": 0.3488392583084805,
+        "ap50": 0.5249919975839312,
+        "ground_truth": 40
+      }
+    },
+    "protocol": "greedy_class_aware_101_point_no_crowd_no_area_ranges"
+  },
+  "reference_ap_unchanged": true,
+  "gt_coverage_is_not_one_to_one_ap": true,
+  "primary_stage": "box_not_covered",
+  "ranked_gt_failures": [
+    [
+      "box_not_covered",
+      17
+    ],
+    [
+      "mask_below_threshold",
+      17
+    ],
+    [
+      "class_confusion",
+      10
+    ]
+  ],
+  "seconds": 0.9896128177642822,
+  "test_used": false
+}

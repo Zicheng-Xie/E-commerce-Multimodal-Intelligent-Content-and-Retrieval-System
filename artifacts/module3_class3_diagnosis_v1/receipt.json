@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "budget_seconds": 1800,
+  "elapsed_seconds": 806.7771372795105,
+  "models": 4,
+  "images_per_model": 196,
+  "total_trace_standard_comparisons": 784,
+  "historical_validation_comparisons": 424,
+  "audited_class3_images": 60,
+  "raw_stage_trace_files": 784,
+  "diagnostic_gt_objects": 1328,
+  "tests_passed": 53,
+  "model_states_unchanged": true,
+  "checkpoint_files_unchanged": true,
+  "checkpoints": [
+    {
+      "path": "artifacts/module3_config_comparison_v2/long10/epoch_09/checkpoint.pt",
+      "sha256": "6030725bf0f5955ef2fd121b17f94d079b3a2c0b33a4a7e5ed3b64b3953e97e2"
+    },
+    {
+      "path": "artifacts/module3_scale1000_completion_v1/scale1000/epoch_09/checkpoint.pt",
+      "sha256": "ccaf12756727bd3255fa5e615bff36bcbbd44171c595c5035a6e9289db3cfe65"
+    },
+    {
+      "path": "artifacts/module3_seed7_confirmation_v1/confirmation_seed7/epoch_09/checkpoint.pt",
+      "sha256": "b3369493c4984f7e94701832d38514fce48d99fc3e2adec451cefc559be4e346"
+    },
+    {
+      "path": "artifacts/module3_scale1000_seed7_v1/scale1000/epoch_09/checkpoint.pt",
+      "sha256": "e625522d4c9275a4bb4e0b07b8f038d8d7fcdafa3a5efd9a45edfdc26a061126"
+    }
+  ],
+  "training_started": false,
+  "labels_changed": false,
+  "thresholds_changed": false,
+  "test_used": false,
+  "github_uploaded": false,
+  "cloud_rented": false,
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "torch": "2.8.0",
+  "torchvision": "0.23.0",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "cpu_threads": 2,
+  "next_factor": "deterministic_per_epoch_order_only",
+  "root_cause_proven": false
+}

@@ -1,0 +1,20 @@
+{
+  "status": "not_ready",
+  "real_model_validation": "not_run",
+  "cuda_available": false,
+  "installed": false,
+  "weights_available": false,
+  "reasons": [
+    "cuda_unavailable",
+    "sam3_not_installed",
+    "weights_not_available",
+    "source_revision_unverified",
+    "weight_hash_unverified",
+    "disabled_this_round"
+  ],
+  "source_revision_verified": false,
+  "weight_hash_verified": false,
+  "target_repository": "https://github.com/facebookresearch/sam3",
+  "target_revision": "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+  "automatic_download": false
+}

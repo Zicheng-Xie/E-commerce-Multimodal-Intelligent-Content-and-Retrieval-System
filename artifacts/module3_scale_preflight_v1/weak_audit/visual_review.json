@@ -1,0 +1,25 @@
+{
+  "method": "Visual inspection of two deterministic contact sheets (six images per class); not a full annotation audit.",
+  "automatically_relabelled": false,
+  "excluded_from_frozen_list": false,
+  "observations": [
+    {
+      "image_id": "train/129713",
+      "category_id": 2,
+      "issue": "suspected_sleeve_length_boundary",
+      "note": "白色上衣的可见袖长接近短袖/中袖边界，与long sleeve top标签的口径需要核对；未判定为确定错标。"
+    },
+    {
+      "image_id": "train/032575",
+      "category_id": 2,
+      "issue": "suspected_sleeve_length_boundary",
+      "note": "白色印花上衣的可见袖长较短，需核对原数据对长袖/短袖的定义；保持原标注。"
+    },
+    {
+      "image_id": "train/047445",
+      "category_id": 5,
+      "issue": "suspected_top_vs_dress_boundary",
+      "note": "同色上装与裙装是否为分体无法仅凭该图确定；记录背心与连衣裙边界疑问，不自动改类。"
+    }
+  ]
+}

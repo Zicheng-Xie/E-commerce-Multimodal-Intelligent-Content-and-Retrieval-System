@@ -1,0 +1,18 @@
+{
+  "study_sha256": "b41307cf36e8f025c186cd85a6abafc9c7573206690ab78ef2323df95b0a977d",
+  "selection_config": "configs/module3_selected_v1.json",
+  "selection_sha256": "28db53cd148450495bf83f2e304f954a6f4c65cd5f07924c2c04765a342ea111",
+  "blend": 0.5,
+  "heads": {
+    "1": {
+      "path": "artifacts/module3_ap50_v1/checkpoints/mlp16_42_1.pt",
+      "sha256": "9c666b662202d32ced243a100704d55f7ef8ba8a068c58af6fd2a59f3982becf"
+    },
+    "2": {
+      "path": "artifacts/module3_ap50_v1/checkpoints/mlp16_42_2.pt",
+      "sha256": "f03f6bfbcbd1a654adfdc49a06bdf5725d0486a452b4b4850907bf291f3d4df6"
+    }
+  },
+  "purpose": "development_candidate_not_adopted",
+  "gt_required_at_inference": false
+}

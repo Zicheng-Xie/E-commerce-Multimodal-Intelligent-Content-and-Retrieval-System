@@ -1,0 +1,118 @@
+{
+  "H1": {
+    "matrix": [
+      [
+        0,
+        3427,
+        1632,
+        1755
+      ],
+      [
+        346,
+        2924,
+        4,
+        363
+      ],
+      [
+        369,
+        133,
+        2320,
+        335
+      ],
+      [
+        42,
+        274,
+        60,
+        1022
+      ]
+    ],
+    "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+    "iou_threshold": 0.5,
+    "matching": "class_agnostic_score_descending_greedy_one_to_one",
+    "per_class": {
+      "1": {
+        "true_positive": 2924,
+        "ground_truth": 3637,
+        "predictions": 6758,
+        "precision": 0.4326723882805564,
+        "recall": 0.8039593071212537
+      },
+      "2": {
+        "true_positive": 2320,
+        "ground_truth": 3157,
+        "predictions": 4016,
+        "precision": 0.5776892430278885,
+        "recall": 0.7348748812163446
+      },
+      "3": {
+        "true_positive": 1022,
+        "ground_truth": 1398,
+        "predictions": 3475,
+        "precision": 0.2941007194244604,
+        "recall": 0.7310443490701002
+      }
+    },
+    "wrong_class": 1169,
+    "missed": 757,
+    "extra_predictions": 6814,
+    "note": "Diagnostic counts at saved score threshold; separate from class-aware AP"
+  },
+  "H1_AP50": {
+    "matrix": [
+      [
+        0,
+        3192,
+        1285,
+        2332
+      ],
+      [
+        345,
+        3104,
+        6,
+        182
+      ],
+      [
+        369,
+        111,
+        2525,
+        152
+      ],
+      [
+        38,
+        351,
+        200,
+        809
+      ]
+    ],
+    "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+    "iou_threshold": 0.5,
+    "matching": "class_agnostic_score_descending_greedy_one_to_one",
+    "per_class": {
+      "1": {
+        "true_positive": 3104,
+        "ground_truth": 3637,
+        "predictions": 6758,
+        "precision": 0.4593074874223143,
+        "recall": 0.853450646136926
+      },
+      "2": {
+        "true_positive": 2525,
+        "ground_truth": 3157,
+        "predictions": 4016,
+        "precision": 0.6287350597609562,
+        "recall": 0.7998099461514095
+      },
+      "3": {
+        "true_positive": 809,
+        "ground_truth": 1398,
+        "predictions": 3475,
+        "precision": 0.23280575539568346,
+        "recall": 0.5786838340486409
+      }
+    },
+    "wrong_class": 1002,
+    "missed": 752,
+    "extra_predictions": 6809,
+    "note": "Diagnostic counts at saved score threshold; separate from class-aware AP"
+  }
+}

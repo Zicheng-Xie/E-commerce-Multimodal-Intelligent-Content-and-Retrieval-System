@@ -1,0 +1,20 @@
+{
+  "scope": [
+    "src/multimodal_ecommerce/grounded_scoring.py",
+    "src/multimodal_ecommerce/grounded_scoring_run.py",
+    "src/multimodal_ecommerce/grounded_scoring_report.py",
+    "src/multimodal_ecommerce/sam3_adapter.py",
+    "scripts/module3_grounded_scoring.py",
+    "tests/test_module3_grounded_scoring.py"
+  ],
+  "mandatory_errors": 0,
+  "findings": [
+    {
+      "file": "src/multimodal_ecommerce/grounded_scoring_run.py",
+      "line": 1,
+      "rule": "8.3",
+      "detail": "Module exceeds the suggested 500 lines",
+      "severity": "advisory"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "scope": "six new owned Python files only",
+  "black": "passed",
+  "isort": "passed",
+  "flake8": "passed",
+  "mypy_follow_imports_silent": "passed",
+  "pylint_errors_only": "passed",
+  "coding_rules_mandatory_errors": 0,
+  "related_regression_tests": 111,
+  "notes": "Historical frozen files were not reformatted or modified. The existing coding-rule scan records the suggested module length separately as an advisory.",
+  "checked_unix": 1795715192.251155,
+  "source_sha256": {
+    "src/multimodal_ecommerce/grounded_scoring.py": "e9803e2833b879b355ffca0857fd79809e2f6a00f0e2730e010f975f80589235",
+    "src/multimodal_ecommerce/grounded_scoring_run.py": "a23700eefcdb3c45c85c3f8a33d9fe2cbd2f8969df575058085dbaa63051732e",
+    "src/multimodal_ecommerce/grounded_scoring_report.py": "cc13fe12d27b0397c4e84b2ccfda285634f63d15f9e8a901a892b2ad748c8b37",
+    "src/multimodal_ecommerce/sam3_adapter.py": "c41470faaf3f26de73b830805a00cce3b2887912943445f1292fe0a7b3af4432",
+    "scripts/module3_grounded_scoring.py": "216d28a7fc3e90871e34aaeda1232ba7ea85cb9773378c573cbe40ad24a6a9c4",
+    "tests/test_module3_grounded_scoring.py": "e9694c3294caa19fe2642699a7afe79020683764133fa712ea006ab7e7cb175f"
+  }
+}

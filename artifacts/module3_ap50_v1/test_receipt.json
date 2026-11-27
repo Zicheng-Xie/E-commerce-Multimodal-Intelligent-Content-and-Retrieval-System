@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "related_tests": 25,
+  "failures": 0,
+  "errors": 0,
+  "black": "passed",
+  "isort": "passed",
+  "flake8": "passed",
+  "mypy": "passed",
+  "pylint_errors_only": "passed",
+  "coding_rules_mandatory_errors": 0,
+  "source_sha256": {
+    "src/multimodal_ecommerce/ap50_run.py": "02d2727e95b7a141a35c1543dbd443e664565bad4be0505b915e8e6b06c5e45e",
+    "src/multimodal_ecommerce/ap50_head.py": "8dbfea29f07cc2ac1b52cbf47b4145c1ae6ecc4b0f83c65c1fa048fdb30b650d",
+    "src/multimodal_ecommerce/ap50_experiment.py": "93e50beaa82d54721aee3afb74777fed5e5f287a3f0c4647cc2d9f97f890ce85",
+    "scripts/module3_ap50.py": "9e2dedaaee705a5411b23cd6ea6d47c02ff3057069a860b409472ff10c0b9da8",
+    "tests/test_module3_ap50.py": "80d3b6d665650a3610ca6960e44dc67cd99a5df1bf9143dfd8f93ffeb57d33df"
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "numpy": "2.5.3",
+    "pillow": "12.3.0",
+    "transformers": "4.57.1"
+  }
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "epoch": 1,
+    "ap": 0.07318011737401815,
+    "ap50": 0.1489718301599615,
+    "checkpoint": "artifacts/module3_scale1000_v1/scale1000/epoch_01/checkpoint.pt",
+    "training_seconds": 306.3867424170021,
+    "evaluation_seconds": 17.396583125002508
+  },
+  {
+    "epoch": 2,
+    "ap": 0.09727024808016488,
+    "ap50": 0.17625539851253869,
+    "checkpoint": "artifacts/module3_scale1000_v1/scale1000/epoch_02/checkpoint.pt",
+    "training_seconds": 331.0943973750036,
+    "evaluation_seconds": 13.503001167002367
+  },
+  {
+    "epoch": 3,
+    "ap": 0.10350718277502474,
+    "ap50": 0.18123021238614076,
+    "checkpoint": "artifacts/module3_scale1000_v1/scale1000/epoch_03/checkpoint.pt",
+    "training_seconds": 352.83641612499923,
+    "evaluation_seconds": 13.276992500002962
+  },
+  {
+    "epoch": 4,
+    "ap": 0.11156747821005383,
+    "ap50": 0.2010313942674512,
+    "checkpoint": "artifacts/module3_scale1000_v1/scale1000/epoch_04/checkpoint.pt",
+    "training_seconds": 354.16656325000076,
+    "evaluation_seconds": 16.856043332998524
+  },
+  {
+    "epoch": 5,
+    "ap": 0.12830499430841288,
+    "ap50": 0.23214406902990115,
+    "checkpoint": "artifacts/module3_scale1000_resume_v1/scale1000/epoch_05/checkpoint.pt"
+  },
+  {
+    "epoch": 6,
+    "ap": 0.1436093207288698,
+    "ap50": 0.2594837273153707,
+    "checkpoint": "artifacts/module3_scale1000_resume_v1/scale1000/epoch_06/checkpoint.pt",
+    "training_seconds": 343.95515462500043,
+    "evaluation_seconds": 13.028778333995433
+  },
+  {
+    "epoch": 7,
+    "ap": 0.14379765977348347,
+    "ap50": 0.25229848988097925,
+    "checkpoint": "artifacts/module3_scale1000_resume_v1/scale1000/epoch_07/checkpoint.pt",
+    "training_seconds": 341.75279570800194,
+    "evaluation_seconds": 15.635783041005197
+  },
+  {
+    "epoch": 8,
+    "ap": 0.14681540675385066,
+    "ap50": 0.25740984926129545,
+    "checkpoint": "artifacts/module3_scale1000_resume_v1/scale1000/epoch_08/checkpoint.pt",
+    "training_seconds": 354.1639942080001,
+    "evaluation_seconds": 15.391084750001028
+  }
+]

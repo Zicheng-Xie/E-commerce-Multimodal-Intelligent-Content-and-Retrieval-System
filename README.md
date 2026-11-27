@@ -4,9 +4,9 @@
 
 ### 电商多模态智能内容与检索系统
 
-**商品属性 → 智能内容生成 ｜ 文本 / 图片 → 相关商品检索**
+**商品属性 → 智能内容生成 ｜ 文本 / 图片 → 相关商品检索 ｜ 服饰图片 → 区域与类别**
 
-[模块 1 · 内容生成](#模块-1商品内容智能生成) · [模块 2 · 多模态检索](#模块-2多模态商品检索) · [指标与结果](#评测指标与实际结果) · [快速开始](#环境与快速开始) · [分支与源码](#分支与源码)
+[模块 1 · 内容生成](#模块-1商品内容智能生成) · [模块 2 · 多模态检索](#模块-2多模态商品检索) · [模块 3 · 服饰理解](#模块-3细粒度服饰语义理解) · [指标与结果](#评测指标与实际结果) · [快速开始](#环境与快速开始) · [分支与源码](#分支与源码)
 
 </div>
 
@@ -14,21 +14,21 @@
 
 ## 项目概览
 
-面向电商商品信息处理的 AI 工程：模块 1 将原始商品属性组织成标题、详情与卖点；模块 2 将中文描述或商品图片转化为检索请求，返回相关商品及匹配依据。
+面向电商商品信息处理的 AI 工程：模块 1 将原始商品属性组织成标题、详情与卖点；模块 2 将中文描述或商品图片转化为检索请求，返回相关商品及匹配依据；模块 3 输出服饰实例区域、三大类与评分，为后续细粒度理解提供基础。跨模块自动联动尚待接入。
 
 | 模块 | 用户可以完成什么 | 核心技术 | 实现分支 |
 | :--- | :--- | :--- | :--- |
 | **01 · 商品内容智能生成** | 批量生成中文标题、详情文案与核心卖点，校验事实和属性覆盖，支持局部修复与断点续跑 | Qwen3.5-4B · 规则约束 · 提示词工程 · 4-bit 量化 | [`shz-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) |
 | **02 · 多模态商品检索** | 中文搜商品、以图搜商品、框选局部检索，查看排序与区域匹配解释 | Qwen3-VL-Embedding-2B · 多视图融合 · 可选 Qwen3-VL-Reranker-2B 精排 | [`module2-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) |
-| **03 · 细粒度服饰语义理解** | 服饰标注整理、分割数据质量检查、主体区域与细粒度语义分析 | Python · Pillow · NumPy · COCO 标注 · pytest | [`module-3-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module-3-dev) |
+| **03 · 细粒度服饰语义理解** | 三大类服饰实例分割、分类别评分、5000图评测与恢复 | GroundingDINO Tiny · 原生HQ-SAM HQ-only · MLP16 · PyTorch | [`module3-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) |
 
-> `main` 是项目说明入口，两个模块的代码分别维护在开发分支，目前独立运行。本页中的命令需切换到对应开发分支后执行。
+> `main` 是项目说明入口，各模块代码按下方分支分工维护，目前独立运行。本页中的命令需切换到对应开发分支后执行。
 
-你可以把整个项目理解为两类工作：**帮助商家把已有商品信息写清楚，帮助用户把想要的商品找出来。** 例如，商家把材质和规格交给模块 1，获得待复核的中文文案；用户把一句描述或商品照片交给模块 2，获得排序后的商品列表。
+你可以把整个项目理解为三类工作：**写清商品信息、寻找相关商品、理解服饰区域与类别。** 例如，商家把材质和规格交给模块 1，获得待复核的中文文案；用户把一句描述或商品照片交给模块 2，获得排序后的商品列表。
 
 | 阅读目的 | 建议从哪里开始 |
 | :--- | :--- |
-| 想了解系统能做什么、怎么做 | 两个模块的彩色流程图与输入输出示例 |
+| 想了解系统能做什么、怎么做 | 各模块的流程图与输入输出示例 |
 | 想了解模型、技术栈与可调参数 | 模块 1 的生成参数、模块 2 的检索和模型配置表 |
 | 想判断当前效果 | 评测目标、两轮盲测与分模态结果，结合样本规模阅读 |
 | 想自己运行 | 环境与快速开始，再进入对应分支查看详细说明 |
@@ -356,6 +356,132 @@ flowchart TB
 
 “主售”是图片真正要出售的商品，“道具”是搭配展示的其他物件。“家族隔离”是把同一商品家族放在同一分组，减少近似样本同时进入训练和验证造成的偏高结果。研究结果需要单独评价，不会因为代码存在就自动升级为默认策略。
 
+## 模块 3：细粒度服饰语义理解
+
+**输入商品图片，输出上装、下装、连衣裙的实例区域、类别和评分。** 当前主线为 **H1_AP50：GroundingDINO → 原生HQ-SAM HQ-only → 上装/下装独立MLP16评分**。更新依据为 `module3-dev` 的最新工程与同5000图结果。
+
+### 3.1 工程结构图
+
+箭头表示组件调用或文件依赖。在线入口与5000图批处理使用相同HQ-only和评分方法；批处理复用已经核验的检测结果，工程实现单独记录这一差别。
+
+```mermaid
+flowchart TB
+    subgraph ENTRY["入口与版本配置"]
+        CLI["单图与批量图片入口<br/>scripts/module3_selected.py"]
+        CFG["当前采用配置<br/>configs/module3_selected_v2.json"]
+        BATCH["原5000图应用与恢复<br/>scripts/module3_ap50_formal.py"]
+    end
+    subgraph CORE["核心实现与冻结模型"]
+        RELEASE["版本与权重校验<br/>segmentation_release.py"]
+        WRAP["组合推理与区域评分<br/>ap50_head.py · FocusedPredictor"]
+        H1["原图推理与HQ-only调度<br/>selected_segmentation.py"]
+        MODELS["冻结的GroundingDINO Tiny<br/>官方原生HQ-SAM ViT-B"]
+        HEADS["已训练的上装与下装评分头<br/>MLP16 · 固定种子42"]
+        APP["四进程应用与缓存恢复<br/>ap50_batch.py"]
+        CACHE["已核验的历史检测结果<br/>mask_mode.py · HistoricalModePredictor"]
+    end
+    subgraph EVIDENCE["结果保存与独立评测"]
+        SAVE["逐图NPZ与SHA-256收据<br/>原图坐标 · 类别 · 轮廓 · 分数"]
+        EVAL["独立评测与分组诊断<br/>ap50_batch_report.py"]
+        GT["官方validation标注<br/>仅由评测侧读取"]
+        REPORT["指标表 · 混淆与排序诊断<br/>固定案例 · Word及PDF汇报"]
+    end
+    CFG --> RELEASE
+    CLI --> RELEASE --> WRAP
+    WRAP --> H1 --> MODELS
+    HEADS --> WRAP
+    WRAP --> SAVE
+    BATCH --> APP
+    RELEASE --> APP
+    APP --> CACHE
+    CACHE --> MODELS
+    APP --> HEADS
+    APP --> SAVE
+    SAVE --> EVAL
+    GT --> EVAL
+    EVAL --> REPORT
+    classDef entry fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a;
+    classDef core fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+    classDef evidence fill:#ecfdf5,stroke:#34d399,color:#065f46;
+    class CLI,CFG,BATCH entry;
+    class RELEASE,WRAP,H1,MODELS,HEADS,APP,CACHE core;
+    class SAVE,EVAL,GT,REPORT evidence;
+```
+
+### 3.2 推理逻辑架构图
+
+```mermaid
+flowchart TB
+    IMG["输入原图像素"]
+    TXT["固定服饰文本提示"]
+    DINO["GroundingDINO Tiny<br/>检测框 · 三大类 · 原检测分数"]
+    CLEAN["原图坐标转换与候选清理<br/>阈值0.25 · 同类NMS 0.5 · 最多20个"]
+    SAM["原生HQ-SAM ViT-B<br/>HQ-only · 单框单轮廓"]
+    MASK["原图尺寸的实例轮廓"]
+    FEAT["提取36项图像与预测特征<br/>原分数 · 短语分数 · 形状 · 颜色 · 质量"]
+    U["上装MLP16"]
+    L["下装MLP16"]
+    MIX["仅上装与下装更新评分<br/>0.5原检测分数＋0.5学习概率"]
+    DRESS["连衣裙沿用原检测分数"]
+    OUT["保存三大类实例结果<br/>框 · 类别 · 轮廓 · 最终分数 · 来源"]
+    GT["正确标注"]
+    METRIC["独立评测<br/>AP · AP50 · AP75 · IoU · Dice"]
+    IMG --> DINO
+    TXT --> DINO
+    DINO --> CLEAN
+    IMG --> SAM
+    CLEAN --> SAM --> MASK
+    IMG --> FEAT
+    CLEAN --> FEAT
+    MASK --> FEAT
+    FEAT --> U --> MIX
+    FEAT --> L --> MIX
+    CLEAN --> DRESS
+    CLEAN --> OUT
+    MASK --> OUT
+    MIX --> OUT
+    DRESS --> OUT
+    OUT --> METRIC
+    GT --> METRIC
+    classDef input fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a;
+    classDef model fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+    classDef score fill:#ecfdf5,stroke:#34d399,color:#065f46;
+    classDef result fill:#fff7ed,stroke:#fb923c,color:#7c2d12;
+    class IMG,TXT input;
+    class DINO,CLEAN,SAM,MASK model;
+    class FEAT,U,L,MIX,DRESS score;
+    class OUT,GT,METRIC result;
+```
+
+评分头只调整上装、下装已有候选的分数；相对H1，框、类别、轮廓、候选集合和实例顺序保持不变，不追加NMS或截断，连衣裙评分保留。它改善可靠结果的排序，不能补回漏检或直接纠正错类。预测接口只读取图像，正确标注不进入推理。
+
+### 3.3 训练与当前实测
+
+检测和分割模型保持冻结。评分头使用官方train中的固定512张图训练，在固定500张开发图上比较线性头与MLP16、随机种子42与7；两类均选择MLP16，统一导出种子42。归一化与训练目标只从train计算，validation标注仅用于评测。随后按既定采用决定直接应用于历史5000图，没有重新训练或选型。
+
+| 相同5000图与8192个标注目标 | 总体AP | 总体AP50 | 上装AP50 | 下装AP50 |
+| :--- | ---: | ---: | ---: | ---: |
+| 历史预训练融合B0 | 38.04% | 59.89% | 57.75% | 68.73% |
+| 同图HQ-only原评分H1 | 39.25% | 60.61% | 59.03% | 69.55% |
+| **当前主线H1_AP50** | **45.25%** | **67.13%** | **73.81%** | **74.33%** |
+
+这5000图属于已知诊断集，使用项目内AP协议，非完整官方COCO协议，也不代表完整32153张validation。相对同图H1，评分头使上装AP50提高14.77个百分点、下装提高4.78个百分点；连衣裙AP/AP50/AP75不变。下装AP75为47.24%，仍比同图旧Mask R-CNN的48.31%低1.07个百分点。
+
+当前已完成默认主线合并、单图与批量推理、5000图应用、分组诊断及恢复核验，30项相关回归通过。批处理四进程、每进程CPU两线程，实际经过84.07分钟；由于复用了检测缓存，此耗时不代表完整在线推理速度。官方划分保持不变，保留1000图及test未使用。**13类二级识别、局部语言定位、属性识别和证据问答尚未交付。**
+
+### 3.4 工程与汇报入口
+
+模块三代码在开发分支维护，本次main仅同步项目介绍与架构。
+
+| 入口 | 内容 |
+| :--- | :--- |
+| [主线运行说明](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_mainline.md) | 默认推理、旧版本对照及5000图恢复命令 |
+| [当前配置](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/configs/module3_selected_v2.json) | H1_AP50采用配置与权重身份 |
+| [工程与逻辑架构](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_architecture.md) | 当前链路、训练评测隔离及历史设计 |
+| [统一进度](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_status.md) | 开发主线与当前完成状态 |
+| [5000图完整结论](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_ap50_formal_v1/conclusions.md) | 同图对比、限制及运行收据 |
+| [阶段汇报Word](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/reports/模块三阶段汇报.docx) · [阶段汇报PDF](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/reports/261127_模块三阶段汇报.pdf) | 技术栈、对比表与中文逻辑图 |
+
 ## 评测指标与实际结果
 
 本节汇总截至 **2026-11-04** 已公开的代码配置和 **2026-10-19—11-04 双周报**记录。目标值回答“希望做到什么”，实验结果回答“这一版、这一组样本实际表现如何”，工程检查回答“代码和历史结果是否能按既定口径复核”。
@@ -531,6 +657,7 @@ python scripts/retrieve_regions.py search --index data/index_regions --image dat
 | 内容生成 | 三类中文内容、品类适配、属性规则、局部修复、批量与续跑 | 完成独立样本质量评分，报告相关度/通顺度与分品类结果 |
 | 多模态检索 | 文本/图片/ROI、区域解释、独立模型精排、历史评测回放 | 提高图片查询 P@10，在新的独立数据上检验当前业务目标 |
 | 主体与业务学习 | 检测/分割适配、双图匹配、主售/道具对照 | 改进结构保留和语义核验；对有退步的方法继续保留原策略 |
+| 服饰语义理解 | 三大类实例分割、分类别评分、5000图评测与恢复 | 改善残余漏检与错类、下装高精度轮廓，后续接入13类识别及属性问答 |
 | 性能与交付 | Mac MPS/CUDA 路径、单次真实推理记录、单元/集成验证 | 用明确的硬件、样本和冷热启动条件补充端到端时延与吞吐统计 |
 
 ## 分支与源码
@@ -540,8 +667,9 @@ python scripts/retrieve_regions.py search --index data/index_regions --image dat
 | `main` | 项目总览、模块功能流程与技术栈 | 当前 README |
 | `main` | 模块 1：商品内容智能生成 | [README 与运行方法](docs/copywriting_human_evaluation.md) |
 | `module2-dev` | 模块 2：多模态商品检索 | [README 与运行方法](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/README.md) |
+| `module3-dev` | 模块 3：三大类服饰分割与分类别评分 | [README与运行方法](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) |
 
-两个模块的依赖版本不同，建议分别创建虚拟环境。模型、数据准备和具体命令请进入对应分支查看。
+各模块的依赖版本不同，建议分别创建虚拟环境。模型、数据准备和具体命令请进入对应分支查看。
 
 ### 常用代码与证据导航
 

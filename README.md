@@ -1,16 +1,46 @@
 <div align="center">
 
+**BUILD · RETRIEVE · UNDERSTAND**
+
 # Multimodal E-commerce
 
-### 电商多模态智能内容与检索系统
+### 商品内容生成 · 多模态检索 · 细粒度服饰理解
 
-**商品属性 → 智能内容生成 ｜ 文本 / 图片 → 相关商品检索 ｜ 服饰图片 → 区域与类别**
+![Stack: PyTorch%20%7C%20Transformers](https://img.shields.io/badge/Stack-PyTorch%20%7C%20Transformers-2563eb?style=flat-square)
+![Models: Qwen%20%7C%20GroundingDINO%20%7C%20HQ--SAM](https://img.shields.io/badge/Models-Qwen%20%7C%20GroundingDINO%20%7C%20HQ----SAM-7c3aed?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-059669?style=flat-square)
 
-[模块 1 · 内容生成](#模块-1商品内容智能生成) · [模块 2 · 多模态检索](#模块-2多模态商品检索) · [模块 3 · 服饰理解](#模块-3细粒度服饰语义理解) · [指标与结果](#评测指标与实际结果) · [快速开始](#环境与快速开始) · [分支与源码](#分支与源码)
+[项目概览](#项目概览) · [内容生成](#模块-1商品内容智能生成) · [商品检索](#模块-2多模态商品检索) · [服饰理解](#模块-3细粒度服饰语义理解) · [快速开始](#环境与快速开始)
 
 </div>
 
 ---
+
+## 三条技术主线，一组电商任务
+
+**写清商品、找到商品、理解商品。** 从结构化属性到中文内容，从语言与图像到商品候选，从服饰图片到实例轮廓与评分。三个开发分支分别维护模型链路、运行环境和评测证据。
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
+flowchart LR
+ A["商品属性"] --> B["01 · 内容生成<br/>Qwen3.5 + 事实规则"] --> C["标题 / 详情 / 卖点"]
+ D["文字 / 商品照片"] --> E["02 · 多模态检索<br/>图文编码 + 召回 + 精排"] --> F["Top-K 商品 / 区域解释"]
+ G["服饰图片"] --> H["03 · 服饰理解<br/>GroundingDINO + HQ-SAM"] --> I["实例 mask / 类别 / 评分"]
+ classDef generation fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a;
+ classDef retrieval fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+ classDef fashion fill:#ecfdf5,stroke:#34d399,color:#065f46;
+ class A,B,C generation;
+ class D,E,F retrieval;
+ class G,H,I fashion;
+```
+
+| 内容生成 | 商品检索 | 服饰理解 |
+| :--- | :--- | :--- |
+| 3 类中文输出 · 可选 4-bit 推理 | 2048 维表征 · 845 件开发商品演示 | v4 · 3 大类 · 5,000 图已知回归 |
+| 事实约束、校验、局部修复、续跑 | 图搜、文搜、ROI、Top20 精排、网页展示 | AP 46.9318% · AP50 69.2380% |
+| [进入 shz-dev](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) | [进入 module2-dev](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) | [进入 module3-dev](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) |
+
+模块 1 的相关度 ≥80%、通顺度 ≥85% 是验收目标；模块 2 的演示范围不等于独立验收成绩；模块 3 的 AP 来自项目内协议与已用于开发分析的数据。各自的指标与版本边界随对应分支文档说明。跨模块网页联动仍处于集成实验阶段。
 
 ## 项目概览
 
@@ -24,16 +54,14 @@
 
 > `main` 是项目说明入口，各模块代码按下方分支分工维护，目前独立运行。本页中的命令需切换到对应开发分支后执行。
 
-你可以把整个项目理解为三类工作：**写清商品信息、寻找相关商品、理解服饰区域与类别。** 例如，商家把材质和规格交给模块 1，获得待复核的中文文案；用户把一句描述或商品照片交给模块 2，获得排序后的商品列表。
-
-| 阅读目的 | 建议从哪里开始 |
-| :--- | :--- |
-| 想了解系统能做什么、怎么做 | 各模块的流程图与输入输出示例 |
-| 想了解模型、技术栈与可调参数 | 模块 1 的生成参数、模块 2 的检索和模型配置表 |
-| 想判断当前效果 | 评测目标、两轮盲测与分模态结果，结合样本规模阅读 |
-| 想自己运行 | 环境与快速开始，再进入对应分支查看详细说明 |
-
 ## 模块 1：商品内容智能生成
+
+**把商品事实写成内容。** Qwen3.5-4B + 品类规则 + 事实校验与局部修复，输出标题、详情、卖点与逐商品记录。
+
+[进入模块 1：架构、运行与证据](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev)
+
+<details>
+<summary><strong>展开模块 1 技术详解、流程图与参数</strong></summary>
 
 **输入商品事实，输出可追溯的中文电商内容。** 面向 3C 数码、服饰穿搭、家居日用，支持自定义表达风格与内容长度。
 
@@ -204,7 +232,16 @@ flowchart TB
 | [docs/copywriting-code-standard.md](docs/copywriting-code-standard.md) | 文案模块编码规范 |
 | [docs/copywriting-timing.md](docs/copywriting-timing.md) | 耗时记录与统计说明 |
 
+</details>
+
 ## 模块 2：多模态商品检索
+
+**把文字和图片变成商品发现入口。** 2048 维图文编码、多视图召回、Top20 精排与本地网页演示；已有 845 件商品开发图库。
+
+[进入模块 2：架构、运行与证据](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev)
+
+<details>
+<summary><strong>展开模块 2 技术详解、流程图与参数</strong></summary>
 
 **用中文或图片寻找相关商品，并查看匹配依据。** 支持整图、多区域及 ROI 局部检索；基础区域检索、后排序和模型精排是可选路径，按入口与配置使用。
 
@@ -356,7 +393,16 @@ flowchart TB
 
 “主售”是图片真正要出售的商品，“道具”是搭配展示的其他物件。“家族隔离”是把同一商品家族放在同一分组，减少近似样本同时进入训练和验证造成的偏高结果。研究结果需要单独评价，不会因为代码存在就自动升级为默认策略。
 
+</details>
+
 ## 模块 3：细粒度服饰语义理解
+
+**把服饰图片变成实例级视觉证据。** GroundingDINO + HQ-SAM HQ-only + 分类别评分；当前 v4 在已知 5,000 图上 AP 46.9318%、AP50 69.2380%，使用项目内协议。
+
+[进入模块 3：架构、运行与证据](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev)
+
+<details>
+<summary><strong>展开模块 3 技术详解、流程图与参数</strong></summary>
 
 **当前默认v4：GroundingDINO → 官方原生HQ-SAM（HQ-only、原框）→ 上装/下装MLP16评分＋连衣裙质量分档线性评分。** 输入图像，输出上装、下装、连衣裙的实例轮廓、类别、框和置信评分。更新于2026-11-29，开发与采用证据来自`module3-dev`。
 
@@ -383,6 +429,7 @@ flowchart TB
 ### 3.2 中文工程结构图
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
 flowchart TB
     CLI["单图和批量图片入口<br/>scripts/module3_selected.py"]
     CFG["当前默认v4配置<br/>configs/module3_selected_v4.json"]
@@ -415,6 +462,7 @@ flowchart TB
 ### 3.3 中文推理逻辑图
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
 flowchart LR
     I["输入原图"] --> D["GroundingDINO<br/>固定服饰提示"]
     D --> B["原图候选框与类别<br/>阈值0.25 同类NMS0.5 最多20实例"]
@@ -480,7 +528,14 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py \
 | [上一轮D1实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_dress_repair_v1/report.md) | v3连衣裙线性评分与D2对照 |
 | [本次上传清单](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_upload_inventory_20261129.json) | 代码、数据清单、指标、图表与本地保留项 |
 
+</details>
+
 ## 评测指标与实际结果
+
+下列展开内容保留 2026-11-04 的模块 1/2 指标与历史实验口径；模块 2 后续开发说明见其分支，模块 3 当前 v4 结果见上方模块入口。不同版本与数据集分别报告。
+
+<details>
+<summary><strong>展开：历史六指标、基线、数据规模与运行收据</strong></summary>
 
 本节下方保留截至 **2026-11-04** 的内容生成与检索指标口径和 **2026-10-19—11-04 双周报**记录。模块三最新v4结果单独见上方3.1节（2026-11-29同步）。目标值回答“希望做到什么”，实验结果回答“这一版、这一组样本实际表现如何”，工程检查回答“代码和历史结果是否能按既定口径复核”。
 
@@ -577,13 +632,20 @@ A/tune 为调参开发组，B/regression 为回归开发组，C/fresh 为已曝�
 
 数据来源：[运行收据](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/evidence/runtime_receipts.json)、[证据来源与计数](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/evidence/provenance.json)、[首次发布验证记录](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/release/verification.json)。历史回放重算已有排序的指标，不重新运行视觉模型；工程检查通过和业务质量通过分别报告。
 
+</details>
+
 ## 环境与快速开始
+
+先进入对应开发分支，再按其 README 准备环境和模型；各模块的 Python / Transformers 版本分别管理。
+
+<details>
+<summary><strong>展开：各模块环境、输入示例与运行命令</strong></summary>
 
 ### 4.1 各模块分别准备环境
 
 | 项目 | 模块 1：内容生成 | 模块 2：商品检索 |
 | :--- | :--- | :--- |
-| 分支 | `main` | `module2-dev` |
+| 分支 | `shz-dev` | `module2-dev` |
 | Python | 已验证 3.11 | 使用 3.12；工程声明 `>=3.12,<3.15` |
 | PyTorch | `2.9.1+cu128` | `2.8.0`，torchvision `0.23.0` |
 | Transformers / Accelerate | `5.3.0 / 1.15.0` | `4.57.1 / 1.12.0` |
@@ -656,6 +718,8 @@ python scripts/retrieve_regions.py search --index data/index_regions --image dat
 PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
 ```
 
+</details>
+
 ## 当前进展与后续重点
 
 | 方向 | 已具备的能力 | 接下来需要解决的问题 |
@@ -671,7 +735,7 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
 | 分支 | 职责 | 阅读入口 |
 | :--- | :--- | :--- |
 | `main` | 项目总览、模块功能流程与技术栈 | 当前 README |
-| `main` | 模块 1：商品内容智能生成 | [README 与运行方法](docs/copywriting_human_evaluation.md) |
+| `shz-dev` | 模块 1：商品内容智能生成 | [README 与运行方法](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) |
 | `module2-dev` | 模块 2：多模态商品检索 | [README 与运行方法](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/README.md) |
 | `module3-dev` | 模块 3：三大类服饰分割与分类别评分 | [README与运行方法](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) |
 

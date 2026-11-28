@@ -1,30 +1,122 @@
 <div align="center">
-
-**MULTIMODAL E-COMMERCE / 02**
+<sub><b>MULTIMODAL E-COMMERCE &nbsp; / &nbsp; 02 / MULTIMODAL RETRIEVAL</b></sub>
 
 # Multimodal Product Retrieval
 
-### 用语言表达需求，用图片发现商品
+**说出需求，上传照片，找到相关商品**
 
-![Branch: module2-dev](https://img.shields.io/badge/Branch-module2--dev-2563eb?style=flat-square)
-![Embedding: 2048D](https://img.shields.io/badge/Embedding-2048D-7c3aed?style=flat-square)
-![Runtime: MPS%20%7C%20CUDA](https://img.shields.io/badge/Runtime-MPS%20%7C%20CUDA-059669?style=flat-square)
+<samp>Qwen3-VL Embedding + Reranker · 2048D · MPS / CUDA</samp>
 
-[产品体验](#产品体验) · [工程架构](#工程架构) · [技术栈](#功能技术栈与代码位置) · [结果回放](#快速开始历史结果回放)
-
+<p><a href="#quickstart">体验与运行</a> · <a href="#architecture">检索链路</a> · <a href="#evaluation">评测</a> · <a href="#research">研究记录</a> · <a href="#documentation">文档</a></p>
 </div>
 
 ---
 
-## 产品体验
 
-面向 **3C 数码、服饰穿搭、家居日用**：中文需求、商品照片与局部 ROI，经统一图文编码、候选召回和独立模型精排，输出相关商品与区域证据。
+支持**中文搜商品、以图搜商品与局部 ROI 检索**。图像和文本进入统一表征，经过召回与候选精排，输出商品排序与区域匹配依据；本地展示页提供商品浏览、查询与原图详情。
 
-| 845 件开发商品 | 2048 维图文表征 | Top20 → Top10 |
+<table>
+<tr><th>开发演示图库</th><th>共享图文表征</th><th>选中精排配置</th></tr>
+<tr><td align="center"><b>845 件商品</b><br>3C · 服饰 · 家居</td><td align="center"><b>2048 维</b><br>完整 Qwen 图文编码</td><td align="center"><b>Top20 → Top10</b><br>独立模型精排 + 固定规则</td></tr>
+</table>
+
+<a id="quickstart"></a>
+## 选择你的运行路径
+
+| 路径 | 需要准备 | 得到什么 |
 | :--- | :--- | :--- |
-| 统一图库 · 分页浏览 · 原图详情 | Qwen3-VL-Embedding-2B | Qwen3-VL-Reranker-2B · 固定排序规则 |
+| **A · 看检索网页** | 模型、Ollama、本地图片及演示索引 | 实际输入新文本 / 图片，查看商品卡片 |
+| **B · 复核历史结果** | Python 3.12 与项目依赖 | 无需模型 / GPU，重算已公开证据的六项指标 |
 
-**网页功能：** 文本查询、图片上传与拖入、36 张开发示例、商品浏览、相似商品查询、处理进度。服务只监听本机，适合本地演示与开发验证。845 件图库是已记录的开发演示范围，完整模型、索引与图片需在本地准备；DeepFashion2 扩容已停用。
+### A · 启动本地网页
+
+切换到 `module2-dev`，按[网页运行说明](docs/module2_showcase.md)准备 `.venv-mac`、完整权重、Ollama 和演示索引，在项目根目录执行：
+
+```bash
+.venv-mac/bin/python scripts/serve_showcase.py --open
+```
+
+打开 `http://127.0.0.1:8766` → 输入中文需求或拖入图片 → 等待处理进度 → 查看 Top10 商品及原图详情。页面提供 **36 张开发示例、图库分页、相似商品查询**。服务监听本机；完整图片、权重与索引需自行准备，DeepFashion2 扩容已停用。
+
+### B · 无需模型，回放指标
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[dev,retrieval]'
+python scripts/replay_weekly.py
+python -m pytest -q integration_tests
+```
+
+仓库提供约 **252 KB** 已授权精简证据，记录 **11 组 / 1,756 份**完整排序。回放重算的是已有预测；模型的新查询走路径 A 或下方真实检索 CLI。
+
+<details>
+<summary><strong>使用自己的商品图片：模型准备、建索引、文本与 ROI 查询</strong></summary>
+
+## 在 Mac / CUDA 上运行真实检索
+
+设置好 Ollama，并另行取得固定版本模型。模型不随 Git 上传：
+
+```bash
+python scripts/download_models_mac.py
+# Mac Apple Silicon
+export MULTIMODAL_DEVICE=mps
+# CUDA 机器改用 export MULTIMODAL_DEVICE=cuda
+python scripts/retrieve_regions.py --help
+python scripts/retrieve_postrank.py --help
+```
+
+权重目录为 `.models/<模型仓库名称>/`，revision 与逐文件摘要位于 `configs/`。不静默回退 CPU。Qwen3.5 本地视觉服务用于主体描述/核验，检索嵌入与精排由完整独立模型执行。
+
+使用自己的合法商品图片准备 `data/catalog/products.jsonl`：
+
+```json
+{"id":"item_001","text":"原始商品标题","category":"家居日用","attributes":{},"evaluation_eligible":true,"image_path":"images/item_001.jpg","image_sha256":"填写该图片真实的SHA256"}
+```
+
+图片路径相对 JSONL 所在目录，需位于该目录内；真实摘要必须匹配。然后构建新索引并查询：
+
+```bash
+python scripts/retrieve_regions.py build --dataset data/catalog/products.jsonl --index data/index_regions
+python scripts/retrieve_regions.py search --index data/index_regions --text '双层壁挂调料架' --output artifacts/query_text
+python scripts/retrieve_regions.py search --index data/index_regions --image data/catalog/images/item_001.jpg --roi 0.1 0.1 0.9 0.9 --output artifacts/query_roi
+```
+
+常驻 HTTP、整图业务学习及角色归因的历史实验驱动也保留在 `scripts/`，需要原有完整特征库、数据与冻结协议，不能仅凭代码及周报聚合指标启动。这些源码支持审查和在完整本地工程复现；公开分支的开箱入口是单元测试；历史指标回放可使用本分支已授权的精简证据。未提供新的角色方法在线部署成绩。
+
+</details>
+<details>
+<summary><strong>完整工程检查与历史发布验证</strong></summary>
+
+## 快速开始：历史结果回放
+
+Python 3.12，在当前分支根目录执行：
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[dev,retrieval]'
+python -m pytest -q
+python scripts/check_quality.py
+```
+
+首次精选发布记录为 101 项单元测试；另有 13 项数据集成测试，逐项复核两轮盲测、双图开发、角色扩池及主售修复的六项指标。
+
+本分支包含项目所有者明确授权公开的约 252 KB 精简回放数据。无需模型、GPU 或 Ollama，直接执行：
+
+```bash
+python scripts/replay_weekly.py
+python -m pytest -q integration_tests
+```
+
+11 组结果、1,756 份完整排序已逐项回放一致。两轮盲测均已 consumed，其他组均为曝光开发；不包含新的未消耗盲测材料。
+
+完整工程检查需要 Node.js；CI 使用 Node 22。`check_quality.py` 检查 Black、isort、flake8、mypy、Pylint、PDF 规则与全部测试，有跳过项也会失败。
+
+</details>
+
+<a id="architecture"></a>
+## 检索如何工作
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
@@ -38,18 +130,18 @@ flowchart LR
  class O out;
 ```
 
-```bash
-# 已准备 .venv-mac、Ollama、完整权重与演示索引后执行
-.venv-mac/bin/python scripts/serve_showcase.py --open
-```
+| 阶段 | 关键技术 | 当前选中链路 |
+| :--- | :--- | :--- |
+| 查询理解 | Ollama · Qwen3.5-4B | 商品主体描述与核验 |
+| 多视图编码 | Qwen3-VL-Embedding-2B | 商品图、主体视图和标题；2048 维共享表征 |
+| 召回与精排 | Qwen3-VL-Reranker-2B | 全图库召回后对 Top20 候选做图文精排 |
+| 结果保护 | `primary_public_conflict_matched_v1` | 固定排序规则输出 Top10 |
+| 本地展示 | Python HTTP · HTML / CSS / JavaScript | 无前端 CDN；分阶段管理模型资源 |
 
-[网页运行与验证](docs/module2_showcase.md) · [通用推理 CLI 与工程冻结](docs/module2_selected_runtime.md)
+选中工程入口和冻结方式见[通用运行说明](docs/module2_selected_runtime.md)。下方的复杂研究方法与历史对照分别保留，不会自动加入当前链路。
 
-### 质量与工程证据
-
-开发文档记录选中候选的人工开发 P@10 为 **95.64%**；这是已反复使用的开发集结果，正式独立验收尚未运行。当前工程目标为 **P@10 ≥80%、R@10 ≥90%**，固定 Top10 的召回容量限制仍需处理。下方保留早期 AI 盲测及当时目标，按数据与版本分别阅读。
-
-冷启动小规模验证完成 **24 商品建索引 + 4 条图文查询**：分别用时 **202.80 秒 / 63.90 秒**。这些是工程冒烟记录，不能外推为生产延迟。[原始口径与收据](docs/module2_selected_runtime.md)
+<details>
+<summary><strong>展开完整工程图：索引、在线服务、研究分支与证据回放</strong></summary>
 
 ## 工程架构
 
@@ -105,6 +197,26 @@ flowchart TB
 ```
 
 图中实线表示运行或数据依赖，虚线表示可选研究支路或封存证据关联。离线回放从冻结结果重算指标，不重新运行图像模型；当前新 SAM 掩码全局停用。
+
+</details>
+
+<a id="evaluation"></a>
+## 质量、速度与评测口径
+
+| 记录 | 数值 | 测量范围 |
+| :--- | :--- | :--- |
+| 选中候选人工开发 P@10 | **95.64%** | 已反复使用的开发集；正式独立验收尚未运行 |
+| 当前工程验收目标 | **P@10 ≥80% / R@10 ≥90%** | 目标值；固定 Top10 的召回容量限制仍需处理 |
+| 冷启动小规模建索引 | **202.80 秒 / 24 商品** | 新索引工程冒烟，非完整图库吞吐 |
+| 新图文查询验证 | **63.90 秒 / 4 查询** | 同次小规模工程记录，非生产 P50 / P95 |
+
+来源：[选中运行链路与收据口径](docs/module2_selected_runtime.md)。历史双周报中的 60% / 85% 目标、AI 盲测与人工开发结果按不同阶段报告；未知标签区间也分别保留。
+
+<a id="research"></a>
+## 研究记录与技术细节
+
+<details>
+<summary><strong>展开：方法地图、源码位置、六指标完整表与历史运行收据</strong></summary>
 
 ## 研究与验证记录（双周报阶段）
 
@@ -179,62 +291,9 @@ Mac 计时是历史单次推理记录，不是 P50/P95 或端到端服务时延�
 
 </details>
 
-## 快速开始：历史结果回放
+</details>
 
-Python 3.12，在当前分支根目录执行：
-
-```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -e '.[dev,retrieval]'
-python -m pytest -q
-python scripts/check_quality.py
-```
-
-首次精选发布记录为 101 项单元测试；另有 13 项数据集成测试，逐项复核两轮盲测、双图开发、角色扩池及主售修复的六项指标。
-
-本分支包含项目所有者明确授权公开的约 252 KB 精简回放数据。无需模型、GPU 或 Ollama，直接执行：
-
-```bash
-python scripts/replay_weekly.py
-python -m pytest -q integration_tests
-```
-
-11 组结果、1,756 份完整排序已逐项回放一致。两轮盲测均已 consumed，其他组均为曝光开发；不包含新的未消耗盲测材料。
-
-完整工程检查需要 Node.js；CI 使用 Node 22。`check_quality.py` 检查 Black、isort、flake8、mypy、Pylint、PDF 规则与全部测试，有跳过项也会失败。
-
-## 在 Mac / CUDA 上运行真实检索
-
-设置好 Ollama，并另行取得固定版本模型。模型不随 Git 上传：
-
-```bash
-python scripts/download_models_mac.py
-# Mac Apple Silicon
-export MULTIMODAL_DEVICE=mps
-# CUDA 机器改用 export MULTIMODAL_DEVICE=cuda
-python scripts/retrieve_regions.py --help
-python scripts/retrieve_postrank.py --help
-```
-
-权重目录为 `.models/<模型仓库名称>/`，revision 与逐文件摘要位于 `configs/`。不静默回退 CPU。Qwen3.5 本地视觉服务用于主体描述/核验，检索嵌入与精排由完整独立模型执行。
-
-使用自己的合法商品图片准备 `data/catalog/products.jsonl`：
-
-```json
-{"id":"item_001","text":"原始商品标题","category":"家居日用","attributes":{},"evaluation_eligible":true,"image_path":"images/item_001.jpg","image_sha256":"填写该图片真实的SHA256"}
-```
-
-图片路径相对 JSONL 所在目录，需位于该目录内；真实摘要必须匹配。然后构建新索引并查询：
-
-```bash
-python scripts/retrieve_regions.py build --dataset data/catalog/products.jsonl --index data/index_regions
-python scripts/retrieve_regions.py search --index data/index_regions --text '双层壁挂调料架' --output artifacts/query_text
-python scripts/retrieve_regions.py search --index data/index_regions --image data/catalog/images/item_001.jpg --roi 0.1 0.1 0.9 0.9 --output artifacts/query_roi
-```
-
-常驻 HTTP、整图业务学习及角色归因的历史实验驱动也保留在 `scripts/`，需要原有完整特征库、数据与冻结协议，不能仅凭代码及周报聚合指标启动。这些源码支持审查和在完整本地工程复现；公开分支的开箱入口是单元测试；历史指标回放可使用本分支已授权的精简证据。未提供新的角色方法在线部署成绩。
-
+<a id="documentation"></a>
 ## 指标与复现证据索引
 
 - [周报六指标表与代码/测试映射](docs/weekly_metrics.md)
@@ -251,4 +310,4 @@ python scripts/retrieve_regions.py search --index data/index_regions --image dat
 
 ---
 
-[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [模块 1：内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [模块 3：服饰理解](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) · [MIT License](LICENSE)
+[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [服饰理解](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) · [合并实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/experiment/module1-module2-merge) · [增量集成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/integrate/module1-update) · [MIT License](LICENSE)

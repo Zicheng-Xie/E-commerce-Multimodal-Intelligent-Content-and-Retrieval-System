@@ -1,0 +1,21 @@
+{
+  "observed_intervals": {
+    "train": {
+      "first_start_unix": 1795792529.0442915,
+      "last_commit_unix": 1795794143.004779,
+      "process_seconds_sum": 3222.784841912595
+    },
+    "development": {
+      "first_start_unix": 1795792322.7664115,
+      "last_commit_unix": 1795795648.598154,
+      "process_seconds_sum": 3113.094501546817
+    },
+    "formal": {
+      "first_start_unix": 1795795667.9082696,
+      "last_commit_unix": 1795811638.432972,
+      "process_seconds_sum": 31892.609438846906
+    }
+  },
+  "elapsed_since_prepare_seconds": 19728.59041619301,
+  "note": "Intervals include startup gaps between shards; process sums are not parallel wall time"
+}

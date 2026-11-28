@@ -1,0 +1,27 @@
+{
+  "passed": false,
+  "checks": {
+    "dress_each_one_point": false,
+    "protected_classes_unchanged": true,
+    "overall_ap_increases": true,
+    "coverage_not_lower": true,
+    "actual_iou_increases": false,
+    "actual_dice_increases": false
+  },
+  "deltas": {
+    "1_ap": 0.0,
+    "1_ap50": 0.0,
+    "1_ap75": 0.0,
+    "2_ap": 0.0,
+    "2_ap50": 0.0,
+    "2_ap75": 0.0,
+    "3_ap": 0.0030864011960061166,
+    "3_ap50": 0.0002869061116731464,
+    "3_ap75": 0.0037155486658770887
+  },
+  "geometry_deltas": {
+    "coverage50": 0.0,
+    "mean_best_iou": 0.0,
+    "mean_best_dice": 0.0
+  }
+}

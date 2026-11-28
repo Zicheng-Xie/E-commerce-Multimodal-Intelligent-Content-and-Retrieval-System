@@ -1,0 +1,3278 @@
+{
+  "date": "2026-11-29",
+  "repository": "Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System",
+  "branch": "module3-dev",
+  "release": "v4 G0_quality",
+  "included": [
+    {
+      "path": "artifacts/module3_ap50_formal_v1/formal.jsonl",
+      "size": 37120220,
+      "sha": "e8176fb90e336d3d6897eab6c5cc557e7b948972",
+      "sha256": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/adoption.json",
+      "size": 268,
+      "sha": "f1c06247f823fbc78df6e9abb89ae71f8da4fa5e",
+      "sha256": "63c0ca9c33b8076bfc60e854ecb6a6eaedb1255260e605ace92c19491cd34243"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_binary_42.json",
+      "size": 1451,
+      "sha": "0e29b59139f1b64f50470578739bca1a3871ac17",
+      "sha256": "08fa8e555aae65cb0ee5367245212a12ecad17eac3247e34524f5abd61160dd8"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_binary_42.pt",
+      "size": 17889,
+      "sha": "19c08eb143d8adc3053818731ac244942a6370fc",
+      "sha256": "bf10a5479b60d1b35f759faa5bfec1181e4f61e6ec99adb064637f4fa8272d7a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_binary_7.json",
+      "size": 1450,
+      "sha": "2215c7df511b3f253e50f9016e00fe70092f3371",
+      "sha256": "f4ea0595e5e2042aa5e24294a4aa73239a890a0eb471a73ea05bfff06c96bd57"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_binary_7.pt",
+      "size": 17871,
+      "sha": "fd2f0883f6975be7307fd217b973398f430b3939",
+      "sha256": "83eb65e890737f518f5f944c0b1e94ec62596bbbf39f61ab8b9739cca7418c74"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_quality_42.json",
+      "size": 1452,
+      "sha": "23822ad7d53d1aaf894ed92d7d6373a4d348b0cc",
+      "sha256": "867fe43a9b2714817d7fe5d90f828dded327a20da9f8f67d8961717a112a508a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_quality_42.pt",
+      "size": 17907,
+      "sha": "8c4482e5cc371526064c2abec54ece2da519ce0b",
+      "sha256": "a8a4bb260223dd689b83e6bead82ca7b04b6833c46f3272d84433b9fe43b4f38"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_quality_7.json",
+      "size": 1450,
+      "sha": "e3e72d233423079e5ad3e02e80f50034dc1f6f7d",
+      "sha256": "a9eefb75c5e2e447fb7fdfc9bae0b981c25ca604a8cf0d167f58b3a24431edb3"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G0_quality_7.pt",
+      "size": 17889,
+      "sha": "a2b73385790fc92b4a8a8ac6306c5dc0d1c7eb72",
+      "sha256": "261126f3770b076de7287fcb7c54eddf9003a96a5bf640e29db4d5a4ce598520"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_binary_42.json",
+      "size": 1451,
+      "sha": "ee3ea95c886ce415ecb9a458d1b5adc5d6350b5c",
+      "sha256": "7c9c895ffdab7dbb70c752394493d425b3ab08c460881070dcf968eedd7cfc3d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_binary_42.pt",
+      "size": 17907,
+      "sha": "b32cbad6abbd13956f97b6bc32083b01b5fb0102",
+      "sha256": "e4d1d9bccbe5eb1f26fff23ae95d88d3e679443aba902a7c898f0b210007ad5d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_binary_7.json",
+      "size": 1450,
+      "sha": "e18ccee3d598edc86d4d5f77d51f0af06bbaa5e7",
+      "sha256": "eadc6959732a39a2b577bd6a68e913999ff5e716a1eada89843a4204b18a5758"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_binary_7.pt",
+      "size": 17889,
+      "sha": "f95bbc46c2e1491eaa439c563dde9925a4275d51",
+      "sha256": "eb7666c207a65b51cc7be0f710db308419f659a43a8585e088332b48f5fd0c4b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_quality_42.json",
+      "size": 1453,
+      "sha": "d0af8c00a60e9c632aade7478ab40805cb8d6a59",
+      "sha256": "b0c4b9873eeeb8e09d1a745fd5d57f4f21aa8d15a6256ac8ca0d11032bea9563"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_quality_42.pt",
+      "size": 17925,
+      "sha": "2eaa18e1bec17c21f34a21f75351d03f45f4f120",
+      "sha256": "55d737c8b19ccd41d512878cc998aef588eeddfaad6fb0ff1438216836bcd117"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_quality_7.json",
+      "size": 1452,
+      "sha": "8e8bf6f1c6dfa6e7a1e5280dcfb139c912ee8fa9",
+      "sha256": "143946897dee68bbf499271e2cbc375b4d2aeffa3d6af8fbd968c89a8d9267e2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G10_quality_7.pt",
+      "size": 17907,
+      "sha": "0dbd0661e1a2390c192128058b37b1afbf241ac5",
+      "sha256": "c785d23e1e7b549f8d24374a01aabacbfe749e5b1e8f03980c26ffe1b0eff65f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_binary_42.json",
+      "size": 1450,
+      "sha": "ca78fb6dc0e8864f474e6180c19756734df542c5",
+      "sha256": "72bb8a1859826b9b659e4899fdbb61de4a65623ec6192512cdc40fc0c218532d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_binary_42.pt",
+      "size": 17889,
+      "sha": "0bad78c41d8fa118ce14d8be0c1ed69a42e69ddd",
+      "sha256": "ab5e1f58be090b2a6b6060709ae71622eb9b37ae5b85a2d79303f5525d3d99ee"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_binary_7.json",
+      "size": 1450,
+      "sha": "7dfe5d49c378786df082189ec010c09878b202bf",
+      "sha256": "1f50a2457003c4635358545982e9e8e75faf6f088e3a9582cb3a552dddcf41fd"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_binary_7.pt",
+      "size": 17871,
+      "sha": "4b6d5716d463f5a4f8857628878350e827caef7d",
+      "sha256": "1611797f3664bb7be6f0197d8f90f28ac4706ee96dd06b5d4af65388a46184af"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_quality_42.json",
+      "size": 1452,
+      "sha": "8314a53e5a69084a76b28f4d7ed4b451d252d11d",
+      "sha256": "722d461f47dd897cf4044e72f6f1eff3174b6c22bd3ed65b6829f09f04bcdcfb"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_quality_42.pt",
+      "size": 17907,
+      "sha": "af2552da1f32a3f64d46e151476f8a75d19026d5",
+      "sha256": "ec63be60dad18e03950b7c83f9a4e106381180ebd7f7b97840e3ed113723755f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_quality_7.json",
+      "size": 1451,
+      "sha": "fd2c0ec9e67a25520ba4459d26d29daf65a82b79",
+      "sha256": "6dc8162ac84a8e26d0701f64fc33d6195ce59e634433467ba4b26526cbdccad7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/checkpoints/G5_quality_7.pt",
+      "size": 17889,
+      "sha": "855c73a007369db19912c92e27fe2b9d1c8f4e29",
+      "sha256": "5f0b434160bf7b4d2ded6742519eecfcbf776368bdcd7d9e867918796c0b603e"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/completed.json",
+      "size": 149,
+      "sha": "6e7f2871bf9de3fbacb41d8ecd568117033e4e16",
+      "sha256": "7b779ed0c344fe849e8c03cc0a8529ae9c50cb72e10177f52a0a79e4f303f0ba"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/decision.json",
+      "size": 1191337,
+      "sha": "040bc2b83d927f3dd5d661c5bb35cc513c30df4f",
+      "sha256": "0523a9aa69e67584531ce5ed8cdef81e219e065dddf3bf826c48562d6b7ce61f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/delivery_manifest.json",
+      "size": 4850,
+      "sha": "95209c33eaaad78d10e0fb335f5f842f86a289a4",
+      "sha256": "888d9e5853341a0bef2060d499d70ccb82f56208eed4fe7bc8b315e4d5c38f37"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_compact.json",
+      "size": 2739188,
+      "sha": "2121c280b18ac74e7de1948637e5b008078dc401",
+      "sha256": "789d29f72b92d15652e1ffa046c4f454132435f674d7b596adef39a9eda9bdb2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/G10_targets.json",
+      "size": 27644,
+      "sha": "a914c915453142e19ae04089b1b67c772ed06706",
+      "sha256": "f6afbca4bb6273d7592e3b2b2b3a12a348294bfb23af17699929caf26c2896e2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/G5_targets.json",
+      "size": 27649,
+      "sha": "f4b31eab239b919cea29d73b51b243656e65c735",
+      "sha256": "9633e22c2e886d1135b34b2e6315bb2810da2ef95f3602d6930c2423090d18df"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_000091.png",
+      "size": 243521,
+      "sha": "e2e4bbdba56436442d3f0a1881c24b3654fc5cf3",
+      "sha256": "0a1578f0807161b19b1ce722557bf38bb642f6e86196fdbc52f026272742b388"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_000650.png",
+      "size": 355383,
+      "sha": "fe0b8e2572fade4f7ed102f2cce9a87750882b5e",
+      "sha256": "70b5f1d76d8f1a408116b7c5bc13886d9809bdf3017c660d5c670b8f6d3f6d96"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_000686.png",
+      "size": 235570,
+      "sha": "8fb71c1c82c4347722dfe5e301ced7f227900a35",
+      "sha256": "de99cda79838b78f6a6505d6edc2ed19bd23bc68d66dbf19778051865ecffbd7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_000709.png",
+      "size": 290046,
+      "sha": "3db4a82730bf009ba19bde984cf1f6f80b96613c",
+      "sha256": "e7374b6e9332d74b6e0be8ebc8a2ff598426960187d11b17ffc97df5757a718a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_000831.png",
+      "size": 475915,
+      "sha": "04fdf3dd3467c012037df8ee8a7c9f3f7086303a",
+      "sha256": "dd80eed2be44e822a20fee540e2a041aa0cfb0bde15a66d0ce4cafb1b0398373"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_000995.png",
+      "size": 318287,
+      "sha": "5d2cfa50f74ed216d4c268d73e953a353ccd460c",
+      "sha256": "888740a66a72481a0f949a3955066dfe9adb454b2d679a100425cc1327e82122"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_001528.png",
+      "size": 280314,
+      "sha": "82a2ce44d31b114221020bd1a3ca164dd6f0f441",
+      "sha256": "c5d4f7cec8916eeefae28e2100188a87fdae2a7d6ff1b158408d5b63900aa7cb"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_001579.png",
+      "size": 436310,
+      "sha": "1694066d4d706caf0b163950b6e8187c86c67e14",
+      "sha256": "3fffebe604f01c9022a45c71620194469c95883d64d74901ea6bcf3c335a087a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_001600.png",
+      "size": 412088,
+      "sha": "fd3909bfa1d5182cb91080f0f05704936fe7f03d",
+      "sha256": "7f40b00b16f2acef8ff87abbf9095793a5b400b56b1f33072743fb8cef807274"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_001999.png",
+      "size": 230054,
+      "sha": "be5e824c425d1cfe81f49450abaa1155cef365dc",
+      "sha256": "98a5a9bac0bd6f62abd9df8d1a610dfc3c4b853f84e9f6118d64908dc70f6171"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_002066.png",
+      "size": 209846,
+      "sha": "fde3a0a0ef28dcbeac96c95207b1a1c9db5a5156",
+      "sha256": "cb3e9a0eaad8304a372461dbd53164d1c428bf1b5ac0349b8f92c71da0e2b55e"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_002362.png",
+      "size": 334837,
+      "sha": "a99230bc9861f14f953ae42614aa22e35c9b89ff",
+      "sha256": "edc3fee999c088942d810e1cd3330ffb0604c698b38311b496d50c1b52a041cd"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_002799.png",
+      "size": 152430,
+      "sha": "0b188cd1996605f2b74f3083178e9f807e57d3c6",
+      "sha256": "fcec2024d0682b8274ddaebd96fe7a49cb13f7355bb145c6f7a7305070549c61"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_002910.png",
+      "size": 248685,
+      "sha": "fe91d4082325d8e68425384fa80dbc3d18819e05",
+      "sha256": "b49b838c475c3c1f194baaba277e91dfe56ad160f7e7359f3404d30d8d7282ba"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_003371.png",
+      "size": 155397,
+      "sha": "bc6d002589b9ddd072a90e25cc35ea8ee1efc5b6",
+      "sha256": "96aea75abce6ce2989a91e418ddd073c442279fd4144f0484b3d9f7655dc1282"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_003551.png",
+      "size": 365170,
+      "sha": "9a584d26954b56fa9d9acd4951a4efe0f2c22ebb",
+      "sha256": "712e55f307677b69f938f7c7e88338225e8831b5c695895d2e6fec542ddca9e0"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_003622.png",
+      "size": 482219,
+      "sha": "57db794d4e27e5ca3fd3f1119508d834fc930dc3",
+      "sha256": "1522038ecee673e8a1aaf3f47354c8e2a1a2c7e4677144df877d717bc4a00a42"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G10_validation_003886.png",
+      "size": 227437,
+      "sha": "e1a1adb85c52b968968bb3a177f0650a2fd21b39",
+      "sha256": "6ac1f4b37c9dba530c2c1742f464dd728d58eacb2dd255009e25560e47b72252"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_000091.png",
+      "size": 243454,
+      "sha": "bc59549738027cc7198a8b4b2f3b26e00137b421",
+      "sha256": "c1647a13ad19c769f36d01720d7c713d6269ec378c8e48c1e627ae1117662c10"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_000650.png",
+      "size": 354248,
+      "sha": "71d9dd455f8c806b25d37dea51266fd2ec9b82f4",
+      "sha256": "c62e331bfa5cd9346fe276d1561c45f0d3e36f65bd41a2827f9c3049ed5a05fe"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_000686.png",
+      "size": 235496,
+      "sha": "fe344f3b1026bbf2e477194253bcc58ea8828bea",
+      "sha256": "acb1b6a4a24706899c5f82f9f003ee84445d68c2c9f5380a463575726218daf7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_000709.png",
+      "size": 286413,
+      "sha": "1c2a261173ccb538e2a89f6b2ea75ae27b072278",
+      "sha256": "83f649573e05a869a37f1afe788ededb2bfb3dafa1747f81e31e15592f3eaa5a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_000831.png",
+      "size": 475874,
+      "sha": "1c78efa17dca841ab7afcc026fc063f900b764a6",
+      "sha256": "a1f018cc8cd0c5fba656fb6a6bf123d328088ddea065f67616414856efec8f23"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_000995.png",
+      "size": 317942,
+      "sha": "53d32d1e0e2ca40a2e8ac7a197ad3a22cef13fec",
+      "sha256": "7e56e429361c8e9b424111fd861292fb0878f3d0ffb13885ff78aed982d9787c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_001528.png",
+      "size": 280241,
+      "sha": "961cde0bd0c1d4deca2542d4b223cb4bb3cd94e3",
+      "sha256": "68adae0b2237bff321659d003fee4917674078d8f2aeaefea6eaac0d187a2517"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_001579.png",
+      "size": 416322,
+      "sha": "9584682a14d76b7b952b01f377bf68d9cd833b2d",
+      "sha256": "374ffa902bff800683775c69eba0433fe63c545eeb508f9e87e7f0b6b9c185b7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_001600.png",
+      "size": 412021,
+      "sha": "ff0fbbc81c21b0da8dcf666b7d188c2bfc6cd3cd",
+      "sha256": "c610a31468b7f3abe26dad3a95a8e1aa7ac517f652bab8b0ede2fc966907fff8"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_001999.png",
+      "size": 230037,
+      "sha": "41eabd0174430e5973f9497b5048f6ee13958b58",
+      "sha256": "020d63a66dc4281b48472caab716ac106986390e08e4376efa175c585642a4ac"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_002066.png",
+      "size": 208594,
+      "sha": "46ef6e013e6b41c3cfe0c319fb1e16678e10c2ea",
+      "sha256": "9ab7fd3446aeb9a069295466ca9e4949fffe8b9fe9c8eafc0c957b878ae6e7aa"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_002362.png",
+      "size": 334643,
+      "sha": "29c655dd2c9f85c71e0ec18b9a88a0e4aa65c3af",
+      "sha256": "1cf4e70f2a98d5f83c6a80399ec17a9c1c255d4f4070be19ac367971b1e29a8f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_002799.png",
+      "size": 152347,
+      "sha": "604ee47590bd5463eabe4a543fc952f0e7a13544",
+      "sha256": "b9ae0bfe4b86c6a1cb248a9eb117fbd00df599d9e66e0adfe1d58d348c185f4a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_002910.png",
+      "size": 247847,
+      "sha": "86b1fed57e98a70acf8db9ca3fbf80c8c00c1d78",
+      "sha256": "5299d19e02f94d7d8a3e0527a54abbf5b877d8353126b395a164950440cdeba9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_002985.png",
+      "size": 196369,
+      "sha": "b7d5c996df19c15de489b034aaa046264d09d6dd",
+      "sha256": "dc1ffd57ed5940f98c57ed00ece9a3352d22d28c66e754b5fc06a6181d61f630"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_003111.png",
+      "size": 397203,
+      "sha": "c97dfe65183588689dabe0e5f73bde367a16420e",
+      "sha256": "5c245270180f28f9ff341246ab1360cbae3514b608c4c9c0b80756fe6de14868"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_003235.png",
+      "size": 468941,
+      "sha": "f480c1994094cef15d295c3b96984fbb9dc9c52f",
+      "sha256": "8d55549d4d2df67ad0f474cd0d12ffc37c9f1bcac187282656500b7c7bc690f9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/G5_validation_003371.png",
+      "size": 155328,
+      "sha": "e2a3303de0565aeef16a0f55e65f8dc0abd14983",
+      "sha256": "b51d5ec478b7f67397172c4056113763af2d8b9c0a48ddd07e6303421f194cbf"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/cases/index.html",
+      "size": 4957,
+      "sha": "7d4bad100a666e7e827170b8a580fac485e693ed",
+      "sha256": "874e78d0ee830815637ea856eae04b3f2064fb0d242b7cd712e565b8f59c5742"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/report.md",
+      "size": 629,
+      "sha": "35f7fc65e7e52a7db13174f8e2d96d09f19b7e05",
+      "sha256": "8336815b85bb83e244eb10a800ab28cd27fd128198585f27efa281b98aa638c9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_explanation/summary.json",
+      "size": 2258,
+      "sha": "5bd107092ef59e68b60af386289536c1f2cb275c",
+      "sha256": "71c2519ad248a62f0bb0f4d00aa3c1298b7b2e50dcc5daad545b477440f06b02"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_metrics.csv",
+      "size": 1229,
+      "sha": "690938b219801ed9e266ff89a9b7f266af650102",
+      "sha256": "5352b5d874bddc6c817976029f0fa76c3ca12fb4dd85f6407f132e26190a791b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/development_readout.log",
+      "size": 1696,
+      "sha": "4b353e2f177d7e41a115f5072aca8204636d393f",
+      "sha256": "6ff0cbfc7785226cdcd7f3c5c2ce661fbcc819fed0ea2875365e86394a04a23a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/environment.json",
+      "size": 354,
+      "sha": "a8d632f582cbaa912336b5a51233369f00415acd",
+      "sha256": "a6410eca33a0cfe58f3acd649acb9b42015e3a39fc21a1491e1487a4d15ae541"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/index.html",
+      "size": 5230,
+      "sha": "84a103f05d3f4c9ddb4855a6e896848dcec88292",
+      "sha256": "d1d8b8e4d3bbeb09d502cfc4fcf320283403c9afcdce718f59b33c1e9b0491b4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/selection.json",
+      "size": 3380,
+      "sha": "e37c5e840cfa2d4b4fb1a274d07cd076f83c5087",
+      "sha256": "bdd53bcb1ad1736e1d6efa9b4bea334b48dcf60b3b5efd6429e76713448ca51c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_000091.png",
+      "size": 243193,
+      "sha": "f5033fdaf9c7b06339810a27ad18ca508290e0b7",
+      "sha256": "55f1d1586bc63ccfa1987863317f08986a2fa4052711ee10eef7affd50eb00c2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_000650.png",
+      "size": 345893,
+      "sha": "690a997e9d9dc451d365a6713418d46e891a39f0",
+      "sha256": "3b253a1c6c8f98efe68da22734baa052d9b006e770e7d61dba67dc73cebf27a4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_000686.png",
+      "size": 235238,
+      "sha": "73d039e166b0a6d3b21f37d6a469e544689137ca",
+      "sha256": "8bc234e996c4ab995f6e5eb1ccf1b0db3c1ccfe8313dc97600923bea3fa4cd6b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_000709.png",
+      "size": 282985,
+      "sha": "0a041950003ee205d5658575e9bc175b5811861d",
+      "sha256": "0508e94f047156b54604de585d29234ab20c41e5534ffb8d1c747d8399394227"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_000831.png",
+      "size": 475728,
+      "sha": "5791980e494f7ccfef2fa628c9094953bcb56c43",
+      "sha256": "6ab7a14b311e306bfeeb46dea25c99950e600c7c788f691513cd47761fe49bc9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_000995.png",
+      "size": 317604,
+      "sha": "03bc8970d298905530eebf79e8bfdd97b5caafa4",
+      "sha256": "79e5acdfd5a26b575adcfd087dea3fb28a5bfbd83a8d953ab8b37e284e2cc90c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_001528.png",
+      "size": 279969,
+      "sha": "147211c3236c5dfb618871b565f443e0a9522b4c",
+      "sha256": "8f43b591e37f1dab22814d3e5fe9f6efa9d9ae9ea25f354c1e3e2212b367ee89"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_001579.png",
+      "size": 410761,
+      "sha": "1b22b529a6b70de5f5025f722ae4f07ffc593c0d",
+      "sha256": "6bbaffb9e6b3b83887bc35e194901af84e0e40ddf6c585d60af50cf95caf5224"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_001600.png",
+      "size": 411754,
+      "sha": "fd3f23475746301b9b35232688ac675a8bf40199",
+      "sha256": "3d85ba31d1496c3fbe638fa6368ecb3c9f5f66ee6c480694d9776042632ba2f5"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_001999.png",
+      "size": 228342,
+      "sha": "f6b55c788bcdced29b8fd0b2b39dc31f69881a33",
+      "sha256": "d17ca782d705f93591f17b733c5d4ea2f3b86a4d8f51909127bec5147eb92e71"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_002066.png",
+      "size": 206562,
+      "sha": "7a33f1bd8d6a6c37ebac5a9f3af70b174f778fc8",
+      "sha256": "06f5e7d5150c2cb23fe1dea571fc4b723eb8fe20b038eec4486d13c99b073ddb"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_003111.png",
+      "size": 393644,
+      "sha": "0894e42bf32d04837d09b8ee1019c6bd7637a7e8",
+      "sha256": "39f9cc43236b35e7dd0f8543a03f4281127c7480aece6dd3a88dbf3ec1a25c73"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_003235.png",
+      "size": 440352,
+      "sha": "fbe7830d6fcadd2df0bc4f5351ee7e07db3ac075",
+      "sha256": "28d144e70ca77db80f6ee956d52ab9089f4ecff9fc99f628467af33461dd766e"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_003990.png",
+      "size": 394221,
+      "sha": "a5ef80c4a5639e1fa21e1e05d8bb00197c7aafff",
+      "sha256": "773bf43b59ad425a8459c4e073ceeec81aa2404ba8fbceb252119e54cbcbe19f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_004233.png",
+      "size": 271509,
+      "sha": "2d74fdfadae958b81ab141dc8538a568a2986ff9",
+      "sha256": "8a99a1b7c2d74668018ce677686e4ca6eac384679ab72b156338c9c0ed4a4fea"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_005840.png",
+      "size": 351096,
+      "sha": "0ba6436c73f57d8971a48f37abb02069e914da21",
+      "sha256": "d006258fa1aafce2052bf9056a4406104f0fdeb479e4efed54ee840c71feca90"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_007077.png",
+      "size": 201689,
+      "sha": "667f7fab6263a1a4b4ce2c76543f641fcd176f05",
+      "sha256": "9ebfa9aef941b56d185973162bceeb205ff7f6d53ce4670f247e543b4bb1b5a1"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_013766.png",
+      "size": 300271,
+      "sha": "a0924b390793a1f338808d2d9d4c26c823dddf3a",
+      "sha256": "676baf01219a7b63f51b0005e9a7aeda5b514004bf9b8c66a410ebc52916fbed"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_017038.png",
+      "size": 247013,
+      "sha": "f4b6a978c3a421558f427164fbc78abd6ffe2935",
+      "sha256": "19d5e1ecf017c99b4bdb8914f4e02d8fe99e853884bbc781a19d4c872b247900"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_018318.png",
+      "size": 218771,
+      "sha": "da415b4dde81247cd85aa5905d0a7d92bb449a13",
+      "sha256": "3346b99af027b960376072cce9fd8a828e7b67badcb1b9c93c5896cb38355ed8"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/cases/validation_021761.png",
+      "size": 264274,
+      "sha": "5ee352f232b43e4eff42cdc59610ffae216c7b64",
+      "sha256": "d66a7cde54e12fa872d8e45f3072f0616271c5969d3858637ef7c55caf8141e8"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/compact.json",
+      "size": 913052,
+      "sha": "b57c326fd31c713b1e923bc16234c90d6aba941c",
+      "sha256": "0b71111a2cead0b9ecd4829c31c29bad30117ae20e00de545442fae467221509"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/confusions.json",
+      "size": 2402,
+      "sha": "f4ecf479572e8bfb22354affd7fa4ff34ea00279",
+      "sha256": "4b4741410e676265af33c6670598eacbc83ed1dacf0c0944518bb1962189eef5"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/dress_events.json",
+      "size": 200305,
+      "sha": "48521166a1fd5347c6de794ab2ecf3b6a040a17b",
+      "sha256": "f154de75f75d32b30817d61cd1ccf1ad9aeaa82fe4f56f2c7130f6b09355483f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/gate.json",
+      "size": 593,
+      "sha": "6c8a115f38fead5211b13247c9b34e456232f5c4",
+      "sha256": "abd3ee65120c28a72cff4ac0da6734af61e5ffa004c7be3b57bf6fafdbab4ea4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/geometry.json",
+      "size": 1008,
+      "sha": "dc0d62cefe9bdf814563007669a0637dd035d4ae",
+      "sha256": "0c6aabe5c71016bf1f301c3592eac8b3f6eea82ae233dd350a15c57d47c245b6"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/groups.json",
+      "size": 2940320,
+      "sha": "3d4fd11966a55e359084fec3e27a7445fff577a5",
+      "sha256": "0bd248ea8a11b8b671983974a35d473496336fb7bde007aae3628fc7d29dfcd2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/metrics.csv",
+      "size": 431,
+      "sha": "492f26efb0cc70cd92335fee10b5a7d8cdb4414e",
+      "sha256": "4f3cd33922e3cd91cf2aebef5e701e013a17f5ba3d902648864f1d243dfa6538"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/metrics.json",
+      "size": 179382,
+      "sha": "a21cdc99e18747dcd2e0e755a92c6ebad03cf8c8",
+      "sha256": "40f5be80044e9e9594888c1e7f86f86174de620ba0cfb208af49d31aef6b48e3"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/prediction_errors.json",
+      "size": 98783,
+      "sha": "574ef98b17be8593aeaf502fa4bb75ca75dda91a",
+      "sha256": "cd9fa0d3ecf7136435917849a5c978c48f3a12e92dc60d708cfae61e50080e12"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/index.html",
+      "size": 1652,
+      "sha": "6f771f0774ac694b0338b121b8bb6a66f6733beb",
+      "sha256": "d3210a88447cefe261be2631b57197275cdc256e41aed7ec56e74f6714eefa61"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/selection.json",
+      "size": 2326,
+      "sha": "b1a7e843d3fe350e147c96154cb5949603e50db2",
+      "sha256": "9401c186e3b8c71c08937403da86cf579cbd26ab7f05eda64b3ee8ee57c1e9d1"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_000091.png",
+      "size": 243550,
+      "sha": "7ad03a247e6ad3141c0b18f3d843de10f3851890",
+      "sha256": "c4576987d266a021616173e1972278cf0a4763ad44e5e04b52de0d09fbede215"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_000650.png",
+      "size": 346266,
+      "sha": "921e8c30b6a0927416576cecac50dabb234d39f0",
+      "sha256": "b426392554f938398b3ad90dd9cde8bf7a19de7f1a80244815b229680cab7931"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_000686.png",
+      "size": 235600,
+      "sha": "d5e7703f061d287ae6f8d43486e54a85e412bcc0",
+      "sha256": "cb30f816436beca8d4d629943279dcef0995c89075616a6f9b31eaef36ef3dbc"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_000709.png",
+      "size": 283370,
+      "sha": "d65c6220ffc1b9a8d4d5b6e88231b12ce6c80884",
+      "sha256": "5cb9059a17cf87e3b4f8f02c49d5c28fe72fe20a6b4d5042f472ca6de19b356b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_000831.png",
+      "size": 475912,
+      "sha": "a9eee2e171a8854efd0caab61f0223a5da6d1298",
+      "sha256": "3542cda781a9d457d34bb370da4859c1db5a5388200a58df16d2d3e1c1e31e47"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_000995.png",
+      "size": 317898,
+      "sha": "32a735dd7fac38a0bb0285f75b7ff0c1eb4c8999",
+      "sha256": "31e8fc133c936557b3d2d9c8f40c0f65d74af04d771c9d6ec08f4689447b210b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/rank_cases/validation_002362.png",
+      "size": 322297,
+      "sha": "a9b5a99e169f86275aed98223d75d65634e008e7",
+      "sha256": "74bf381e7288f40a7fdff0b7d9ccfca8b9165aab9d9c90a5cdfbf87243f438fc"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/run_receipt.json",
+      "size": 529,
+      "sha": "45a5c0500472ffac2e00d4692c8603cdaedacc01",
+      "sha256": "fed5de88bffaf695d93650f0dbb516ad2bde306a5740e8049c49afc34c46456f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/development/supporting.json",
+      "size": 1718,
+      "sha": "d2e162cc0471aaec15c2984ee9dab9cb991d4f62",
+      "sha256": "34e7ecb91e4a6fdd16ad874327fa7bb0cac6065c7c4d6b33cbe0fd822ec21ac5"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/index.html",
+      "size": 7593,
+      "sha": "3a599738da19524ce8bc01d36bcf6335a0bc166b",
+      "sha256": "2c446474b1cbb737db5e8abc78dffc4f263ea4d313be9cfe3d35b562ff89a981"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/selection.json",
+      "size": 4520,
+      "sha": "d0ba7f24ea9c102f51471abe520ab28e27f968fd",
+      "sha256": "608cf7169779a6de4adfb0b45ae89d154f663d628d08924ee903b87a109aca73"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000008.png",
+      "size": 238261,
+      "sha": "86f098a34608cd6414f2ce019b1734f0c7c8d027",
+      "sha256": "2d7f978d0bfdc370cd9727f51d5267de6c882222016ad13d90cf2b18076f59a7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000063.png",
+      "size": 282955,
+      "sha": "879ea0473922490e7c915af8c548fdd072034aa3",
+      "sha256": "d8df6325c2109511475180e2a52adfb57395b356a25b81be6a00cec42307e15a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000064.png",
+      "size": 321339,
+      "sha": "366fc8c7ebe3538395a2ea730b79386ca27a61e3",
+      "sha256": "2a1d95072665bbe1a44e12ef2cd4e4c72389ff95348bd4be743944107278bf6b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000096.png",
+      "size": 326587,
+      "sha": "35cadc47654e4b63cdf1e35c03daec9192dd4c7b",
+      "sha256": "cc7208cda39760bf5a0d66266223f6a199dd633277af23c523e825c21d7049d4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000099.png",
+      "size": 241950,
+      "sha": "3e9d4663d1667d9bbec72c8bb95c7ce96efbefc5",
+      "sha256": "d97621700e707378ee5064f1f9d7f7486ec67bf7c4bc2c08bee08c5745255738"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000136.png",
+      "size": 209145,
+      "sha": "a4acd714b45aa0bcc1508477475eb9b6534732fc",
+      "sha256": "9a979e28594bb676ea5236e8c2a19633a24a6c513fabd7d97ad3aac6873f36a0"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000139.png",
+      "size": 335562,
+      "sha": "1c6c185f888c26106db3fd06a34e9c9e59d5eda9",
+      "sha256": "d0db4a32c0467c2a5df0fad8da305c975ab785e55c4dd055345d853e01a001d0"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000171.png",
+      "size": 266638,
+      "sha": "8e221d8de973ca7127219b87dc93e7c9e8062a5d",
+      "sha256": "430ac38a5058a6f51237ecc3b95f1db32ea6beb0d05e9b1e8e4cfe54c6416745"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000187.png",
+      "size": 251334,
+      "sha": "b821385ddf9af461624f82cac98660f1f18bf21e",
+      "sha256": "1fb1ddc0f134a84a9b2171e5cd8a1227f2b30fb19a79239ee19b07910d9e88bf"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000191.png",
+      "size": 287012,
+      "sha": "1fa2a46abea1b3f20cb49bd315ac5acec0129ee3",
+      "sha256": "0c803ad5ac71fdfe010764b89301cc8b124c742be116759b8af43716face64e2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000216.png",
+      "size": 203206,
+      "sha": "2dcaf6bf8deb1c8ef762f0981b078580cedb0c8e",
+      "sha256": "b2c2c181221a9ff390a8201e54c180e9334c945e6f6bd585838c73ef6a81d452"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000244.png",
+      "size": 224098,
+      "sha": "773dc3f0a44be70e5649d1c07fcfb8f09df8f49e",
+      "sha256": "0768a989512853819a67486bf8c6723334572fe9bb39b7f90b935e23ee0f65b9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000247.png",
+      "size": 489304,
+      "sha": "1a23710dd4659c037d5d032273221e6e4d35ae68",
+      "sha256": "e8f4aca693e781c033f458402af8bc5194a65a0b49580c33259698cb8e039ab0"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000302.png",
+      "size": 358200,
+      "sha": "e3481833ad378d73f4751b6f5a5ab9faeb179b47",
+      "sha256": "906b3bf936ae3d511c7f8958bf060e6aa55ea81fd43942d3751cb2f932b2ed0c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000839.png",
+      "size": 317824,
+      "sha": "e5c37648a3a63bb2e1ea431c2c647d7dfae52ac0",
+      "sha256": "13701075e2b00983af8b41d8c0587e561e5a2e858eb544e9ed5ab92eed8a6e25"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000874.png",
+      "size": 305604,
+      "sha": "edbe6b902dc91958e79ab408e6d476accfbf3df1",
+      "sha256": "080c24eb7008e8b33407ceac7aa03f2960ea6f4fa8648b741580ecb3a5e64cfe"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_000993.png",
+      "size": 298877,
+      "sha": "aa5fab0bd2f7419d752442b435380b17a342d2a0",
+      "sha256": "a2793e7cab75e0bbd8802e574e873a2ac4b24099ec64559d4b8e6ab4e03817e7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_001028.png",
+      "size": 203315,
+      "sha": "1019bdee45f369cab07c80854fff8b1a8e7cbbdb",
+      "sha256": "038a186993a2f8dc314ba8662f3698d8fef7ae8810b7f5f27ae8f7ae4aa5983c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_001293.png",
+      "size": 353933,
+      "sha": "9a9df0da0d9b546a59c9ccd68604f0a0c7cb5c65",
+      "sha256": "3d2638c70b0f622e9689585f6ebb5d52477c27df10eb5c6c4286cba350230268"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_001397.png",
+      "size": 229434,
+      "sha": "9c42cdded8cdc4b13332fc280def56f734836fc4",
+      "sha256": "87b322149d3ead0e04c0929531e40decb6171565a4acb595271111f0cbc556b3"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_001872.png",
+      "size": 196767,
+      "sha": "fb5a2da57e27ccefb8d460306e772b1ca67020d0",
+      "sha256": "1b6865e8dc414e0fc3bf46172d3201be3cb1a3717e73ff65b58eb2e34c6f47f7"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002196.png",
+      "size": 229905,
+      "sha": "75b028fd00148e729e55456fd43e9b64f039c074",
+      "sha256": "952b0d227446010360b03b134896ace57e763357b1814cc7a18b6a8eb4d4aa8c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002396.png",
+      "size": 214355,
+      "sha": "f6fc510e16f906b52732dcbe1a51af7ffdf949bb",
+      "sha256": "5a21cd61857aaa4335a332803c58d150e73dc11f3f9ece0749be47cc512e52b2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002427.png",
+      "size": 300921,
+      "sha": "f5b7ba71fc4e335b743dd9a6e0368f4fae77dc9a",
+      "sha256": "48261de1e88589df2935e64debf0273895b82354fdc87b76f6054f8c62d77e60"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002750.png",
+      "size": 295141,
+      "sha": "9d30f01914746b3c953bbb707445f1dd4b9d0306",
+      "sha256": "0287e50f8f9999ea330cb3f8a360ce63c477cb41a4c0983c8e1000591030f20f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002755.png",
+      "size": 236726,
+      "sha": "66f9f76fb4a37a773072b92501c44a7422e685ff",
+      "sha256": "4b1c6aca96d15e2e5f745338655d3c7a7f1a2b65359faa67ddeef22c1fa82a01"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002989.png",
+      "size": 283484,
+      "sha": "ecc3b886d42bedeaca02367c4132848c260e0bac",
+      "sha256": "02bf6b43a23cd3b0426a4d353767daf2738b20bb1bb96849082dff9b9adbc5cc"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_002997.png",
+      "size": 270528,
+      "sha": "87b5db5652ff66b44b341d0f15886858a665a240",
+      "sha256": "919a3c2c7f3404c2493a7458fa1e93b221aafa3c151cea97bd60eb62c6e1dd91"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_003305.png",
+      "size": 196986,
+      "sha": "0e000771ad1483811b1924d1e0757e55b2a1aaa2",
+      "sha256": "8a53d1ecf8b743ea74829d071f70dba59c422d70a5d677a1feadbd37de2ec1cb"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_004606.png",
+      "size": 226097,
+      "sha": "8dcf08708a4b54097e0fb234368765414e98bb85",
+      "sha256": "601cf6ed6e25c313cd4cd9fa740581b4c777a4f594019c63df14ee1c54c7c9b5"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_006110.png",
+      "size": 204286,
+      "sha": "a2140b8a8a9ccf28b21a9e0420a0fcc8b8c335ec",
+      "sha256": "a90ba81c6e17357880d516a0390d00c8dee97d05583072023b9c76012fe9349f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_006676.png",
+      "size": 398323,
+      "sha": "69d7421b4977cffb9b3f0834818ed46d317cff42",
+      "sha256": "593d41d8792a0ee0d239ff873830330cdaa7edb49a279e01ebb4357d8bf253fd"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_009260.png",
+      "size": 320096,
+      "sha": "cd07772857cad3f67b717da3c64303a7218e16c2",
+      "sha256": "82d19cff8889fc447de68b42e6aceb98e737178ec70038c8f062d55d904aaf81"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/cases/validation_009301.png",
+      "size": 290197,
+      "sha": "a20db067bc165dbfd8080866c06b0c4fe0520932",
+      "sha256": "e6631e3d29dbf64d4c9c2df047010b053b76f8a4dbfea27a35bf9e3dd3ffbcea"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/compact.json",
+      "size": 9020185,
+      "sha": "dd01551281ab056ee3f12f863cd1daac8de32428",
+      "sha256": "8f1df86681100d24dbdc51d007e2eab88fecca12db154e2170ddd75c56992f5c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/confusions.json",
+      "size": 2476,
+      "sha": "df1bd979caf39fc58b2b3e43df21c29fcda5788a",
+      "sha256": "4dfe66d48464da2b0999bcef371c57d8a3c3f863ba9450004efe9b8f3cf75f5a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/dress_events.json",
+      "size": 1981383,
+      "sha": "60b25921afc7f1610d3ab830dc2aa96b4fb9cb73",
+      "sha256": "17c330338b3fb47fdf67f7f14192ba89ad982c3d2ebbbe91e6304cd6e9976a15"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/gate.json",
+      "size": 593,
+      "sha": "a04b57f72593953e628cbca4101519a7ad60a364",
+      "sha256": "dc755acde83746dcef22ae27bd3f11379ae32074ace54385c38bf49be6cfa587"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/geometry.json",
+      "size": 1012,
+      "sha": "45027df6c66a39e494b763079585a830ed1eac50",
+      "sha256": "996e39c63acf545c7b1bbc8c3ddd7f9b0414c0a935debde53963d0448ef465e9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/groups.json",
+      "size": 3139630,
+      "sha": "3dbdad505200ad66f7e27e6b608b31920884b87e",
+      "sha256": "e69b823c3cd3506f3113d3535234f6e7887092ed2b48f9989fb9c368053435ea"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/metrics.csv",
+      "size": 443,
+      "sha": "3db0612bae7865e3f04097a1f628dbf831fb09f3",
+      "sha256": "212d1335e5d6e85cb342cff9e98407ed84f1bf025e28323f23168bc6ba1ead88"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/metrics.json",
+      "size": 186802,
+      "sha": "6a96125ec277992a0a7e379745e6675fbd4794a2",
+      "sha256": "9fd45bdfb4fdc52c578a31ad2086cf8005aa7ec5506c79108bc231bca7e7d8b4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/prediction_errors.json",
+      "size": 98540,
+      "sha": "733dcedbc95934cb8938a73021c996bf2c13eab8",
+      "sha256": "b3a64256a1d1d3a88787e37ee1f34f8fdd9333d9835c9d21b3fe4d6e540cc381"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/index.html",
+      "size": 1969,
+      "sha": "da34fbdb7f2f810c84000c1317a78bc207975a86",
+      "sha256": "468c534012c6a622361c82156b7daa6f27732af796589fdb8434f99eb997528b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/selection.json",
+      "size": 2868,
+      "sha": "59334776dc2f2ad89af96c06d2c0e616871ce2b3",
+      "sha256": "410579929218f3eb8bea4f495d8ac6cfb3553c46c72c928320b321be1c474313"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_000008.png",
+      "size": 238479,
+      "sha": "62ef93f69e63865e745bdb1f4f80ad3f062d6f0d",
+      "sha256": "9fc8a88621083659692b9335d4a6cd77ce2bae63b2abcbb147c3ee6061a5dda9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_000063.png",
+      "size": 283306,
+      "sha": "fa9d2ea49966479bbc87255a77cadd997e06334f",
+      "sha256": "a2ac647250fbab1729ddde34c5bab221d21ee27b92e0dd874e8c9a30a220caf5"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_000064.png",
+      "size": 321702,
+      "sha": "ceaff69c5eda469bb79cb49bcde443280b9c084a",
+      "sha256": "3d043b50187d421db14b5f80d5321424c1c610533165869510a9ac6aca0ff161"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_000096.png",
+      "size": 326991,
+      "sha": "f60aa18e1265e86e1d2f708f92c507dcd3b3143e",
+      "sha256": "116296e3f3f6da603e4047187e7f96310f59b3b44d0601a6841e2d3e50c4442a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_000099.png",
+      "size": 242194,
+      "sha": "205807fd511fdaff828cd790e88de79a1d8e4189",
+      "sha256": "2deb65d27757ce1eb752ce4ea7b87c3c4f875894cb1a7380d6acba0af3f97b23"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_000136.png",
+      "size": 209453,
+      "sha": "48deb572a98679d912166409e898df871909cb59",
+      "sha256": "60ba7999f9ca07901f828055d0c98dd88c7728f23c0fc316190a77d01f62e06d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_003114.png",
+      "size": 216530,
+      "sha": "5e5ab2833fe2a26b08fdccc89ea27c029997a8bf",
+      "sha256": "efac2a0c3d4ad3dc4015416dd4ed450e75fba7ec118c296b49109c278734a414"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_014618.png",
+      "size": 221614,
+      "sha": "5bd55bc8b0b74202fabcb2cf2e8eda5b6ae1180b",
+      "sha256": "2cdbd6d5f51653bec15339d073cd66e88b9499f4a3a88ba6cc14d70794316a37"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/rank_cases/validation_016425.png",
+      "size": 271046,
+      "sha": "700437fe5d85df83a36dc45cbbe84795cfaeecec",
+      "sha256": "64452bc5b53b4983e4729bb11b698ff9d06da772d7974019f0ea7155c6a2597b"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/run_receipt.json",
+      "size": 512,
+      "sha": "50d1d0ef853f7c4652c4d4fc80c06ac763f477b3",
+      "sha256": "8a547cd312d5ed782d2ce73f709cd06728b805eab3d7f4e0bc62baa64332e16c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation/formal/supporting.json",
+      "size": 1729,
+      "sha": "03e21f1de0ca4761f8f352d2a5df838c724a9555",
+      "sha256": "a14c976a3ab5a82f2022eba3608624de11bf1bdb512948d991d53e4c068a8411"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/evaluation_sanity.json",
+      "size": 662,
+      "sha": "b3efbf562411448110e75273cb2a9a7cf70cd3e8",
+      "sha256": "235274bb5626c61e5a04648fa5b8644077d016f8e7e7cbbc9c4e472bc5cf961d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/experiment_protocol.json",
+      "size": 1151,
+      "sha": "4c85afaf26b8ad4e4e07bbca6eb05e17c36d499d",
+      "sha256": "e56c17a93270760debf4395a6a3528ac13c74bf4cd85a332752ad9c60d0f0b56"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/figures/module3_quality_mainline.png",
+      "size": 263257,
+      "sha": "1c1d828d39104aacfd6dd1f1ad1961a8ab37bfc5",
+      "sha256": "4e1f768e2e573dd159dbce1271dd3ada38fedc0bb5ae3ddfd1166caac21f56c8"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/figures/module3_quality_mainline.svg",
+      "size": 10487,
+      "sha": "ee683c534f4204b38b7e421a520bf0ccecb6ae40",
+      "sha256": "0f3cc9c1e4d764f835c9a8e2e6f81025ac024799216b2db10be60f9ecb002a99"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/gt_replay.json",
+      "size": 141939,
+      "sha": "81cf533ebdbb53cf6c8284442b9b8104650df1cb",
+      "sha256": "3ecf91659ece92c989f16cd07607b92206769effae849eb81d2bd49932bc963d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/inference_protocol.json",
+      "size": 9727,
+      "sha": "75768c25a8ea7bd8509ed5ed04aeab2ad761a1be",
+      "sha256": "3be4b8bdbe5f13e7af10547e7eb569c174822943bd303ea875c8c8b6d06875bf"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/last_batch_development.json",
+      "size": 87,
+      "sha": "5c9058687cfb4b99ef714531744ec39cfb2df0ae",
+      "sha256": "96e632aa7e4fe2e9c2dfc40ffe28271ae6ffc69815d495dfdb7931694d21938c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/last_batch_formal.json",
+      "size": 87,
+      "sha": "5290eec92902f30b6a1a16c6fc0ce32444465694",
+      "sha256": "7f0d447e9aee10e8d48f3006edf81e8253845b60e999af14fbcd0e65c0b2fe1d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/last_batch_train.json",
+      "size": 87,
+      "sha": "6b98e1ef877bd121bed44aeff2365d73d9f8e2f8",
+      "sha256": "8997e439dc1545d151b2fb37d0fd86a0871f2ef9d9af5b1780280b836a770db3"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/parity.json",
+      "size": 1811,
+      "sha": "1e3beaaaa3a03effb4b1eb648070a57439467f57",
+      "sha256": "2a079ecd3d104e4dc3c98f62d8b21a5812d04ad24b0808c51a0c097ddfca13a4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/phase_3h_progress.json",
+      "size": 654,
+      "sha": "30771dafcf625be82ed071fde0b24affce5fc8ca",
+      "sha256": "09baaaae8883db311ed262adba5255b46a06f5b6aa45f10362c55a7fe0c3f226"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/pipeline/pipeline.lock",
+      "size": 0,
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/pipeline.log",
+      "size": 3764,
+      "sha": "9aaaf922a81d308895fad17583664f69dcea5877",
+      "sha256": "3a34ecbcdad470e65ea1b80f57141581b59f5d200bc6a38f95796a4ba9239f27"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/rank_case_readout.log",
+      "size": 128,
+      "sha": "9757f00756917c2f4bbe75f6a77b280dcc573de9",
+      "sha256": "211c25e036cbce4d405cefbca273a6d49b0b08b4a4f91c89bd1d2f1c14b0fa92"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/report.md",
+      "size": 6786,
+      "sha": "62b0775f21ac7351bca192906c0baf98dbfc30be",
+      "sha256": "dd2c74a61011b5d92fccf2f43822d3bfb9d235c22acff603b887d4da520e2d9d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/resume_receipt.json",
+      "size": 214,
+      "sha": "542d082ba85c108c24684f468cd46262b6baf896",
+      "sha256": "ae8be8c6050dcd447d0a92503076a45aa9a38683fca2a216af1f2567947cf7fc"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/runtime_check.json",
+      "size": 1311,
+      "sha": "5d7d69fd4e3da76e3a4fbaf8aeceeda5bb005323",
+      "sha256": "be7856443c5fda3235325530e8efce5dfa36396a63c4f037d042b2f2707ca1a1"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/configs/module3_dress_quality_v2.json",
+      "size": 972,
+      "sha": "329c85ed53409e3d16a6fb2d9b2c996ea2985a33",
+      "sha256": "16a8d6cc71ad6ea51cf90f97a87a1cd88865d910eddbaa82f3b899e2635c48c8"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/configs/module3_selected_v3.json",
+      "size": 1807,
+      "sha": "d8a56a09cba1eccb8a4bfc5e2cd17cd3b8193f0b",
+      "sha256": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/docs/module3_dress_quality.md",
+      "size": 5058,
+      "sha": "5a6036889fee940e3352a18973912528413f3b53",
+      "sha256": "18ce148cc173718a64c4951f86a3c3c3a9119ab52e90cab391c048ed3573086c"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/scripts/module3_class_regression.py",
+      "size": 11266,
+      "sha": "7e698dba3a3970aa256b58ea71099b398695db72",
+      "sha256": "1d079aaae9e9ac57a516f90108d956ee789840847f9146de0e3ec5097fc2ec00"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/scripts/module3_dress_quality.py",
+      "size": 1504,
+      "sha": "e4bbe76946a3c2f0562cc38147c67e1879029f6c",
+      "sha256": "46d772f99cad5598999f1dcf45d0eeb150a955e7829ba702c8dd5329202f130a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/scripts/module3_dress_quality_figure.py",
+      "size": 5504,
+      "sha": "e2235412e7658a037efdc693267dc6be0eef4824",
+      "sha256": "fe435f697d7a29d362950f708b760bc8f26bab0480b333c970debe0c101c3c49"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/scripts/module3_dress_quality_readout.py",
+      "size": 9460,
+      "sha": "f417756f923b2229f571857868e82db4b020dcfd",
+      "sha256": "e93d1ba56a542dd2467b837ac8f7877a12eed3ec9a1e5c967a408a3447c9ce7d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/scripts/module3_grounded.py",
+      "size": 17743,
+      "sha": "a7a84abd57daf1cd77504f9ace47490c9eed8a4a",
+      "sha256": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/ap50_head.py",
+      "size": 10635,
+      "sha": "e651d8d1bf71d05a5d40d48c6458cd42e17bf45b",
+      "sha256": "8dbfea29f07cc2ac1b52cbf47b4145c1ae6ecc4b0f83c65c1fa048fdb30b650d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_inference.py",
+      "size": 10553,
+      "sha": "37b024893ee7372626ec31e883a678e4fb0e569c",
+      "sha256": "dc0490f08f7d351974fafb95c2899fb33c070a5bb63d025705f715ba8f2895fd"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_quality.py",
+      "size": 8460,
+      "sha": "843843e03b513558e8e0e56585768148310b96f8",
+      "sha256": "531bf9269a647e1edefedc3912d3b7df52fd78c763214cad728217c22114a349"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_quality_inference.py",
+      "size": 9905,
+      "sha": "acc91409028693508dcc39cd9538f3e285b58dc8",
+      "sha256": "73cf0221578065259a339e4688234bf232fafd29fe47ff2748c71f482b3a80d4"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_quality_reporting.py",
+      "size": 14901,
+      "sha": "596e4a1253722b169ed338ab8671c6ab7ba6d512",
+      "sha256": "b61d780dc206cb0548e931a48a415bb605577326e43d0ceda47b15e4195ec40e"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_quality_runtime.py",
+      "size": 3251,
+      "sha": "200f50295c34925195cbd686a2997696ad0c77cf",
+      "sha256": "8b5395410c298b00ad8ec5a005d68e30f8ed3ce4ccb3ce82fc49cf8432c10c1d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_quality_study.py",
+      "size": 21580,
+      "sha": "ac40b5e56806fe9855876fdf37a4558719e23742",
+      "sha256": "27dcd9347c4d6238eec2722ef83c0e84029e67ba814a6f53cdadcefad9534c69"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/dress_repair.py",
+      "size": 12620,
+      "sha": "3a5faea2744f6e96a2a7fddff54fe6389cd4780e",
+      "sha256": "fa07cfbb8fae13aaf27c6284e2f68e536449564d79c6ae85c110ed94ed51b79f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/grounded_segmentation.py",
+      "size": 17840,
+      "sha": "03b05f74dab1d067dc3055de1f51f217ebdba9b0",
+      "sha256": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/src/multimodal_ecommerce/regression_metrics.py",
+      "size": 7633,
+      "sha": "72f6b5f2fefe4b7daf4c03431e7499f5cff3d680",
+      "sha256": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/tests/test_module3_dress_quality.py",
+      "size": 7203,
+      "sha": "4bc787766c9978e04dfede221e01f28ac9024617",
+      "sha256": "7e0f26b5fb64721c82c87733e31fdd0db24114022fc2803841d5d379d725967e"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/vendor/hq_sam/segment_anything/modeling/mask_decoder_hq.py",
+      "size": 9784,
+      "sha": "1e365e33a0a34290645309a7df69acb51636fd41",
+      "sha256": "0a94dd931d905803ed15f8492d1f1fdf359553ae364d3d677be87bc342327013"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source/vendor/hq_sam/segment_anything/predictor.py",
+      "size": 11935,
+      "sha": "31458fbe31d92947896a662c0664c2e83def44e1",
+      "sha256": "d2660684f385dc28da5a08b002347479459e1dbd58d758a3e006d7d0847fa93f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/source_bundle.json",
+      "size": 2628,
+      "sha": "982070b24b226496340215c7a36ce936f87eb392",
+      "sha256": "79f8dc081185b9b7d2c6115e8969c391a7d50dea69a04fc57c08ba7eb96fd9cb"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/state.json",
+      "size": 82,
+      "sha": "a1b0df733d048f1c6f66ecec936acdec2fa041fc",
+      "sha256": "2682dcd3c3921379543e197b5abf24527fd9da1cdcd63fd9902bdac8090000ea"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/subsets/development.jsonl",
+      "size": 3745846,
+      "sha": "79d402fd5e93f9b021092e474c586a48462683fc",
+      "sha256": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/subsets/formal.jsonl",
+      "size": 37120220,
+      "sha": "e8176fb90e336d3d6897eab6c5cc557e7b948972",
+      "sha256": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/subsets/train.jsonl",
+      "size": 1110985,
+      "sha": "14f751654ecae53e0f1574566382c30437a86992",
+      "sha256": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/test_receipt.json",
+      "size": 255,
+      "sha": "27d7f345b36d9c3f8f809b74ab163e091a1f45d6",
+      "sha256": "5118f94835d8ad2339422243153ada08d006288541d46c0e4fa325b663585884"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/tests.log",
+      "size": 99,
+      "sha": "be32c0974ada445515bd9579cea9e6f26644d65f",
+      "sha256": "036dd0f10bacf65e1129ff3bff9a2d70513150a23ff0ab09be661b1be22ff1cf"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/tests.xml",
+      "size": 5284,
+      "sha": "12484d9cccf29324f63faa3936eb8b7e09632f7c",
+      "sha256": "8bad65b406a635e77029bb024b823ee0a2544cfb7db8faf2186059422604e7db"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/throughput_preflight.json",
+      "size": 249,
+      "sha": "26ffbb29e1dabbf6d949146163bbd910834a60cc",
+      "sha256": "5ea0a1473c98336c458f547407a42cfc29fcb38356c5de237744eb3eb1aa0175"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training/G0.json",
+      "size": 45279,
+      "sha": "69c6ebd00ec46bc7366cd6b6a576103351007a0f",
+      "sha256": "58aa215b022e6f8ba08550510bcd6c63fb99ba5ba10869b1f95663d9e4831bfc"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training/G0.npz",
+      "size": 47236,
+      "sha": "b439064431edd1223c3571b44845a8a28a9d12d7",
+      "sha256": "851777b0cfb3ca7b61774e18e38e1112bbb9233d35fd6e2990da8c828ef80949"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training/G10.json",
+      "size": 45279,
+      "sha": "a405f0bdf9c2d8532720b026899b56930e6d679d",
+      "sha256": "a1ae9de31fe886b4083b178981705321d80dfcbce0a14330b71d8e0df2d0357f"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training/G10.npz",
+      "size": 47523,
+      "sha": "affa88d954db17f57370ab16dbb232deae6a1646",
+      "sha256": "9ade91422f9d57e7def00fd44f6cf1126647a8d02a50261cd1b137d19b9692fc"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training/G5.json",
+      "size": 45279,
+      "sha": "4d9ecdce3ff445de0f2d441c57580dc6d51ef30c",
+      "sha256": "26f57c3cd919d42777d0255abc8b4006882d518a29164f5760df853f22e144d0"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training/G5.npz",
+      "size": 47423,
+      "sha": "7876e1c676149ea30e2802c1d7e4d8a93d57b49e",
+      "sha256": "b1a0c33f0f74732d4a265d79ae40739b4580339f30c3b34678f2dfb691f43c3e"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/training_reproduction.json",
+      "size": 482,
+      "sha": "d9fb46b083b993bf34fb3ea1bd86138b807114d6",
+      "sha256": "fc7129a81f7b8094dedc745636e7f742113bec119b3d1daee81cab60f4a65010"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_development_0.json",
+      "size": 1882,
+      "sha": "9ed12011a4c1c1e4b9e9a95c41ec3a5d038b8d68",
+      "sha256": "270eb55362e4fc055e8be569b8bee6c303a4fe1447f89acb42f8c2c3678ca4d9"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_development_0.log",
+      "size": 18079,
+      "sha": "770567d335f2de4279966010e33409b4e73d8e07",
+      "sha256": "1a0896913429956a70b97af5c18e4e210dcee012d473b4435c0d6a44899227b5"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_development_1.json",
+      "size": 1882,
+      "sha": "dcd85e8fe78fa5e2d47206f7513b40612dcb66b1",
+      "sha256": "b1be2bddceb948c8f97d8ba4402b77b6aa3892479b6eac3ac4e5250e4d839bbf"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_development_1.log",
+      "size": 18079,
+      "sha": "f7bf67942de6732f3d678da80d932ab8b24af52d",
+      "sha256": "588071256bae12ce21f73cb019e2087d33223ad1cf166d797a9b4f95bc622eba"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_formal_0.json",
+      "size": 1151,
+      "sha": "23f745e1bcd5e2af1b8489a39064ccf0a7072c24",
+      "sha256": "204749330b0fa453853820719d39766cc114b4a3ffc7b570acb5775db96d88d0"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_formal_0.log",
+      "size": 95004,
+      "sha": "795ec84e81bfe9ee13ea0bffebc8aec9502d75fc",
+      "sha256": "23f2e24d6f26d523ca9ada7696bf3ed44491b3351b43fdf8c4e3ec3634e0780d"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_formal_1.json",
+      "size": 1150,
+      "sha": "d149c005d99b5b2fc7b58c8745dc80bea8e32ae9",
+      "sha256": "4b1d70b69f994459d52272893b50d017947e07fea68930cd4b0cabd10c8853fd"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_formal_1.log",
+      "size": 95004,
+      "sha": "93ea160ffae3bceb256064de843d320a0a010590",
+      "sha256": "24756013f79e3e1cad70ebde07d51cfe9893ff7c1aab90a04386ed55bac0aa47"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_train_0.json",
+      "size": 1810,
+      "sha": "2b383265b212e7d2adbed89cf6768a15f571bf5e",
+      "sha256": "697380521eec72df6d0f0bb3fa67bf258f22d89df7d7e24c9a9c5f0ec2f9a830"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_train_0.log",
+      "size": 10440,
+      "sha": "db42448b2e1c3390c39f31c0b556103abc9a4bd8",
+      "sha256": "f3fd8627cd03a5309848d623f4e80061db02d1b181805028250a925bdd7a0d1a"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_train_1.json",
+      "size": 1813,
+      "sha": "dda3f96e2398af7b70e8de03420461323a17cbe2",
+      "sha256": "33238ebeed8abd32078371a0693885cd1854213a69448b519ae514612a4afa34"
+    },
+    {
+      "path": "artifacts/module3_dress_quality_v2/worker_train_1.log",
+      "size": 10440,
+      "sha": "53cf868247f431211b90409e5ca936d3a90d28dc",
+      "sha256": "021ae506597476714ad9ce81e5b9551ae2911e285c87df56ce1e6f9fd535a354"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/accessory_sources.json",
+      "size": 838,
+      "sha": "c6fc8245a8d5b19bcc16b0871d2d35ce9542459b",
+      "sha256": "b02795f0e60c0155b384d34db000a141905ba9b652fb91254e58ce47fce2753f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/adoption.json",
+      "size": 286,
+      "sha": "a7e8c4d21b152c95389175c5fdcdf5ee99617b25",
+      "sha256": "0cc23534823ef0127fc3a66003ba53a9ff5223dd252efbe7e0adb960b98b2010"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoint_3h.json",
+      "size": 509,
+      "sha": "eda8947d24c73ff49b73aae1403e0d496f06d5e8",
+      "sha256": "729ee2b2857837fe5cb24c90452d0eb38fb4d46530c965a3edb43265a932c436"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoint_4h.json",
+      "size": 354,
+      "sha": "90c78e7cac9432b1da6d4c291361e2d99fb70b13",
+      "sha256": "e21864716a0a8498bbf0304966061f62b17344a3876f64925b6e9c446b68ecf1"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/classifier_42.json",
+      "size": 1716,
+      "sha": "242207300e3860bf6accb562d4c671633baad615",
+      "sha256": "a1731ec59f59058624e5ebda23d59fa82cb314560e395d1c09e25b70230952e2"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/classifier_42.pt",
+      "size": 27691,
+      "sha": "863b9daaa2bc8422e23e4d341a4df25e54639450",
+      "sha256": "1425383220e33dc6eb1a8cc3a3f7676f2514466ad320f6183f68093d76f9b8d0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/classifier_7.json",
+      "size": 1714,
+      "sha": "c139d2472e0ac18ac0484abf4d7001a2bfc6d207",
+      "sha256": "0dd1a52d1ee45b000446518e4c9fd3eefc83a04bcc804e3195c05b868e6458b7"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/classifier_7.pt",
+      "size": 27665,
+      "sha": "51031ea70bdf91e18498e97410b5b59add269338",
+      "sha256": "f509d97fa11c2f434ea326e0ef7a1f71c23966ca7b561187c049d84bd7be6e3e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_linear_42.json",
+      "size": 1729,
+      "sha": "0fab89c099604a08b60efcc3c35f77b9ab4fdb1a",
+      "sha256": "673ba0fbafe36545716e31d33ac1e6e930c7385831df0f6877ac8743c1a84abc"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_linear_42.pt",
+      "size": 18135,
+      "sha": "f1ff5bf68cac7cf2bc0e5b6f408ebcf5eb920890",
+      "sha256": "e3ffd965b5c7592fa1515faa7f1bd8e6f1cf946208cee5195a49772cab01d377"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_linear_7.json",
+      "size": 1729,
+      "sha": "1606897e5118f081cd980eced300f031b5005bf4",
+      "sha256": "8dd4c1a2fc3888ce149c35ecc3f6dd27d4638175b3db3b4b74388dc2ec9f1fb3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_linear_7.pt",
+      "size": 18117,
+      "sha": "26830e52d20b168c523322153751148d9a0f5d3a",
+      "sha256": "eff6ae531d9b2193bb2b5a48693f755a7261acf30f5b29c3701c1730f4d13a10"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_mlp16_42.json",
+      "size": 1730,
+      "sha": "8347853ccb916ffc359835736e90c32888441d1c",
+      "sha256": "7d8e0661ecc0fde192d09f37ea21ec75b6132fd1a24f7f21019a18c3a7bc4826"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_mlp16_42.pt",
+      "size": 27141,
+      "sha": "7e2618b3424ccd90e4b379b1c3c419307247d34c",
+      "sha256": "2a99a4c54b475c9d1e46ba57c1c8468c677a5c528a2233cf547c6c2464e751d4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_mlp16_7.json",
+      "size": 1729,
+      "sha": "edb6326b146287cec12f59961203a6d3b82db0ee",
+      "sha256": "742c9092153a0e4c8a2eacb748c1894c2c240e81ea6ca68456e444860eed701f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/checkpoints/dress_mlp16_7.pt",
+      "size": 27115,
+      "sha": "ca3a972df5f4b8ca9e3a337c39b7b7d0c9058a90",
+      "sha256": "109660540407c416cb63b76f38f3fc6deb3cca3641c8afffa4c7dc064e171266"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/completed.json",
+      "size": 155,
+      "sha": "6110bd41a93fee97ab4889fc516e15a189aeeb80",
+      "sha256": "38b4dd4388bd197df9f665a7791d42c9a560be9ac3052453888303303a957ac0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/decision.json",
+      "size": 890311,
+      "sha": "618d4473b8fa29e2cdc4f77375ee0b42dd6553a3",
+      "sha256": "920a9db38c25fb3242e69029bce4007d7ba87304bdac942b89e92f033cb62fee"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/delivery_manifest.json",
+      "size": 2011,
+      "sha": "366c0f6b35b2bf59e1e9eb37e3b0732cbef79d1f",
+      "sha256": "1d47da65ad2e79bbfe267f3f5d2ef3d68a82674b6f76b93f6e621d4e54e076aa"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/development_candidate_audit.json",
+      "size": 15897,
+      "sha": "4ea884d3e0bf64a9ebe6d33a2fe6bcd9c032e6d8",
+      "sha256": "02acaf19b8b22a110a3a764a53861c208c286be29f098cc3744d4c0cbb7a7e3a"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/development_compact.json",
+      "size": 481346,
+      "sha": "f70d270ae5615b7d9dab044f88590eae8fdd4329",
+      "sha256": "1cde8e53f0a27c177e3382179b2a59d055746755763e234816908094fb4e1639"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/development_inference_done.json",
+      "size": 77,
+      "sha": "53e7664cff64586ae3d877c1b0c7f113214ca57a",
+      "sha256": "0a087e873fc2062c10f7a93c445afdee6508def5e043b6c5612c1129a531e969"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/development_metrics.csv",
+      "size": 446,
+      "sha": "8b9b6cae216eeee6078ae1933cc907a23230a8c1",
+      "sha256": "662131b388ea4e1d20f2450f94becb062605b377a76fa15809996847b6e019d4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/development_metrics.json",
+      "size": 474270,
+      "sha": "c0bef3a3a62e660338a0b36dc82fa5f8a086768e",
+      "sha256": "a087b0fa758881a0645d810fc5bb90d5501111623be9270ddbbd49d0bacfd3b2"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/environment.json",
+      "size": 601,
+      "sha": "db6f539355879d449ad9b74e770081a88c838e27",
+      "sha256": "a4597b41f0de6c1064ecb08f1201be78c5b1debf5ffeab63289025f44bfce702"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/bbox_metrics.json",
+      "size": 186425,
+      "sha": "e27352c52cb4d871cae92dfcd986a722f81a1ce3",
+      "sha256": "375b7b8290983032227352b5212f186c56192298ddd3c9b4e99e73a1429fd59a"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/index.html",
+      "size": 3564,
+      "sha": "f1d50604a8b17bd2896231de090084dc4cdc2c5b",
+      "sha256": "ade17e2db8c93933a016f248df0df6d5e1cdee36ceab679e9c86234b47826b3b"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/selection.json",
+      "size": 2229,
+      "sha": "853ca5f1a4e5651f8e217e45ce47ad622c674b7c",
+      "sha256": "72057436904c6cea1c343c71f3a4840087a94c507f4edc5b84b4ac2e0c24774c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_000091.png",
+      "size": 243156,
+      "sha": "bf86c5c3a740674114c3d30c6dca4d1af70c4422",
+      "sha256": "750d03e363591c71789ee20edfb48fc322ab6d8befbd0f534aa5061a9abb83db"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_000650.png",
+      "size": 345820,
+      "sha": "00dda506a816e5f012d4577d86ea9ae4237b4e00",
+      "sha256": "de738e825919c6bcc8185d607f867d9cb6cdbffc0ee6609c2edb1e3815cfeb94"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_000686.png",
+      "size": 235214,
+      "sha": "5f67d7ca75e188a09415e23968e5b5780651c946",
+      "sha256": "eab8736e85ddd83e395baf943abb2d632960a370213b673b29e346a6a94fb653"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_000709.png",
+      "size": 282789,
+      "sha": "0be5b589453e1ca401c08291c90035767552b41f",
+      "sha256": "ad2d8b145ba028864278513de455b9da1285fb0d267bfd551293f7131efbd64d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_000831.png",
+      "size": 475696,
+      "sha": "c90d259a15171f9ad8d24a221762c46627f47c77",
+      "sha256": "a28ad48c002d70a25e5df2d366896fb48637aba65ec468fa9d17cbb6b3acc88c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_000995.png",
+      "size": 317300,
+      "sha": "35cee155f6f66d2638215a3840bb1519a80401fd",
+      "sha256": "376022daafb8be5dfa551f14d940a33b05becf86e8891ba25e95c89f9703c796"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_001528.png",
+      "size": 279940,
+      "sha": "f7878f13b08c50a3444d0e898673ed56cfd17f38",
+      "sha256": "51b6f8e6567b26aabe4b1588a4be8258483cb0c7433a0c3412812408699d05e8"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_001579.png",
+      "size": 410759,
+      "sha": "e6a550a4821dfa5f4bda483e83e6743db3eadfad",
+      "sha256": "04af0bd136979e77aaa3acdd6bd79fee5dd617ce2b053668cb68791e45ec15fe"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_001600.png",
+      "size": 411716,
+      "sha": "777459953dd72b9b638258c7423c0ff782df6433",
+      "sha256": "c3e5980a4db0558aeb799699d7905d2e328acadeb52865291bf4353d90292f0d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_001999.png",
+      "size": 228550,
+      "sha": "12b9c720c4e45076e56f9f1b2f60ea514d445d39",
+      "sha256": "307ed5f6dc0f0c4ce59d24d97f55f33bf69e7ec25863368d61a49dbdc95484e0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_002066.png",
+      "size": 206600,
+      "sha": "1cf91bcbc071363c014412ea13dac52c63a3c727",
+      "sha256": "9e7d76eeee241fbcab6355c229860275ab09d805c1b38ae17f6d6b26f3663095"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_002362.png",
+      "size": 322133,
+      "sha": "20366f1b170e4e593c93d205e71d4a69a9d0c2e4",
+      "sha256": "65f869d3ad90d082cbc1c9c4987676a95ff7e5b6a75c498782c34874e8a75ef3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_003111.png",
+      "size": 393712,
+      "sha": "727950aca15c9e2e9410fa2bc81c2a6e0cd82f47",
+      "sha256": "c171c370a4be747273ef2c596ab75f68f0888c1be174715ce18c3c5cd2f4c880"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_003235.png",
+      "size": 440545,
+      "sha": "1334010e75cb05cb05128314343bb9f4ef704808",
+      "sha256": "194767ed1f55d38fca03e1b635b8306a60e0b416d0cd2a076af76147c2f54ec4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_003990.png",
+      "size": 394322,
+      "sha": "56f539fe31debb306e4c09a6ecafe0a3c722d1f1",
+      "sha256": "7468d1eb705fff4c1e3a4365740069afdc47abd77af216474b437b4da635192c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_004233.png",
+      "size": 271561,
+      "sha": "cf3f5dc3e0d999f1fca7a9b45d2bcbf69e9601e7",
+      "sha256": "0c3eaa98cdd1894e0bbccd0c156ff2324cec3094dd0b61e4caf317d80fc2cf84"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_005840.png",
+      "size": 351241,
+      "sha": "26a96cee95138c64eeca23046a7764394da698f2",
+      "sha256": "6f56f2723ec5217912b445929557239746267e2f20f9f3fb1dd4319e2523a254"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_007077.png",
+      "size": 201520,
+      "sha": "b39ba29d6b3ea5b6656d0a5defadd091436452d7",
+      "sha256": "32754d5783b03210dcfbce6292eb634fc1edf56de5c47e8d7b60c0a7e9c8f6f8"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_013766.png",
+      "size": 300574,
+      "sha": "ef878c5dbc79ec4da5936ee831aeaea00eb4adba",
+      "sha256": "32abc1bfa567feaa91f5d95d8631fc134ae27ef16d3dbe6be0d583e4b8e6ca6e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_017038.png",
+      "size": 246988,
+      "sha": "aa22c039c613c3458575dcf78ccd47f743d9b700",
+      "sha256": "2b386f722ab713aacfa1a9062dba28e550d27ed3ec43ab33373a347c1afe6f29"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_018318.png",
+      "size": 218506,
+      "sha": "a101fc071518e247d4afb73819d27762d17a6afc",
+      "sha256": "c7ad60213469d5420a2e7e25824d27c6d2d2804971b5b28fb3b095220041290f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/cases/validation_021761.png",
+      "size": 264699,
+      "sha": "b3b5cfccaad07a8aef3a89eccced3eb12617489b",
+      "sha256": "63a334ad2df8c87f225d02d6ceffae5bfcc8ae1a3d381e6cd79524b7d26f929b"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/class_changes.json",
+      "size": 3,
+      "sha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/compact.json",
+      "size": 962720,
+      "sha": "c344522d26c4f422fe8fa2114d1c5ad3e01e4545",
+      "sha256": "6fbb79f9f0efc9e2a1806807b305f2ab0bff0d416725b8c10cb890f098d4fc85"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/confusion.json",
+      "size": 2401,
+      "sha": "6eecb3c7206ec5d5a3fd71f0351c8a95aa2010b9",
+      "sha256": "d2101baddc3e1b75de36ed6fbc988c864550a5b7e6fe6cfd845bd7b7d2ed3038"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/dress_events.json",
+      "size": 200362,
+      "sha": "9619bbef0606baaf93f7d97041d508581d8594ee",
+      "sha256": "deb3bda6341fb083e1fe71c49dbb6efe39820487b6cc6ed64f122dc1bb41e912"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/dress_summary.json",
+      "size": 3180,
+      "sha": "13aaeb92e07bb812275a25d0430c2fa82145e7ea",
+      "sha256": "aecfbbb795cc3a0e2fafaf8077b76ed50d0b5d8b7a8a695780c460066b431753"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/gate.json",
+      "size": 466,
+      "sha": "806755cb6cff15a6b760ee1b3ff34009c09c7da6",
+      "sha256": "ec9f52c59743a742fb7b4223f18737087aeff1b054b7d2ea4630ac26c6b20329"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/groups.json",
+      "size": 2946034,
+      "sha": "8d51b4624b713e787984b079ba975b57e1668748",
+      "sha256": "d8538e0adb17afec496af1635bf83d00841dddf13ecec56805f7a49bf1d58a05"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/metrics.csv",
+      "size": 446,
+      "sha": "8b9b6cae216eeee6078ae1933cc907a23230a8c1",
+      "sha256": "662131b388ea4e1d20f2450f94becb062605b377a76fa15809996847b6e019d4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/metrics.json",
+      "size": 178538,
+      "sha": "dca8ea25df0e15b43f25d05659fd049befc2a9ad",
+      "sha256": "175d1995b7d4654efbbe7e25c2655945c93024374e0385ba94cd6c62f33bb14d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/progress.json",
+      "size": 64,
+      "sha": "e3af0774db3fa468ab620c31e8b7462d7728dd5f",
+      "sha256": "905bfe222a9b77346bba776a9fff328544c4e67ad01ac7513411517b374c1e40"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/index.html",
+      "size": 4951,
+      "sha": "fcc1e6938238af5ff0498670a9416a073c26f9f1",
+      "sha256": "10e10da61bae5895f2f8a453b6e88f75c6bbd5476f9a1c611f538c0a114c8e99"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/selection.json",
+      "size": 7212,
+      "sha": "a078908c80a81879a7d167bd0fcfa8291cc03ce3",
+      "sha256": "95829ae91f15f978215d42262655ec55060da374f0afd4644841b677d436fcce"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000044.png",
+      "size": 166355,
+      "sha": "5ecca5945d8a2814c583398a6ce3efa51d06c7ac",
+      "sha256": "85fc702d865679ab675f0e861fe641ab0ceae7a73a71461aeb25010236bf4858"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000068.png",
+      "size": 327891,
+      "sha": "71c360c222632aea0b4cc65564168a8041036039",
+      "sha256": "1c10240eb8092a513a53a4fe29d1c5d12d30d7e8dc20ca89c27dfefc2f4dde85"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000104.png",
+      "size": 680168,
+      "sha": "37e08af922db82d32aee8ffffac85ddccbc2c21f",
+      "sha256": "8650ea77ef34e23c0584e22eca1f7e9fec9dc1e2cb52d53caaa55206ced76ff7"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000106.png",
+      "size": 627181,
+      "sha": "ff86e21f78aef392fedb0a4d2be4c486cd86eb80",
+      "sha256": "c0a5c4d9071351dc43437f0d8109ebb5beb131b923fddb50cd01bac358c6377c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000122.png",
+      "size": 318667,
+      "sha": "90de52b7bf01ceb10506a1d7057f039c3431c157",
+      "sha256": "174523f0f27b28c69108f8c0a87c29c07e96e10a8ff278a9c424d40511e62292"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000310.png",
+      "size": 352843,
+      "sha": "d2862069a9ccdfafb115ec8f7e2110c9cd4fa938",
+      "sha256": "e9761bbd393239986ebca00eceecfde2e7e71ed121e705a5b2558daa88e3d674"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000378.png",
+      "size": 378818,
+      "sha": "fb1879d6c6617bafd22de67c237d91b959aae4c6",
+      "sha256": "f22cb42876ce218e510ed100ebe79ad806012f5dc6d3fe8a335ff805f2a18fdb"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000554.png",
+      "size": 311650,
+      "sha": "045515e89f286e07a94d5d787415681e3b0ba88b",
+      "sha256": "8f0a7106aa51adb4ff6efc0fad2936b329b64ced6549aa9c1b137ec924fe3747"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000650.png",
+      "size": 346320,
+      "sha": "8441e7803d0330f9b3d1236a5caf9f63cfa7fcd6",
+      "sha256": "e9eb8f9083623249d7eb26d05c2f049038e551c6d93c4e035455453dfd873ccb"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000666.png",
+      "size": 271551,
+      "sha": "852a22b1577398e1c9dc75b87b31f66549bd1d86",
+      "sha256": "f88a9de5f2adf5564c160a1e44b1730563e14b18be963440e58b7bfad784c167"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000668.png",
+      "size": 352705,
+      "sha": "e8bd4710fed176bc322505530c49a56a2d64b985",
+      "sha256": "40910c85756346a8795feebaa24106bd1aee5962bb61f93724ba4f7992027e3c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000673.png",
+      "size": 362999,
+      "sha": "c1f0e3047231e728733a92763106785512f9e5be",
+      "sha256": "e186c1ee394afec7d998f3534f709a8bef8213c739d05600c0db26509a350fe8"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000709.png",
+      "size": 283297,
+      "sha": "fa4b3d980c98bce5ebba1aa9ed8369b5a71143ef",
+      "sha256": "45655a3443a6aebd2d301bfdff741160126afe18ee4348ce9fbd91d7d54bc48e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_000995.png",
+      "size": 317707,
+      "sha": "419a8dbc511e21f17bbeb86f0c5704f441f71876",
+      "sha256": "55b655b6ecd532d1fdc7498f8a0e952c628a463eadca790eb64a220e2cc15288"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_001058.png",
+      "size": 289455,
+      "sha": "78d1a354c268c9911a14aa697da3cb81c23a8d94",
+      "sha256": "8c8b9edaf0d617801b357b586a0066f9af09c8a0b933300c44a93814c117855a"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_001579.png",
+      "size": 411239,
+      "sha": "8141139e081a2d5aa7cd06b569a1d4c58cd2d9bb",
+      "sha256": "71d25637e8275b0803f88b1424d6218958f8e5bc192c7ad9572ee18545c2b32e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_001999.png",
+      "size": 229002,
+      "sha": "fbb7c8011d5ecaa341d6c6e1e6cda9686269c803",
+      "sha256": "03690daf33a57a952ee054933ed09bb0bcc3e66a9c05ed1896db1d2776a04f62"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_002066.png",
+      "size": 207075,
+      "sha": "b9d04430373f662e9745f50287643850c3bf3a3c",
+      "sha256": "4a8e1a9ca0752037a5070cf492b458aaaad447a1a63e729c3b15124fbd75c4dd"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_002362.png",
+      "size": 322640,
+      "sha": "7c2671fc3123cfeece2a0245c6a6dfcb4359f4f1",
+      "sha256": "4f195ad4325863dd610255f7b02d4f219b9a169ea2f6cd80545b656fd058cd10"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_002799.png",
+      "size": 150802,
+      "sha": "866f84e915296ed34dfff0859cd1a6697c708380",
+      "sha256": "9ae36ff99be2c0cb962ab05fc5aa8f7f81b71b386efac9ea2a91e9746fb1d42e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_002910.png",
+      "size": 244510,
+      "sha": "4b5e34b6184d0fa23ceca72e869994a789ba2642",
+      "sha256": "7548e9a146e65dae402fc4510674f960a50a3c16f2df61fe0ad524de724e9b8f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_002985.png",
+      "size": 191817,
+      "sha": "a48a32543756de2acca816ea7f985ea5fcba4620",
+      "sha256": "7a7d9f75ca14a56332ec934b646a585a00fe861fb69f276d2a55475543173afc"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_003111.png",
+      "size": 394211,
+      "sha": "714eb66b37caf29f3b0bf443dd6158942073e1e2",
+      "sha256": "020aafff3b58dc5cacf12c3f2ca217486f26827d8c92060d8a5f681d516ca7ce"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_cases/validation_003551.png",
+      "size": 360130,
+      "sha": "43015b97e261fe193995bdfaf43c0162aa0262e8",
+      "sha256": "cb6ec1d643d1877aef0c82ae9d816942d4dd946f2eaa6bb15e5a2021f26f4f8c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/ranking_diagnostics.json",
+      "size": 98833,
+      "sha": "749e8e5f11cb636bffdd65a4729893704686b48f",
+      "sha256": "5493557a18ef70c8bff79fd5933120ffb8fbb428ecd60e4666ca470604ddee24"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/run_receipt.json",
+      "size": 46942,
+      "sha": "f37df1071585e17c900259e60a40f6a888a8cde4",
+      "sha256": "dac9b4d25e382461eb9bed9165d936d92848aaf0870804df7bb7d98dca6ed4f1"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/supporting_metrics.json",
+      "size": 1718,
+      "sha": "d2e162cc0471aaec15c2984ee9dab9cb991d4f62",
+      "sha256": "34e7ecb91e4a6fdd16ad874327fa7bb0cac6065c7c4d6b33cbe0fd822ec21ac5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/development/visual_review.json",
+      "size": 1817,
+      "sha": "29e67459cc8820caedd06ef00551de5195bfdc10",
+      "sha256": "979bb4729512cb2016da6afda494d84f5ff3e81c0a7d37ab6033f7a3fb1bb7e3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/bbox_metrics.json",
+      "size": 193819,
+      "sha": "3463d9f0bd71152aa8344a825299b0a9580630f5",
+      "sha256": "14582893269bd77cb257f54c5f9f2412e17e4f10115d1894ad63f82ccd1f4092"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/index.html",
+      "size": 5456,
+      "sha": "d6e3d76fcb8ae772fcc8af2245bcf578802c9eee",
+      "sha256": "f1358868478369e2aedaf000b45579c764b0fbac3216267c8ed6297701cd8893"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/selection.json",
+      "size": 3107,
+      "sha": "e169ecafa84a7446e42c9f0af79231af0b845420",
+      "sha256": "c2911230e4615558fb8e43230a2c4c0f343f8b145aa49d6bfbd218cb871391d5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000008.png",
+      "size": 238433,
+      "sha": "3a685af7b2802ac274564c62bdc24a1c88bc80fa",
+      "sha256": "4618fa8a4e57f8d2817cc0dec2cfcef2141807a347f6062466bc7ee966d396a5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000063.png",
+      "size": 282930,
+      "sha": "6b0a0a4ff5d9779cf84c2315d5bb3e649fdda570",
+      "sha256": "98d207e90dedfce8099edd59e62ecaa22b22bd70c26e413495398e568b08658c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000064.png",
+      "size": 321529,
+      "sha": "f52239422a7d8ee9ef75968219cf26b56046b324",
+      "sha256": "d154fab5cc2359bef8c122a8bd192cc296bf9bc9b316e553b50325141667e44d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000096.png",
+      "size": 326565,
+      "sha": "710291757a2ea318930a49efe52edb9af0774fdc",
+      "sha256": "c3cfd4789573df76cf83d35c6f99941197d9601621328097a376b833e1cce227"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000099.png",
+      "size": 241919,
+      "sha": "d1441272665c4b8b43d2c051a79ec9e5342364ea",
+      "sha256": "982b393f27f83b19678f80f74b0dd33ca25f35aea0d053f6d676cce23cfeeee5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000136.png",
+      "size": 209122,
+      "sha": "1c0b471ca38c7989c0f4e73bb992b1f4b223010f",
+      "sha256": "d452f7331180c322a27d3a6c16d6e4792d74906f96f42f578cbd5ac0835d3964"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000139.png",
+      "size": 335536,
+      "sha": "2cf1da2f6249c71197f72189f19fe558ec5f73b6",
+      "sha256": "fe163ce1da76e81988aaa5f4792aa474d30b7f429e2d5718a8ec829ceb99a148"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000171.png",
+      "size": 266692,
+      "sha": "a302d9b35a66dc328796301ddcd620ca9abaf231",
+      "sha256": "3b7a7429659c760487d4d0b0a4e84dd9581356b978f3216f5e369d594ffd3e40"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000187.png",
+      "size": 251080,
+      "sha": "b3abfd11f140e6fa9018d7bc9801d93689b4a2d4",
+      "sha256": "2ebe0ec0874da319e972c29a3f26af8d8bd944e7eec9c9256b1f197fe1e598de"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000191.png",
+      "size": 286932,
+      "sha": "9ccf180db264b5580c1828d43487ff3a7feeeea8",
+      "sha256": "476a7b875d6af84fb88caf7bc82d7f5f7d12387e4717448dbecd0e84f2adfe8c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000216.png",
+      "size": 203168,
+      "sha": "28fc0648008c39dcd0bdfa3afb53a05d38b7754d",
+      "sha256": "9904dd544d3250cb97746ae4d626c7617bb2448eaf19b7904e900e6741eed6cb"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000244.png",
+      "size": 224067,
+      "sha": "d4bd26737f8c727c43a0e3e59750d638290eda4f",
+      "sha256": "24a4016f10eab1b3e8ae389334f699543606476e77d7d2070744cfaa1b398687"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000247.png",
+      "size": 489369,
+      "sha": "a04c9bed266bf83d184958d898dfccd78087bf82",
+      "sha256": "d3c7af402b5d7dd795344d1ea9ed472044f7116f80c9debb8aa52e848c1bde84"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000302.png",
+      "size": 358376,
+      "sha": "44b2da24f54f7c9ab773cfde05a60eef46da93bb",
+      "sha256": "2e8c4a4f4bb1f0490d1278f9a6e33f05030d3b730d67e92ebd8ab0bc83249b7c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000839.png",
+      "size": 317906,
+      "sha": "3627fc189826027b5cd877e04a3a98527bdaf6c8",
+      "sha256": "a8119b305f4af9bfff62c75ce24adccc8d85ffed96f8a61955947107aa4e18de"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000874.png",
+      "size": 305940,
+      "sha": "001701db21d5f3642b8834ad21b6d8a770345444",
+      "sha256": "0c43c8e59a7141d77a456292d05abd8f59c3c74df0ac82db30fbf3f6b92df09c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_000993.png",
+      "size": 298664,
+      "sha": "78c3abf88cf8540528fe46cbd56f26744ac9ffad",
+      "sha256": "b877e3075e90495eed232c68f001686e2e8de96c1b3e6e6b0535b17ecab189e4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_001028.png",
+      "size": 203285,
+      "sha": "3e5f72f311c5b85a253906954bd786460d7a48fe",
+      "sha256": "258a71324c0d33344d334b0aa99fa1f6acff57cdc7bec5177dbd4c4c9ad9b9f2"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_001293.png",
+      "size": 353929,
+      "sha": "ac5c793a80419d37aff67f5d169f6a5dbc23d58b",
+      "sha256": "85eadf5f3778dc740f4b716338d36dfaa6ed1eebe4b0fd2b77cd015a9f462c9d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_001397.png",
+      "size": 229410,
+      "sha": "09ec74fa47f1d76a7e4bd85e3649507c8d32966b",
+      "sha256": "c3e941f4be5a3b353219980a6ab41e332a14276cf5193968446c584a24f21057"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_001872.png",
+      "size": 196636,
+      "sha": "803c31946301c56eee50a4bcf67495ae60ef216b",
+      "sha256": "3318d49c998085e6dacb21041017d4c56e79522b081144899351921e61938488"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002196.png",
+      "size": 229880,
+      "sha": "d97dd294e97c15a15cb00266f85f874e0503daff",
+      "sha256": "41232e5dbfb34db8828b4b181726d21a51bdc201fee37ec31832dfd99aa0774f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002396.png",
+      "size": 214314,
+      "sha": "b3ed59fa2bad111e30f385d5864348e5b069a313",
+      "sha256": "6511c6722cfbd372822913e16875c49be4442a9a2df4f4382c5b4a476c9d460c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002427.png",
+      "size": 301048,
+      "sha": "cd4daefe8ed4ec3c0593a79f8b50a2ed8eec2791",
+      "sha256": "77be94244fdd6cd5e8eef56af752895c29f7c9ef94626ff5bbd40b650e9aabd0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002750.png",
+      "size": 295103,
+      "sha": "df695eb470c72217d21e06cd12ae9f2a4448f2d4",
+      "sha256": "679f70905a493552c76d677a7a81c37a90e9b47a1f70b4edfeea55be0b587a4a"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002755.png",
+      "size": 236699,
+      "sha": "11db46df2cb926580372950c82340c8282d11237",
+      "sha256": "30c158640131aa6f4e3e6ac5702b9497f70672731ef2132b9aa91eb905025c91"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002989.png",
+      "size": 283441,
+      "sha": "de00edf2d8e63d42b6d20cf3a5bff9eaed09380b",
+      "sha256": "4d5180c66fa7cf44d94b5696b2f78fba4a551c6485cb0c5d494cb72cbec003fb"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_002997.png",
+      "size": 270494,
+      "sha": "8757d81e82939af934486bbe2f5ffcc2eeed6b9c",
+      "sha256": "5acb59713319e8fadbac264d2061ba67fe2d6eeacbe86ef9f34457e2b9859208"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_003305.png",
+      "size": 196964,
+      "sha": "802a64fc403f62dfda74cba663e194d4e599ea44",
+      "sha256": "01e79235fc4996d68419aaccc040fe104d74518a57ca5dfba7ce28df790e119d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_004224.png",
+      "size": 210429,
+      "sha": "df9fdf295bdaed43b23d135ce7753edd02805ad3",
+      "sha256": "f63ec6144d633b9aa0138de3831f3231a7357eabbce1dbc12e37dcd88364f17e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_004606.png",
+      "size": 226058,
+      "sha": "007bbc28913b72f3d78178c00e79de0428ea5fc6",
+      "sha256": "1d8aeb07e32ba44592c34fb9438477fad5a2850c9c4b1c2803febbaea82feec0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_006110.png",
+      "size": 204258,
+      "sha": "ab183867855c50d5ad9298a2e5a1e01f5032c2a5",
+      "sha256": "e489989ae1d3b6f9f8957be2fb249d36a9d044ba4170f98875ebde918657a4f2"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_006676.png",
+      "size": 398507,
+      "sha": "ed110a78b612803d00961b1ab0f3233d4ae5fed8",
+      "sha256": "9a66b4b785f3823b4b5ddd167e8946b93f613f53ccb7ea1e095f14db41e4488c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_009260.png",
+      "size": 320121,
+      "sha": "b307c85141415f742196814971a33291a08323b3",
+      "sha256": "1578480074cef2428b88ea803cce1ee6624a83e93934944bc8a812b96c66eeeb"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_009301.png",
+      "size": 290332,
+      "sha": "9f96fe6c327d95b7213d21a6eeea72d6a87d7b1f",
+      "sha256": "11fa7623b48c101ed7ae2cb880b24519e6d14b61b53f4ad0bbe2f2ed29648ba4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_016425.png",
+      "size": 270995,
+      "sha": "9304b59d2f4a4c947b7e13e3a263c6da9e067d73",
+      "sha256": "1da16c7690c71874b49b2549931826fc9dd4b572572f13e1f2ed415966eabaf0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_018087.png",
+      "size": 173607,
+      "sha": "d59aa6d07a950a21fa669a43ab1f23afd3e3aeb5",
+      "sha256": "ce8a788cb517e51c39817a04c88553f2c0f0f35bf9eecd48902b1879794b7bb1"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/cases/validation_025118.png",
+      "size": 214841,
+      "sha": "e1927f4540afa57d5d08f2e77615a1b55833d094",
+      "sha256": "19a38fdb8545c09dc6b5ead1e4ec66492cb87cd6bc88e964d42494cdb1cf0684"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/class_changes.json",
+      "size": 3,
+      "sha": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/compact.json",
+      "size": 9512842,
+      "sha": "2d4a0694f8362e62f1b06fd4d21fe8ddebf32339",
+      "sha256": "f94cc9cf694d493f984e7e097a3b8798ce8c562807fb838867c4cb8285066439"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/confusion.json",
+      "size": 2479,
+      "sha": "af83e7dd2d0dd0a581fd44bdc187f317859e7f1a",
+      "sha256": "f5212de176b9bfba17d91769b14cdf15a18f2a6c81f30ec4cf541ccbb42210c5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/dress_events.json",
+      "size": 1981440,
+      "sha": "211aa2f9f9586e38d7f81996e3af7f61736b3888",
+      "sha256": "9f6730253daefb14ab7925b745053a1dd8b9a614834c9ee2228ef055d791af22"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/dress_summary.json",
+      "size": 4082,
+      "sha": "4399775556a2dd21bbee80407fe79d4675d8be77",
+      "sha256": "f34a93d05858b171dc756d500cc25d5d026fe4fe31d4ca3b88192155e08c0dd0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/gate.json",
+      "size": 465,
+      "sha": "5d84899fa8aa058f002cc435e8032579395a78ad",
+      "sha256": "557e7389f631ba6884de2db4e6dbae59af8839771d265d74e3c79e0def50b2ff"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/group_metrics.csv",
+      "size": 8891,
+      "sha": "c98b1a006b2d5ba7349301f4c7c7e4a6a000608a",
+      "sha256": "ce35353e01dfc4020345445592218db2b9472dd9f161a2105bea79a7be654de3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/groups.json",
+      "size": 3141442,
+      "sha": "594255751d12e504480abb5f08680d9861360091",
+      "sha256": "f35b2b4ff9ca2f814a845e2b5375e2683bf9beaa454e448ba753d3f955d58bb9"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/metrics.csv",
+      "size": 458,
+      "sha": "e79c19305225502e3c39685e91e964ee3ce0b1f6",
+      "sha256": "43fce558796db95541bc28623ae5c02403d2e626e0cd631493050ae94ee21c7e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/metrics.json",
+      "size": 186820,
+      "sha": "077b61217c066b281c878838d391cce84cb5cb7c",
+      "sha256": "e1c1e1c389c29dbc2ba5ad0dd8f639f255f9e32c73850b52edcf139d4b1ee331"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/progress.json",
+      "size": 66,
+      "sha": "12fd6000a3012d34a8aa3402046f0f73fd5e04d2",
+      "sha256": "0fb45d7191ccb6777a549764259f48a70c7b34c82ad5e6f53d67f03c3f1d16f4"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/index.html",
+      "size": 5002,
+      "sha": "b5afcd033a2aad444b408df30bc9b5275925a820",
+      "sha256": "22573c529be39eccd2275e7b5391fee05ca8205ca17ccbff11c51121d73b542f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/selection.json",
+      "size": 7266,
+      "sha": "890ed58595e1358eb6a7f87d21d42a52166da265",
+      "sha256": "b27d30c36d2ced1e2100ef00a7c4735ca2d9b172dfdf71afb3500713007e5fb9"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000008.png",
+      "size": 238761,
+      "sha": "70cdfeb4aa313e27640a0cc468a6f708784933aa",
+      "sha256": "1d3476de2cdbf71c0502b8d16a61dd22f58f3b685467b852e508458032f1fa28"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000050.png",
+      "size": 197462,
+      "sha": "73ff65f09617e7cc51ab4a74aa36fe2abd7bb0e5",
+      "sha256": "49e2e510c4359939639f69746551597f5da4edec18e195a9a2aa740efee7ccc7"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000064.png",
+      "size": 322003,
+      "sha": "f8c0e4310e0ae675630173f394c9a2462f8c008d",
+      "sha256": "0de7aae20f7a21fe9793bb0a543f33f22989db32e6792586ddcc43b066659932"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000072.png",
+      "size": 334227,
+      "sha": "53c3873c0417124f89f7ec54421c530d208427ef",
+      "sha256": "93c1e82d8f76a52d631cab623e1594e0d3fd5679e01ba132ed3177f8cc10ba36"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000110.png",
+      "size": 388048,
+      "sha": "12eac02f974c76a2c89adccedc5409a78ae4b9bd",
+      "sha256": "e79de9d28784008494ff45838e09987a34ae92cc5cffc5ef139d1ab0c40abf35"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000112.png",
+      "size": 145729,
+      "sha": "4c81c77d41649d0113fdd460d291dd3d3e038b59",
+      "sha256": "937aa2b50a09fbe792290d954d91b73adc3cd2f5bb5a58a13cc02046e6065475"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000121.png",
+      "size": 255414,
+      "sha": "9eb02d1e087baec5f3e10e8d9d1cbb15e139b010",
+      "sha256": "b8dc18622f2ff632bd5d3305a118b887b76fe86017f0bf2d90645106bf3ec2ef"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000125.png",
+      "size": 253270,
+      "sha": "6bef44a4425aea6a13b7557068bff7a7c392db68",
+      "sha256": "07969393ce624d2a776a835aedd9102198386e92c930b0ebd0952698964e3e67"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000126.png",
+      "size": 287170,
+      "sha": "d2f2d4fe85883c565982ab293bbe8a7ccb7abdd7",
+      "sha256": "2aae498ae9758f4ba9d9ff59238392429d1cc59bb6fdc0345c0d2e2c8f66f728"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000171.png",
+      "size": 267139,
+      "sha": "93900d2c1ffbd7ca51a84338b26b68252e3ffa43",
+      "sha256": "d5c0d918c0f8025f55867eec39fc7ad33847504053cdb49614561b193b4864cd"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000173.png",
+      "size": 359245,
+      "sha": "075158df2c38fce2dd1a985d2d7e2d5331024ded",
+      "sha256": "b40e0e5bf1b1b6f18b4c881370418c92f5713aa29055f0fc3078bc66d5894ea8"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000187.png",
+      "size": 251570,
+      "sha": "4ec251a45f7386f22fbbaa37bffe23f4f6b11538",
+      "sha256": "8dd06bd76c6eff1a58315cb036d1b8314328835609c68b0a5ba1e17de7fdeb56"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000191.png",
+      "size": 287180,
+      "sha": "a06312befb6e73a240cee69f7488072dd1381357",
+      "sha256": "7ef3e2ea9d88b9cf8ffa01dbd586fac9a06a22e9e37d039042954283b514e00e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000247.png",
+      "size": 489877,
+      "sha": "1e229e49dd08f7725650b88c218102eb09250737",
+      "sha256": "40f2a0436eeb199b27d8d59d14880a0d153e6e6397a4dae01904dde8aff9d17b"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000262.png",
+      "size": 298271,
+      "sha": "82fbdffcd0f46500168d787a9f3ea4815ab2cf1f",
+      "sha256": "0c19eba5af6d691b88392b42b6b598cc8c43486f484f0ed4c5197e217bda2766"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000302.png",
+      "size": 358863,
+      "sha": "bc5ca51d8822499916a429a5a4d0423bee065052",
+      "sha256": "57fdf59b4d3f9290f18e7a1cba87d588f544931701bd30091a56acbe3d408db6"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000313.png",
+      "size": 387569,
+      "sha": "2d11932d22ea2a9fb020b17b0a6da5b08a95f904",
+      "sha256": "39240b355166eea1aac3f4327b0eb9dbba2a6da13129eb2728559a12b4819463"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000318.png",
+      "size": 373778,
+      "sha": "b2ea2ea2a5449eb6fa3454ddf3ff197a04d78e39",
+      "sha256": "4614a4724580f319be8d33407986830f2f54e8701948761cf69c905ce9720b42"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000320.png",
+      "size": 399604,
+      "sha": "7613d34db979870f39d98230859852cef4f643f8",
+      "sha256": "3eda5f159b2d8481a7b8e9d7a85c53c3506b4af3fa347750cd33cbffbf285cab"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000445.png",
+      "size": 267202,
+      "sha": "6cf130dfee1f8f7649b134fe6d6167d3bcd73c44",
+      "sha256": "f9e97820c374dbd9f574b55b661c0799f0a5957ff0706801160fe200d42d0e85"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000466.png",
+      "size": 288835,
+      "sha": "3dd481e283ae92f4f15b012712fe61a202e08dae",
+      "sha256": "1e98de017be4c1d3c8157645c3a607b5207df55e34ae7ae4a566b6a1596de227"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000571.png",
+      "size": 273586,
+      "sha": "fc60a3dcedabf2ac65741e04c20aab46cc5f489f",
+      "sha256": "77a1c13f3871d6d357c8a30056b4ea72f8131a3fd8d71c79c3adbdc9d966c3a8"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000572.png",
+      "size": 273215,
+      "sha": "61155a60158fbedd7de40aea6130a8fcd0fec186",
+      "sha256": "06bac5a28993b874337bb067b17822611cb546cd98f3bccf36b5c0e5a80c67f3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_cases/validation_000723.png",
+      "size": 321253,
+      "sha": "a0fd09873d3c74bf2f2490af0adc381a33877825",
+      "sha256": "92de6002d235fa69abecadea91df21439103ff8798b3ef536597939ef201f3f9"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/ranking_diagnostics.json",
+      "size": 98634,
+      "sha": "8eee2f55630a6dcc9b3f63dd83726cfdafceec9e",
+      "sha256": "f297e91dc16b8b63b4c4018c5273e652dce5f6d8c890132ce5d1cab9e8f87639"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/run_receipt.json",
+      "size": 465447,
+      "sha": "6254f5d1fe16809f3d5d2dd6f2793b2a27fb30ad",
+      "sha256": "658cc47f5032e7f6b1143f525a8ec8ccd4ea09e98be2ec3e87826c16b108ccbd"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/supporting_metrics.json",
+      "size": 1729,
+      "sha": "fe2c67df0a274f78de5f6e90c2a952b32b262158",
+      "sha256": "cebca33815ef85d067c70bdbd84091cb9fb89c84ddff5d5322fd4b7317fb0bb3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluation/formal/visual_review.json",
+      "size": 2432,
+      "sha": "d177fdd92dbc68d107eeb55257cd2eaae49c9efd",
+      "sha256": "83ce3e6ee2e99552318d7b2833513cdeb559621fa70d628486fe14a4de1f9fb3"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/evaluator_smoke.json",
+      "size": 187,
+      "sha": "a625c97b06df11e6adbe2a27d44c75b56ac16a98",
+      "sha256": "37f3d850ed673dd263dc0e962cb77787476d10f817aca8ebae456a531c9333e0"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/execution_timing.json",
+      "size": 675,
+      "sha": "018fd61a1f362cfd7e3dde548b16143284cdb7d2",
+      "sha256": "8d3ead7802d0a34d03dece02896b0551d93ad60bb9f066bed1ac3e8075a54707"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/experiment_protocol.json",
+      "size": 1331,
+      "sha": "ead6375324c11bddbd49a751307caf9870ec57a9",
+      "sha256": "c007cc8cbbcfda251ad135bd52c42375e7c648a02d11fa2c05df9585c4f82866"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/forward_integrity.json",
+      "size": 566,
+      "sha": "d8bdd49e60d25baf49df3a32325adcb0d6a5d739",
+      "sha256": "107a48ecd974c51d5036ee94365bae5f9ce6b1844c2dbcb53398fe3689848044"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/inference_protocol.json",
+      "size": 9182,
+      "sha": "f8bf229d512a989eb429dc8f496fa6170807d16e",
+      "sha256": "73e0254e4c1f72f65287b48f9a9f539508f6554527f6382066ebe4cab1f716ee"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/parity.json",
+      "size": 1376,
+      "sha": "d7671728cc9eb3f8a79d70dce38839a0de86087b",
+      "sha256": "8b57208e2bac6337d71d4be9c16b843b4fe0d8d1d0695a623edacfcd7e068a1b"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/pipeline/pipeline.lock",
+      "size": 0,
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/pipeline.log",
+      "size": 3774,
+      "sha": "c2f627bec7022f46848c5045e83af0b0f4a1ae05",
+      "sha256": "04fb062e8976e4b8eef9b0007c422394b18ea37111bce5863874e545a9a2f67d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/public_runtime_check.json",
+      "size": 967,
+      "sha": "7f7d1ce3a5a12099ba336d8b165c02b1da305055",
+      "sha256": "96a4dadf0b61e06b2a9642122e815276613e3bdf4227a179dd37c22c80489347"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/queued_controller.json",
+      "size": 174,
+      "sha": "2279446ac2fc143fcb741e2527a6e8d33956ec03",
+      "sha256": "454844eb0c3d4e1820498eb19cf56504094d5ead7e53f3ac6dce069c461d8f4b"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/readout_receipt.json",
+      "size": 368,
+      "sha": "1fcffc3a0794a22f71183f90d20f63875f6aa4d6",
+      "sha256": "1abeb49b43321466cd98d0433e7eb879ba6e66b15e41f9fbbc23eba638f40664"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/report.md",
+      "size": 9356,
+      "sha": "37002ec03584fab8ed00f489ef95ab0bc74494b2",
+      "sha256": "3d84974e7dbd02e7c22673eda95b5994bff7ad57bf1a45685c61c8cd94f88999"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/resume_receipt.json",
+      "size": 229,
+      "sha": "cd5cc809b339ecce4fd6523f4e5a252eb35cffb5",
+      "sha256": "49d31b1e9915238cac40f6f70c9fac7d286d87ba4d9cc927da0f6538f827f4be"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/runtime_smoke.json",
+      "size": 1865,
+      "sha": "cf06fd96db4d2ffe00ff0910809b1c566bcd4b10",
+      "sha256": "005ab87499936b60d8c53d1e63972e632cc15b664cf33fdacfa4806d6ae676ae"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/configs/module3_accessory_preparation_v1.json",
+      "size": 1003,
+      "sha": "1d1ab4ebba0c223b164c62be05a4de3174fba85f",
+      "sha256": "737ff2084a4fadaf303c0639e4a07133ef02b6737b0cb50076838614e9c25331"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/configs/module3_dress_repair_v1.json",
+      "size": 1250,
+      "sha": "f2a71792adfddfa660b7eff9dac44d662efd4800",
+      "sha256": "ff0aa953ced771f5537b610399f43ff32ddbe4ac6008528f2f8384750d4c540c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/configs/module3_selected_v1.json",
+      "size": 1078,
+      "sha": "a8b9ece902fc80469382a985d47c87dac672158a",
+      "sha256": "28db53cd148450495bf83f2e304f954a6f4c65cd5f07924c2c04765a342ea111"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/configs/module3_selected_v2.json",
+      "size": 1634,
+      "sha": "21220cb7294630d0bd72ff2a22ed08e8f321f63d",
+      "sha256": "82db3cf28bc29527d6c4583f086350264fcd758470e957826291c13796e80d5c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/configs/module3_selected_v3.json",
+      "size": 1807,
+      "sha": "d8a56a09cba1eccb8a4bfc5e2cd17cd3b8193f0b",
+      "sha256": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_class_regression.py",
+      "size": 11266,
+      "sha": "7e698dba3a3970aa256b58ea71099b398695db72",
+      "sha256": "1d079aaae9e9ac57a516f90108d956ee789840847f9146de0e3ec5097fc2ec00"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_dress_candidate_audit.py",
+      "size": 5143,
+      "sha": "2e0519d2c2b0cf584fc3bd7c9a62bd06fd0e6eb1",
+      "sha256": "071a0e7e8b113bbcf968508403ffe97dc4058a30ab5e65876ff1eaa3ac29b220"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_dress_rank_cases.py",
+      "size": 6649,
+      "sha": "1217b805a98739031d91b7c5db7dddec9973f971",
+      "sha256": "b6a9c047976ac0f678c1acaa75a6e6232766cb85f9194b3f8af1145ea98ea313"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_dress_readout.py",
+      "size": 15770,
+      "sha": "eb605c68d220de82eb0484eda6d2fd6fe91a735d",
+      "sha256": "2b0151500829ffc21687f69e5941a2f87f75faba2b2349617fe2486c34aeb0ff"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_dress_repair.py",
+      "size": 1681,
+      "sha": "6d824923d37b45736c4350ee888cfe3fb9e8cc0d",
+      "sha256": "da7cb27ef58baa5496c5b52bb7c3aeedeccc52da87dc3a384f82bb791b064e3e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_grounded.py",
+      "size": 17743,
+      "sha": "a7a84abd57daf1cd77504f9ace47490c9eed8a4a",
+      "sha256": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_grounded_prompt.py",
+      "size": 29070,
+      "sha": "70ccda6a3b548e323a70a4db266d738de66f3a68",
+      "sha256": "bae2ad61fdf9a71cfec9e2304aa8f4281fedcba129819652e2919b37e82db895"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/scripts/module3_selected.py",
+      "size": 2333,
+      "sha": "14e3139f557325e3107545930917dd1b6b1bb296",
+      "sha256": "7d3f2824d76315e1f91008420cf42ebafbff9c9c0a7ad2af29ed3b8464f1d38c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/ap50_head.py",
+      "size": 10635,
+      "sha": "e651d8d1bf71d05a5d40d48c6458cd42e17bf45b",
+      "sha256": "8dbfea29f07cc2ac1b52cbf47b4145c1ae6ecc4b0f83c65c1fa048fdb30b650d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/ap50_run.py",
+      "size": 16328,
+      "sha": "19d812a0ad7599f5709fcf05fcebed948cf72d35",
+      "sha256": "02d2727e95b7a141a35c1543dbd443e664565bad4be0505b915e8e6b06c5e45e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/dress_inference.py",
+      "size": 10553,
+      "sha": "37b024893ee7372626ec31e883a678e4fb0e569c",
+      "sha256": "dc0490f08f7d351974fafb95c2899fb33c070a5bb63d025705f715ba8f2895fd"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/dress_repair.py",
+      "size": 12620,
+      "sha": "3a5faea2744f6e96a2a7fddff54fe6389cd4780e",
+      "sha256": "fa07cfbb8fae13aaf27c6284e2f68e536449564d79c6ae85c110ed94ed51b79f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/dress_reporting.py",
+      "size": 21213,
+      "sha": "7c0cfa8279a2b70bb7869a987ae2bfc589288414",
+      "sha256": "9a84d260a438d472475371d835ffc4bc341459a2de4c0ec615a616c85e38083d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/dress_runtime.py",
+      "size": 3148,
+      "sha": "4834efb994aa6e23db9302067ee03db62c32fd9a",
+      "sha256": "9b9a97c20c62a69d15a315144b4de8a5fbd5ddfb6090389125877a1a0fb3a11c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/dress_study.py",
+      "size": 29587,
+      "sha": "b9aed0b92f4c3d4c36d8c801d2e33dc192740c03",
+      "sha256": "c2e36be2d4af6b81f14583daaf7ad5ad547f7e4412b2177952aef131f640a751"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/grounded_scoring.py",
+      "size": 13606,
+      "sha": "4c28f2e48df090169e57ca4139a99299cb5135fe",
+      "sha256": "e9803e2833b879b355ffca0857fd79809e2f6a00f0e2730e010f975f80589235"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/grounded_segmentation.py",
+      "size": 17840,
+      "sha": "03b05f74dab1d067dc3055de1f51f217ebdba9b0",
+      "sha256": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/instance_accumulator.py",
+      "size": 4196,
+      "sha": "43677d1169b9d6814579ddaa75dafcf262f31f5b",
+      "sha256": "d48a2d76cbe00b8afc19d2de479daf977a368d989c1812fd3bc54e16ff8cb957"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/instance_confusion.py",
+      "size": 3098,
+      "sha": "0f4a1d7731d384b517b5f5647289ee02873a1c1d",
+      "sha256": "52d4755940de54aff5fbee89bb04a2304f1da0b71d3e453e6f5165fd4c2b9ea7"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/mask_mode.py",
+      "size": 9961,
+      "sha": "24d743f6291a480f4b9f99c5a2a6b84548566338",
+      "sha256": "2508087bf726e68551b223f131aacbdbb271cabfebf29ba2f0980aba6266d6c5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/mask_mode_run.py",
+      "size": 15678,
+      "sha": "2969fbcc9ed55d3c144394b99f05b93f2561c8c8",
+      "sha256": "6fcc46b759c136f1845982c38d85c4b35c5576b9727cdf2695c552d130cb9ead"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/regression_metrics.py",
+      "size": 7633,
+      "sha": "72f6b5f2fefe4b7daf4c03431e7499f5cff3d680",
+      "sha256": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/segmentation.py",
+      "size": 8768,
+      "sha": "9680bb923422a33fa852b03c843f736dcecdabb2",
+      "sha256": "c06505deb77341f3254b9b4b90e6a4586e4031c02f9d2628c6717342462e2649"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/segmentation_release.py",
+      "size": 5256,
+      "sha": "66603c2b24e08a97584c0a1945e624d68eb3e337",
+      "sha256": "de81174de662315761ed6ee0dd9657aabbf34365f654bf6168d294b3e9e22308"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/src/multimodal_ecommerce/selected_segmentation.py",
+      "size": 3314,
+      "sha": "2675028a2dd39adb6b75fa542ed68dc1a9743fc3",
+      "sha256": "ca5341762a1f80c54975bf6541be453ac9dd463747012fefb58651d854d10b67"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source/tests/test_module3_dress_repair.py",
+      "size": 9333,
+      "sha": "2175afaa7876f4ae98bc3ef5c7177b3e2e00e8ce",
+      "sha256": "90451eefe5b82bc0a91e96b1ccf2d4bb0eb5c6ab7e9617a53ade7d7ab7afecb5"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/source_bundle.json",
+      "size": 3690,
+      "sha": "544c4cf8fd1143473348ab3494b07736fd7535b9",
+      "sha256": "4d5e47cd624c0caf072865369cfa549b621eea7acf551af0bc9379e5a78024e8"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/subsets/development.jsonl",
+      "size": 3745846,
+      "sha": "79d402fd5e93f9b021092e474c586a48462683fc",
+      "sha256": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/subsets/formal.jsonl",
+      "size": 37120220,
+      "sha": "e8176fb90e336d3d6897eab6c5cc557e7b948972",
+      "sha256": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/subsets/train.jsonl",
+      "size": 1110985,
+      "sha": "14f751654ecae53e0f1574566382c30437a86992",
+      "sha256": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/test_receipt.json",
+      "size": 212,
+      "sha": "72bf4e061f8e0fd765fd10e0f8218dfd2dd92f86",
+      "sha256": "4e4a8eabf401b1bc1c1d3f8008000bde620b89380380c542a0fa9efe712fb9ea"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/tests.log",
+      "size": 99,
+      "sha": "42bd5a32d133471ba641ec02e8f3c270d564b00f",
+      "sha256": "f2600fbb7062382ae0761ed36a437eff9d610bb58141029272f791cb791d63c1"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/tests.xml",
+      "size": 3789,
+      "sha": "35d6d9bd97949f69a8c376a5c9ce4d9b1507218d",
+      "sha256": "3a07bc986cb9a558da9adc6eaadbc7725012bd714273154d5951df0360b53262"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/throughput_preflight.json",
+      "size": 337,
+      "sha": "d64344b184115cc4abab1a6b8444b946ad7c60c0",
+      "sha256": "ffd10b3e307fb165b365cd23ffa2f21b0a36287938fbde79652d8ea5a48cd176"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/train_inference_done.json",
+      "size": 77,
+      "sha": "06e9b42b040342e750639a05b97419381d4d529c",
+      "sha256": "7800262a8c27fd4e353bfe21a71fc8ae97f5ca46c01076d00faf4195ba5e8d51"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/training/pipeline.lock",
+      "size": 0,
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/training_arrays.json",
+      "size": 45360,
+      "sha": "c4380de80ddd6cc3ea2f46a7ceb4fe7f2db58920",
+      "sha256": "44992743ca4b8ffea0f3e62a30a8b1c488e2a47b6325cdd50066a65b86ba3218"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/training_arrays.npz",
+      "size": 190474,
+      "sha": "41a7b2d09ea67ec2ca6504d3e25b79dd46cb4a40",
+      "sha256": "6d99838ff57dee27cd9850d2abfa6682ab35b9a15a6910e8866ca4c72b74182d"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/training_diagnostics.json",
+      "size": 1554,
+      "sha": "b277849693b640f9a816b3f7d44225374564f562",
+      "sha256": "acf781b9b2b2883fa9b363fe813ae6ba26aa8815e6a2d6ecf98e413939094e40"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/training_metrics.csv",
+      "size": 533,
+      "sha": "74a071929e1eac1569ef14c88dde5c43da923fb0",
+      "sha256": "3a80f3e0809de1ee28219dab5467739b76d89d66bef17f812744466d4ca46eec"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/training_summary.json",
+      "size": 301,
+      "sha": "73af0121936305a8e3ce174507411f8e7fcf0428",
+      "sha256": "cee839c0c10267c859f2241394eafb4a3b765d909f5b876302ceab6f3ad7037f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_development_0.json",
+      "size": 1084,
+      "sha": "064eed18585d9292ded26db7fa26ccb8db2833ac",
+      "sha256": "44a5cb3b211a6141a2d631de3bccae0c91bee4b7075c489d75f11a5c4bceff2c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_development_0.log",
+      "size": 18114,
+      "sha": "13ff7169cf3e8538814c3e32e1b989dbe6113b80",
+      "sha256": "80e5aec9d177ef2e5c56cfeb00ab78200456ee9834fcf2c28dff24a10cc2ab05"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_development_1.json",
+      "size": 1083,
+      "sha": "3397302697553b3c590044165fa8b1432fee3ec4",
+      "sha256": "d6253a6825ec76bc4545e70e1de18f9f5b67cde63a127e1b6e2368dc6196115e"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_development_1.log",
+      "size": 18114,
+      "sha": "5da8a2ab49772084c1b0c5e6a5c3ae76a968b500",
+      "sha256": "89739dd12e48fbb6e2b6fa45b1036578d572661b6c3527a885555a6abf37d2ae"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_formal_0.json",
+      "size": 1085,
+      "sha": "d3354b619cbe13244113a0a15e983f7f86c847d3",
+      "sha256": "ea6d98a12df0c2b84b3ea57b295523e49da9e70ab71f3e88f06c822ae770873c"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_formal_0.log",
+      "size": 95004,
+      "sha": "7afe40beb125b489e0ca0e0a84a027611e0a710e",
+      "sha256": "52d19686be0137b8ac6aefef985201f867c1e95e24d0515cfdfc60e22d28e119"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_formal_1.json",
+      "size": 1083,
+      "sha": "c1b7c43c18e3c18d65edd59289ee6e16575be22e",
+      "sha256": "9c7b3d69e70c606d5f162051696a1f8fc9bb6f67d696770159c3a2c2e3a52499"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_formal_1.log",
+      "size": 95004,
+      "sha": "670c2905385ff6a651cba27d785e2adf47955598",
+      "sha256": "970752477c5d610f639941912c4345bafe25f7205186d9a44107c2a2c6a8bd18"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_train_0.json",
+      "size": 1079,
+      "sha": "14888901c0698e47559198770e27af14e3cdd113",
+      "sha256": "a4d1b33133c570b651d4eeba3e3983f6c9c78c92d41f7b2e5378238dc13f6fc7"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_train_0.log",
+      "size": 10469,
+      "sha": "09d09bddf023b1a99d1fe964ec1d0812a3cc4914",
+      "sha256": "c982a789414ebb9944b07f2a473c1071c9d6f5ff11d14bed11fd6334e8f4bd7f"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_train_1.json",
+      "size": 1079,
+      "sha": "641bffac1a662f8c33f300d4c1b2f5f287887615",
+      "sha256": "b116c567fda1a4b7af7e14cb98564cd245a4506ef3356554dad013ae75b05472"
+    },
+    {
+      "path": "artifacts/module3_dress_repair_v1/worker_train_1.log",
+      "size": 10469,
+      "sha": "c14f14cc914b645e1f6c4c9552184bb255f8334a",
+      "sha256": "d9f6a5b5afaf25e0c1374407aaad1ce7fdfba34f0c824ebd14d53bf20241e7fd"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/cli_qa/predictions/8dfdcd1693df7efa735c7a61ea44f8e781f2554b4d42f7261c36430c8ec6eb46.json",
+      "size": 1156,
+      "sha": "13ad7aa366c359d001bf4b59f8805ecfb8aeb9c1",
+      "sha256": "ae4095b0cb69a98d8cb1317c70db047d3704c0ab01dee3c1a7ed7ed823a75207"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/cli_qa/predictions/8dfdcd1693df7efa735c7a61ea44f8e781f2554b4d42f7261c36430c8ec6eb46.npz",
+      "size": 5870,
+      "sha": "af6f5a8c5e50df796cbc6a217b38328e4df1f219",
+      "sha256": "1d205821258bb03d9a2de3b7e8d05255569ac2847cbff4b14062bcb135dfdffe"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/cli_qa/predictions/ab6db6da790215b96ef4be6edbf3eb9f2594ce05d5421a0deafdb5e5d4c45f3d.json",
+      "size": 1157,
+      "sha": "d09295e0ed733cea7c2f7311e73c7155adb7ff52",
+      "sha256": "997fcb31923b68f97d063bc3504e791fdfc124d915f267e9c82415ac81c73593"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/cli_qa/predictions/ab6db6da790215b96ef4be6edbf3eb9f2594ce05d5421a0deafdb5e5d4c45f3d.npz",
+      "size": 6998,
+      "sha": "9f5ae1241b31f113b4586f68ef855b2961dba673",
+      "sha256": "78179e4d781d139be2b12e3a2b93fc8dd4ad9b3b1ba2ce62a682f784e4a27424"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/cli_qa.log",
+      "size": 2842,
+      "sha": "43e435ec36c8691cd5970672307be28efa7c9d9c",
+      "sha256": "36ff58d5e30501f66cdf91fa9f3491933f3f2c2103fb6cf43f8aba5cf2e96f3f"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/completed.json",
+      "size": 306,
+      "sha": "05ed620c8dee5362e4104899c2b50b17ba61f5ee",
+      "sha256": "995e04ac5df65739940bf404f7fb4195a6ad0c3498682727b8169d6cfb01a17b"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/delivery_manifest.json",
+      "size": 4079,
+      "sha": "35869cfac90a460a650f0ab625d063cd3d63a727",
+      "sha256": "7b0b73bbdc98b3309c56df58b8d672b364f6b5ad682fffad51f22eae85cfa210"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png",
+      "size": 265809,
+      "sha": "1f6c6b0666f9d3a8cedcca50fbacc531da55121f",
+      "sha256": "9fda3af4130f0185cee7bd5cb38a7f49ea1b63db32b816d9497072160501d189"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.svg",
+      "size": 10527,
+      "sha": "06f79efc0e2fd524ebac1eca56c0797f10722785",
+      "sha256": "59a2884b43c6a8d84343306af4704b32643b9cd08a007c7750368b3c0cb07495"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/report.md",
+      "size": 2394,
+      "sha": "c7c603350ad665cc256a2654971ed336436e3193",
+      "sha256": "e64427acdf5f90532183ef1b349c58b3b81bfc3fbdaa393872f2cbbe415375a7"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/runtime_check.json",
+      "size": 1264,
+      "sha": "8b8fcace724b15a6adeee2c961f9fba11ade8529",
+      "sha256": "50b46ceb5c16b682a44c57bec00760dbb957bc3b4d78b4729a18e35aac14fbca"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/source/configs/module3_selected_v4.json",
+      "size": 2875,
+      "sha": "38b7fe16e03d69ec77487fcadc795b6053c9230c",
+      "sha256": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/source/scripts/module3_quality_adoption_figure.py",
+      "size": 5636,
+      "sha": "6de4fe29a1082f00b99dd45c09079581a7fc136b",
+      "sha256": "28fb873fa4476b3e2c5ed50509db3bce0e767046b538e85f88dd85067331943e"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/source/scripts/module3_selected.py",
+      "size": 2394,
+      "sha": "5a0bfaed8792687a2711295141e8e5be82a40608",
+      "sha256": "de958ce62483378a4f566c125d473a14824edb896151df444189f080057773ac"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/source/src/multimodal_ecommerce/quality_adoption_release.py",
+      "size": 5076,
+      "sha": "091011c2f7d805c25f2d9874411013c65c013cba",
+      "sha256": "6837c436b71e73119cfdda45ef1e850c2acecac30f8127949259d3750526be7c"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/source/tests/test_module3_quality_adoption.py",
+      "size": 2601,
+      "sha": "1226fd1bdd7523c0a162a5ac3e01d5e3135c6f09",
+      "sha256": "834a338cd2441241e32083dbb4186c258a70e408136ad32307ba6456d31aaf0e"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/test_receipt.json",
+      "size": 124,
+      "sha": "e4daba18d6680931ac9f20f5422baff0d8a598d5",
+      "sha256": "2fc62413a0da290c755c0bb3df22bc349db843af3229495c7b32cdb56dbc01f0"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/tests.log",
+      "size": 99,
+      "sha": "ff4ac7c7a8c74f58a753c31188ed294334010981",
+      "sha256": "af8c0c89181fc4761f6b9e1176d50913f9b95955afafcd8470eeff9f2c66cedd"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/tests.xml",
+      "size": 6094,
+      "sha": "b05e46e21911219e67c60d00cacdc04056cfbb25",
+      "sha256": "faf3be713c97fe39eeee4a6c4655d0cc8b0b8095e83baeff317a00eb339fae20"
+    },
+    {
+      "path": "artifacts/module3_quality_adoption_v4/user_acceptance.json",
+      "size": 1062,
+      "sha": "ee1dfbd7e98b9d1f9b136a5236a538c9b7fb6202",
+      "sha256": "7a18cc4a867a33c8fdf68d008438656e3873d8a2bad0fbbd0eba047d598ae3a3"
+    },
+    {
+      "path": "configs/module3_accessory_preparation_v1.json",
+      "size": 1003,
+      "sha": "1d1ab4ebba0c223b164c62be05a4de3174fba85f",
+      "sha256": "737ff2084a4fadaf303c0639e4a07133ef02b6737b0cb50076838614e9c25331"
+    },
+    {
+      "path": "configs/module3_dress_quality_v2.json",
+      "size": 972,
+      "sha": "329c85ed53409e3d16a6fb2d9b2c996ea2985a33",
+      "sha256": "16a8d6cc71ad6ea51cf90f97a87a1cd88865d910eddbaa82f3b899e2635c48c8"
+    },
+    {
+      "path": "configs/module3_dress_repair_v1.json",
+      "size": 1250,
+      "sha": "f2a71792adfddfa660b7eff9dac44d662efd4800",
+      "sha256": "ff0aa953ced771f5537b610399f43ff32ddbe4ac6008528f2f8384750d4c540c"
+    },
+    {
+      "path": "configs/module3_selected_v3.json",
+      "size": 1807,
+      "sha": "d8a56a09cba1eccb8a4bfc5e2cd17cd3b8193f0b",
+      "sha256": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973"
+    },
+    {
+      "path": "configs/module3_selected_v4.json",
+      "size": 2875,
+      "sha": "38b7fe16e03d69ec77487fcadc795b6053c9230c",
+      "sha256": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f"
+    },
+    {
+      "path": "data/module3_grounded_official_v1/development.jsonl",
+      "size": 782083,
+      "sha": "b935aae0472e41975facdc415874474194c8f8fd",
+      "sha256": "364c335b923012b3294ca40e876995c1c759b43f33ddf20d3abf2fff1e7a96ec"
+    },
+    {
+      "path": "data/module3_grounded_official_v1/formal.jsonl",
+      "size": 37120220,
+      "sha": "e8176fb90e336d3d6897eab6c5cc557e7b948972",
+      "sha256": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba"
+    },
+    {
+      "path": "docs/module3_accessory_preparation.md",
+      "size": 5380,
+      "sha": "963b02c332ef7ddbdaf201225218af2a610565f4",
+      "sha256": "f64e417ee2cf5c743c70615b809e30b82810b979a42bcfab1bd53d9c56041268"
+    },
+    {
+      "path": "docs/module3_architecture.md",
+      "size": 19699,
+      "sha": "bbf1d261cb348cb17c455efff84496226a92a228",
+      "sha256": "b5f5e66c958bef5753bd3a72670ad08efc7e4840a848eb2b641ac4d358d0b6c2"
+    },
+    {
+      "path": "docs/module3_dress_quality.md",
+      "size": 8074,
+      "sha": "d4162b707be96724b639070085b031f0dfa30d3d",
+      "sha256": "e872b7d69fbc74947be3f0ae4ca1cd9f6fb432be0a734ff1924ebd4dcde2b75e"
+    },
+    {
+      "path": "docs/module3_dress_repair.md",
+      "size": 6706,
+      "sha": "ef3c0b92273b8e692f3a4a7091b1f5aa97ddc692",
+      "sha256": "dda31735afc55bf36a8aaf20f28a6608da2e0038283b79849fd910a64931c328"
+    },
+    {
+      "path": "docs/module3_mainline.md",
+      "size": 7316,
+      "sha": "d30f6b83b56b1430a081a653d52bb7d446730d17",
+      "sha256": "f8d1d7f2a1671d4ef8c654df5c2e8b7814873f28e2c3dd2c25b42d24790aad2b"
+    },
+    {
+      "path": "docs/module3_status.md",
+      "size": 31023,
+      "sha": "c42704f98fb48345a29af860f14a6b21f0c7b0a1",
+      "sha256": "b1d443ef5f4660e9c97ddd8995739f033e41a28f9f9ae695901035eae138619d"
+    },
+    {
+      "path": "scripts/module3_dress_candidate_audit.py",
+      "size": 5143,
+      "sha": "2e0519d2c2b0cf584fc3bd7c9a62bd06fd0e6eb1",
+      "sha256": "071a0e7e8b113bbcf968508403ffe97dc4058a30ab5e65876ff1eaa3ac29b220"
+    },
+    {
+      "path": "scripts/module3_dress_quality.py",
+      "size": 1504,
+      "sha": "e4bbe76946a3c2f0562cc38147c67e1879029f6c",
+      "sha256": "46d772f99cad5598999f1dcf45d0eeb150a955e7829ba702c8dd5329202f130a"
+    },
+    {
+      "path": "scripts/module3_dress_quality_figure.py",
+      "size": 5504,
+      "sha": "e2235412e7658a037efdc693267dc6be0eef4824",
+      "sha256": "fe435f697d7a29d362950f708b760bc8f26bab0480b333c970debe0c101c3c49"
+    },
+    {
+      "path": "scripts/module3_dress_quality_readout.py",
+      "size": 9460,
+      "sha": "f417756f923b2229f571857868e82db4b020dcfd",
+      "sha256": "e93d1ba56a542dd2467b837ac8f7877a12eed3ec9a1e5c967a408a3447c9ce7d"
+    },
+    {
+      "path": "scripts/module3_dress_rank_cases.py",
+      "size": 6649,
+      "sha": "1217b805a98739031d91b7c5db7dddec9973f971",
+      "sha256": "b6a9c047976ac0f678c1acaa75a6e6232766cb85f9194b3f8af1145ea98ea313"
+    },
+    {
+      "path": "scripts/module3_dress_readout.py",
+      "size": 15770,
+      "sha": "eb605c68d220de82eb0484eda6d2fd6fe91a735d",
+      "sha256": "2b0151500829ffc21687f69e5941a2f87f75faba2b2349617fe2486c34aeb0ff"
+    },
+    {
+      "path": "scripts/module3_dress_repair.py",
+      "size": 1681,
+      "sha": "6d824923d37b45736c4350ee888cfe3fb9e8cc0d",
+      "sha256": "da7cb27ef58baa5496c5b52bb7c3aeedeccc52da87dc3a384f82bb791b064e3e"
+    },
+    {
+      "path": "scripts/module3_quality_adoption_figure.py",
+      "size": 5636,
+      "sha": "6de4fe29a1082f00b99dd45c09079581a7fc136b",
+      "sha256": "28fb873fa4476b3e2c5ed50509db3bce0e767046b538e85f88dd85067331943e"
+    },
+    {
+      "path": "scripts/module3_selected.py",
+      "size": 2394,
+      "sha": "5a0bfaed8792687a2711295141e8e5be82a40608",
+      "sha256": "de958ce62483378a4f566c125d473a14824edb896151df444189f080057773ac"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_inference.py",
+      "size": 10553,
+      "sha": "37b024893ee7372626ec31e883a678e4fb0e569c",
+      "sha256": "dc0490f08f7d351974fafb95c2899fb33c070a5bb63d025705f715ba8f2895fd"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_quality.py",
+      "size": 8460,
+      "sha": "843843e03b513558e8e0e56585768148310b96f8",
+      "sha256": "531bf9269a647e1edefedc3912d3b7df52fd78c763214cad728217c22114a349"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_quality_inference.py",
+      "size": 9905,
+      "sha": "acc91409028693508dcc39cd9538f3e285b58dc8",
+      "sha256": "73cf0221578065259a339e4688234bf232fafd29fe47ff2748c71f482b3a80d4"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_quality_reporting.py",
+      "size": 14901,
+      "sha": "596e4a1253722b169ed338ab8671c6ab7ba6d512",
+      "sha256": "b61d780dc206cb0548e931a48a415bb605577326e43d0ceda47b15e4195ec40e"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_quality_runtime.py",
+      "size": 3251,
+      "sha": "200f50295c34925195cbd686a2997696ad0c77cf",
+      "sha256": "8b5395410c298b00ad8ec5a005d68e30f8ed3ce4ccb3ce82fc49cf8432c10c1d"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_quality_study.py",
+      "size": 21580,
+      "sha": "ac40b5e56806fe9855876fdf37a4558719e23742",
+      "sha256": "27dcd9347c4d6238eec2722ef83c0e84029e67ba814a6f53cdadcefad9534c69"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_repair.py",
+      "size": 12620,
+      "sha": "3a5faea2744f6e96a2a7fddff54fe6389cd4780e",
+      "sha256": "fa07cfbb8fae13aaf27c6284e2f68e536449564d79c6ae85c110ed94ed51b79f"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_reporting.py",
+      "size": 21213,
+      "sha": "7c0cfa8279a2b70bb7869a987ae2bfc589288414",
+      "sha256": "9a84d260a438d472475371d835ffc4bc341459a2de4c0ec615a616c85e38083d"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_runtime.py",
+      "size": 3148,
+      "sha": "4834efb994aa6e23db9302067ee03db62c32fd9a",
+      "sha256": "9b9a97c20c62a69d15a315144b4de8a5fbd5ddfb6090389125877a1a0fb3a11c"
+    },
+    {
+      "path": "src/multimodal_ecommerce/dress_study.py",
+      "size": 29587,
+      "sha": "b9aed0b92f4c3d4c36d8c801d2e33dc192740c03",
+      "sha256": "c2e36be2d4af6b81f14583daaf7ad5ad547f7e4412b2177952aef131f640a751"
+    },
+    {
+      "path": "src/multimodal_ecommerce/quality_adoption_release.py",
+      "size": 5076,
+      "sha": "091011c2f7d805c25f2d9874411013c65c013cba",
+      "sha256": "6837c436b71e73119cfdda45ef1e850c2acecac30f8127949259d3750526be7c"
+    },
+    {
+      "path": "src/multimodal_ecommerce/segmentation_release.py",
+      "size": 5256,
+      "sha": "66603c2b24e08a97584c0a1945e624d68eb3e337",
+      "sha256": "de81174de662315761ed6ee0dd9657aabbf34365f654bf6168d294b3e9e22308"
+    },
+    {
+      "path": "tests/test_module3_dress_quality.py",
+      "size": 7203,
+      "sha": "4bc787766c9978e04dfede221e01f28ac9024617",
+      "sha256": "7e0f26b5fb64721c82c87733e31fdd0db24114022fc2803841d5d379d725967e"
+    },
+    {
+      "path": "tests/test_module3_dress_repair.py",
+      "size": 9333,
+      "sha": "2175afaa7876f4ae98bc3ef5c7177b3e2e00e8ce",
+      "sha256": "90451eefe5b82bc0a91e96b1ccf2d4bb0eb5c6ab7e9617a53ade7d7ab7afecb5"
+    },
+    {
+      "path": "tests/test_module3_quality_adoption.py",
+      "size": 2601,
+      "sha": "1226fd1bdd7523c0a162a5ac3e01d5e3135c6f09",
+      "sha256": "834a338cd2441241e32083dbb4186c258a70e408136ad32307ba6456d31aaf0e"
+    },
+    {
+      "path": "README.md",
+      "size": 8917,
+      "sha": "13f364d6d723fb3ad6227c03d94256036b7f016d",
+      "sha256": "ff78fe92f0eb402bbae661e04c0c6c0f978a4944667ce6117767aa3c179bb6aa"
+    }
+  ],
+  "excluded": [
+    "raw source images",
+    "complete original official train/validation/test JSONL",
+    "official GroundingDINO/HQ-SAM weights and large legacy checkpoints",
+    "per-image fresh inference/overlap caches and dense evaluation predictions",
+    "virtual environments, credentials and unrelated module development"
+  ],
+  "notes": [
+    "Fixed 512/500/5000 experimental JSONL are included; they are metadata, not images.",
+    "Small learned heads, train feature arrays, aggregate metric replays and rendered cases are included.",
+    "Historical frozen files are uploaded byte-for-byte; local path references may need data preparation on another host."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "config": {
+    "schema_version": 1,
+    "baseline_release": "configs/module3_selected_v3.json",
+    "manifests": {
+      "train": "artifacts/module3_ap50_v1/subsets/train.jsonl",
+      "development": "artifacts/module3_ap50_v1/subsets/validation.jsonl",
+      "formal": "artifacts/module3_ap50_formal_v1/formal.jsonl"
+    },
+    "counts": {
+      "train": 512,
+      "development": 500,
+      "formal": 5000
+    },
+    "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+    "previous_raw_development": "artifacts/module3_dress_repair_v1/fresh/development",
+    "factors": {
+      "G0": 1.0,
+      "G5": 1.05,
+      "G10": 1.1
+    },
+    "objectives": [
+      "binary",
+      "quality"
+    ],
+    "threads": 2,
+    "workers": 2,
+    "epochs": 100,
+    "batch_size": 128,
+    "architecture": "linear",
+    "learning_rate": {
+      "linear": 0.01
+    },
+    "weight_decay": 0.0001,
+    "blend": 0.5,
+    "seeds": [
+      42,
+      7
+    ],
+    "minimum_ap_gain": 0.01,
+    "large_model_training": false,
+    "test_allowed": false,
+    "confirmation_allowed": false,
+    "github_upload": false
+  },
+  "parent_selection": {
+    "schema_version": 1,
+    "selected_candidate": "H1",
+    "effective_mask_mode": "hq_only",
+    "base_config": "configs/module3_grounded_v1.json",
+    "base_config_sha256": "95bc9aa1e0de59cdd4c1e6e69872b26c04b71560ed5641c37d2fa7aa1650d6c6",
+    "evidence": {
+      "artifacts/module3_mask_mode_v1/protocol.json": "b93b632572cae078c742df3788e790d7351e0f50bb9bb9f92e0aa6264bf94da2",
+      "artifacts/module3_mask_mode_v1/development/curves.json": "aefd2f3e8ad0e70f672fc1e1a5b90daec666d129d044e3a109aaf7b4610c341d",
+      "artifacts/module3_mask_mode_v1/development/decision.json": "de565e046397bfa237a40ae0487ee100c0e82f291228a36b2cf8258badf89f39"
+    },
+    "adoption": {
+      "basis": "explicit_user_acceptance",
+      "date": "2026-11-27",
+      "nine_metric_gate_passed": false,
+      "improved_metrics": 8,
+      "mean_ap_gain": 0.011256514095836945,
+      "dress_ap75_delta": -0.004403355845491452,
+      "confirmation_status": "not_run",
+      "previous_candidate": "B0",
+      "reason": "User accepts overall +1.13 percentage points AP and 8/9 improved metrics with disclosed dress AP75 regression."
+    },
+    "base": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam_native",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 20,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false,
+      "sam_backend": "native",
+      "sam_source": "vendor/hq_sam",
+      "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+    }
+  },
+  "files": {
+    "configs/module3_dress_quality_v2.json": "16a8d6cc71ad6ea51cf90f97a87a1cd88865d910eddbaa82f3b899e2635c48c8",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_quality_inference.py": "73cf0221578065259a339e4688234bf232fafd29fe47ff2748c71f482b3a80d4",
+    "src/multimodal_ecommerce/dress_quality.py": "531bf9269a647e1edefedc3912d3b7df52fd78c763214cad728217c22114a349",
+    "src/multimodal_ecommerce/dress_inference.py": "dc0490f08f7d351974fafb95c2899fb33c070a5bb63d025705f715ba8f2895fd",
+    "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "src/multimodal_ecommerce/ap50_head.py": "8dbfea29f07cc2ac1b52cbf47b4145c1ae6ecc4b0f83c65c1fa048fdb30b650d",
+    "src/multimodal_ecommerce/dress_repair.py": "fa07cfbb8fae13aaf27c6284e2f68e536449564d79c6ae85c110ed94ed51b79f",
+    "vendor/hq_sam/segment_anything/predictor.py": "d2660684f385dc28da5a08b002347479459e1dbd58d758a3e006d7d0847fa93f",
+    "vendor/hq_sam/segment_anything/modeling/mask_decoder_hq.py": "0a94dd931d905803ed15f8492d1f1fdf359553ae364d3d677be87bc342327013",
+    "configs/module3_selected_v3.json": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973",
+    "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl": "c31b7a7470765ba9c9cd50f0c6d1081ec13a344edca8eabdcaf381ffb6508c14",
+    "artifacts/module3_ap50_v1/subsets/train.jsonl": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6",
+    "artifacts/module3_ap50_v1/subsets/validation.jsonl": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2",
+    "artifacts/module3_ap50_formal_v1/formal.jsonl": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "artifacts/module3_dress_repair_v1/decision.json": "920a9db38c25fb3242e69029bce4007d7ba87304bdac942b89e92f033cb62fee",
+    "artifacts/module3_dress_repair_v1/experiment_protocol.json": "c007cc8cbbcfda251ad135bd52c42375e7c648a02d11fa2c05df9585c4f82866",
+    "artifacts/module3_dress_repair_v1/inference_protocol.json": "73e0254e4c1f72f65287b48f9a9f539508f6554527f6382066ebe4cab1f716ee",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/gate.json": "557e7389f631ba6884de2db4e6dbae59af8839771d265d74e3c79e0def50b2ff",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/run_receipt.json": "658cc47f5032e7f6b1143f525a8ec8ccd4ea09e98be2ec3e87826c16b108ccbd",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/metrics.json": "e1c1e1c389c29dbc2ba5ad0dd8f639f255f9e32c73850b52edcf139d4b1ee331",
+    "artifacts/module3_dress_repair_v1/test_receipt.json": "4e4a8eabf401b1bc1c1d3f8008000bde620b89380380c542a0fa9efe712fb9ea",
+    "artifacts/module3_dress_repair_v1/resume_receipt.json": "49d31b1e9915238cac40f6f70c9fac7d286d87ba4d9cc927da0f6538f827f4be",
+    "artifacts/module3_dress_repair_v1/checkpoints/dress_linear_42.pt": "e3ffd965b5c7592fa1515faa7f1bd8e6f1cf946208cee5195a49772cab01d377"
+  },
+  "models": {
+    "dino": {
+      "repository": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "origin": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+      "transport": "https://hf-mirror.com",
+      "files": {
+        "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+        "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+      },
+      "published_lfs_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+    },
+    "sam": {
+      "repository": "https://github.com/SysCV/sam-hq",
+      "revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "weight_repository": "https://huggingface.co/lkeab/hq-sam",
+      "weight_revision": "09b02a333b37772133eff3997bdba997867374b7",
+      "published_lfs_sha256": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57",
+      "files": {
+        "sam_hq_vit_b.pth": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57"
+      },
+      "source_dir": "vendor/hq_sam",
+      "source_files": {
+        "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "segment_anything/__init__.py": "d5765077c2f040ced187f309717d5233b387ab98",
+        "segment_anything/automatic_mask_generator.py": "427ebebd831f848dfff219f695c45302228e449a",
+        "segment_anything/build_sam.py": "8de5898f6987c0da311179fcbad6df4567fd1f9e",
+        "segment_anything/build_sam_baseline.py": "b1d34d702821ef49dd451daa20bb3897e76357f2",
+        "segment_anything/modeling/__init__.py": "aa0a07c7f8b75a3d1882bd4e7a4a3bc83e9da51c",
+        "segment_anything/modeling/common.py": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+        "segment_anything/modeling/image_encoder.py": "7048651eb05d44bb427601be26963d6232ce812a",
+        "segment_anything/modeling/mask_decoder.py": "242ecb769555913252ee8d60cdc88af5d1cdfb16",
+        "segment_anything/modeling/mask_decoder_hq.py": "1e365e33a0a34290645309a7df69acb51636fd41",
+        "segment_anything/modeling/prompt_encoder.py": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+        "segment_anything/modeling/sam.py": "b928dfd40507b059908ef8676ac35b90779366ad",
+        "segment_anything/modeling/tiny_vit_sam.py": "65f04aa374599f6bb70fe69c81660df9d4e786e1",
+        "segment_anything/modeling/transformer.py": "28fafea52288603fea275f3a100790471825c34a",
+        "segment_anything/predictor.py": "31458fbe31d92947896a662c0664c2e83def44e1",
+        "segment_anything/utils/__init__.py": "5277f46157403e47fd830fc519144b97ef69d4ae",
+        "segment_anything/utils/amg.py": "be064071ef399fea96c673ad173689656c23534a",
+        "segment_anything/utils/onnx.py": "8013dc43d0373f1d84cd7ff7950822ff12b82a82",
+        "segment_anything/utils/transforms.py": "c08ba1e3db751f3a5483a003be38c69c2cf2df85"
+      }
+    }
+  },
+  "expected_unique_images": 6012,
+  "historical_prediction_inputs": false,
+  "gt_at_prediction": false,
+  "created_unix": 1795841590.703239
+}

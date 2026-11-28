@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "images": 5000,
+  "actual_calls": {
+    "dino": 5000,
+    "sam_encode": 4990,
+    "sam_decode": 5368
+  },
+  "historical_prediction_reused": false,
+  "inference_gt_used": false,
+  "branches": [
+    "G0"
+  ],
+  "process_seconds_sum": 32514.67192147777,
+  "observed_span_seconds": 16274.179829597473,
+  "max_worker_rss_bytes": 9496166400,
+  "decision_sha256": "0523a9aa69e67584531ce5ed8cdef81e219e065dddf3bf826c48562d6b7ce61f",
+  "candidate": "G0_quality",
+  "known_regression": true
+}

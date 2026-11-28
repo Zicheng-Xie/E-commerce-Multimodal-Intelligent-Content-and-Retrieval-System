@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "images": 2,
+  "entry": "scripts/module3_selected.py default config",
+  "config_sha256": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f",
+  "matches_evaluated_candidate": true,
+  "gt_used": false,
+  "results": [
+    {
+      "image_id": "validation/024630",
+      "fields": {
+        "labels": true,
+        "boxes": true,
+        "masks": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true,
+        "original_detection_scores": true,
+        "prompt_boxes": true
+      },
+      "actual_calls": {
+        "dino": 1,
+        "sam_encode": 1,
+        "sam_decode": 1
+      },
+      "prediction_sha256": "78179e4d781d139be2b12e3a2b93fc8dd4ad9b3b1ba2ce62a682f784e4a27424"
+    },
+    {
+      "image_id": "validation/025070",
+      "fields": {
+        "labels": true,
+        "boxes": true,
+        "masks": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true,
+        "original_detection_scores": true,
+        "prompt_boxes": true
+      },
+      "actual_calls": {
+        "dino": 1,
+        "sam_encode": 1,
+        "sam_decode": 1
+      },
+      "prediction_sha256": "1d205821258bb03d9a2de3b7e8d05255569ac2847cbff4b14062bcb135dfdffe"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "G5": {
+    "targets": 140,
+    "outcomes": {
+      "unchanged": 26,
+      "improved": 43,
+      "regressed": 71
+    },
+    "mean_iou_delta": -0.0037237212367777477,
+    "mean_dice_delta": -0.002207253578041162,
+    "cases": {
+      "unchanged": [
+        "validation/000091",
+        "validation/000686",
+        "validation/000831",
+        "validation/001528",
+        "validation/001600",
+        "validation/003371"
+      ],
+      "improved": [
+        "validation/000650",
+        "validation/001579",
+        "validation/002066",
+        "validation/002362",
+        "validation/002799",
+        "validation/002985"
+      ],
+      "regressed": [
+        "validation/000709",
+        "validation/000995",
+        "validation/001999",
+        "validation/002910",
+        "validation/003111",
+        "validation/003235"
+      ]
+    }
+  },
+  "G10": {
+    "targets": 140,
+    "outcomes": {
+      "unchanged": 26,
+      "improved": 29,
+      "regressed": 85
+    },
+    "mean_iou_delta": -0.01186184464108502,
+    "mean_dice_delta": -0.007060895224908061,
+    "cases": {
+      "unchanged": [
+        "validation/000091",
+        "validation/000686",
+        "validation/000831",
+        "validation/001528",
+        "validation/001600",
+        "validation/003371"
+      ],
+      "improved": [
+        "validation/000650",
+        "validation/002362",
+        "validation/002799",
+        "validation/003551",
+        "validation/003622",
+        "validation/003886"
+      ],
+      "regressed": [
+        "validation/000709",
+        "validation/000995",
+        "validation/001579",
+        "validation/001999",
+        "validation/002066",
+        "validation/002910"
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "image_id": "validation/024630",
+  "checks": {
+    "labels": true,
+    "boxes": true,
+    "scores": true,
+    "masks": true,
+    "original_labels": true,
+    "original_detection_scores": true
+  },
+  "calls": {
+    "dino": 1,
+    "sam_encode": 1,
+    "sam_decode": 1
+  },
+  "actual_extra_forwards": 1,
+  "release_sha256": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973",
+  "timing": {
+    "total_seconds": 5.775620208994951,
+    "detection_seconds": 2.9290029169933405,
+    "encoding_seconds": 2.570439166011056,
+    "decoding_seconds": 0.23228695898433216,
+    "selected_candidate": "H1_AP50_DRESS_D1_linear",
+    "effective_mask_mode": "hq_only",
+    "inference_scope": "standalone selected scheme; not a shared comparison",
+    "class_corrections": [],
+    "dress_adaptation": true,
+    "gt_used": false,
+    "scoring_applied": true,
+    "scoring_categories": [
+      1,
+      2,
+      3
+    ]
+  },
+  "gt_used": false
+}

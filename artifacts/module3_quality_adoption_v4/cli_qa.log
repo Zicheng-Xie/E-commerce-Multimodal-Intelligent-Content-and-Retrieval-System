@@ -1,0 +1,16 @@
+/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_5m_224 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_5m_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_11m_224 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_11m_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_21m_224 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_21m_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_21m_384 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_21m_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_21m_512 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_21m_512. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+PREDICTED H1_AP50_DRESS_QUALITY_G0_quality artifacts/module3_quality_adoption_v4/cli_qa/predictions/ab6db6da790215b96ef4be6edbf3eb9f2594ce05d5421a0deafdb5e5d4c45f3d.npz
+PREDICTED H1_AP50_DRESS_QUALITY_G0_quality artifacts/module3_quality_adoption_v4/cli_qa/predictions/8dfdcd1693df7efa735c7a61ea44f8e781f2554b4d42f7261c36430c8ec6eb46.npz

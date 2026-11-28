@@ -1,0 +1,33 @@
+{
+  "identity": "6b2fb857de72be7107d18fa00443559441890af391aa170350ca319775f966fc",
+  "branches": [
+    "G0"
+  ],
+  "image_id": "validation/027911",
+  "image_sha256": "7b7eebc195f8a4ec83ce0b6d8b62ca5c8d18b700e2ada7804b47c67b25b09e2a",
+  "annotation_sha256": "bce8dcb76b3484587b768937e100592bcb247480b8531998e5492607e1a7af1f",
+  "files": {
+    "artifacts/module3_dress_quality_v2/fresh/formal/G0/validation_027911.npz": "d061b894a80a48efb79e6b15aaf50111673689b516a697aa8dda5a548182500a",
+    "artifacts/module3_dress_quality_v2/fresh/formal/G0/validation_027911.features.npz": "3a3e65b259da77d3f4eb46f197cccd6bf942af940c58ef58e0d3cf436e3b2af8"
+  },
+  "instances": 1,
+  "dress_instances": 0,
+  "calls": {
+    "dino": 1,
+    "sam_encode": 1,
+    "sam_decode": 1
+  },
+  "historical_prediction_reused": false,
+  "inference_gt_used": false,
+  "timing": {
+    "total_seconds": 5.423636250023264,
+    "detection_seconds": 2.6916342909971718,
+    "encoding_seconds": 2.62598887499189,
+    "decoding_seconds": {
+      "G0": 0.10260304197436199
+    }
+  },
+  "wall_seconds": 5.46012708399212,
+  "max_rss_bytes": 9496166400,
+  "created_unix": 1795861543.2206569
+}

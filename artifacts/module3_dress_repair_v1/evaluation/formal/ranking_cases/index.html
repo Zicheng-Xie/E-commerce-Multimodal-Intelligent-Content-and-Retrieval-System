@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>连衣裙全局排序案例</title>
+<style>body{font:16px Arial,sans-serif;max-width:1450px;margin:30px auto;color:#223}img{width:100%}table{border-collapse:collapse}td,th{border:1px solid #ccd;padding:8px}</style>
+<h1>分割轮廓不变，为什么AP会提高？</h1><p>本页展示整个评测集内的连衣裙候选排序变化。排名1最高；同分按图像ID与实例编号。
+这里的“达标”指同类mask IoU≥0.5的独立覆盖，不等于AP一对一真阳性；单图AP可能不变。完整AP以独立评测器结果为准。</p>
+<h2>轮廓与类别达标候选：排序提前</h2>
+<table><tr><th>图像／候选</th><th>原排名</th><th>新排名</th><th>原分数</th><th>新分数</th></tr>
+<tr><td>validation/000008 / 1</td><td>2331</td><td>2117</td><td>0.3195</td><td>0.2353</td></tr>
+<tr><td>validation/000247 / 1</td><td>2708</td><td>1842</td><td>0.2957</td><td>0.2643</td></tr>
+<tr><td>validation/000445 / 1</td><td>2841</td><td>2739</td><td>0.2875</td><td>0.1832</td></tr>
+<tr><td>validation/000466 / 0</td><td>1230</td><td>1213</td><td>0.3965</td><td>0.3698</td></tr>
+<tr><td>validation/000572 / 0</td><td>2228</td><td>1951</td><td>0.3267</td><td>0.2538</td></tr>
+<tr><td>validation/000723 / 1</td><td>3117</td><td>2581</td><td>0.2719</td><td>0.1952</td></tr>
+</table>
+<p>validation/000008</p><img src="validation_000008.png">
+<p>validation/000247</p><img src="validation_000247.png">
+<p>validation/000445</p><img src="validation_000445.png">
+<p>validation/000466</p><img src="validation_000466.png">
+<p>validation/000572</p><img src="validation_000572.png">
+<p>validation/000723</p><img src="validation_000723.png">
+<h2>轮廓或类别未达标候选：排序后移</h2>
+<table><tr><th>图像／候选</th><th>原排名</th><th>新排名</th><th>原分数</th><th>新分数</th></tr>
+<tr><td>validation/000072 / 2</td><td>2391</td><td>2510</td><td>0.3159</td><td>0.2006</td></tr>
+<tr><td>validation/000173 / 0</td><td>987</td><td>1360</td><td>0.4156</td><td>0.3409</td></tr>
+<tr><td>validation/000262 / 0</td><td>1141</td><td>1541</td><td>0.4032</td><td>0.3098</td></tr>
+<tr><td>validation/000313 / 1</td><td>2814</td><td>2998</td><td>0.2891</td><td>0.1675</td></tr>
+<tr><td>validation/000318 / 6</td><td>3000</td><td>3224</td><td>0.2788</td><td>0.1528</td></tr>
+<tr><td>validation/000320 / 0</td><td>1030</td><td>1248</td><td>0.4118</td><td>0.3625</td></tr>
+</table>
+<p>validation/000072</p><img src="validation_000072.png">
+<p>validation/000173</p><img src="validation_000173.png">
+<p>validation/000262</p><img src="validation_000262.png">
+<p>validation/000313</p><img src="validation_000313.png">
+<p>validation/000318</p><img src="validation_000318.png">
+<p>validation/000320</p><img src="validation_000320.png">
+<h2>退步案例：达标候选排序后移</h2>
+<table><tr><th>图像／候选</th><th>原排名</th><th>新排名</th><th>原分数</th><th>新分数</th></tr>
+<tr><td>validation/000064 / 2</td><td>2747</td><td>3117</td><td>0.2930</td><td>0.1600</td></tr>
+<tr><td>validation/000171 / 0</td><td>449</td><td>1115</td><td>0.4637</td><td>0.3922</td></tr>
+<tr><td>validation/000187 / 0</td><td>344</td><td>772</td><td>0.4764</td><td>0.4756</td></tr>
+<tr><td>validation/000191 / 0</td><td>702</td><td>1075</td><td>0.4394</td><td>0.4018</td></tr>
+<tr><td>validation/000302 / 0</td><td>1089</td><td>1414</td><td>0.4076</td><td>0.3330</td></tr>
+<tr><td>validation/000571 / 2</td><td>2397</td><td>2860</td><td>0.3154</td><td>0.1758</td></tr>
+</table>
+<p>validation/000064</p><img src="validation_000064.png">
+<p>validation/000171</p><img src="validation_000171.png">
+<p>validation/000187</p><img src="validation_000187.png">
+<p>validation/000191</p><img src="validation_000191.png">
+<p>validation/000302</p><img src="validation_000302.png">
+<p>validation/000571</p><img src="validation_000571.png">
+<h2>退步案例：未达标候选排序提前</h2>
+<table><tr><th>图像／候选</th><th>原排名</th><th>新排名</th><th>原分数</th><th>新分数</th></tr>
+<tr><td>validation/000050 / 0</td><td>1330</td><td>896</td><td>0.3883</td><td>0.4463</td></tr>
+<tr><td>validation/000110 / 0</td><td>1135</td><td>1081</td><td>0.4037</td><td>0.4007</td></tr>
+<tr><td>validation/000112 / 0</td><td>1478</td><td>564</td><td>0.3753</td><td>0.5315</td></tr>
+<tr><td>validation/000121 / 0</td><td>802</td><td>333</td><td>0.4308</td><td>0.6007</td></tr>
+<tr><td>validation/000125 / 0</td><td>2960</td><td>2371</td><td>0.2814</td><td>0.2119</td></tr>
+<tr><td>validation/000126 / 3</td><td>2886</td><td>2784</td><td>0.2852</td><td>0.1805</td></tr>
+</table>
+<p>validation/000050</p><img src="validation_000050.png">
+<p>validation/000110</p><img src="validation_000110.png">
+<p>validation/000112</p><img src="validation_000112.png">
+<p>validation/000121</p><img src="validation_000121.png">
+<p>validation/000125</p><img src="validation_000125.png">
+<p>validation/000126</p><img src="validation_000126.png">
+</html>

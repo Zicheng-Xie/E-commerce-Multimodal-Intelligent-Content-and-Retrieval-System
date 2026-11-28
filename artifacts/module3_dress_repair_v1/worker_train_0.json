@@ -1,0 +1,28 @@
+{
+  "identity": "d49b12460fed02ecaef021fd6847be9f7446f15820aa9c03abd98107f9eee96b",
+  "image_id": "train/117435",
+  "image_sha256": "5e7d626f1fadbfbd696089e8450d6b7719643db0c20ee132eeb4180a49d656dd",
+  "annotation_sha256": "bb1ced34fc80eec3e271300d6b29039d48e0e74bf8cbcb9c383e17f7a9f5c4c0",
+  "calls": {
+    "dino": 1,
+    "sam_encode": 1,
+    "sam_decode": 1
+  },
+  "prediction_sha256": "68349d88802558dc091ed84e712bbe689bb042a7234e1db433f25990c7bc3e91",
+  "features_sha256": "de151611289086f8e550613f3d84d98c6b454333193476da640daea60f318f9a",
+  "instances": 4,
+  "timing": {
+    "total_seconds": 5.176325125008589,
+    "detection_seconds": 2.3487793749955017,
+    "encoding_seconds": 2.567694625002332,
+    "decoding_seconds": 0.25612212499254383,
+    "selected_candidate": "H1",
+    "effective_mask_mode": "hq_only",
+    "inference_scope": "standalone selected scheme; not a shared comparison"
+  },
+  "wall_seconds": 5.213262000004761,
+  "created_unix": 1795794143.004779,
+  "max_rss_bytes": 9102983168,
+  "historical_prediction_reused": false,
+  "inference_gt_used": false
+}

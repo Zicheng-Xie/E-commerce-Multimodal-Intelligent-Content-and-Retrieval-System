@@ -1,0 +1,90 @@
+{
+  "rule": "first six sorted image IDs per event/outcome",
+  "groups": {
+    "whole_dress_wrong_class": [
+      "validation/000091",
+      "validation/000650",
+      "validation/000686",
+      "validation/000831",
+      "validation/000995",
+      "validation/001528"
+    ],
+    "no_correct_mask50": [
+      "validation/000091",
+      "validation/000686",
+      "validation/000831",
+      "validation/001528",
+      "validation/001600",
+      "validation/003235"
+    ],
+    "whole_wrong_without_correct": [
+      "validation/000091",
+      "validation/000686",
+      "validation/000831",
+      "validation/001528",
+      "validation/001600",
+      "validation/003235"
+    ],
+    "correct_candidate_present": [
+      "validation/000650",
+      "validation/000709",
+      "validation/000995",
+      "validation/001579",
+      "validation/001999",
+      "validation/002066"
+    ],
+    "split_geometric_candidate": [
+      "validation/000995",
+      "validation/003111",
+      "validation/003990",
+      "validation/004233",
+      "validation/005840",
+      "validation/007077"
+    ],
+    "same_class_box_mask_low": [
+      "validation/003235",
+      "validation/013766",
+      "validation/018318",
+      "validation/021761"
+    ],
+    "no_covering_box50": [
+      "validation/017038"
+    ],
+    "unchanged_image_ap": [
+      "validation/000091",
+      "validation/000650",
+      "validation/000686",
+      "validation/000709",
+      "validation/000831",
+      "validation/000995"
+    ],
+    "regressed": [
+      "validation/002362"
+    ]
+  },
+  "image_ids": [
+    "validation/000091",
+    "validation/000650",
+    "validation/000686",
+    "validation/000709",
+    "validation/000831",
+    "validation/000995",
+    "validation/001528",
+    "validation/001579",
+    "validation/001600",
+    "validation/001999",
+    "validation/002066",
+    "validation/002362",
+    "validation/003111",
+    "validation/003235",
+    "validation/003990",
+    "validation/004233",
+    "validation/005840",
+    "validation/007077",
+    "validation/013766",
+    "validation/017038",
+    "validation/018318",
+    "validation/021761"
+  ],
+  "note": "Improved/regressed use per-image dress AP, not dataset AP; class coverage changes are tagged separately"
+}

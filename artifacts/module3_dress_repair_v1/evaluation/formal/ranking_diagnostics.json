@@ -1,0 +1,3751 @@
+{
+  "baseline": {
+    "1": {
+      "counts": {
+        "wrong_class_overlap": 671,
+        "matched": 3178,
+        "same_class_low_iou": 428,
+        "other_unmatched": 2440,
+        "duplicate": 41
+      },
+      "ranked_first100": [
+        {
+          "image_id": "validation/003262",
+          "instance": 0,
+          "score": 0.7740203142166138,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022534",
+          "instance": 0,
+          "score": 0.7734779119491577,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009073",
+          "instance": 0,
+          "score": 0.7681741714477539,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001079",
+          "instance": 0,
+          "score": 0.7645375728607178,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007315",
+          "instance": 0,
+          "score": 0.7635704278945923,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008427",
+          "instance": 0,
+          "score": 0.7635170221328735,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022368",
+          "instance": 0,
+          "score": 0.7629814147949219,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023865",
+          "instance": 0,
+          "score": 0.7611734867095947,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017793",
+          "instance": 0,
+          "score": 0.7605675458908081,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007317",
+          "instance": 0,
+          "score": 0.7585477232933044,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029010",
+          "instance": 0,
+          "score": 0.7573391199111938,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005595",
+          "instance": 0,
+          "score": 0.757229208946228,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011604",
+          "instance": 0,
+          "score": 0.756508469581604,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/031656",
+          "instance": 0,
+          "score": 0.7549210786819458,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001870",
+          "instance": 0,
+          "score": 0.7548891305923462,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000763",
+          "instance": 1,
+          "score": 0.7547481656074524,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007590",
+          "instance": 0,
+          "score": 0.7538543343544006,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024791",
+          "instance": 0,
+          "score": 0.7528237700462341,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023352",
+          "instance": 0,
+          "score": 0.7522535920143127,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/009882",
+          "instance": 0,
+          "score": 0.752077579498291,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023367",
+          "instance": 0,
+          "score": 0.751322865486145,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/014628",
+          "instance": 0,
+          "score": 0.7508140802383423,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017417",
+          "instance": 0,
+          "score": 0.7502312660217285,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029612",
+          "instance": 0,
+          "score": 0.7499862909317017,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011042",
+          "instance": 0,
+          "score": 0.7494738101959229,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/010598",
+          "instance": 0,
+          "score": 0.7483944296836853,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019466",
+          "instance": 0,
+          "score": 0.7479380369186401,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007236",
+          "instance": 0,
+          "score": 0.7470885515213013,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009569",
+          "instance": 0,
+          "score": 0.7458890080451965,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015246",
+          "instance": 0,
+          "score": 0.7454056739807129,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019459",
+          "instance": 0,
+          "score": 0.7432410717010498,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007386",
+          "instance": 0,
+          "score": 0.743026614189148,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009728",
+          "instance": 0,
+          "score": 0.7425116300582886,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023739",
+          "instance": 0,
+          "score": 0.7424798607826233,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031658",
+          "instance": 0,
+          "score": 0.7415206432342529,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021596",
+          "instance": 0,
+          "score": 0.7413784265518188,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016088",
+          "instance": 1,
+          "score": 0.7412642240524292,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011200",
+          "instance": 0,
+          "score": 0.7409796714782715,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/002964",
+          "instance": 0,
+          "score": 0.7409400343894958,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027595",
+          "instance": 0,
+          "score": 0.7409135103225708,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031264",
+          "instance": 0,
+          "score": 0.7400291562080383,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026668",
+          "instance": 0,
+          "score": 0.7392065525054932,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012401",
+          "instance": 1,
+          "score": 0.738376259803772,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001809",
+          "instance": 0,
+          "score": 0.7381812334060669,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029614",
+          "instance": 0,
+          "score": 0.7381620407104492,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028936",
+          "instance": 0,
+          "score": 0.7378665208816528,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/006417",
+          "instance": 0,
+          "score": 0.7378215789794922,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016388",
+          "instance": 0,
+          "score": 0.7371656894683838,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/000904",
+          "instance": 0,
+          "score": 0.7370914220809937,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024321",
+          "instance": 0,
+          "score": 0.7360800504684448,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/010099",
+          "instance": 0,
+          "score": 0.7357245683670044,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027744",
+          "instance": 0,
+          "score": 0.735688328742981,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/007314",
+          "instance": 0,
+          "score": 0.735614538192749,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020085",
+          "instance": 0,
+          "score": 0.735486626625061,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020545",
+          "instance": 0,
+          "score": 0.735427737236023,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000889",
+          "instance": 0,
+          "score": 0.7351531982421875,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003917",
+          "instance": 0,
+          "score": 0.734731137752533,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031890",
+          "instance": 0,
+          "score": 0.734642744064331,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014734",
+          "instance": 0,
+          "score": 0.7343459129333496,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007675",
+          "instance": 0,
+          "score": 0.7340651750564575,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/016817",
+          "instance": 1,
+          "score": 0.7339528203010559,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007030",
+          "instance": 0,
+          "score": 0.7337130308151245,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/030996",
+          "instance": 0,
+          "score": 0.7336832284927368,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/000913",
+          "instance": 0,
+          "score": 0.7336019277572632,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023391",
+          "instance": 1,
+          "score": 0.7335031032562256,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030257",
+          "instance": 0,
+          "score": 0.7329007387161255,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015188",
+          "instance": 1,
+          "score": 0.7326551675796509,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012262",
+          "instance": 1,
+          "score": 0.7324904203414917,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029617",
+          "instance": 1,
+          "score": 0.7321345210075378,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029320",
+          "instance": 0,
+          "score": 0.7319738268852234,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017068",
+          "instance": 1,
+          "score": 0.7311139702796936,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018939",
+          "instance": 1,
+          "score": 0.73097825050354,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016089",
+          "instance": 2,
+          "score": 0.7302936315536499,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027748",
+          "instance": 0,
+          "score": 0.729788064956665,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/009188",
+          "instance": 0,
+          "score": 0.7296466827392578,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/032081",
+          "instance": 0,
+          "score": 0.729585587978363,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022217",
+          "instance": 0,
+          "score": 0.7295656204223633,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024223",
+          "instance": 0,
+          "score": 0.7294550538063049,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014321",
+          "instance": 0,
+          "score": 0.7291802763938904,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007591",
+          "instance": 0,
+          "score": 0.7288482189178467,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011948",
+          "instance": 0,
+          "score": 0.7284183502197266,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024207",
+          "instance": 0,
+          "score": 0.7281737327575684,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005050",
+          "instance": 0,
+          "score": 0.726519763469696,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030937",
+          "instance": 0,
+          "score": 0.7259411811828613,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001631",
+          "instance": 0,
+          "score": 0.7255686521530151,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031721",
+          "instance": 1,
+          "score": 0.7253042459487915,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015472",
+          "instance": 0,
+          "score": 0.7251502871513367,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013636",
+          "instance": 0,
+          "score": 0.7244172096252441,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008025",
+          "instance": 0,
+          "score": 0.7242813110351562,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015197",
+          "instance": 0,
+          "score": 0.7240843176841736,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007767",
+          "instance": 0,
+          "score": 0.7240252494812012,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019461",
+          "instance": 0,
+          "score": 0.723982572555542,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007636",
+          "instance": 0,
+          "score": 0.723914384841919,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021595",
+          "instance": 0,
+          "score": 0.7235563397407532,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018957",
+          "instance": 0,
+          "score": 0.7231676578521729,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012157",
+          "instance": 0,
+          "score": 0.7231444716453552,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017792",
+          "instance": 0,
+          "score": 0.7229782342910767,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008426",
+          "instance": 0,
+          "score": 0.722934365272522,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028971",
+          "instance": 0,
+          "score": 0.7227762937545776,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021451",
+          "instance": 0,
+          "score": 0.7222601771354675,
+          "reason": "matched"
+        }
+      ],
+      "above_score": {
+        "0.5": {
+          "wrong_class_overlap": 228,
+          "matched": 2514,
+          "other_unmatched": 283,
+          "same_class_low_iou": 79,
+          "duplicate": 4
+        },
+        "0.75": {
+          "matched": 20,
+          "other_unmatched": 1,
+          "wrong_class_overlap": 2
+        },
+        "0.9": {}
+      }
+    },
+    "2": {
+      "counts": {
+        "matched": 2573,
+        "other_unmatched": 740,
+        "duplicate": 6,
+        "wrong_class_overlap": 290,
+        "same_class_low_iou": 407
+      },
+      "ranked_first100": [
+        {
+          "image_id": "validation/029318",
+          "instance": 0,
+          "score": 0.8105062246322632,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028398",
+          "instance": 0,
+          "score": 0.8100106716156006,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013724",
+          "instance": 0,
+          "score": 0.8060677647590637,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029923",
+          "instance": 0,
+          "score": 0.8026107549667358,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004696",
+          "instance": 0,
+          "score": 0.8001118898391724,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028005",
+          "instance": 0,
+          "score": 0.7969163656234741,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013046",
+          "instance": 0,
+          "score": 0.7912424802780151,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026768",
+          "instance": 0,
+          "score": 0.7901331186294556,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012262",
+          "instance": 0,
+          "score": 0.7845550775527954,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025897",
+          "instance": 0,
+          "score": 0.784026563167572,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027313",
+          "instance": 0,
+          "score": 0.7833254933357239,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022549",
+          "instance": 0,
+          "score": 0.7827211618423462,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025755",
+          "instance": 0,
+          "score": 0.7813172340393066,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004731",
+          "instance": 0,
+          "score": 0.7808915972709656,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025756",
+          "instance": 0,
+          "score": 0.779316782951355,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018490",
+          "instance": 0,
+          "score": 0.7778745889663696,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024294",
+          "instance": 0,
+          "score": 0.7772372961044312,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000954",
+          "instance": 0,
+          "score": 0.7759639024734497,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025003",
+          "instance": 0,
+          "score": 0.7744947671890259,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024298",
+          "instance": 0,
+          "score": 0.7732143402099609,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018929",
+          "instance": 0,
+          "score": 0.7724207639694214,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024297",
+          "instance": 0,
+          "score": 0.7713015079498291,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003319",
+          "instance": 0,
+          "score": 0.770268440246582,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030267",
+          "instance": 0,
+          "score": 0.7697657346725464,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016245",
+          "instance": 0,
+          "score": 0.7688234448432922,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029931",
+          "instance": 0,
+          "score": 0.7687687277793884,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013670",
+          "instance": 0,
+          "score": 0.7686444520950317,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016246",
+          "instance": 0,
+          "score": 0.7680938243865967,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/010011",
+          "instance": 0,
+          "score": 0.7669216990470886,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023482",
+          "instance": 0,
+          "score": 0.766553521156311,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007364",
+          "instance": 0,
+          "score": 0.7659250497817993,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014698",
+          "instance": 0,
+          "score": 0.765770435333252,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024987",
+          "instance": 0,
+          "score": 0.7653216123580933,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015785",
+          "instance": 0,
+          "score": 0.7647945880889893,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023338",
+          "instance": 0,
+          "score": 0.764664351940155,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022942",
+          "instance": 0,
+          "score": 0.7644630074501038,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018405",
+          "instance": 0,
+          "score": 0.7641783356666565,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012395",
+          "instance": 0,
+          "score": 0.7632483243942261,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018507",
+          "instance": 0,
+          "score": 0.7630160450935364,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013839",
+          "instance": 0,
+          "score": 0.7623296976089478,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027661",
+          "instance": 0,
+          "score": 0.7621841430664062,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029545",
+          "instance": 0,
+          "score": 0.7617262601852417,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013962",
+          "instance": 0,
+          "score": 0.7616500854492188,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013847",
+          "instance": 0,
+          "score": 0.7616280317306519,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025469",
+          "instance": 0,
+          "score": 0.7604379653930664,
+          "reason": "same_class_low_iou"
+        },
+        {
+          "image_id": "validation/002634",
+          "instance": 0,
+          "score": 0.7600176334381104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024997",
+          "instance": 0,
+          "score": 0.7598305940628052,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019791",
+          "instance": 0,
+          "score": 0.7583355903625488,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028813",
+          "instance": 0,
+          "score": 0.7579523324966431,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016388",
+          "instance": 1,
+          "score": 0.7577126622200012,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013963",
+          "instance": 0,
+          "score": 0.7576285600662231,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031050",
+          "instance": 0,
+          "score": 0.7569879293441772,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021824",
+          "instance": 0,
+          "score": 0.7567452192306519,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013836",
+          "instance": 0,
+          "score": 0.7559623718261719,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023745",
+          "instance": 0,
+          "score": 0.7555301189422607,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026814",
+          "instance": 0,
+          "score": 0.7553486824035645,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030264",
+          "instance": 0,
+          "score": 0.754711925983429,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028457",
+          "instance": 0,
+          "score": 0.7546998262405396,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016088",
+          "instance": 0,
+          "score": 0.7546960115432739,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015784",
+          "instance": 0,
+          "score": 0.7542949914932251,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012396",
+          "instance": 0,
+          "score": 0.7538750171661377,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026812",
+          "instance": 0,
+          "score": 0.7537989616394043,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025759",
+          "instance": 0,
+          "score": 0.7532826662063599,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025337",
+          "instance": 0,
+          "score": 0.7532695531845093,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020916",
+          "instance": 0,
+          "score": 0.7532499432563782,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031960",
+          "instance": 0,
+          "score": 0.7531944513320923,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031221",
+          "instance": 0,
+          "score": 0.753117024898529,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022359",
+          "instance": 0,
+          "score": 0.7511737942695618,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030163",
+          "instance": 0,
+          "score": 0.749718427658081,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024633",
+          "instance": 0,
+          "score": 0.7495865821838379,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021755",
+          "instance": 0,
+          "score": 0.7490109205245972,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003889",
+          "instance": 0,
+          "score": 0.7489092350006104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027710",
+          "instance": 0,
+          "score": 0.7487447261810303,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011329",
+          "instance": 0,
+          "score": 0.7482908964157104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031971",
+          "instance": 0,
+          "score": 0.7482743263244629,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024746",
+          "instance": 0,
+          "score": 0.7476096749305725,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026815",
+          "instance": 0,
+          "score": 0.7470826506614685,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020515",
+          "instance": 0,
+          "score": 0.7467082738876343,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004705",
+          "instance": 0,
+          "score": 0.7465994358062744,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020085",
+          "instance": 1,
+          "score": 0.7464459538459778,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029360",
+          "instance": 0,
+          "score": 0.7459971904754639,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012685",
+          "instance": 0,
+          "score": 0.7459188103675842,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020681",
+          "instance": 0,
+          "score": 0.745797872543335,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024293",
+          "instance": 0,
+          "score": 0.7456190586090088,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001940",
+          "instance": 0,
+          "score": 0.745386004447937,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031981",
+          "instance": 1,
+          "score": 0.7441562414169312,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014036",
+          "instance": 0,
+          "score": 0.7441121339797974,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005500",
+          "instance": 0,
+          "score": 0.7440779209136963,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030467",
+          "instance": 0,
+          "score": 0.7438576221466064,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009701",
+          "instance": 0,
+          "score": 0.7435385584831238,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026694",
+          "instance": 0,
+          "score": 0.7434986233711243,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023391",
+          "instance": 0,
+          "score": 0.7432266473770142,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020677",
+          "instance": 0,
+          "score": 0.742917537689209,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009571",
+          "instance": 0,
+          "score": 0.7425349950790405,
+          "reason": "same_class_low_iou"
+        },
+        {
+          "image_id": "validation/004715",
+          "instance": 1,
+          "score": 0.7418785691261292,
+          "reason": "same_class_low_iou"
+        },
+        {
+          "image_id": "validation/022213",
+          "instance": 0,
+          "score": 0.7415868043899536,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011482",
+          "instance": 0,
+          "score": 0.7413832545280457,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016742",
+          "instance": 0,
+          "score": 0.7411785125732422,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028077",
+          "instance": 0,
+          "score": 0.7408795356750488,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019454",
+          "instance": 0,
+          "score": 0.7407785058021545,
+          "reason": "matched"
+        }
+      ],
+      "above_score": {
+        "0.5": {
+          "matched": 2162,
+          "other_unmatched": 129,
+          "wrong_class_overlap": 160,
+          "same_class_low_iou": 102,
+          "duplicate": 1
+        },
+        "0.75": {
+          "matched": 67,
+          "same_class_low_iou": 1
+        },
+        "0.9": {}
+      }
+    },
+    "3": {
+      "counts": {
+        "matched": 1180,
+        "wrong_class_overlap": 1848,
+        "other_unmatched": 427,
+        "same_class_low_iou": 18,
+        "duplicate": 2
+      },
+      "ranked_first100": [
+        {
+          "image_id": "validation/025020",
+          "instance": 0,
+          "score": 0.6370768547058105,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/006957",
+          "instance": 0,
+          "score": 0.6265681982040405,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015443",
+          "instance": 0,
+          "score": 0.6257399320602417,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/021016",
+          "instance": 0,
+          "score": 0.6168279051780701,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012334",
+          "instance": 0,
+          "score": 0.611348569393158,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030971",
+          "instance": 0,
+          "score": 0.6003391742706299,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/013077",
+          "instance": 0,
+          "score": 0.593377411365509,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013093",
+          "instance": 0,
+          "score": 0.5898446440696716,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020719",
+          "instance": 0,
+          "score": 0.5886471271514893,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016990",
+          "instance": 0,
+          "score": 0.5853420495986938,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/014524",
+          "instance": 0,
+          "score": 0.5841644406318665,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023175",
+          "instance": 0,
+          "score": 0.5824688076972961,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022844",
+          "instance": 0,
+          "score": 0.5816316604614258,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031987",
+          "instance": 0,
+          "score": 0.5804715752601624,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019866",
+          "instance": 1,
+          "score": 0.5744398236274719,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/013898",
+          "instance": 0,
+          "score": 0.5733399391174316,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031735",
+          "instance": 0,
+          "score": 0.5727189183235168,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030516",
+          "instance": 0,
+          "score": 0.5714642405509949,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004258",
+          "instance": 0,
+          "score": 0.5704826712608337,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/010956",
+          "instance": 0,
+          "score": 0.5699620842933655,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/019171",
+          "instance": 0,
+          "score": 0.5694937705993652,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021034",
+          "instance": 0,
+          "score": 0.568220317363739,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018232",
+          "instance": 0,
+          "score": 0.5679889917373657,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026754",
+          "instance": 0,
+          "score": 0.5658965706825256,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023168",
+          "instance": 0,
+          "score": 0.5652595162391663,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/032145",
+          "instance": 0,
+          "score": 0.5647087693214417,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015101",
+          "instance": 0,
+          "score": 0.5635781288146973,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025033",
+          "instance": 0,
+          "score": 0.5617766380310059,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018159",
+          "instance": 0,
+          "score": 0.5572229623794556,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013903",
+          "instance": 0,
+          "score": 0.5559017062187195,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011073",
+          "instance": 0,
+          "score": 0.5519447922706604,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/021020",
+          "instance": 0,
+          "score": 0.5510544180870056,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031175",
+          "instance": 1,
+          "score": 0.5505908727645874,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/028447",
+          "instance": 0,
+          "score": 0.5495164394378662,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007193",
+          "instance": 0,
+          "score": 0.5486533641815186,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017176",
+          "instance": 0,
+          "score": 0.5478898882865906,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019441",
+          "instance": 0,
+          "score": 0.5474622249603271,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029312",
+          "instance": 0,
+          "score": 0.5474435687065125,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/019033",
+          "instance": 0,
+          "score": 0.5468554496765137,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/032149",
+          "instance": 0,
+          "score": 0.5462439060211182,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018857",
+          "instance": 0,
+          "score": 0.5457417964935303,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019085",
+          "instance": 0,
+          "score": 0.5451706051826477,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003428",
+          "instance": 0,
+          "score": 0.5450085401535034,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024390",
+          "instance": 0,
+          "score": 0.5448656678199768,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031393",
+          "instance": 0,
+          "score": 0.5448319911956787,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/026360",
+          "instance": 0,
+          "score": 0.5441111922264099,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031736",
+          "instance": 0,
+          "score": 0.5439887046813965,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011081",
+          "instance": 0,
+          "score": 0.5437427163124084,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/007669",
+          "instance": 0,
+          "score": 0.5427438616752625,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019873",
+          "instance": 1,
+          "score": 0.5424187779426575,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/029265",
+          "instance": 0,
+          "score": 0.542197585105896,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015732",
+          "instance": 0,
+          "score": 0.5420846343040466,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013852",
+          "instance": 0,
+          "score": 0.5415889024734497,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019876",
+          "instance": 0,
+          "score": 0.5407041907310486,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027263",
+          "instance": 0,
+          "score": 0.540304958820343,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008713",
+          "instance": 0,
+          "score": 0.5400019288063049,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017005",
+          "instance": 0,
+          "score": 0.5382656455039978,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025383",
+          "instance": 0,
+          "score": 0.5379992723464966,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013115",
+          "instance": 0,
+          "score": 0.5376126170158386,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/004276",
+          "instance": 0,
+          "score": 0.5375272035598755,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003743",
+          "instance": 0,
+          "score": 0.5369608402252197,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015736",
+          "instance": 0,
+          "score": 0.5364139676094055,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011595",
+          "instance": 0,
+          "score": 0.5364100933074951,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031307",
+          "instance": 0,
+          "score": 0.5360990166664124,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030290",
+          "instance": 0,
+          "score": 0.5360955595970154,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030960",
+          "instance": 0,
+          "score": 0.535930335521698,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/011082",
+          "instance": 0,
+          "score": 0.5348528027534485,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/009215",
+          "instance": 0,
+          "score": 0.5335783958435059,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020716",
+          "instance": 0,
+          "score": 0.5334463119506836,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022839",
+          "instance": 0,
+          "score": 0.533383846282959,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020506",
+          "instance": 0,
+          "score": 0.5332074165344238,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028472",
+          "instance": 0,
+          "score": 0.5330550670623779,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026614",
+          "instance": 0,
+          "score": 0.5327664613723755,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026146",
+          "instance": 0,
+          "score": 0.5324629545211792,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/009542",
+          "instance": 0,
+          "score": 0.5322300791740417,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/018132",
+          "instance": 0,
+          "score": 0.5321488380432129,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007246",
+          "instance": 0,
+          "score": 0.5318629741668701,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013326",
+          "instance": 0,
+          "score": 0.5301005244255066,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/030483",
+          "instance": 0,
+          "score": 0.52967369556427,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000865",
+          "instance": 0,
+          "score": 0.5293181538581848,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015730",
+          "instance": 0,
+          "score": 0.5288978815078735,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/006958",
+          "instance": 0,
+          "score": 0.5288945436477661,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028735",
+          "instance": 1,
+          "score": 0.5288119316101074,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005711",
+          "instance": 0,
+          "score": 0.5287355184555054,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012489",
+          "instance": 0,
+          "score": 0.5282405018806458,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004927",
+          "instance": 0,
+          "score": 0.5273646712303162,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020937",
+          "instance": 0,
+          "score": 0.5273319482803345,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024692",
+          "instance": 0,
+          "score": 0.5273146629333496,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020228",
+          "instance": 0,
+          "score": 0.5272571444511414,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024787",
+          "instance": 0,
+          "score": 0.5263840556144714,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021874",
+          "instance": 0,
+          "score": 0.5261713862419128,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021019",
+          "instance": 0,
+          "score": 0.5247286558151245,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023072",
+          "instance": 0,
+          "score": 0.5246670842170715,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022794",
+          "instance": 0,
+          "score": 0.5240858793258667,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/019818",
+          "instance": 0,
+          "score": 0.5240848064422607,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/022147",
+          "instance": 0,
+          "score": 0.5238276124000549,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/027010",
+          "instance": 0,
+          "score": 0.5237040519714355,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023073",
+          "instance": 0,
+          "score": 0.5232935547828674,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/006337",
+          "instance": 0,
+          "score": 0.5221542119979858,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024689",
+          "instance": 0,
+          "score": 0.5217096209526062,
+          "reason": "matched"
+        }
+      ],
+      "above_score": {
+        "0.5": {
+          "matched": 151,
+          "wrong_class_overlap": 39,
+          "other_unmatched": 4
+        },
+        "0.75": {},
+        "0.9": {}
+      }
+    }
+  },
+  "candidate": {
+    "1": {
+      "counts": {
+        "wrong_class_overlap": 671,
+        "matched": 3178,
+        "same_class_low_iou": 428,
+        "other_unmatched": 2440,
+        "duplicate": 41
+      },
+      "ranked_first100": [
+        {
+          "image_id": "validation/003262",
+          "instance": 0,
+          "score": 0.7740203142166138,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022534",
+          "instance": 0,
+          "score": 0.7734779119491577,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009073",
+          "instance": 0,
+          "score": 0.7681741714477539,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001079",
+          "instance": 0,
+          "score": 0.7645375728607178,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007315",
+          "instance": 0,
+          "score": 0.7635704278945923,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008427",
+          "instance": 0,
+          "score": 0.7635170221328735,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022368",
+          "instance": 0,
+          "score": 0.7629814147949219,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023865",
+          "instance": 0,
+          "score": 0.7611734867095947,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017793",
+          "instance": 0,
+          "score": 0.7605675458908081,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007317",
+          "instance": 0,
+          "score": 0.7585477232933044,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029010",
+          "instance": 0,
+          "score": 0.7573391199111938,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005595",
+          "instance": 0,
+          "score": 0.757229208946228,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011604",
+          "instance": 0,
+          "score": 0.756508469581604,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/031656",
+          "instance": 0,
+          "score": 0.7549210786819458,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001870",
+          "instance": 0,
+          "score": 0.7548891305923462,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000763",
+          "instance": 1,
+          "score": 0.7547481656074524,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007590",
+          "instance": 0,
+          "score": 0.7538543343544006,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024791",
+          "instance": 0,
+          "score": 0.7528237700462341,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023352",
+          "instance": 0,
+          "score": 0.7522535920143127,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/009882",
+          "instance": 0,
+          "score": 0.752077579498291,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023367",
+          "instance": 0,
+          "score": 0.751322865486145,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/014628",
+          "instance": 0,
+          "score": 0.7508140802383423,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017417",
+          "instance": 0,
+          "score": 0.7502312660217285,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029612",
+          "instance": 0,
+          "score": 0.7499862909317017,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011042",
+          "instance": 0,
+          "score": 0.7494738101959229,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/010598",
+          "instance": 0,
+          "score": 0.7483944296836853,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019466",
+          "instance": 0,
+          "score": 0.7479380369186401,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007236",
+          "instance": 0,
+          "score": 0.7470885515213013,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009569",
+          "instance": 0,
+          "score": 0.7458890080451965,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015246",
+          "instance": 0,
+          "score": 0.7454056739807129,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019459",
+          "instance": 0,
+          "score": 0.7432410717010498,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007386",
+          "instance": 0,
+          "score": 0.743026614189148,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009728",
+          "instance": 0,
+          "score": 0.7425116300582886,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023739",
+          "instance": 0,
+          "score": 0.7424798607826233,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031658",
+          "instance": 0,
+          "score": 0.7415206432342529,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021596",
+          "instance": 0,
+          "score": 0.7413784265518188,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016088",
+          "instance": 1,
+          "score": 0.7412642240524292,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011200",
+          "instance": 0,
+          "score": 0.7409796714782715,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/002964",
+          "instance": 0,
+          "score": 0.7409400343894958,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027595",
+          "instance": 0,
+          "score": 0.7409135103225708,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031264",
+          "instance": 0,
+          "score": 0.7400291562080383,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026668",
+          "instance": 0,
+          "score": 0.7392065525054932,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012401",
+          "instance": 1,
+          "score": 0.738376259803772,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001809",
+          "instance": 0,
+          "score": 0.7381812334060669,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029614",
+          "instance": 0,
+          "score": 0.7381620407104492,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028936",
+          "instance": 0,
+          "score": 0.7378665208816528,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/006417",
+          "instance": 0,
+          "score": 0.7378215789794922,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016388",
+          "instance": 0,
+          "score": 0.7371656894683838,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/000904",
+          "instance": 0,
+          "score": 0.7370914220809937,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024321",
+          "instance": 0,
+          "score": 0.7360800504684448,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/010099",
+          "instance": 0,
+          "score": 0.7357245683670044,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027744",
+          "instance": 0,
+          "score": 0.735688328742981,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/007314",
+          "instance": 0,
+          "score": 0.735614538192749,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020085",
+          "instance": 0,
+          "score": 0.735486626625061,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020545",
+          "instance": 0,
+          "score": 0.735427737236023,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000889",
+          "instance": 0,
+          "score": 0.7351531982421875,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003917",
+          "instance": 0,
+          "score": 0.734731137752533,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031890",
+          "instance": 0,
+          "score": 0.734642744064331,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014734",
+          "instance": 0,
+          "score": 0.7343459129333496,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007675",
+          "instance": 0,
+          "score": 0.7340651750564575,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/016817",
+          "instance": 1,
+          "score": 0.7339528203010559,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007030",
+          "instance": 0,
+          "score": 0.7337130308151245,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/030996",
+          "instance": 0,
+          "score": 0.7336832284927368,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/000913",
+          "instance": 0,
+          "score": 0.7336019277572632,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023391",
+          "instance": 1,
+          "score": 0.7335031032562256,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030257",
+          "instance": 0,
+          "score": 0.7329007387161255,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015188",
+          "instance": 1,
+          "score": 0.7326551675796509,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012262",
+          "instance": 1,
+          "score": 0.7324904203414917,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029617",
+          "instance": 1,
+          "score": 0.7321345210075378,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029320",
+          "instance": 0,
+          "score": 0.7319738268852234,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017068",
+          "instance": 1,
+          "score": 0.7311139702796936,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018939",
+          "instance": 1,
+          "score": 0.73097825050354,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016089",
+          "instance": 2,
+          "score": 0.7302936315536499,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027748",
+          "instance": 0,
+          "score": 0.729788064956665,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/009188",
+          "instance": 0,
+          "score": 0.7296466827392578,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/032081",
+          "instance": 0,
+          "score": 0.729585587978363,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022217",
+          "instance": 0,
+          "score": 0.7295656204223633,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024223",
+          "instance": 0,
+          "score": 0.7294550538063049,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014321",
+          "instance": 0,
+          "score": 0.7291802763938904,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007591",
+          "instance": 0,
+          "score": 0.7288482189178467,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011948",
+          "instance": 0,
+          "score": 0.7284183502197266,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024207",
+          "instance": 0,
+          "score": 0.7281737327575684,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005050",
+          "instance": 0,
+          "score": 0.726519763469696,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030937",
+          "instance": 0,
+          "score": 0.7259411811828613,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001631",
+          "instance": 0,
+          "score": 0.7255686521530151,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031721",
+          "instance": 1,
+          "score": 0.7253042459487915,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015472",
+          "instance": 0,
+          "score": 0.7251502871513367,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013636",
+          "instance": 0,
+          "score": 0.7244172096252441,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008025",
+          "instance": 0,
+          "score": 0.7242813110351562,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015197",
+          "instance": 0,
+          "score": 0.7240843176841736,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007767",
+          "instance": 0,
+          "score": 0.7240252494812012,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019461",
+          "instance": 0,
+          "score": 0.723982572555542,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007636",
+          "instance": 0,
+          "score": 0.723914384841919,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021595",
+          "instance": 0,
+          "score": 0.7235563397407532,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018957",
+          "instance": 0,
+          "score": 0.7231676578521729,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012157",
+          "instance": 0,
+          "score": 0.7231444716453552,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017792",
+          "instance": 0,
+          "score": 0.7229782342910767,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008426",
+          "instance": 0,
+          "score": 0.722934365272522,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028971",
+          "instance": 0,
+          "score": 0.7227762937545776,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021451",
+          "instance": 0,
+          "score": 0.7222601771354675,
+          "reason": "matched"
+        }
+      ],
+      "above_score": {
+        "0.5": {
+          "wrong_class_overlap": 228,
+          "matched": 2514,
+          "other_unmatched": 283,
+          "same_class_low_iou": 79,
+          "duplicate": 4
+        },
+        "0.75": {
+          "matched": 20,
+          "other_unmatched": 1,
+          "wrong_class_overlap": 2
+        },
+        "0.9": {}
+      }
+    },
+    "2": {
+      "counts": {
+        "matched": 2573,
+        "other_unmatched": 740,
+        "duplicate": 6,
+        "wrong_class_overlap": 290,
+        "same_class_low_iou": 407
+      },
+      "ranked_first100": [
+        {
+          "image_id": "validation/029318",
+          "instance": 0,
+          "score": 0.8105062246322632,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028398",
+          "instance": 0,
+          "score": 0.8100106716156006,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013724",
+          "instance": 0,
+          "score": 0.8060677647590637,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029923",
+          "instance": 0,
+          "score": 0.8026107549667358,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004696",
+          "instance": 0,
+          "score": 0.8001118898391724,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028005",
+          "instance": 0,
+          "score": 0.7969163656234741,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013046",
+          "instance": 0,
+          "score": 0.7912424802780151,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026768",
+          "instance": 0,
+          "score": 0.7901331186294556,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012262",
+          "instance": 0,
+          "score": 0.7845550775527954,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025897",
+          "instance": 0,
+          "score": 0.784026563167572,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027313",
+          "instance": 0,
+          "score": 0.7833254933357239,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022549",
+          "instance": 0,
+          "score": 0.7827211618423462,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025755",
+          "instance": 0,
+          "score": 0.7813172340393066,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004731",
+          "instance": 0,
+          "score": 0.7808915972709656,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025756",
+          "instance": 0,
+          "score": 0.779316782951355,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018490",
+          "instance": 0,
+          "score": 0.7778745889663696,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024294",
+          "instance": 0,
+          "score": 0.7772372961044312,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000954",
+          "instance": 0,
+          "score": 0.7759639024734497,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025003",
+          "instance": 0,
+          "score": 0.7744947671890259,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024298",
+          "instance": 0,
+          "score": 0.7732143402099609,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018929",
+          "instance": 0,
+          "score": 0.7724207639694214,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024297",
+          "instance": 0,
+          "score": 0.7713015079498291,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003319",
+          "instance": 0,
+          "score": 0.770268440246582,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030267",
+          "instance": 0,
+          "score": 0.7697657346725464,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016245",
+          "instance": 0,
+          "score": 0.7688234448432922,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029931",
+          "instance": 0,
+          "score": 0.7687687277793884,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013670",
+          "instance": 0,
+          "score": 0.7686444520950317,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016246",
+          "instance": 0,
+          "score": 0.7680938243865967,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/010011",
+          "instance": 0,
+          "score": 0.7669216990470886,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023482",
+          "instance": 0,
+          "score": 0.766553521156311,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007364",
+          "instance": 0,
+          "score": 0.7659250497817993,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014698",
+          "instance": 0,
+          "score": 0.765770435333252,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024987",
+          "instance": 0,
+          "score": 0.7653216123580933,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015785",
+          "instance": 0,
+          "score": 0.7647945880889893,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023338",
+          "instance": 0,
+          "score": 0.764664351940155,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022942",
+          "instance": 0,
+          "score": 0.7644630074501038,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018405",
+          "instance": 0,
+          "score": 0.7641783356666565,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012395",
+          "instance": 0,
+          "score": 0.7632483243942261,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018507",
+          "instance": 0,
+          "score": 0.7630160450935364,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013839",
+          "instance": 0,
+          "score": 0.7623296976089478,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027661",
+          "instance": 0,
+          "score": 0.7621841430664062,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029545",
+          "instance": 0,
+          "score": 0.7617262601852417,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013962",
+          "instance": 0,
+          "score": 0.7616500854492188,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013847",
+          "instance": 0,
+          "score": 0.7616280317306519,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025469",
+          "instance": 0,
+          "score": 0.7604379653930664,
+          "reason": "same_class_low_iou"
+        },
+        {
+          "image_id": "validation/002634",
+          "instance": 0,
+          "score": 0.7600176334381104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024997",
+          "instance": 0,
+          "score": 0.7598305940628052,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019791",
+          "instance": 0,
+          "score": 0.7583355903625488,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028813",
+          "instance": 0,
+          "score": 0.7579523324966431,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016388",
+          "instance": 1,
+          "score": 0.7577126622200012,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013963",
+          "instance": 0,
+          "score": 0.7576285600662231,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031050",
+          "instance": 0,
+          "score": 0.7569879293441772,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021824",
+          "instance": 0,
+          "score": 0.7567452192306519,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013836",
+          "instance": 0,
+          "score": 0.7559623718261719,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023745",
+          "instance": 0,
+          "score": 0.7555301189422607,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026814",
+          "instance": 0,
+          "score": 0.7553486824035645,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030264",
+          "instance": 0,
+          "score": 0.754711925983429,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028457",
+          "instance": 0,
+          "score": 0.7546998262405396,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016088",
+          "instance": 0,
+          "score": 0.7546960115432739,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015784",
+          "instance": 0,
+          "score": 0.7542949914932251,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012396",
+          "instance": 0,
+          "score": 0.7538750171661377,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026812",
+          "instance": 0,
+          "score": 0.7537989616394043,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025759",
+          "instance": 0,
+          "score": 0.7532826662063599,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025337",
+          "instance": 0,
+          "score": 0.7532695531845093,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020916",
+          "instance": 0,
+          "score": 0.7532499432563782,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031960",
+          "instance": 0,
+          "score": 0.7531944513320923,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031221",
+          "instance": 0,
+          "score": 0.753117024898529,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022359",
+          "instance": 0,
+          "score": 0.7511737942695618,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030163",
+          "instance": 0,
+          "score": 0.749718427658081,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024633",
+          "instance": 0,
+          "score": 0.7495865821838379,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021755",
+          "instance": 0,
+          "score": 0.7490109205245972,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003889",
+          "instance": 0,
+          "score": 0.7489092350006104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027710",
+          "instance": 0,
+          "score": 0.7487447261810303,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011329",
+          "instance": 0,
+          "score": 0.7482908964157104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031971",
+          "instance": 0,
+          "score": 0.7482743263244629,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024746",
+          "instance": 0,
+          "score": 0.7476096749305725,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026815",
+          "instance": 0,
+          "score": 0.7470826506614685,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020515",
+          "instance": 0,
+          "score": 0.7467082738876343,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/004705",
+          "instance": 0,
+          "score": 0.7465994358062744,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020085",
+          "instance": 1,
+          "score": 0.7464459538459778,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029360",
+          "instance": 0,
+          "score": 0.7459971904754639,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012685",
+          "instance": 0,
+          "score": 0.7459188103675842,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020681",
+          "instance": 0,
+          "score": 0.745797872543335,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/024293",
+          "instance": 0,
+          "score": 0.7456190586090088,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/001940",
+          "instance": 0,
+          "score": 0.745386004447937,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031981",
+          "instance": 1,
+          "score": 0.7441562414169312,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014036",
+          "instance": 0,
+          "score": 0.7441121339797974,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005500",
+          "instance": 0,
+          "score": 0.7440779209136963,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030467",
+          "instance": 0,
+          "score": 0.7438576221466064,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009701",
+          "instance": 0,
+          "score": 0.7435385584831238,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026694",
+          "instance": 0,
+          "score": 0.7434986233711243,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023391",
+          "instance": 0,
+          "score": 0.7432266473770142,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020677",
+          "instance": 0,
+          "score": 0.742917537689209,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009571",
+          "instance": 0,
+          "score": 0.7425349950790405,
+          "reason": "same_class_low_iou"
+        },
+        {
+          "image_id": "validation/004715",
+          "instance": 1,
+          "score": 0.7418785691261292,
+          "reason": "same_class_low_iou"
+        },
+        {
+          "image_id": "validation/022213",
+          "instance": 0,
+          "score": 0.7415868043899536,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011482",
+          "instance": 0,
+          "score": 0.7413832545280457,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016742",
+          "instance": 0,
+          "score": 0.7411785125732422,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028077",
+          "instance": 0,
+          "score": 0.7408795356750488,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019454",
+          "instance": 0,
+          "score": 0.7407785058021545,
+          "reason": "matched"
+        }
+      ],
+      "above_score": {
+        "0.5": {
+          "matched": 2162,
+          "other_unmatched": 129,
+          "wrong_class_overlap": 160,
+          "same_class_low_iou": 102,
+          "duplicate": 1
+        },
+        "0.75": {
+          "matched": 67,
+          "same_class_low_iou": 1
+        },
+        "0.9": {}
+      }
+    },
+    "3": {
+      "counts": {
+        "matched": 1180,
+        "wrong_class_overlap": 1848,
+        "other_unmatched": 427,
+        "same_class_low_iou": 18,
+        "duplicate": 2
+      },
+      "ranked_first100": [
+        {
+          "image_id": "validation/025020",
+          "instance": 0,
+          "score": 0.7875986099243164,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013077",
+          "instance": 0,
+          "score": 0.7722600102424622,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015443",
+          "instance": 0,
+          "score": 0.7709047198295593,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/021016",
+          "instance": 0,
+          "score": 0.7708740830421448,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016990",
+          "instance": 0,
+          "score": 0.7640050649642944,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/014524",
+          "instance": 0,
+          "score": 0.7638735175132751,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023168",
+          "instance": 0,
+          "score": 0.749972403049469,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030960",
+          "instance": 0,
+          "score": 0.7439320683479309,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/028735",
+          "instance": 1,
+          "score": 0.7437965273857117,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023175",
+          "instance": 0,
+          "score": 0.7424535751342773,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021512",
+          "instance": 0,
+          "score": 0.742429256439209,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012334",
+          "instance": 0,
+          "score": 0.7411937713623047,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026146",
+          "instance": 0,
+          "score": 0.7404161095619202,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/013093",
+          "instance": 0,
+          "score": 0.7399797439575195,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018232",
+          "instance": 0,
+          "score": 0.7385058403015137,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013898",
+          "instance": 0,
+          "score": 0.737708330154419,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029374",
+          "instance": 0,
+          "score": 0.736008882522583,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018159",
+          "instance": 0,
+          "score": 0.7359873056411743,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013903",
+          "instance": 0,
+          "score": 0.7347577810287476,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022839",
+          "instance": 0,
+          "score": 0.7335010170936584,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015736",
+          "instance": 0,
+          "score": 0.7333133220672607,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031735",
+          "instance": 0,
+          "score": 0.730068564414978,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019441",
+          "instance": 0,
+          "score": 0.7299227118492126,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019171",
+          "instance": 0,
+          "score": 0.7295981645584106,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/020984",
+          "instance": 0,
+          "score": 0.7290542125701904,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023026",
+          "instance": 0,
+          "score": 0.7289512157440186,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015730",
+          "instance": 0,
+          "score": 0.7288597822189331,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016415",
+          "instance": 0,
+          "score": 0.7286829948425293,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031987",
+          "instance": 0,
+          "score": 0.7284917235374451,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/006957",
+          "instance": 0,
+          "score": 0.7282027006149292,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/008605",
+          "instance": 0,
+          "score": 0.7266042232513428,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015732",
+          "instance": 0,
+          "score": 0.7262232303619385,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025165",
+          "instance": 0,
+          "score": 0.7261410355567932,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/013852",
+          "instance": 0,
+          "score": 0.7210713624954224,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017004",
+          "instance": 0,
+          "score": 0.7188391089439392,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025033",
+          "instance": 0,
+          "score": 0.7164459228515625,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030971",
+          "instance": 0,
+          "score": 0.7153619527816772,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/019479",
+          "instance": 0,
+          "score": 0.7147892117500305,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019876",
+          "instance": 0,
+          "score": 0.7141568660736084,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027091",
+          "instance": 0,
+          "score": 0.7134172916412354,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018390",
+          "instance": 0,
+          "score": 0.7131010293960571,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014939",
+          "instance": 0,
+          "score": 0.7116002440452576,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031175",
+          "instance": 1,
+          "score": 0.7114148736000061,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/027078",
+          "instance": 1,
+          "score": 0.710604190826416,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003455",
+          "instance": 0,
+          "score": 0.7081011533737183,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/007811",
+          "instance": 0,
+          "score": 0.7066839933395386,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/021771",
+          "instance": 0,
+          "score": 0.7066365480422974,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019866",
+          "instance": 1,
+          "score": 0.7056593894958496,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/023977",
+          "instance": 0,
+          "score": 0.7052874565124512,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/010956",
+          "instance": 0,
+          "score": 0.7052310705184937,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/020981",
+          "instance": 0,
+          "score": 0.7050644159317017,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/031736",
+          "instance": 0,
+          "score": 0.7047804594039917,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017005",
+          "instance": 0,
+          "score": 0.7035695910453796,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022443",
+          "instance": 0,
+          "score": 0.7028914093971252,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019481",
+          "instance": 0,
+          "score": 0.7017185688018799,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026360",
+          "instance": 0,
+          "score": 0.7016600370407104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/014764",
+          "instance": 0,
+          "score": 0.7012497782707214,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021773",
+          "instance": 1,
+          "score": 0.7005581855773926,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/000865",
+          "instance": 0,
+          "score": 0.7001484036445618,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/025383",
+          "instance": 0,
+          "score": 0.6989305019378662,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026754",
+          "instance": 0,
+          "score": 0.6976696252822876,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028731",
+          "instance": 0,
+          "score": 0.6973757147789001,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019485",
+          "instance": 0,
+          "score": 0.6960901021957397,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/022834",
+          "instance": 0,
+          "score": 0.6956415176391602,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/032149",
+          "instance": 0,
+          "score": 0.6952342391014099,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026705",
+          "instance": 0,
+          "score": 0.6945796012878418,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011068",
+          "instance": 1,
+          "score": 0.692603588104248,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/025137",
+          "instance": 0,
+          "score": 0.6920523047447205,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/019085",
+          "instance": 0,
+          "score": 0.6915218830108643,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029580",
+          "instance": 0,
+          "score": 0.6911993622779846,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026791",
+          "instance": 0,
+          "score": 0.6911084055900574,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026614",
+          "instance": 0,
+          "score": 0.6907632350921631,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015671",
+          "instance": 0,
+          "score": 0.6891403198242188,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/021020",
+          "instance": 0,
+          "score": 0.688994824886322,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/016418",
+          "instance": 0,
+          "score": 0.6888468861579895,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/023028",
+          "instance": 0,
+          "score": 0.6885164380073547,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030247",
+          "instance": 0,
+          "score": 0.6884978413581848,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011026",
+          "instance": 0,
+          "score": 0.6881957054138184,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027256",
+          "instance": 0,
+          "score": 0.6879809498786926,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/026364",
+          "instance": 0,
+          "score": 0.6873183250427246,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/029312",
+          "instance": 0,
+          "score": 0.6871092915534973,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/031393",
+          "instance": 0,
+          "score": 0.6868677139282227,
+          "reason": "other_unmatched"
+        },
+        {
+          "image_id": "validation/019033",
+          "instance": 0,
+          "score": 0.6853837966918945,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/017726",
+          "instance": 0,
+          "score": 0.6849194765090942,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028015",
+          "instance": 0,
+          "score": 0.6848414540290833,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/005069",
+          "instance": 0,
+          "score": 0.6839280128479004,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012723",
+          "instance": 0,
+          "score": 0.6839100122451782,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/028472",
+          "instance": 0,
+          "score": 0.6836415529251099,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/015101",
+          "instance": 0,
+          "score": 0.6832334995269775,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018961",
+          "instance": 1,
+          "score": 0.6827872395515442,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/013059",
+          "instance": 0,
+          "score": 0.682645857334137,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/011037",
+          "instance": 0,
+          "score": 0.6826196312904358,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/003428",
+          "instance": 0,
+          "score": 0.6822628974914551,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027620",
+          "instance": 0,
+          "score": 0.6822541952133179,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/012898",
+          "instance": 0,
+          "score": 0.6821382641792297,
+          "reason": "wrong_class_overlap"
+        },
+        {
+          "image_id": "validation/032145",
+          "instance": 0,
+          "score": 0.6820845603942871,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/030516",
+          "instance": 0,
+          "score": 0.6815184354782104,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/009303",
+          "instance": 0,
+          "score": 0.6811720132827759,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/018132",
+          "instance": 0,
+          "score": 0.6810625791549683,
+          "reason": "matched"
+        },
+        {
+          "image_id": "validation/027263",
+          "instance": 0,
+          "score": 0.6799204349517822,
+          "reason": "matched"
+        }
+      ],
+      "above_score": {
+        "0.5": {
+          "wrong_class_overlap": 149,
+          "matched": 510,
+          "other_unmatched": 23
+        },
+        "0.75": {
+          "matched": 4,
+          "wrong_class_overlap": 2
+        },
+        "0.9": {}
+      }
+    }
+  }
+}

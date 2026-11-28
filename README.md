@@ -1,61 +1,128 @@
-# 模块三开发主线
+# 模块三开发主线 · v4
 
-module3-dev · 同步日期 2026-11-27
+module3-dev · 同步日期2026-11-29
 
-## 当前采用版本
+## 模块 3：细粒度服饰语义理解
 
+**当前默认v4：GroundingDINO → 官方原生HQ-SAM（HQ-only、原框）→ 上装/下装MLP16评分＋连衣裙质量分档线性评分。** 输入图像，输出上装、下装、连衣裙的实例轮廓、类别、框和置信评分。更新于2026-11-29，开发与采用证据来自`module3-dev`。
 
-当前已按用户最新要求直接采用 **H1_AP50：GroundingDINO＋HQ-only＋上装/下装独立MLP16评分头**。默认配置为`configs/module3_selected_v2.json`，原`scripts/module3_selected.py`已切换默认版本；真实推理与原评分候选精确一致，30项相关回归通过。用户明确跳过保留1000图确认，现已完成历史5000图应用与评测，没有重新训练或选型。[主线入口与运行说明](module3_mainline.md) · [5000图完整结论](../artifacts/module3_ap50_formal_v1/conclusions.md)。
+### 3.1 当前结果与采用依据
 
-5000图复用已经核验的检测框、类别与短语分数，真实重算HQ-only mask，再使用固定种子42的两个评分头和0.5混合比例。四进程各两线程，逐图保存和恢复；原B0融合mask没有被改标为HQ-only。历史5000图属于已知诊断集，本次采用不代表独立确认通过；保留1000图及test仍未运行。
+在同一批**已知5000张官方validation图片、8192个标注实例**上，当前v4总体AP为 **46.9318%**，AP50为 **69.2380%**。
 
-|相同5000图、8192个GT|总体AP|总体AP50|上装AP50|下装AP50|
-|---|---:|---:|---:|---:|
-|旧Mask R-CNN|36.73%|61.99%|68.03%|72.41%|
-|历史预训练B0融合|38.04%|59.89%|57.75%|68.73%|
-|HQ-only原评分（H1）|39.25%|60.61%|59.03%|69.55%|
-|当前主线H1_AP50|**45.25%**|**67.13%**|**73.81%**|**74.33%**|
+| 三大类 | AP | AP50 | AP75 | 标注实例数 |
+| :--- | ---: | ---: | ---: | ---: |
+| 上装 | 52.15% | 73.81% | 57.37% | 3,637 |
+| 下装 | 45.60% | 74.33% | 47.24% | 3,157 |
+| 连衣裙 | 43.04% | 59.58% | 50.51% | 1,398 |
 
-评分头相对同图H1使上装AP50提高14.7734个百分点、下装提高4.7785个百分点，总体AP提高6.0035个百分点；两类AP/AP75也提高，连衣裙三项相对H1精确不变。完整新链路相对历史B0的九项均提高，但不追溯修改原500图8升1降结论。当前下装AP75为47.24%，仍低于同图旧模型48.31%，保留这一限制。整体mask IoU/Dice/bbox IoU为0.71976/0.77389/0.76754，框覆盖未改变，排序不能找回漏检。
+| 连衣裙指标 | 父版本v3 | 当前v4 | 变化（百分点） |
+| :--- | ---: | ---: | ---: |
+| AP | 42.7330% | 43.0416% | +0.3086 |
+| AP50 | 59.5483% | 59.5770% | +0.0287 |
+| AP75 | 50.1432% | 50.5147% | +0.3716 |
 
-5000份预测、原尺寸和模式核验通过，14249个候选的框、类别与短语输出保留，3475个连衣裙分数不变。禁止重新推理、提特征、评分与训练后的恢复检查通过，5012份文件哈希不变；原500图实验4125份文件、历史5000图结果指纹与Word报告均保持不变。首次批处理墙钟84.07分钟，恢复核验14.09秒，二者不混用。
+上装、下装的AP/AP50/AP75精确不变。用户接受连衣裙三项共同小幅提高，明确采用`G0_quality`为v4；原“每项增加1个百分点、轮廓改善及种子复验”的自动条件仍记录为未通过。**此次采用改变评分排序，框、mask、类别和候选集合保持原样，不代表分割轮廓或检测召回提高。** v3及原实验记录保留。
 
+这些是项目内十个IoU阈值、101点的AP结果，非完整官方COCO协议；5000图已被开发分析，不是独立未见验收集，也不是全部32153张validation。原保留1000图与官方test继续隔离。
 
-## 中文架构图
+### 3.2 中文工程结构图
+
+```mermaid
+flowchart TB
+    CLI["单图和批量图片入口<br/>scripts/module3_selected.py"]
+    CFG["当前默认v4配置<br/>configs/module3_selected_v4.json"]
+    ACCEPT["用户采用记录与历史实验<br/>原自动判定保持未通过"]
+    RELEASE["版本、证据与权重校验<br/>quality_adoption_release.py"]
+    RUNTIME["图像独立推理组合<br/>dress_quality_runtime.py"]
+    CORE["原框分割与分类别评分<br/>dress_quality.py · ap50_head.py"]
+    MODELS["冻结的GroundingDINO Tiny<br/>原生HQ-SAM ViT-B"]
+    HEADS["上装/下装MLP16<br/>连衣裙质量分档linear · 种子42"]
+    OUT["逐实例预测及来源收据<br/>原图框 · mask · 类别 · 分数"]
+    EVAL["独立评测与错误归因<br/>regression_metrics.py"]
+    GT["GT只用于训练和评测<br/>不进入预测接口"]
+    REPORT["指标表 · 分组 · 混淆 · 固定案例"]
+    CLI --> RELEASE
+    CFG --> RELEASE
+    ACCEPT --> RELEASE
+    RELEASE --> RUNTIME --> CORE
+    MODELS --> CORE
+    HEADS --> CORE
+    CORE --> OUT --> EVAL --> REPORT
+    GT --> EVAL
+    classDef entry fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a;
+    classDef core fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+    classDef result fill:#ecfdf5,stroke:#34d399,color:#065f46;
+    class CLI,CFG,ACCEPT entry;
+    class RELEASE,RUNTIME,CORE,MODELS,HEADS core;
+    class OUT,EVAL,GT,REPORT result;
+```
+
+### 3.3 中文推理逻辑图
 
 ```mermaid
 flowchart LR
-    IMG[原图像素] --> DINO[GroundingDINO Tiny]
-    TXT[固定英文服饰提示词] --> DINO
-    DINO --> BOX[类别分数与原图坐标框]
-    BOX --> CLEAN[阈值0.25 同类NMS0.5 最多20框]
-    IMG --> SAM[官方原生HQ-SAM ViT-B]
-    CLEAN --> SAM
-    SAM --> MASK[逐实例原图尺寸mask]
-    MASK --> FEAT[36维图像与预测特征]
-    IMG --> FEAT
-    CLEAN --> FEAT
-    FEAT --> U[上装MLP16 固定种子42]
-    FEAT --> L[下装MLP16 固定种子42]
-    U --> MIX[原检测分数与学习概率各占0.5]
+    I["输入原图"] --> D["GroundingDINO<br/>固定服饰提示"]
+    D --> B["原图候选框与类别<br/>阈值0.25 同类NMS0.5 最多20实例"]
+    I --> S["HQ-SAM图像编码"]
+    B --> M["原框HQ-only解码<br/>每批4框 单mask"]
+    S --> M
+    M --> F["36维图像与区域特征"]
+    I --> F
+    B --> F
+    F --> U["上装MLP16"]
+    F --> L["下装MLP16"]
+    F --> Q["连衣裙质量分档线性头"]
+    U --> MIX["原检测分数和学习评分各占0.5"]
     L --> MIX
-    CLEAN --> D[连衣裙保留检测分数]
-    MASK --> OUT[三大类 框 mask 分数 收据]
-    MIX --> OUT
-    D --> OUT
-    OUT --> EVAL[独立评测器]
-    GT[官方validation真值 仅评测侧读取] --> EVAL
-    EVAL --> REP[总体 逐类 分组指标与失败案例]
+    Q --> MIX
+    M --> O["三大类实例结果与收据"]
+    MIX --> O
 ```
 
-## 入口与汇报
+连衣裙质量目标是mask与同类标注的最大IoU通过0.50、0.55……0.95十个阈值的比例；训练仅使用官方train。当前采用**原框G0**，不启用5%/10%扩框、D2类别纠正或上下装mask拼接。检测提示、分辨率、候选集合与HQ-only后端保持原配置。
 
-默认推理 scripts/module3_selected.py，默认配置 configs/module3_selected_v2.json。
+![当前v4主线与采用依据](https://raw.githubusercontent.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/module3-dev/artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
 
-[统一进度](docs/module3_status.md) · [运行说明](docs/module3_mainline.md) · [5000图结论](artifacts/module3_ap50_formal_v1/conclusions.md)
+### 3.4 已完成的开发过程
 
-[Word汇报](docs/reports/模块三阶段汇报.docx) · [PDF汇报](docs/reports/261127_模块三阶段汇报.pdf)
+原512张train、500张开发图、5000张已知回归图，共 **6012张**，均重新运行GroundingDINO；有候选时真实执行HQ-SAM图像编码及mask解码，空检测如实保留。两进程、各两线程；同一轮内共享编码，没有用旧实验预测替代未运行图片。完整队列约 **5.47小时**，包含训练、评测和检查，早期接线另有逐图收据。
 
-## 上传范围
+完成原框/扩框5%/扩框10%与二元/质量分档目标的六组开发对照。扩框5%在140件开发连衣裙中43件最佳IoU提高、71件降低；扩框10%为29件提高、85件降低，平均IoU/Dice均下降，因此不采用扩框。仅冻结`G0_quality`进入原5000图对照，没有根据5000图继续换方案。
 
-代码、配置、小型评分头、评测表、案例和报告已同步。原始图像、完整官方划分、官方大权重及大批逐图缓存保留本地，详见[清单](docs/module3_upload_inventory.json)。本分支不是完整数据备份，复现实验需恢复相应本地资产。历史报告的“未上传”指当时状态。未运行保留1000图或test。
+原工程41项测试、实际500图GT回放（三类mask/box AP均为1）、两图真实接口核对及6012图恢复检查通过，22108份预测及checkpoint文件保持不变。GT回放是评测器自检，不是模型成绩。用户决定采用v4后，又完成 **47项相关测试与两图默认CLI真实核对**，结果与已评测候选逐实例精确一致；采用环节没有重新训练或重跑5000图。
+
+### 3.5 环境、运行与复现资料
+
+已验证环境：macOS ARM、Python 3.12.16、PyTorch 2.8.0、torchvision 0.23.0、Transformers 4.57.1、NumPy 2.5.3、timm 1.0.22、Pillow 12.3.0；本轮真实实验使用本机CPU。GroundingDINO缩放800/1333，HQ-SAM长边1024。设备与耗时是本轮记录，不是其他机器的性能承诺。
+
+在`module3-dev`准备对应依赖、固定版本预训练权重和本地数据后执行：
+
+```bash
+PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
+
+# 显式调用父版本作对照
+PYTHONPATH=src:scripts python scripts/module3_selected.py \
+  --config configs/module3_selected_v3.json \
+  --output artifacts/module3_selected_v3/comparison /path/to/image.jpg
+```
+
+默认配置为`configs/module3_selected_v4.json`，默认输出为`artifacts/module3_selected_v4/predictions/`；支持一张或多张图像。统一Python入口为`quality_adoption_release.load_current_release`与`CurrentPredictor`，旧v1/v2/v3仍可显式加载。仓库保存小型评分头、清单、代码和实验汇总；原始图片、大模型权重及逐图推理缓存需按文档在本地准备。
+
+### 3.6 下一步与资料导航
+
+继续“预训练大模型＋服饰适配、三大类优先”。优先处理整件连衣裙错类、真实上下装搭配与缺少整件候选：同一5000图中218件没有正确达标候选，其中185件已有整件达标轮廓却类别错误。上述是可重叠的逐GT诊断，不等于一对一AP漏检数；不把自动拆分筛查当成人工确认。
+
+**13类二级识别、语言引导局部定位、FashionAI属性识别和证据问答尚未交付；鞋包帽处于数据及工程准备阶段。**
+
+| 入口 | 内容 |
+| :--- | :--- |
+| [当前主线](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_mainline.md) | v4默认入口、历史版本与工程说明 |
+| [当前配置](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/configs/module3_selected_v4.json) | 已评测权重与用户采用依据 |
+| [统一进度](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_status.md) | 连续开发历史、当前完成状态与下一步 |
+| [架构与逻辑图](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_architecture.md) | 中文主线图与实验结构 |
+| [v4采用报告](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_quality_adoption_v4/report.md) | 用户决定、三项增幅、47项测试与真实入口核对 |
+| [6012图完整实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_dress_quality_v2/report.md) | 六组开发表、5000图指标、失败案例与运行收据 |
+| [上一轮D1实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_dress_repair_v1/report.md) | v3连衣裙线性评分与D2对照 |
+| [本次上传清单](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_upload_inventory_20261129.json) | 代码、数据清单、指标、图表与本地保留项 |
+

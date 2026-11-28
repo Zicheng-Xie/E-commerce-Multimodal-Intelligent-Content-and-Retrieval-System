@@ -1,0 +1,28 @@
+{
+  "identity": "d49b12460fed02ecaef021fd6847be9f7446f15820aa9c03abd98107f9eee96b",
+  "image_id": "validation/002572",
+  "image_sha256": "d079d7ae0fc2bc071ea0efce4a7ca8e45b2ac3a6eb6c0275cd7f493094793f65",
+  "annotation_sha256": "7d2f944484866a611634774995a7ee0c6815b73d13315f5e2d30b079a989a301",
+  "calls": {
+    "dino": 1,
+    "sam_encode": 1,
+    "sam_decode": 2
+  },
+  "prediction_sha256": "e3982d2710a7d92798ec80c23ac5c3daa33bca49cb42b367d9d8a0553261f05d",
+  "features_sha256": "e030f1d3f651116c1287b9046fe56e4afbbba65577f6f638471d55873d42e648",
+  "instances": 5,
+  "timing": {
+    "total_seconds": 4.989509540988365,
+    "detection_seconds": 2.0107736670179293,
+    "encoding_seconds": 2.601960541011067,
+    "decoding_seconds": 0.37441320801735856,
+    "selected_candidate": "H1",
+    "effective_mask_mode": "hq_only",
+    "inference_scope": "standalone selected scheme; not a shared comparison"
+  },
+  "wall_seconds": 5.00479366700165,
+  "created_unix": 1795795648.598154,
+  "max_rss_bytes": 8505229312,
+  "historical_prediction_reused": false,
+  "inference_gt_used": false
+}

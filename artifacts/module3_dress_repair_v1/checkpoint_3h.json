@@ -1,0 +1,20 @@
+{
+  "purpose": "requested_3_hour_progress_checkpoint",
+  "elapsed_hours": 3.005501710573832,
+  "completed_images": {
+    "train": 512,
+    "development": 500,
+    "formal": 2360
+  },
+  "target_images": {
+    "train": 512,
+    "development": 500,
+    "formal": 5000
+  },
+  "frozen_candidate": "D1_linear",
+  "development_gate_passed": true,
+  "default_release": "H1_AP50_pending_full_regression",
+  "regression_tests_passed": 29,
+  "continue_until_full_completion": true,
+  "created_unix": 1795803126.398261
+}

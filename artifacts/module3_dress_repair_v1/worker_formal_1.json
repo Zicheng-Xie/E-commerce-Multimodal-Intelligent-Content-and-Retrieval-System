@@ -1,0 +1,28 @@
+{
+  "identity": "d49b12460fed02ecaef021fd6847be9f7446f15820aa9c03abd98107f9eee96b",
+  "image_id": "validation/030250",
+  "image_sha256": "63998285f99a8a85486fbc2dd893cc517aeb64b0600731dc3ae3ec41a0a48aeb",
+  "annotation_sha256": "b537700ceb0bd90c079cd81c77816a821b682392fdc552152441e89edf9c200f",
+  "calls": {
+    "dino": 1,
+    "sam_encode": 1,
+    "sam_decode": 1
+  },
+  "prediction_sha256": "5daaaad58a0baa5bb064b53954402cb8b563cba275d09a8bba51a9f2b950f120",
+  "features_sha256": "9ae8c4656826074058f6054295502be45e117e88a00067af3d58908f1a386cf0",
+  "instances": 4,
+  "timing": {
+    "total_seconds": 5.751123875001213,
+    "detection_seconds": 2.877956207987154,
+    "encoding_seconds": 2.5989648340037093,
+    "decoding_seconds": 0.2707688749942463,
+    "selected_candidate": "H1",
+    "effective_mask_mode": "hq_only",
+    "inference_scope": "standalone selected scheme; not a shared comparison"
+  },
+  "wall_seconds": 5.779256957990583,
+  "created_unix": 1795811638.432972,
+  "max_rss_bytes": 8634564608,
+  "historical_prediction_reused": false,
+  "inference_gt_used": false
+}

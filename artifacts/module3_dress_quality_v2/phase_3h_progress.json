@@ -1,0 +1,26 @@
+{
+  "status": "running_not_completed",
+  "elapsed_since_inference_freeze_hours": 3.061303791999817,
+  "counts": {
+    "train": {
+      "done": 512,
+      "total": 512
+    },
+    "development": {
+      "done": 500,
+      "total": 500
+    },
+    "formal": {
+      "done": 2272,
+      "total": 5000
+    }
+  },
+  "selected_candidate": "G0_quality",
+  "development_gate_passed": false,
+  "seed7_direction_agrees": false,
+  "default_release": "configs/module3_selected_v3.json",
+  "inference_identity": "6b2fb857de72be7107d18fa00443559441890af391aa170350ca319775f966fc",
+  "created_unix": 1795852611.4017391,
+  "test_used": false,
+  "github_uploaded": false
+}

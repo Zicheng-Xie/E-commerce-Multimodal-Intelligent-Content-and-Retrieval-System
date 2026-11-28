@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1090" viewBox="0 0 1600 1090">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8Z" fill="#718096"/></marker></defs>
+<rect width="1600" height="1090" fill="white"/>
+<text x="800" y="44" font-size="34" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">模块三：当前主线与连衣裙优化实验</text>
+<text x="800" y="88" font-size="22" fill="#66788a" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">预训练大模型＋服饰适配 · 三大类优先 · 原512／500／5000张真实推理</text>
+<rect x="35" y="125" width="1530" height="220" rx="20" fill="#f8fafc" stroke="#d4dfe9" stroke-width="2"/>
+<text x="65" y="158" font-size="24" fill="#24364b" text-anchor="start" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">当前默认v3：本轮保留，推理只接收图像</text>
+<rect x="65" y="205" width="160" height="95" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="145.0" y="252.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">原始图像</text>
+<rect x="270" y="205" width="250" height="95" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="395.0" y="237.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">GroundingDINO</text>
+<text x="395.0" y="267.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">真实检测与候选框</text>
+<rect x="565" y="205" width="250" height="95" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="690.0" y="237.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">原生HQ-SAM</text>
+<text x="690.0" y="267.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">HQ-only轮廓</text>
+<rect x="860" y="205" width="355" height="95" rx="15" fill="#e6f3ec" stroke="#96b7a5" stroke-width="2"/>
+<text x="1037.5" y="237.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">上装／下装MLP16评分</text>
+<text x="1037.5" y="267.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">连衣裙线性评分</text>
+<rect x="1260" y="205" width="275" height="95" rx="15" fill="#e6f3ec" stroke="#96b7a5" stroke-width="2"/>
+<text x="1397.5" y="237.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">三类实例分割结果</text>
+<text x="1397.5" y="267.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">框、mask、类别与分数</text>
+<polyline points="225,252 270,252" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="520,252 565,252" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="815,252 860,252" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1215,252 1260,252" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="35" y="380" width="1530" height="640" rx="20" fill="#fcfcfd" stroke="#d4dfe9" stroke-width="2"/>
+<text x="65" y="415" font-size="24" fill="#24364b" text-anchor="start" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">本轮扩展实验：只在500图选型，再冻结一个候选完成已知5000图回归</text>
+<rect x="65" y="545" width="230" height="115" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="180.0" y="587.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">原512张训练图</text>
+<text x="180.0" y="617.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">原500张开发图</text>
+<rect x="335" y="545" width="265" height="115" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="467.5" y="587.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">真实检测</text>
+<text x="467.5" y="617.5" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">HQ-SAM共享图像编码</text>
+<rect x="650" y="480" width="255" height="75" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="777.5" y="517.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">G0：原始提示框</text>
+<rect x="650" y="575" width="255" height="75" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="777.5" y="597.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">G5：仅连衣裙</text>
+<text x="777.5" y="627.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">提示框宽高＋5%</text>
+<rect x="650" y="670" width="255" height="75" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="777.5" y="692.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">G10：仅连衣裙</text>
+<text x="777.5" y="722.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">提示框宽高＋10%</text>
+<rect x="955" y="545" width="280" height="115" rx="15" fill="#e6f3ec" stroke="#96b7a5" stroke-width="2"/>
+<text x="1095.0" y="587.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">二元／十阈值质量评分</text>
+<text x="1095.0" y="617.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">仅拟合连衣裙线性头</text>
+<rect x="1280" y="545" width="255" height="115" rx="15" fill="#fff2dd" stroke="#d6b77d" stroke-width="2"/>
+<text x="1407.5" y="587.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">六组开发对照</text>
+<text x="1407.5" y="617.5" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">种子42选型 · 7复验</text>
+<polyline points="295,603 335,603" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="600,603 625,603 625,518 650,518" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="905,518 930,518 930,603 955,603" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="600,603 625,603 625,613 650,613" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="905,613 930,613 930,603 955,603" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="600,603 625,603 625,708 650,708" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="905,708 930,708 930,603 955,603" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1235,603 1280,603" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="1100" y="820" width="435" height="110" rx="15" fill="#e8f1fb" stroke="#93afcd" stroke-width="2"/>
+<text x="1317.5" y="860.0" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">冻结唯一诊断候选G0_quality</text>
+<text x="1317.5" y="890.0" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">原5000图重新检测、编码与分割</text>
+<rect x="600" y="820" width="435" height="110" rx="15" fill="#fff2dd" stroke="#d6b77d" stroke-width="2"/>
+<text x="817.5" y="860.0" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">独立评测，预测入口不读GT</text>
+<text x="817.5" y="890.0" font-size="22" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">连衣裙三项小幅提高，轮廓不变</text>
+<rect x="65" y="820" width="470" height="110" rx="15" fill="#e6f3ec" stroke="#96b7a5" stroke-width="2"/>
+<text x="300.0" y="860.0" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">未通过每项＋1个百分点等升级条件</text>
+<text x="300.0" y="890.0" font-size="23" fill="#24364b" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">保留v3，不发布v4</text>
+<polyline points="1408,660 1408,820" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1100,875 1035,875" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="600,875 535,875" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="800" y="980" font-size="21" fill="#66788a" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">上装／下装结果不变 · 不拼接上下装mask · 不改类别 · 不使用保留1000图或test</text>
+<text x="800" y="1055" font-size="22" fill="#536b64" text-anchor="middle" dominant-baseline="central" font-family="Songti SC, Noto Serif CJK SC, serif">六组对照与全部6012张真实推理已完成；本图中的扩展分支没有替换当前默认架构。</text>
+</svg>

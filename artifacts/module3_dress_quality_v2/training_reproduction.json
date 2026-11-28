@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": {
+    "mean": true,
+    "scale": true,
+    "model_weight": true,
+    "model_bias": true
+  },
+  "counts": {
+    "G0": {
+      "instances": 362,
+      "positives": 82,
+      "quality_target_sum": 57.400001525878906
+    },
+    "G5": {
+      "instances": 362,
+      "positives": 82,
+      "quality_target_sum": 55.29999923706055
+    },
+    "G10": {
+      "instances": 362,
+      "positives": 82,
+      "quality_target_sum": 53.20000076293945
+    }
+  }
+}

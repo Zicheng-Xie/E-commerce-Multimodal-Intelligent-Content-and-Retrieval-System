@@ -1,0 +1,67 @@
+{
+  "status": "passed",
+  "images": 5,
+  "results": [
+    {
+      "image_id": "validation/024630",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "boxes": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/025070",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "boxes": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/027266",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "boxes": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/019546",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "boxes": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/016910",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "boxes": true,
+        "scores": true,
+        "alias_indices": true,
+        "alias_scores": true
+      },
+      "passed": true
+    }
+  ],
+  "historical_used_for_comparison_only": true
+}

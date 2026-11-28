@@ -1,0 +1,39 @@
+{
+  "selection": "first six image IDs in split_geometric_candidate",
+  "reviewer": "assistant_visual_review_not_independent_human_annotation",
+  "reviewed_images": 6,
+  "records": [
+    {
+      "image_id": "validation/000995",
+      "status": "supported_part_candidates_whole_dress_present",
+      "note": "可见浅色连衣裙，同时存在整件dress和上装、下装候选；不属于完全未检出整件。"
+    },
+    {
+      "image_id": "validation/003111",
+      "status": "ambiguous_layering_not_confirmed_split_failure",
+      "note": "原图为叠穿外观，GT独立标有upper与dress且区域重叠；不能把正确上衣预测直接判为拆分错误。"
+    },
+    {
+      "image_id": "validation/003990",
+      "status": "uncertain_garment_connection",
+      "note": "平铺拼色服饰有整件dress与上下分件候选；仅凭照片难以完全确认连接关系，保留GT，不改标注。"
+    },
+    {
+      "image_id": "validation/004233",
+      "status": "supported_part_candidates_whole_dress_present",
+      "note": "与GT一致的连衣裙区域同时出现上下分件候选，完整dress候选仍保留。"
+    },
+    {
+      "image_id": "validation/005840",
+      "status": "supported_part_candidates_whole_dress_present",
+      "note": "平铺连衣裙同时有整体和分件候选，属于候选冲突；未缺少完整dress。"
+    },
+    {
+      "image_id": "validation/007077",
+      "status": "real_layering_whole_dress_present",
+      "note": "可见白色内搭和蓝色背带裙，GT分别标为upper和dress；完整裙装候选与额外下装候选共存。"
+    }
+  ],
+  "scope": "reviewed subset only; no extrapolation or GT relabeling",
+  "summary": "存在分件候选现象，但这六张均已有完整dress候选；叠穿案例不能直接当拆分错误。"
+}

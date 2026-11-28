@@ -1,0 +1,86 @@
+{
+  "purpose": "train_learning_diagnostics_not_validation_results",
+  "train_images": 512,
+  "classifier": {
+    "42": {
+      "accuracy": 0.8323793949304987,
+      "confusion_rows_gt_cols_pred": [
+        [
+          240,
+          9,
+          12,
+          4
+        ],
+        [
+          11,
+          369,
+          7,
+          63
+        ],
+        [
+          7,
+          13,
+          297,
+          41
+        ],
+        [
+          0,
+          22,
+          16,
+          112
+        ]
+      ]
+    },
+    "7": {
+      "accuracy": 0.8405560098119379,
+      "confusion_rows_gt_cols_pred": [
+        [
+          241,
+          12,
+          9,
+          3
+        ],
+        [
+          11,
+          379,
+          2,
+          58
+        ],
+        [
+          5,
+          15,
+          296,
+          42
+        ],
+        [
+          0,
+          27,
+          11,
+          112
+        ]
+      ]
+    }
+  },
+  "dress_quality": {
+    "linear_42": {
+      "train_pairwise_auc": 0.8540940766550522,
+      "first_loss": 0.6854768589715272,
+      "last_loss": 0.3727465295001288
+    },
+    "linear_7": {
+      "train_pairwise_auc": 0.8548780487804878,
+      "first_loss": 0.7313686408390656,
+      "last_loss": 0.3718786389458904
+    },
+    "mlp16_42": {
+      "train_pairwise_auc": 0.9003919860627178,
+      "first_loss": 0.6878556750755942,
+      "last_loss": 0.3280154776178012
+    },
+    "mlp16_7": {
+      "train_pairwise_auc": 0.902787456445993,
+      "first_loss": 0.6444803496092064,
+      "last_loss": 0.32212889968360986
+    }
+  }
+}

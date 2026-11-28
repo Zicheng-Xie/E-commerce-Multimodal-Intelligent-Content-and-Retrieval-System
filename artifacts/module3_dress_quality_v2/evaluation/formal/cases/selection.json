@@ -1,0 +1,177 @@
+{
+  "rule": "first six sorted IDs per event and geometry outcome",
+  "groups": {
+    "baseline:whole_dress_wrong_class": [
+      "validation/000008",
+      "validation/000063",
+      "validation/000064",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136"
+    ],
+    "baseline:correct_candidate_present": [
+      "validation/000008",
+      "validation/000064",
+      "validation/000171",
+      "validation/000187",
+      "validation/000191",
+      "validation/000247"
+    ],
+    "candidate:whole_dress_wrong_class": [
+      "validation/000008",
+      "validation/000063",
+      "validation/000064",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136"
+    ],
+    "candidate:correct_candidate_present": [
+      "validation/000008",
+      "validation/000064",
+      "validation/000171",
+      "validation/000187",
+      "validation/000191",
+      "validation/000247"
+    ],
+    "unchanged": [
+      "validation/000008",
+      "validation/000063",
+      "validation/000064",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136"
+    ],
+    "baseline:no_correct_mask50": [
+      "validation/000063",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136",
+      "validation/000139",
+      "validation/000216"
+    ],
+    "baseline:whole_wrong_without_correct": [
+      "validation/000063",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136",
+      "validation/000216",
+      "validation/000244"
+    ],
+    "candidate:no_correct_mask50": [
+      "validation/000063",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136",
+      "validation/000139",
+      "validation/000216"
+    ],
+    "candidate:whole_wrong_without_correct": [
+      "validation/000063",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136",
+      "validation/000216",
+      "validation/000244"
+    ],
+    "baseline:split_geometric_candidate": [
+      "validation/000187",
+      "validation/000191",
+      "validation/000302",
+      "validation/000839",
+      "validation/000874",
+      "validation/000993"
+    ],
+    "candidate:split_geometric_candidate": [
+      "validation/000187",
+      "validation/000191",
+      "validation/000302",
+      "validation/000839",
+      "validation/000874",
+      "validation/000993"
+    ],
+    "baseline:split_without_correct_geometric": [
+      "validation/001028",
+      "validation/002196",
+      "validation/002396",
+      "validation/002427",
+      "validation/002750",
+      "validation/003305"
+    ],
+    "candidate:split_without_correct_geometric": [
+      "validation/001028",
+      "validation/002196",
+      "validation/002396",
+      "validation/002427",
+      "validation/002750",
+      "validation/003305"
+    ],
+    "baseline:same_class_box_mask_low": [
+      "validation/001293",
+      "validation/001397",
+      "validation/001872",
+      "validation/006676",
+      "validation/009260",
+      "validation/009301"
+    ],
+    "candidate:same_class_box_mask_low": [
+      "validation/001293",
+      "validation/001397",
+      "validation/001872",
+      "validation/006676",
+      "validation/009260",
+      "validation/009301"
+    ],
+    "baseline:no_covering_box50": [
+      "validation/002755",
+      "validation/002989",
+      "validation/002997",
+      "validation/003305",
+      "validation/004606",
+      "validation/006110"
+    ],
+    "candidate:no_covering_box50": [
+      "validation/002755",
+      "validation/002989",
+      "validation/002997",
+      "validation/003305",
+      "validation/004606",
+      "validation/006110"
+    ]
+  },
+  "image_ids": [
+    "validation/000008",
+    "validation/000063",
+    "validation/000064",
+    "validation/000096",
+    "validation/000099",
+    "validation/000136",
+    "validation/000139",
+    "validation/000171",
+    "validation/000187",
+    "validation/000191",
+    "validation/000216",
+    "validation/000244",
+    "validation/000247",
+    "validation/000302",
+    "validation/000839",
+    "validation/000874",
+    "validation/000993",
+    "validation/001028",
+    "validation/001293",
+    "validation/001397",
+    "validation/001872",
+    "validation/002196",
+    "validation/002396",
+    "validation/002427",
+    "validation/002750",
+    "validation/002755",
+    "validation/002989",
+    "validation/002997",
+    "validation/003305",
+    "validation/004606",
+    "validation/006110",
+    "validation/006676",
+    "validation/009260",
+    "validation/009301"
+  ]
+}

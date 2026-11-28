@@ -11,7 +11,10 @@ from PIL import Image
 from multimodal_ecommerce.grounded_segmentation import dump, save_prediction
 from multimodal_ecommerce.mask_mode_run import MaskModeStudy
 from multimodal_ecommerce.segmentation import sha256_file
-from multimodal_ecommerce.segmentation_release import AdoptedPredictor, load_release
+from multimodal_ecommerce.quality_adoption_release import (
+    CurrentPredictor as AdoptedPredictor,
+    load_current_release as load_release,
+)
 
 
 def main() -> None:
@@ -19,10 +22,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("images", nargs="+", type=Path)
     parser.add_argument(
-        "--config", type=Path, default=Path("configs/module3_selected_v2.json")
+        "--config", type=Path, default=Path("configs/module3_selected_v4.json")
     )
     parser.add_argument(
-        "--output", type=Path, default=Path("artifacts/module3_selected_v2/predictions")
+        "--output", type=Path, default=Path("artifacts/module3_selected_v4/predictions")
     )
     args = parser.parse_args()
     selection = load_release(args.config)

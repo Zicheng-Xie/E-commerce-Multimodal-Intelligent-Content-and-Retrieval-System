@@ -1,0 +1,59 @@
+{
+  "identity": "36c3ccfaba78a99f18db26226f94b661000be2ab232b3960b8203b29b059dc85",
+  "sha256": "1425383220e33dc6eb1a8cc3a3f7676f2514466ad320f6183f68093d76f9b8d0",
+  "settings": {
+    "schema_version": 1,
+    "baseline_release": "configs/module3_selected_v2.json",
+    "manifests": {
+      "train": "artifacts/module3_ap50_v1/subsets/train.jsonl",
+      "development": "artifacts/module3_ap50_v1/subsets/validation.jsonl",
+      "formal": "artifacts/module3_ap50_formal_v1/formal.jsonl"
+    },
+    "counts": {
+      "train": 512,
+      "development": 500,
+      "formal": 5000
+    },
+    "historical_development": "artifacts/module3_mask_mode_v1/development/H1/predictions",
+    "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+    "threads": 2,
+    "initial_workers": 2,
+    "maximum_workers": 4,
+    "memory_fraction_limit": 0.7,
+    "architectures": [
+      "linear",
+      "mlp16"
+    ],
+    "seeds": [
+      42,
+      7
+    ],
+    "epochs": 100,
+    "batch_size": 128,
+    "learning_rate": {
+      "linear": 0.01,
+      "mlp16": 0.001
+    },
+    "weight_decay": 0.0001,
+    "blend": 0.5,
+    "classification_thresholds": [
+      0.8,
+      0.9
+    ],
+    "classification_margin": 0.2,
+    "minimum_positive_and_negative": 20,
+    "minimum_dress_ap_gain": 0.01,
+    "minimum_dress_ap50_gain": 0.01,
+    "maximum_upper_lower_ap_ap75_drop": 0.005,
+    "large_model_training": false,
+    "fresh_detector_required": true,
+    "fresh_segmenter_required": true,
+    "test_allowed": false,
+    "confirmation_allowed": false,
+    "github_upload": false,
+    "architecture": "mlp16_4class",
+    "seed": 42
+  },
+  "seconds": 0.24361329202656634,
+  "last_loss": 0.40420251668035645
+}

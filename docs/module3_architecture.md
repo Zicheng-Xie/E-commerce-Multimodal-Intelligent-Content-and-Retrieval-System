@@ -1,8 +1,104 @@
 # 模块三技术架构与运行逻辑
 
-更新：2026-11-27。当前默认版本为`H1_AP50`：GroundingDINO → 原生HQ-SAM的HQ-only输出 → 上装/下装独立MLP16评分。用户明确要求直接合并本轮方法并更新原5000图，跳过保留1000图确认。父版本H1与原融合B0保留为对照，先交付三大类分割；SAM 3仍为未实测的独立候选。[当前入口](module3_mainline.md) · [实际进度](module3_status.md)。
+<!-- quality-rendered-overview:begin -->
+## 当前v4中文架构总图
+
+![已采用v4的当前主线与采用依据](../artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
+
+[可编辑SVG](../artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.svg)。原自动条件未通过的记录保留；本次按用户接受三项共同小幅提高采用。仅更新连衣裙评分，mask、框、类别和上装下装保持原样。
+<!-- quality-rendered-overview:end -->
+
+更新：2026-11-28。当前默认为schema v4的HQ-only＋上装/下装MLP16＋连衣裙十阈值质量分档线性评分，配置`configs/module3_selected_v4.json`。D2纠错未启用；框、mask、类别与候选集合保持原样。完整6012图真实推理与500/5000图条件检查已完成，详见[当前结果](module3_status.md)。
 
 ## 总体架构
+
+<!-- dress-current-default-graph:begin -->
+### 当前默认v4：三类评分、连衣裙质量分档
+
+```mermaid
+flowchart LR
+    I[原图像素] --> D[GroundingDINO真实检测]
+    D --> B[固定阈值 同类NMS 最多20候选]
+    I --> H[官方HQ-SAM图像编码]
+    B --> M[HQ-only单mask解码]
+    H --> M
+    M --> F[36维图像与区域特征]
+    B --> F
+    I --> F
+    F --> U[上装MLP16]
+    F --> L[下装MLP16]
+    F --> R[连衣裙质量分档线性头]
+    U --> S[原检测分数与学习评分各占一半]
+    L --> S
+    R --> S
+    M --> O[三类结果 框 mask 分数 来源收据]
+    S --> O
+    O --> E[独立评测与错误诊断]
+    GT[GT仅供训练和评测] --> E
+    X[D2类别纠正：实验保留 默认关闭]
+    style X fill:#f1f3f5,stroke:#b7bec6,color:#666
+```
+<!-- dress-current-default-graph:end -->
+
+### 历史D1/D2接入实验（已完成）
+
+本轮实验工程已完成。开发集与完整5000图均通过既定条件，种子7方向一致，默认采用H1_AP50_DRESS_D1_linear；历史H1_AP50保留。全部图像重新执行检测；有框时真实执行图像编码与mask解码，无框时记录空预测和SAM调用0。同一上游输出供当前版和候选版分支共用。
+
+```mermaid
+flowchart LR
+    A[原图像素] --> B[GroundingDINO真实检测]
+    P[原固定服饰提示与阈值] --> B
+    B --> C[原图框 类别 短语分数]
+    A --> D[官方HQ-SAM真实图像编码]
+    C --> E[HQ-only单mask解码]
+    D --> E
+    E --> F[36维图像与候选特征]
+    A --> F
+    C --> F
+    F --> G[当前版：上装与下装评分]
+    F --> H[D1：增加连衣裙质量评分]
+    H --> I[D2：可选连衣裙类别纠正]
+    G --> J[当前版独立预测]
+    H --> K[候选独立预测]
+    I --> K
+    J --> M[独立评测与错误诊断]
+    K --> M
+    GT[标注：只进入训练和评测侧] --> M
+    M --> N[逐类AP 拆分候选 错类 漏检 案例]
+    N --> R{开发与完整回归是否达标}
+    R -->|通过| V[发布schema v3]
+    R -->|未通过| S[保留H1_AP50]
+    classDef frozen fill:#e8f1fb,stroke:#4774a5,color:#183b60;
+    classDef adapt fill:#e6f3ec,stroke:#49856a,color:#20543f;
+    classDef eval fill:#fff2dd,stroke:#bf9245,color:#6a4a19;
+    class B,D,E frozen;
+    class G,H,I adapt;
+    class M,N,R eval;
+```
+
+### 历史D1/D2工程结构与数据流
+
+```mermaid
+flowchart TB
+    CLI[统一实验入口 module3_dress_repair] --> PRE[冻结数据与模型协议]
+    PRE --> INF[真实推理模块 dress_inference]
+    INF --> T[原512张train]
+    INF --> DEV[原500张开发图]
+    T --> TRAIN[仅train拟合评分与分类头]
+    DEV --> SEL[开发对照与种子复验]
+    TRAIN --> SEL
+    SEL --> LOCK[冻结唯一候选]
+    LOCK --> FULL[原5000图真实检测与分割]
+    FULL --> EVAL[评测模块：GT匹配和分类别指标]
+    EVAL --> REP[报告 案例 运行收据与恢复检查]
+    REP --> MAIN[条件升级默认主线]
+    ACC[鞋包帽：数据与分类预研] -. 独立准备 不计入三类AP .-> MAIN
+    HOLD[原保留1000图和官方test] -. 本轮不进入 .-> OFF[保持隔离]
+```
+
+512／500／5000清单与原实验完全相同，不重新抽样。D1仅改评分；D2允许连衣裙与上下装间改类，保留框、mask和实例集合，不进行上下装mask拼接。鞋、包、帽仅预留独立类别和数据标注状态，尚未加入推理。
+
+### 父版本H1_AP50架构（保留对照）
 
 ```mermaid
 flowchart LR
@@ -50,7 +146,7 @@ flowchart TB
 
 原始13类真值保留，不改写原数据；评测时映射为上装、下装、连衣裙。同一图像的多个同类服饰仍是不同实例。新预测的二级类别为空，不用一级类别伪造二级结果。
 
-正式清单从官方validation中按冻结哈希顺序选5000图，排除旧106图开发集。30图接线检查取自旧开发集，与正式5000图隔离。官方train/validation/test归属不变；本轮不训练、不读test。旧模型在完全相同5000图上重新推理并映射到三大类，以独立评测器重算。
+正式清单从官方validation中按冻结哈希顺序选5000图，排除旧106图开发集。30图接线检查取自旧开发集，与正式5000图隔离。官方train/validation/test归属不变；该基线阶段不训练、不读test，当前连衣裙专项仅用train拟合轻量头。旧模型在完全相同5000图上重新推理并映射到三大类，以独立评测器重算。
 
 ## 坐标与分割逻辑
 
@@ -65,7 +161,7 @@ flowchart LR
     G --> H[无损位压缩NPZ 加SHA256收据]
 ```
 
-内部原始标注bbox为xywh；GT多边形始终在原图尺寸栅格化。HQ-SAM使用官方原生ViT-B源码与原始权重，`multimask_output=False`、`hq_token_only=False`。跨类重叠候选保留用于诊断，不能通过隐藏冲突提高成绩。
+内部原始标注bbox为xywh；GT多边形始终在原图尺寸栅格化。HQ-SAM使用官方原生ViT-B源码与原始权重，当前HQ-only为`multimask_output=False`、`hq_token_only=True`；历史B0融合才使用`hq_token_only=False`。跨类重叠候选保留用于诊断，不能通过隐藏冲突提高成绩。
 
 ## 可恢复运行
 
@@ -158,7 +254,7 @@ flowchart TB
 
 SAM 3适配器仅接收原图，目标输出仍是原图尺寸的三大类实例。当前缺少CUDA、模型安装和权重，状态为`not_ready`，真实模型验证为`not_run`。本轮不修改当前环境，不使用官方test或新增1000图，不训练。[核查协议与结果](module3_scoring_diagnosis.md) · [SAM 3交接清单](module3_sam3_handoff.md)。
 
-## 当前免训练轮廓对照
+## 历史免训练轮廓对照
 
 ```mermaid
 flowchart TB
@@ -186,7 +282,7 @@ flowchart TB
 
 上述500图实验自动判定仍为8项提高、连衣裙AP75下降，未通过九项共同提高。用户当时接受该取舍，形成父版本`configs/module3_selected_v1.json`；后续用户再次明确采用评分方法，当前同一入口`scripts/module3_selected.py`默认读取v2配置，执行HQ-only＋评分头。保留原实验状态、阈值和B0结果，1000图未运行。
 
-## 当前AP50专项：只学习上装和下装评分
+## 历史AP50专项：只学习上装和下装评分
 
 ```mermaid
 flowchart LR
@@ -214,3 +310,65 @@ flowchart LR
 已完成：同一500图上，上装AP50由55.75%提高至69.20%，下装由69.69%提高至75.24%，两类均在种子42和7上提高；AP/AP75也提高，连衣裙保持原值。500份候选几何核验、独立2图批量推理及恢复核验通过。随后默认主线真实推理与该候选精确一致、30项相关回归通过，已按用户要求跳过1000图并处理历史5000图。[前序实测](../artifacts/module3_ap50_v1/conclusions.md) · [当前处理状态](../artifacts/module3_ap50_formal_v1/state.json)。
 
 5000图更新已全部完成：当前主线总体AP/AP50为45.25%/67.13%，上装/下装AP50为73.81%/74.33%。相对同图H1，评分头带来上装AP50 +14.7734、下装 +4.7785个百分点；连衣裙指标相同。原5000图B0、旧模型与500图开发结果分开保留，恢复检查禁止重推理和训练后仍通过，5012份文件哈希不变。[最终5000图证据](../artifacts/module3_ap50_formal_v1/conclusions.md)。
+
+<!-- dress-quality-architecture:begin -->
+## 历史自动判定与六组实验结构（用户采用决定另记）
+
+以下是已完成的六组实验结构。六组开发对照没有候选通过全部条件。原框质量分档G0_quality完成同一5000图诊断，连衣裙三项小幅提高，但均不足1个百分点；种子7开发复验未全部同向，真实轮廓IoU/Dice不变，因此保留当前v3，不发布v4。上装、下装AP/AP50/AP75精确不变。原6012张真实推理已完成；原自动判定当时没有替换v3。随后用户接受三项小幅共同提高，已将G0_quality合并为上方v4架构。
+
+## 逻辑结构
+
+```mermaid
+flowchart LR
+    I[原图像素] --> D[GroundingDINO真实检测]
+    D --> B[原始框 类别 检测分数]
+    I --> E[HQ-SAM共享图像编码]
+    B --> G0[原框HQ-only分割]
+    B --> G5[仅连衣裙提示框扩大5%]
+    B --> G10[仅连衣裙提示框扩大10%]
+    E --> G0
+    E --> G5
+    E --> G10
+    G0 --> F[各分支36维图像与区域特征]
+    G5 --> F
+    G10 --> F
+    F --> Q[连衣裙二元或质量分档评分]
+    G0 --> P[上装下装原mask与原评分]
+    P --> O[三大类预测]
+    Q --> O
+    O --> V[独立评测与轮廓检查]
+    GT[GT仅供训练和评测] --> V
+    classDef model fill:#e8f1fb,stroke:#4774a5,color:#183b60;
+    classDef adapt fill:#e6f3ec,stroke:#49856a,color:#20543f;
+    classDef eval fill:#fff2dd,stroke:#bf9245,color:#6a4a19;
+    class D,E,G0,G5,G10 model;
+    class F,Q,P adapt;
+    class V eval;
+```
+
+扩大提示框不是扩大检测召回；HQ-SAM原生质量分仍只是特征之一，不称为经过校准的HQ轮廓质量概率。
+
+## 工程与执行顺序
+
+```mermaid
+flowchart TB
+    CLI[独立入口 module3_dress_quality] --> PRE[冻结源码 配置 权重 数据清单]
+    PRE --> FIVE[5图真实兼容检查]
+    FIVE --> PILOT[20图吞吐与内存实测]
+    PILOT --> INF[512训练图和500开发图真实推理]
+    INF --> T[仅train生成标签与训练轻量头]
+    T --> DEV[开发500图六组对照及种子7复验]
+    DEV --> LOCK[冻结一个候选]
+    LOCK --> FULL[原5000图真实检测 编码 解码]
+    FULL --> EVAL[当前v3与唯一候选同图评测]
+    EVAL --> CHECK[恢复验证 运行入口检查 回归测试]
+    CHECK --> GATE{全部升级条件通过}
+    GATE -->|是| V4[新增v4并接入默认入口]
+    GATE -->|否| V3[保留v3和本轮诊断结果]
+    HOLD[保留1000图与官方test] -. 不进入本轮 .-> ISO[保持隔离]
+```
+
+原5图和20图属于500开发图，不额外抽样。每图记录检测、编码、解码实际调用次数；空预测如实记录编码/解码0。两进程、各两线程、每批4框；中断恢复只复用本轮同协议且哈希一致的结果。
+
+
+<!-- dress-quality-architecture:end -->

@@ -1,0 +1,37 @@
+{
+  "schema_version": 4,
+  "selected_candidate": "H1_AP50_DRESS_QUALITY_G0_quality",
+  "effective_mask_mode": "hq_only",
+  "accepted": true,
+  "baseline_release": "configs/module3_selected_v3.json",
+  "decision": "artifacts/module3_dress_quality_v2/decision.json",
+  "acceptance_record": "artifacts/module3_quality_adoption_v4/user_acceptance.json",
+  "known_regression_only": true,
+  "prediction_source": "artifacts/module3_dress_quality_v2/evaluation/formal/candidate",
+  "evidence": {
+    "artifacts/module3_quality_adoption_v4/user_acceptance.json": "7a18cc4a867a33c8fdf68d008438656e3873d8a2bad0fbbd0eba047d598ae3a3",
+    "configs/module3_selected_v3.json": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973",
+    "src/multimodal_ecommerce/quality_adoption_release.py": "6837c436b71e73119cfdda45ef1e850c2acecac30f8127949259d3750526be7c",
+    "artifacts/module3_dress_quality_v2/decision.json": "0523a9aa69e67584531ce5ed8cdef81e219e065dddf3bf826c48562d6b7ce61f",
+    "artifacts/module3_dress_quality_v2/experiment_protocol.json": "e56c17a93270760debf4395a6a3528ac13c74bf4cd85a332752ad9c60d0f0b56",
+    "artifacts/module3_dress_quality_v2/inference_protocol.json": "3be4b8bdbe5f13e7af10547e7eb569c174822943bd303ea875c8c8b6d06875bf",
+    "artifacts/module3_dress_quality_v2/adoption.json": "63c0ca9c33b8076bfc60e854ecb6a6eaedb1255260e605ace92c19491cd34243",
+    "artifacts/module3_dress_quality_v2/completed.json": "7b779ed0c344fe849e8c03cc0a8529ae9c50cb72e10177f52a0a79e4f303f0ba",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/gate.json": "dc755acde83746dcef22ae27bd3f11379ae32074ace54385c38bf49be6cfa587",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/metrics.json": "9fd45bdfb4fdc52c578a31ad2086cf8005aa7ec5506c79108bc231bca7e7d8b4",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/geometry.json": "996e39c63acf545c7b1bbc8c3ddd7f9b0414c0a935debde53963d0448ef465e9",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/run_receipt.json": "8a547cd312d5ed782d2ce73f709cd06728b805eab3d7f4e0bc62baa64332e16c",
+    "artifacts/module3_dress_quality_v2/test_receipt.json": "5118f94835d8ad2339422243153ada08d006288541d46c0e4fa325b663585884",
+    "artifacts/module3_dress_quality_v2/resume_receipt.json": "ae8be8c6050dcd447d0a92503076a45aa9a38683fca2a216af1f2567947cf7fc",
+    "artifacts/module3_dress_quality_v2/runtime_check.json": "be7856443c5fda3235325530e8efce5dfa36396a63c4f037d042b2f2707ca1a1",
+    "artifacts/module3_dress_quality_v2/checkpoints/G0_quality_42.pt": "a8a4bb260223dd689b83e6bead82ca7b04b6833c46f3272d84433b9fe43b4f38"
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "automatic_gate_passed": false,
+    "uniform_dress_metric_improvements_accepted": true,
+    "geometry_unchanged_accepted": true,
+    "confirmation_status": "not_run_known_regression_only",
+    "test_used": false
+  }
+}

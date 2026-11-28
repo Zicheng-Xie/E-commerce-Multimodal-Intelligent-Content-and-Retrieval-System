@@ -34,6 +34,10 @@ def load_release(path: Path) -> dict:
         Verified runtime metadata and immutable parent selection.
     """
     raw = read_json(path)
+    if raw.get("schema_version") == 3:
+        from multimodal_ecommerce.dress_runtime import verify_v3
+
+        return verify_v3(raw, load_release)
     if raw.get("schema_version") == 1:
         return dict(raw, parent=load_selection(path), scoring=None)
     if (
@@ -109,6 +113,11 @@ class AdoptedPredictor:
             release: Verified runtime metadata.
         """
         self.release = release
+        if release.get("schema_version") == 3:
+            from multimodal_ecommerce.dress_runtime import DressPredictor
+
+            self.predictor = DressPredictor(release, load_heads(release))
+            return
         self.predictor = (
             FocusedPredictor(release["parent"], load_heads(release), 0.5)
             if release["scoring"]
@@ -129,5 +138,9 @@ class AdoptedPredictor:
             timing,
             selected_candidate=self.release["selected_candidate"],
             scoring_applied=bool(self.release["scoring"]),
-            scoring_categories=[1, 2] if self.release["scoring"] else [],
+            scoring_categories=(
+                [1, 2, 3]
+                if self.release.get("schema_version") == 3
+                else [1, 2] if self.release["scoring"] else []
+            ),
         )

@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "images": 5,
+  "comparison_only": true,
+  "results": [
+    {
+      "image_id": "validation/024630",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "alias_indices": true,
+        "leaf_category_ids": true,
+        "boxes": true,
+        "scores": true,
+        "sam_quality": true,
+        "alias_scores": true,
+        "v3_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/025070",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "alias_indices": true,
+        "leaf_category_ids": true,
+        "boxes": true,
+        "scores": true,
+        "sam_quality": true,
+        "alias_scores": true,
+        "v3_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/027266",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "alias_indices": true,
+        "leaf_category_ids": true,
+        "boxes": true,
+        "scores": true,
+        "sam_quality": true,
+        "alias_scores": true,
+        "v3_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/019546",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "alias_indices": true,
+        "leaf_category_ids": true,
+        "boxes": true,
+        "scores": true,
+        "sam_quality": true,
+        "alias_scores": true,
+        "v3_scores": true
+      },
+      "passed": true
+    },
+    {
+      "image_id": "validation/016910",
+      "checks": {
+        "labels": true,
+        "masks": true,
+        "alias_indices": true,
+        "leaf_category_ids": true,
+        "boxes": true,
+        "scores": true,
+        "sam_quality": true,
+        "alias_scores": true,
+        "v3_scores": true
+      },
+      "passed": true
+    }
+  ]
+}

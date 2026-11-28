@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "selected_candidate": "H1_AP50",
+  "effective_mask_mode": "hq_only",
+  "parent_selection": "configs/module3_selected_v1.json",
+  "head_bundle": "artifacts/module3_ap50_v1/candidate_heads.json",
+  "training_artifacts": "artifacts/module3_ap50_v1",
+  "training_config": "configs/module3_ap50_v1.json",
+  "evidence": {
+    "configs/module3_selected_v1.json": "28db53cd148450495bf83f2e304f954a6f4c65cd5f07924c2c04765a342ea111",
+    "artifacts/module3_ap50_v1/candidate_heads.json": "362a31a5d180ede8413343ef494ca4193076f5a5cf24bf631ad6bce9bcae65dc",
+    "artifacts/module3_ap50_v1/protocol.json": "840f990edb94b574e31bdffd909d22e41e712c45cf3584deb6889b7573510b50",
+    "artifacts/module3_ap50_v1/decision.json": "3ff50671eb4170ac2032f20eafd2db1c68553cc4c4cd11f50129e828a3676eeb",
+    "artifacts/module3_ap50_v1/baseline.json": "23d1920aa13ea9184d8808d3ab6da96ae78b3a7646844fddb7cea2d223cb90cb",
+    "artifacts/module3_ap50_v1/candidate_metrics.json": "e110d7305cd773e50ae7a11a562c72c054bfb8f6467bfa50c0d8355991bdeba4"
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "date": "2026-11-27",
+    "previous_candidate": "H1",
+    "confirmation_status": "waived_by_user_not_run",
+    "confirmation_inference_images": 0,
+    "reason": "User explicitly adopts the 500-image scoring method into the main development line and applies it directly to the historical 5000 images without another confirmation round.",
+    "historical_5000_role": "known_diagnostic_set_not_independent_confirmation",
+    "formal5000_status_at_adoption": "not_run",
+    "training_repeated": false,
+    "test_used": false
+  }
+}

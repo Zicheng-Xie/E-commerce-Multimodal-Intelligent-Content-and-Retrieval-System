@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "basis": "explicit_user_acceptance",
+  "selected": "G0_quality",
+  "parent_release": "configs/module3_selected_v3.json",
+  "source_experiment": "artifacts/module3_dress_quality_v2",
+  "user_instruction": "本轮候选连衣裙的AP、AP50、AP75三项全部提高，接受小幅共同提高，将本轮候选并为目前开发主线。",
+  "original_automatic_gate_passed": false,
+  "original_development_gate_passed": false,
+  "original_seed7_direction_agrees": false,
+  "geometry_unchanged_accepted": true,
+  "accepted_scope": "known5000 small uniform AP gains; frozen G0 quality scorer only; no box expansion or class correction",
+  "metrics": {
+    "1": {
+      "ap": 0.0,
+      "ap50": 0.0,
+      "ap75": 0.0
+    },
+    "2": {
+      "ap": 0.0,
+      "ap50": 0.0,
+      "ap75": 0.0
+    },
+    "3": {
+      "ap": 0.0030864011960061166,
+      "ap50": 0.0002869061116731464,
+      "ap75": 0.0037155486658770887
+    }
+  },
+  "test_used": false,
+  "github_uploaded": false,
+  "date": "2026-11-28",
+  "created_unix": 1795881023.368005
+}

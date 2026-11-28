@@ -1,0 +1,23 @@
+{
+  "fashionpedia_train_images": {
+    "url": "https://s3.amazonaws.com/ifashionist-dataset/images/train2020.zip",
+    "http_status": 200,
+    "content_length_bytes": 3344364592,
+    "etag": "\"cb16738d9ac445cb5e3fc6035dcd6951-399\"",
+    "downloaded_body_bytes": 0
+  },
+  "fashionpedia_val_test_images": {
+    "url": "https://s3.amazonaws.com/ifashionist-dataset/images/val_test2020.zip",
+    "http_status": 200,
+    "content_length_bytes": 236499034,
+    "etag": "\"391ebfbf1c8eba0b4b80803cb70612d1-29\"",
+    "downloaded_body_bytes": 0
+  },
+  "fashionpedia_val_annotations": {
+    "url": "https://s3.amazonaws.com/ifashionist-dataset/annotations/instances_attributes_val2020.json",
+    "http_status": 200,
+    "content_length_bytes": 14533475,
+    "etag": "\"339eed4fa7c3409c64e257479f501111-2\"",
+    "downloaded_body_bytes": 0
+  }
+}

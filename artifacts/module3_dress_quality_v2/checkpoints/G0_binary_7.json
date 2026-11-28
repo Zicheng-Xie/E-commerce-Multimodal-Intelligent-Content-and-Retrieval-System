@@ -1,0 +1,54 @@
+{
+  "identity": "7fbadd29da95b83e03dc7f8abf281ae5d86635ed5adb2da18b92327f387dd781",
+  "sha256": "83eb65e890737f518f5f944c0b1e94ec62596bbbf39f61ab8b9739cca7418c74",
+  "seconds": 0.032442958996398374,
+  "loss": 0.3718786389458904,
+  "settings": {
+    "schema_version": 1,
+    "baseline_release": "configs/module3_selected_v3.json",
+    "manifests": {
+      "train": "artifacts/module3_ap50_v1/subsets/train.jsonl",
+      "development": "artifacts/module3_ap50_v1/subsets/validation.jsonl",
+      "formal": "artifacts/module3_ap50_formal_v1/formal.jsonl"
+    },
+    "counts": {
+      "train": 512,
+      "development": 500,
+      "formal": 5000
+    },
+    "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+    "previous_raw_development": "artifacts/module3_dress_repair_v1/fresh/development",
+    "factors": {
+      "G0": 1.0,
+      "G5": 1.05,
+      "G10": 1.1
+    },
+    "objectives": [
+      "binary",
+      "quality"
+    ],
+    "threads": 2,
+    "workers": 2,
+    "epochs": 100,
+    "batch_size": 128,
+    "architecture": "linear",
+    "learning_rate": {
+      "linear": 0.01
+    },
+    "weight_decay": 0.0001,
+    "blend": 0.5,
+    "seeds": [
+      42,
+      7
+    ],
+    "minimum_ap_gain": 0.01,
+    "large_model_training": false,
+    "test_allowed": false,
+    "confirmation_allowed": false,
+    "github_upload": false,
+    "category": "3",
+    "seed": 7,
+    "branch": "G0",
+    "objective": "binary"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "counts": {
+    "unchanged": 1376,
+    "regressed": 3
+  },
+  "groups": {
+    "unchanged": [
+      "validation/000008",
+      "validation/000063",
+      "validation/000064",
+      "validation/000096",
+      "validation/000099",
+      "validation/000136"
+    ],
+    "regressed": [
+      "validation/003114",
+      "validation/014618",
+      "validation/016425"
+    ]
+  },
+  "selected": {
+    "validation/000008": {
+      "outcome": "unchanged",
+      "baseline": {
+        "ap": 0.8,
+        "ap50": 1.0,
+        "ap75": 1.0
+      },
+      "candidate": {
+        "ap": 0.8,
+        "ap50": 1.0,
+        "ap75": 1.0
+      }
+    },
+    "validation/000063": {
+      "outcome": "unchanged",
+      "baseline": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "candidate": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      }
+    },
+    "validation/000064": {
+      "outcome": "unchanged",
+      "baseline": {
+        "ap": 0.9,
+        "ap50": 1.0,
+        "ap75": 1.0
+      },
+      "candidate": {
+        "ap": 0.9,
+        "ap50": 1.0,
+        "ap75": 1.0
+      }
+    },
+    "validation/000096": {
+      "outcome": "unchanged",
+      "baseline": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "candidate": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      }
+    },
+    "validation/000099": {
+      "outcome": "unchanged",
+      "baseline": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "candidate": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      }
+    },
+    "validation/000136": {
+      "outcome": "unchanged",
+      "baseline": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "candidate": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      }
+    },
+    "validation/003114": {
+      "outcome": "regressed",
+      "baseline": {
+        "ap": 0.6,
+        "ap50": 1.0,
+        "ap75": 1.0
+      },
+      "candidate": {
+        "ap": 0.3,
+        "ap50": 0.5,
+        "ap75": 0.5
+      }
+    },
+    "validation/014618": {
+      "outcome": "regressed",
+      "baseline": {
+        "ap": 0.8,
+        "ap50": 1.0,
+        "ap75": 1.0
+      },
+      "candidate": {
+        "ap": 0.4,
+        "ap50": 0.5,
+        "ap75": 0.5
+      }
+    },
+    "validation/016425": {
+      "outcome": "regressed",
+      "baseline": {
+        "ap": 0.9,
+        "ap50": 1.0,
+        "ap75": 1.0
+      },
+      "candidate": {
+        "ap": 0.45,
+        "ap50": 0.5,
+        "ap75": 0.5
+      }
+    }
+  },
+  "rule": "first six sorted image IDs per per-image dress AP outcome; GT-present images only",
+  "note": "Per-image AP does not decompose dataset AP; not used for candidate selection",
+  "decision_sha256": "0523a9aa69e67584531ce5ed8cdef81e219e065dddf3bf826c48562d6b7ce61f",
+  "model_calls": 0
+}

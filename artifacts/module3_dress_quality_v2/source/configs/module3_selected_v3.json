@@ -1,0 +1,26 @@
+{
+  "schema_version": 3,
+  "selected_candidate": "H1_AP50_DRESS_D1_linear",
+  "effective_mask_mode": "hq_only",
+  "parent_release": "configs/module3_selected_v2.json",
+  "decision": "artifacts/module3_dress_repair_v1/decision.json",
+  "formal_gate": "artifacts/module3_dress_repair_v1/evaluation/formal/gate.json",
+  "formal_receipt": "artifacts/module3_dress_repair_v1/evaluation/formal/run_receipt.json",
+  "evidence": {
+    "artifacts/module3_dress_repair_v1/decision.json": "920a9db38c25fb3242e69029bce4007d7ba87304bdac942b89e92f033cb62fee",
+    "artifacts/module3_dress_repair_v1/experiment_protocol.json": "c007cc8cbbcfda251ad135bd52c42375e7c648a02d11fa2c05df9585c4f82866",
+    "artifacts/module3_dress_repair_v1/inference_protocol.json": "73e0254e4c1f72f65287b48f9a9f539508f6554527f6382066ebe4cab1f716ee",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/gate.json": "557e7389f631ba6884de2db4e6dbae59af8839771d265d74e3c79e0def50b2ff",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/run_receipt.json": "658cc47f5032e7f6b1143f525a8ec8ccd4ea09e98be2ec3e87826c16b108ccbd",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/metrics.json": "e1c1e1c389c29dbc2ba5ad0dd8f639f255f9e32c73850b52edcf139d4b1ee331",
+    "artifacts/module3_dress_repair_v1/test_receipt.json": "4e4a8eabf401b1bc1c1d3f8008000bde620b89380380c542a0fa9efe712fb9ea",
+    "artifacts/module3_dress_repair_v1/resume_receipt.json": "49d31b1e9915238cac40f6f70c9fac7d286d87ba4d9cc927da0f6538f827f4be",
+    "artifacts/module3_dress_repair_v1/checkpoints/dress_linear_42.pt": "e3ffd965b5c7592fa1515faa7f1bd8e6f1cf946208cee5195a49772cab01d377"
+  },
+  "adoption": {
+    "basis": "gated_development_and_known5000",
+    "passed": true,
+    "test_used": false,
+    "confirmation_status": "not_run_known_diagnostic_only"
+  }
+}

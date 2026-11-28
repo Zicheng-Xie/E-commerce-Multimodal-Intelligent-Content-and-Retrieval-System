@@ -1,0 +1,32 @@
+{
+  "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/025070.jpg",
+  "image_sha256": "8dfdcd1693df7efa735c7a61ea44f8e781f2554b4d42f7261c36430c8ec6eb46",
+  "selection_sha256": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f",
+  "prediction_sha256": "1d205821258bb03d9a2de3b7e8d05255569ac2847cbff4b14062bcb135dfdffe",
+  "predictions": 1,
+  "timing": {
+    "total_seconds": 5.54269912498421,
+    "detection_seconds": 2.8025641670101322,
+    "encoding_seconds": 2.628855124989059,
+    "decoding_seconds": {
+      "G0": 0.09017562502413057
+    },
+    "selected_candidate": "H1_AP50_DRESS_QUALITY_G0_quality",
+    "gt_used": false,
+    "adoption_basis": "explicit_user_acceptance",
+    "actual_calls": {
+      "dino": 1,
+      "sam_encode": 1,
+      "sam_decode": 1
+    }
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "automatic_gate_passed": false,
+    "uniform_dress_metric_improvements_accepted": true,
+    "geometry_unchanged_accepted": true,
+    "confirmation_status": "not_run_known_regression_only",
+    "test_used": false
+  },
+  "gt_used": false
+}

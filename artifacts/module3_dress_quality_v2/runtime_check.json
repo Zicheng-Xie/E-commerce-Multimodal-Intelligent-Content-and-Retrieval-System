@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "additional_qa_images": 2,
+  "gt_used": false,
+  "results": [
+    {
+      "image_id": "validation/024630",
+      "checks": {
+        "labels": true,
+        "boxes": true,
+        "masks": true,
+        "scores": true,
+        "prompt_boxes": true
+      },
+      "calls": {
+        "dino": 1,
+        "sam_encode": 1,
+        "sam_decode": 1
+      },
+      "timing": {
+        "total_seconds": 5.972735708986875,
+        "detection_seconds": 2.9963267499988433,
+        "encoding_seconds": 2.7126638750196435,
+        "decoding_seconds": {
+          "G0": 0.2209934999991674
+        },
+        "selected_candidate": "G0_quality",
+        "gt_used": false
+      }
+    },
+    {
+      "image_id": "validation/025070",
+      "checks": {
+        "labels": true,
+        "boxes": true,
+        "masks": true,
+        "scores": true,
+        "prompt_boxes": true
+      },
+      "calls": {
+        "dino": 1,
+        "sam_encode": 1,
+        "sam_decode": 1
+      },
+      "timing": {
+        "total_seconds": 5.6704456669976935,
+        "detection_seconds": 2.8628671659971587,
+        "encoding_seconds": 2.6785711249976885,
+        "decoding_seconds": {
+          "G0": 0.10429808401386254
+        },
+        "selected_candidate": "G0_quality",
+        "gt_used": false
+      }
+    }
+  ]
+}

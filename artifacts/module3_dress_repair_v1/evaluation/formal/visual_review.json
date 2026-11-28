@@ -1,0 +1,63 @@
+{
+  "selection": "first six image IDs in split_without_correct_geometric",
+  "reviewer": "assistant_visual_review_not_independent_human_annotation",
+  "reviewed_images": 6,
+  "records": [
+    {
+      "image_id": "validation/001028",
+      "status": "connection_uncertain_parts_without_dress",
+      "note": "GT标为整件连衣裙，预测只有上下装；拼色腰部连接关系仅凭照片难以确认，不改GT。",
+      "targets": [
+        0
+      ],
+      "mask_or_label_changed_by_D1": false
+    },
+    {
+      "image_id": "validation/002196",
+      "status": "supported_wrong_whole_class_with_part_candidates",
+      "note": "可见同款印花连衣裙；整件区域被标成上装，同时存在下装局部候选，没有正确dress类别。",
+      "targets": [
+        0
+      ],
+      "mask_or_label_changed_by_D1": false
+    },
+    {
+      "image_id": "validation/002396",
+      "status": "layering_annotation_boundary_uncertain",
+      "note": "平铺外套覆盖内搭，GT同时含upper和dress且重叠；衣物连接与内搭长度不可完整确认，不能按简单单件拆分定性。",
+      "targets": [
+        0
+      ],
+      "mask_or_label_changed_by_D1": false
+    },
+    {
+      "image_id": "validation/002427",
+      "status": "layering_annotation_boundary_uncertain",
+      "note": "GT同时含upper和dress；可见内搭与下部服饰，坐姿遮挡，整件关系不充分，保留不确定。",
+      "targets": [
+        0
+      ],
+      "mask_or_label_changed_by_D1": false
+    },
+    {
+      "image_id": "validation/002750",
+      "status": "supported_wrong_whole_class_with_part_candidates",
+      "note": "与GT一致的黑色裙装区域同时有整件上装错类和下装局部候选，D1未改变这些类别。",
+      "targets": [
+        0
+      ],
+      "mask_or_label_changed_by_D1": false
+    },
+    {
+      "image_id": "validation/003305",
+      "status": "annotation_extent_needs_review",
+      "note": "多人图中左侧GT裙装范围延伸至腿部；可见衣物与标注范围关系需人工核查，不能直接归因于模型拆分。",
+      "targets": [
+        0
+      ],
+      "mask_or_label_changed_by_D1": false
+    }
+  ],
+  "scope": "reviewed subset only; no extrapolation or GT relabeling",
+  "summary": "确有错类伴随分件的案例，也存在叠穿和标注范围不确定；不能把22个几何事件都视作已确认的单件拆分错误。"
+}

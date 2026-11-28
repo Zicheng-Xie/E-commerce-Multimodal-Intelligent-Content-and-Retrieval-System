@@ -1,0 +1,134 @@
+{
+  "rule": "first six sorted IDs per event and geometry outcome",
+  "groups": {
+    "baseline:whole_dress_wrong_class": [
+      "validation/000091",
+      "validation/000650",
+      "validation/000686",
+      "validation/000831",
+      "validation/000995",
+      "validation/001528"
+    ],
+    "baseline:no_correct_mask50": [
+      "validation/000091",
+      "validation/000686",
+      "validation/000831",
+      "validation/001528",
+      "validation/001600",
+      "validation/003235"
+    ],
+    "baseline:whole_wrong_without_correct": [
+      "validation/000091",
+      "validation/000686",
+      "validation/000831",
+      "validation/001528",
+      "validation/001600",
+      "validation/003235"
+    ],
+    "candidate:whole_dress_wrong_class": [
+      "validation/000091",
+      "validation/000650",
+      "validation/000686",
+      "validation/000831",
+      "validation/000995",
+      "validation/001528"
+    ],
+    "candidate:no_correct_mask50": [
+      "validation/000091",
+      "validation/000686",
+      "validation/000831",
+      "validation/001528",
+      "validation/001600",
+      "validation/003235"
+    ],
+    "candidate:whole_wrong_without_correct": [
+      "validation/000091",
+      "validation/000686",
+      "validation/000831",
+      "validation/001528",
+      "validation/001600",
+      "validation/003235"
+    ],
+    "unchanged": [
+      "validation/000091",
+      "validation/000650",
+      "validation/000686",
+      "validation/000709",
+      "validation/000831",
+      "validation/000995"
+    ],
+    "baseline:correct_candidate_present": [
+      "validation/000650",
+      "validation/000709",
+      "validation/000995",
+      "validation/001579",
+      "validation/001999",
+      "validation/002066"
+    ],
+    "candidate:correct_candidate_present": [
+      "validation/000650",
+      "validation/000709",
+      "validation/000995",
+      "validation/001579",
+      "validation/001999",
+      "validation/002066"
+    ],
+    "baseline:split_geometric_candidate": [
+      "validation/000995",
+      "validation/003111",
+      "validation/003990",
+      "validation/004233",
+      "validation/005840",
+      "validation/007077"
+    ],
+    "candidate:split_geometric_candidate": [
+      "validation/000995",
+      "validation/003111",
+      "validation/003990",
+      "validation/004233",
+      "validation/005840",
+      "validation/007077"
+    ],
+    "baseline:same_class_box_mask_low": [
+      "validation/003235",
+      "validation/013766",
+      "validation/018318",
+      "validation/021761"
+    ],
+    "candidate:same_class_box_mask_low": [
+      "validation/003235",
+      "validation/013766",
+      "validation/018318",
+      "validation/021761"
+    ],
+    "baseline:no_covering_box50": [
+      "validation/017038"
+    ],
+    "candidate:no_covering_box50": [
+      "validation/017038"
+    ]
+  },
+  "image_ids": [
+    "validation/000091",
+    "validation/000650",
+    "validation/000686",
+    "validation/000709",
+    "validation/000831",
+    "validation/000995",
+    "validation/001528",
+    "validation/001579",
+    "validation/001600",
+    "validation/001999",
+    "validation/002066",
+    "validation/003111",
+    "validation/003235",
+    "validation/003990",
+    "validation/004233",
+    "validation/005840",
+    "validation/007077",
+    "validation/013766",
+    "validation/017038",
+    "validation/018318",
+    "validation/021761"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "images": 2,
+  "additional_qa_forwards": 2,
+  "unique_campaign_images": 6012,
+  "decision_sha256": "920a9db38c25fb3242e69029bce4007d7ba87304bdac942b89e92f033cb62fee",
+  "results": [
+    {
+      "image_id": "validation/024630",
+      "checks": {
+        "labels": true,
+        "boxes": true,
+        "masks": true,
+        "scores": true,
+        "original_labels": true,
+        "original_detection_scores": true
+      },
+      "calls": {
+        "dino": 1,
+        "sam_encode": 1,
+        "sam_decode": 1
+      },
+      "timing": {
+        "total_seconds": 5.802482666011201,
+        "detection_seconds": 2.9506368750007823,
+        "encoding_seconds": 2.5959329170000274,
+        "decoding_seconds": 0.21274587500374764,
+        "selected_candidate": "H1",
+        "effective_mask_mode": "hq_only",
+        "inference_scope": "standalone selected scheme; not a shared comparison",
+        "class_corrections": [],
+        "dress_adaptation": true,
+        "gt_used": false
+      }
+    },
+    {
+      "image_id": "validation/025070",
+      "checks": {
+        "labels": true,
+        "boxes": true,
+        "masks": true,
+        "scores": true,
+        "original_labels": true,
+        "original_detection_scores": true
+      },
+      "calls": {
+        "dino": 1,
+        "sam_encode": 1,
+        "sam_decode": 1
+      },
+      "timing": {
+        "total_seconds": 5.48575258301571,
+        "detection_seconds": 2.7719890419975854,
+        "encoding_seconds": 2.5884903330006637,
+        "decoding_seconds": 0.10633899999083951,
+        "selected_candidate": "H1",
+        "effective_mask_mode": "hq_only",
+        "inference_scope": "standalone selected scheme; not a shared comparison",
+        "class_corrections": [],
+        "dress_adaptation": true,
+        "gt_used": false
+      }
+    }
+  ],
+  "gt_used_at_inference": false
+}

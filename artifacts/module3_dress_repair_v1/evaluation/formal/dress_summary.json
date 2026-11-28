@@ -1,0 +1,138 @@
+{
+  "baseline": {
+    "gt": 1398,
+    "counts": {
+      "whole_dress_wrong_class": 735,
+      "correct_candidate_present": 1180,
+      "no_correct_mask50": 218,
+      "whole_wrong_without_correct": 185,
+      "split_geometric_candidate": 327,
+      "split_without_correct_geometric": 22,
+      "same_class_box_mask_low": 9,
+      "no_covering_box50": 22
+    },
+    "by_leaf": {
+      "10": {
+        "gt": 461,
+        "counts": {
+          "whole_dress_wrong_class": 228,
+          "no_correct_mask50": 70,
+          "whole_wrong_without_correct": 63,
+          "correct_candidate_present": 391,
+          "split_geometric_candidate": 118,
+          "split_without_correct_geometric": 5,
+          "no_covering_box50": 5,
+          "same_class_box_mask_low": 1
+        }
+      },
+      "11": {
+        "gt": 212,
+        "counts": {
+          "whole_dress_wrong_class": 128,
+          "no_correct_mask50": 47,
+          "whole_wrong_without_correct": 41,
+          "correct_candidate_present": 165,
+          "same_class_box_mask_low": 1,
+          "no_covering_box50": 5,
+          "split_geometric_candidate": 35,
+          "split_without_correct_geometric": 2
+        }
+      },
+      "12": {
+        "gt": 531,
+        "counts": {
+          "whole_dress_wrong_class": 269,
+          "correct_candidate_present": 455,
+          "no_correct_mask50": 76,
+          "whole_wrong_without_correct": 59,
+          "split_geometric_candidate": 152,
+          "split_without_correct_geometric": 12,
+          "same_class_box_mask_low": 3,
+          "no_covering_box50": 9
+        }
+      },
+      "13": {
+        "gt": 194,
+        "counts": {
+          "whole_dress_wrong_class": 110,
+          "no_correct_mask50": 25,
+          "whole_wrong_without_correct": 22,
+          "correct_candidate_present": 169,
+          "split_geometric_candidate": 22,
+          "same_class_box_mask_low": 4,
+          "no_covering_box50": 3,
+          "split_without_correct_geometric": 3
+        }
+      }
+    },
+    "reverse_geometric_candidates": 1689
+  },
+  "candidate": {
+    "gt": 1398,
+    "counts": {
+      "whole_dress_wrong_class": 735,
+      "correct_candidate_present": 1180,
+      "no_correct_mask50": 218,
+      "whole_wrong_without_correct": 185,
+      "split_geometric_candidate": 327,
+      "split_without_correct_geometric": 22,
+      "same_class_box_mask_low": 9,
+      "no_covering_box50": 22
+    },
+    "by_leaf": {
+      "10": {
+        "gt": 461,
+        "counts": {
+          "whole_dress_wrong_class": 228,
+          "no_correct_mask50": 70,
+          "whole_wrong_without_correct": 63,
+          "correct_candidate_present": 391,
+          "split_geometric_candidate": 118,
+          "split_without_correct_geometric": 5,
+          "no_covering_box50": 5,
+          "same_class_box_mask_low": 1
+        }
+      },
+      "11": {
+        "gt": 212,
+        "counts": {
+          "whole_dress_wrong_class": 128,
+          "no_correct_mask50": 47,
+          "whole_wrong_without_correct": 41,
+          "correct_candidate_present": 165,
+          "same_class_box_mask_low": 1,
+          "no_covering_box50": 5,
+          "split_geometric_candidate": 35,
+          "split_without_correct_geometric": 2
+        }
+      },
+      "12": {
+        "gt": 531,
+        "counts": {
+          "whole_dress_wrong_class": 269,
+          "correct_candidate_present": 455,
+          "no_correct_mask50": 76,
+          "whole_wrong_without_correct": 59,
+          "split_geometric_candidate": 152,
+          "split_without_correct_geometric": 12,
+          "same_class_box_mask_low": 3,
+          "no_covering_box50": 9
+        }
+      },
+      "13": {
+        "gt": 194,
+        "counts": {
+          "whole_dress_wrong_class": 110,
+          "no_correct_mask50": 25,
+          "whole_wrong_without_correct": 22,
+          "correct_candidate_present": 169,
+          "split_geometric_candidate": 22,
+          "same_class_box_mask_low": 4,
+          "no_covering_box50": 3,
+          "split_without_correct_geometric": 3
+        }
+      }
+    },
+    "reverse_geometric_candidates": 1689
+  }
+}

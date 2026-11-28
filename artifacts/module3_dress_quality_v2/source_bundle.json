@@ -1,0 +1,27 @@
+{
+  "files": {
+    "tests/test_module3_dress_quality.py": "7e0f26b5fb64721c82c87733e31fdd0db24114022fc2803841d5d379d725967e",
+    "docs/module3_dress_quality.md": "18ce148cc173718a64c4951f86a3c3c3a9119ab52e90cab391c048ed3573086c",
+    "configs/module3_selected_v3.json": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973",
+    "configs/module3_dress_quality_v2.json": "16a8d6cc71ad6ea51cf90f97a87a1cd88865d910eddbaa82f3b899e2635c48c8",
+    "scripts/module3_class_regression.py": "1d079aaae9e9ac57a516f90108d956ee789840847f9146de0e3ec5097fc2ec00",
+    "scripts/module3_dress_quality.py": "46d772f99cad5598999f1dcf45d0eeb150a955e7829ba702c8dd5329202f130a",
+    "scripts/module3_grounded.py": "3da6e5e6956792d5962491ba2723827364aeb1aad64f3a66143a0d21880a45f2",
+    "scripts/module3_dress_quality_readout.py": "e93d1ba56a542dd2467b837ac8f7877a12eed3ec9a1e5c967a408a3447c9ce7d",
+    "scripts/module3_dress_quality_figure.py": "fe435f697d7a29d362950f708b760bc8f26bab0480b333c970debe0c101c3c49",
+    "vendor/hq_sam/segment_anything/predictor.py": "d2660684f385dc28da5a08b002347479459e1dbd58d758a3e006d7d0847fa93f",
+    "vendor/hq_sam/segment_anything/modeling/mask_decoder_hq.py": "0a94dd931d905803ed15f8492d1f1fdf359553ae364d3d677be87bc342327013",
+    "src/multimodal_ecommerce/ap50_head.py": "8dbfea29f07cc2ac1b52cbf47b4145c1ae6ecc4b0f83c65c1fa048fdb30b650d",
+    "src/multimodal_ecommerce/dress_repair.py": "fa07cfbb8fae13aaf27c6284e2f68e536449564d79c6ae85c110ed94ed51b79f",
+    "src/multimodal_ecommerce/dress_quality.py": "531bf9269a647e1edefedc3912d3b7df52fd78c763214cad728217c22114a349",
+    "src/multimodal_ecommerce/dress_quality_study.py": "27dcd9347c4d6238eec2722ef83c0e84029e67ba814a6f53cdadcefad9534c69",
+    "src/multimodal_ecommerce/regression_metrics.py": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983",
+    "src/multimodal_ecommerce/dress_inference.py": "dc0490f08f7d351974fafb95c2899fb33c070a5bb63d025705f715ba8f2895fd",
+    "src/multimodal_ecommerce/dress_quality_reporting.py": "b61d780dc206cb0548e931a48a415bb605577326e43d0ceda47b15e4195ec40e",
+    "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "src/multimodal_ecommerce/dress_quality_inference.py": "73cf0221578065259a339e4688234bf232fafd29fe47ff2748c71f482b3a80d4",
+    "src/multimodal_ecommerce/dress_quality_runtime.py": "8b5395410c298b00ad8ec5a005d68e30f8ed3ce4ccb3ce82fc49cf8432c10c1d"
+  },
+  "files_count": 21,
+  "scope": "frozen experiment sources plus post-selection readout and figure rendering; pretrained weights referenced by hashes"
+}

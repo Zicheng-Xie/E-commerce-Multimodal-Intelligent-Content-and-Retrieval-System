@@ -1,0 +1,20 @@
+{
+  "status": "preparation_only_not_a_prediction_release",
+  "enabled": false,
+  "categories": {"1": "上装", "2": "下装", "3": "连衣裙", "4": "鞋", "5": "包", "6": "帽"},
+  "primary_source": "Fashionpedia",
+  "fallback_source": "ModaNet",
+  "source_mappings": {
+    "Fashionpedia": {"shoe": 4, "bag, wallet": 5, "hat": 6},
+    "ModaNet": {"boots": 4, "footwear": 4, "bag": 5}
+  },
+  "requires_boundary_review": {"Fashionpedia": ["bag, wallet"], "ModaNet": ["headwear", "outer"]},
+  "not_equivalent_to_hat": ["headband", "hair accessory", "helmet"],
+  "annotation_status_values": ["annotated_present", "annotated_absent", "not_annotated", "unknown"],
+  "unannotated_categories_are_negative": false,
+  "current_top3_ap_includes_accessories": false,
+  "large_image_download_allowed": false,
+  "inference_experiments": ["original_image", "higher_resolution", "overlapping_tiles"],
+  "tile_overlap": 0.25,
+  "shoe_instance_policy": "preserve_source_instances_never_assume_a_pair_is_one_instance"
+}

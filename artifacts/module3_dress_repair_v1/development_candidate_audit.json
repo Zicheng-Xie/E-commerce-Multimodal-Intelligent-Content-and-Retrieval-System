@@ -1,0 +1,509 @@
+{
+  "purpose": "posthoc_candidate_change_audit_not_selection",
+  "development_images": 500,
+  "source_sha256": "071a0e7e8b113bbcf968508403ffe97dc4058a30ab5e65876ff1eaa3ac29b220",
+  "decision_sha256": "920a9db38c25fb3242e69029bce4007d7ba87304bdac942b89e92f033cb62fee",
+  "inference_uses_gt": false,
+  "gt_only_in_outcome_diagnostics": true,
+  "variants": {
+    "D2_0.8_seed42": {
+      "seed": 42,
+      "settings": {
+        "dress_architecture": "linear",
+        "correction_threshold": 0.8
+      },
+      "changes": [
+        {
+          "image_id": "validation/007424",
+          "instance": 0,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.011678761802613735,
+            0.10331090539693832,
+            0.014628813602030277,
+            0.8703814744949341
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.7920944674871376,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/010072",
+          "instance": 2,
+          "original_class": 2,
+          "new_class": 3,
+          "probabilities": [
+            0.014686079695820808,
+            0.0002908621390815824,
+            0.14445818960666656,
+            0.8405647873878479
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.9003812428516965,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/023473",
+          "instance": 2,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.028587225824594498,
+            0.048192985355854034,
+            0.09651978313922882,
+            0.8267000317573547
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.0,
+          "outcome": "neither_supported"
+        },
+        {
+          "image_id": "validation/002066",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.008209836669266224,
+            0.046184979379177094,
+            0.0023213003296405077,
+            0.9432839155197144
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.7015245354930919,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/012751",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.004663948900997639,
+            0.17562180757522583,
+            0.007841143757104874,
+            0.8118730783462524
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.8976454239953052,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/027245",
+          "instance": 2,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.002454178873449564,
+            0.033780936151742935,
+            0.0026294076815247536,
+            0.9611353874206543
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.8327050672303447,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/010306",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.00017580122221261263,
+            0.033348120748996735,
+            0.00019463077478576452,
+            0.9662814140319824
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.5711668562533676,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/019963",
+          "instance": 2,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.006095006130635738,
+            0.17814667522907257,
+            0.001033682026900351,
+            0.8147246837615967
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.9173992914315706,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/022545",
+          "instance": 0,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.00010196743824053556,
+            0.14924173057079315,
+            0.000446015183115378,
+            0.8502102494239807
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.833875290526804,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/031630",
+          "instance": 0,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.009063752368092537,
+            0.09607584774494171,
+            0.011251850984990597,
+            0.8836085200309753
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.9276363049947955,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        }
+      ],
+      "counts": {
+        "wrong_to_correct": 3,
+        "correct_to_wrong": 6,
+        "neither_supported": 1
+      },
+      "transition_counts": {
+        "1->3": 9,
+        "2->3": 1
+      },
+      "classifier_sha256": "1425383220e33dc6eb1a8cc3a3f7676f2514466ad320f6183f68093d76f9b8d0",
+      "dress_sha256": "e3ffd965b5c7592fa1515faa7f1bd8e6f1cf946208cee5195a49772cab01d377",
+      "metrics_exactly_reproduced": true
+    },
+    "D2_0.8_seed7": {
+      "seed": 7,
+      "settings": {
+        "dress_architecture": "linear",
+        "correction_threshold": 0.8
+      },
+      "changes": [
+        {
+          "image_id": "validation/010072",
+          "instance": 2,
+          "original_class": 2,
+          "new_class": 3,
+          "probabilities": [
+            0.005207032430917025,
+            0.0003922097967006266,
+            0.06466951966285706,
+            0.9297312498092651
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.9003812428516965,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/018761",
+          "instance": 0,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.007253608666360378,
+            0.17700807750225067,
+            0.003769881324842572,
+            0.8119683861732483
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.5643855570184039,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/002493",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.00018437363905832171,
+            0.08952938765287399,
+            0.0036318970378488302,
+            0.9066543579101562
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.0,
+          "outcome": "neither_supported"
+        },
+        {
+          "image_id": "validation/002066",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.03194482997059822,
+            0.13767758011817932,
+            0.007790003437548876,
+            0.8225875496864319
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.7015245354930919,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/021655",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.004184572026133537,
+            0.13135336339473724,
+            0.016171256080269814,
+            0.8482908010482788
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.7759279606363159,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/027245",
+          "instance": 2,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.005105659831315279,
+            0.05504133924841881,
+            0.008630838245153427,
+            0.9312220811843872
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.8327050672303447,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/015277",
+          "instance": 0,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.004913932643830776,
+            0.11724613606929779,
+            0.02972588688135147,
+            0.8481139540672302
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.7844284350316812,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/010306",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.00024845803272910416,
+            0.17443163692951202,
+            0.0005373668391257524,
+            0.8247826099395752
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.5711668562533676,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/001058",
+          "instance": 0,
+          "original_class": 3,
+          "new_class": 1,
+          "probabilities": [
+            0.0007541892700828612,
+            0.8067173361778259,
+            0.022666459903120995,
+            0.16986210644245148
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.9917578646225146,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/031630",
+          "instance": 0,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.016533158719539642,
+            0.14838077127933502,
+            0.02142944186925888,
+            0.813656747341156
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.9276363049947955,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        }
+      ],
+      "counts": {
+        "correct_to_wrong": 5,
+        "wrong_to_correct": 4,
+        "neither_supported": 1
+      },
+      "transition_counts": {
+        "2->3": 1,
+        "1->3": 8,
+        "3->1": 1
+      },
+      "classifier_sha256": "f509d97fa11c2f434ea326e0ef7a1f71c23966ca7b561187c049d84bd7be6e3e",
+      "dress_sha256": "eff6ae531d9b2193bb2b5a48693f755a7261acf30f5b29c3701c1730f4d13a10",
+      "metrics_exactly_reproduced": true
+    },
+    "D2_0.9_seed42": {
+      "seed": 42,
+      "settings": {
+        "dress_architecture": "linear",
+        "correction_threshold": 0.9
+      },
+      "changes": [
+        {
+          "image_id": "validation/002066",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.008209836669266224,
+            0.046184979379177094,
+            0.0023213003296405077,
+            0.9432839155197144
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.7015245354930919,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/027245",
+          "instance": 2,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.002454178873449564,
+            0.033780936151742935,
+            0.0026294076815247536,
+            0.9611353874206543
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.8327050672303447,
+          "outcome": "wrong_to_correct"
+        },
+        {
+          "image_id": "validation/010306",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.00017580122221261263,
+            0.033348120748996735,
+            0.00019463077478576452,
+            0.9662814140319824
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.5711668562533676,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        }
+      ],
+      "counts": {
+        "wrong_to_correct": 2,
+        "correct_to_wrong": 1
+      },
+      "transition_counts": {
+        "1->3": 3
+      },
+      "classifier_sha256": "1425383220e33dc6eb1a8cc3a3f7676f2514466ad320f6183f68093d76f9b8d0",
+      "dress_sha256": "e3ffd965b5c7592fa1515faa7f1bd8e6f1cf946208cee5195a49772cab01d377",
+      "metrics_exactly_reproduced": true
+    },
+    "D2_0.9_seed7": {
+      "seed": 7,
+      "settings": {
+        "dress_architecture": "linear",
+        "correction_threshold": 0.9
+      },
+      "changes": [
+        {
+          "image_id": "validation/010072",
+          "instance": 2,
+          "original_class": 2,
+          "new_class": 3,
+          "probabilities": [
+            0.005207032430917025,
+            0.0003922097967006266,
+            0.06466951966285706,
+            0.9297312498092651
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.9003812428516965,
+          "new_same_class_iou": 0.0,
+          "outcome": "correct_to_wrong"
+        },
+        {
+          "image_id": "validation/002493",
+          "instance": 1,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.00018437363905832171,
+            0.08952938765287399,
+            0.0036318970378488302,
+            0.9066543579101562
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.0,
+          "outcome": "neither_supported"
+        },
+        {
+          "image_id": "validation/027245",
+          "instance": 2,
+          "original_class": 1,
+          "new_class": 3,
+          "probabilities": [
+            0.005105659831315279,
+            0.05504133924841881,
+            0.008630838245153427,
+            0.9312220811843872
+          ],
+          "reason": "confident_dress_class_correction",
+          "prior_same_class_iou": 0.0,
+          "new_same_class_iou": 0.8327050672303447,
+          "outcome": "wrong_to_correct"
+        }
+      ],
+      "counts": {
+        "correct_to_wrong": 1,
+        "neither_supported": 1,
+        "wrong_to_correct": 1
+      },
+      "transition_counts": {
+        "2->3": 1,
+        "1->3": 2
+      },
+      "classifier_sha256": "f509d97fa11c2f434ea326e0ef7a1f71c23966ca7b561187c049d84bd7be6e3e",
+      "dress_sha256": "eff6ae531d9b2193bb2b5a48693f755a7261acf30f5b29c3701c1730f4d13a10",
+      "metrics_exactly_reproduced": true
+    }
+  }
+}

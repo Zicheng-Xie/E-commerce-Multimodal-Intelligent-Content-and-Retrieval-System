@@ -1,0 +1,118 @@
+{
+  "baseline": {
+    "matrix": [
+      [
+        0,
+        308,
+        131,
+        235
+      ],
+      [
+        39,
+        304,
+        1,
+        19
+      ],
+      [
+        44,
+        16,
+        252,
+        23
+      ],
+      [
+        3,
+        43,
+        16,
+        78
+      ]
+    ],
+    "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+    "iou_threshold": 0.5,
+    "matching": "class_agnostic_score_descending_greedy_one_to_one",
+    "per_class": {
+      "1": {
+        "true_positive": 304,
+        "ground_truth": 363,
+        "predictions": 671,
+        "precision": 0.45305514157973176,
+        "recall": 0.837465564738292
+      },
+      "2": {
+        "true_positive": 252,
+        "ground_truth": 335,
+        "predictions": 400,
+        "precision": 0.63,
+        "recall": 0.7522388059701492
+      },
+      "3": {
+        "true_positive": 78,
+        "ground_truth": 140,
+        "predictions": 355,
+        "precision": 0.21971830985915494,
+        "recall": 0.5571428571428572
+      }
+    },
+    "wrong_class": 118,
+    "missed": 86,
+    "extra_predictions": 674,
+    "note": "Diagnostic counts at saved score threshold; separate from class-aware AP"
+  },
+  "candidate": {
+    "matrix": [
+      [
+        0,
+        306,
+        121,
+        247
+      ],
+      [
+        39,
+        306,
+        1,
+        17
+      ],
+      [
+        44,
+        16,
+        259,
+        16
+      ],
+      [
+        3,
+        43,
+        19,
+        75
+      ]
+    ],
+    "axes": "rows=ground_truth; columns=prediction; index0=unmatched",
+    "iou_threshold": 0.5,
+    "matching": "class_agnostic_score_descending_greedy_one_to_one",
+    "per_class": {
+      "1": {
+        "true_positive": 306,
+        "ground_truth": 363,
+        "predictions": 671,
+        "precision": 0.45603576751117736,
+        "recall": 0.8429752066115702
+      },
+      "2": {
+        "true_positive": 259,
+        "ground_truth": 335,
+        "predictions": 400,
+        "precision": 0.6475,
+        "recall": 0.7731343283582089
+      },
+      "3": {
+        "true_positive": 75,
+        "ground_truth": 140,
+        "predictions": 355,
+        "precision": 0.2112676056338028,
+        "recall": 0.5357142857142857
+      }
+    },
+    "wrong_class": 112,
+    "missed": 86,
+    "extra_predictions": 674,
+    "note": "Diagnostic counts at saved score threshold; separate from class-aware AP"
+  }
+}

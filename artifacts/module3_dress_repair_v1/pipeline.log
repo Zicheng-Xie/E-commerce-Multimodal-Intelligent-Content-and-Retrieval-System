@@ -1,0 +1,70 @@
+FROZEN_CANDIDATE D1_linear development_gate True
+EVALUATED development 100
+EVALUATED development 200
+EVALUATED development 300
+EVALUATED development 400
+EVALUATED development 500
+EVALUATED formal 100
+EVALUATED formal 200
+EVALUATED formal 300
+EVALUATED formal 400
+EVALUATED formal 500
+EVALUATED formal 600
+EVALUATED formal 700
+EVALUATED formal 800
+EVALUATED formal 900
+EVALUATED formal 1000
+EVALUATED formal 1100
+EVALUATED formal 1200
+EVALUATED formal 1300
+EVALUATED formal 1400
+EVALUATED formal 1500
+EVALUATED formal 1600
+EVALUATED formal 1700
+EVALUATED formal 1800
+EVALUATED formal 1900
+EVALUATED formal 2000
+EVALUATED formal 2100
+EVALUATED formal 2200
+EVALUATED formal 2300
+EVALUATED formal 2400
+EVALUATED formal 2500
+EVALUATED formal 2600
+EVALUATED formal 2700
+EVALUATED formal 2800
+EVALUATED formal 2900
+EVALUATED formal 3000
+EVALUATED formal 3100
+EVALUATED formal 3200
+EVALUATED formal 3300
+EVALUATED formal 3400
+EVALUATED formal 3500
+EVALUATED formal 3600
+EVALUATED formal 3700
+EVALUATED formal 3800
+EVALUATED formal 3900
+EVALUATED formal 4000
+EVALUATED formal 4100
+EVALUATED formal 4200
+EVALUATED formal 4300
+EVALUATED formal 4400
+EVALUATED formal 4500
+EVALUATED formal 4600
+EVALUATED formal 4700
+EVALUATED formal 4800
+EVALUATED formal 4900
+EVALUATED formal 5000
+/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/lib/python3.12/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/lib/python3.12/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_5m_224 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_5m_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_11m_224 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_11m_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_21m_224 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_21m_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_21m_384 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_21m_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)
+/Users/macbook/Documents/Multimodal_E-commerce/vendor/hq_sam/segment_anything/modeling/tiny_vit_sam.py:662: UserWarning: Overwriting tiny_vit_21m_512 in registry with module3_hq_native.modeling.tiny_vit_sam.tiny_vit_21m_512. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  return register_model(fn_wrapper)

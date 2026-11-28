@@ -1,0 +1,235 @@
+{
+  "purpose": "posthoc_global_ranking_illustration_not_model_selection",
+  "split": "development",
+  "source_sha256": "b6a9c047976ac0f678c1acaa75a6e6232766cb85f9194b3f8af1145ea98ea313",
+  "decision_sha256": "920a9db38c25fb3242e69029bce4007d7ba87304bdac942b89e92f033cb62fee",
+  "compact_sha256": "6fbb79f9f0efc9e2a1806807b305f2ab0bff0d416725b8c10cb890f098d4fc85",
+  "rule": "first six image IDs in each rank-movement category; one instance per image",
+  "quality_is_independent_coverage_not_one_to_one_AP": true,
+  "examples": {
+    "quality_candidate_moved_up": [
+      {
+        "image_id": "validation/000650",
+        "instance": 1,
+        "before_rank": 162,
+        "after_rank": 127,
+        "before_score": 0.3635506331920624,
+        "after_score": 0.37056803703308105,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/001579",
+        "instance": 1,
+        "before_rank": 286,
+        "after_rank": 245,
+        "before_score": 0.28623393177986145,
+        "after_score": 0.20126837491989136,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/001999",
+        "instance": 0,
+        "before_rank": 121,
+        "after_rank": 63,
+        "before_score": 0.38851234316825867,
+        "after_score": 0.5246945023536682,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/002066",
+        "instance": 0,
+        "before_rank": 157,
+        "after_rank": 49,
+        "before_score": 0.3651942312717438,
+        "after_score": 0.5702604651451111,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/002799",
+        "instance": 0,
+        "before_rank": 158,
+        "after_rank": 102,
+        "before_score": 0.3651464581489563,
+        "after_score": 0.4265902638435364,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/002985",
+        "instance": 0,
+        "before_rank": 109,
+        "after_rank": 38,
+        "before_score": 0.3968167304992676,
+        "after_score": 0.5940489768981934,
+        "same_class_geometric_quality50": true
+      }
+    ],
+    "low_quality_candidate_moved_down": [
+      {
+        "image_id": "validation/000044",
+        "instance": 2,
+        "before_rank": 279,
+        "after_rank": 306,
+        "before_score": 0.29079487919807434,
+        "after_score": 0.16796869039535522,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000122",
+        "instance": 1,
+        "before_rank": 166,
+        "after_rank": 200,
+        "before_score": 0.35986772179603577,
+        "after_score": 0.2521849572658539,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000666",
+        "instance": 3,
+        "before_rank": 341,
+        "after_rank": 343,
+        "before_score": 0.25880759954452515,
+        "after_score": 0.1413314938545227,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000668",
+        "instance": 1,
+        "before_rank": 250,
+        "after_rank": 272,
+        "before_score": 0.30695611238479614,
+        "after_score": 0.18864218890666962,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000673",
+        "instance": 1,
+        "before_rank": 233,
+        "after_rank": 281,
+        "before_score": 0.3188859820365906,
+        "after_score": 0.18486416339874268,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/001058",
+        "instance": 0,
+        "before_rank": 77,
+        "after_rank": 163,
+        "before_score": 0.42479443550109863,
+        "after_score": 0.2937207818031311,
+        "same_class_geometric_quality50": false
+      }
+    ],
+    "quality_candidate_moved_down": [
+      {
+        "image_id": "validation/000709",
+        "instance": 0,
+        "before_rank": 29,
+        "after_rank": 93,
+        "before_score": 0.4758838415145874,
+        "after_score": 0.4612440764904022,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/000995",
+        "instance": 0,
+        "before_rank": 68,
+        "after_rank": 77,
+        "before_score": 0.43078285455703735,
+        "after_score": 0.483243852853775,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/002362",
+        "instance": 0,
+        "before_rank": 113,
+        "after_rank": 125,
+        "before_score": 0.3957836627960205,
+        "after_score": 0.37132158875465393,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/002910",
+        "instance": 0,
+        "before_rank": 42,
+        "after_rank": 80,
+        "before_score": 0.4649348258972168,
+        "after_score": 0.47888725996017456,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/003111",
+        "instance": 1,
+        "before_rank": 122,
+        "after_rank": 218,
+        "before_score": 0.3882921040058136,
+        "after_score": 0.2327612042427063,
+        "same_class_geometric_quality50": true
+      },
+      {
+        "image_id": "validation/003551",
+        "instance": 0,
+        "before_rank": 33,
+        "after_rank": 70,
+        "before_score": 0.47285497188568115,
+        "after_score": 0.5054817199707031,
+        "same_class_geometric_quality50": true
+      }
+    ],
+    "low_quality_candidate_moved_up": [
+      {
+        "image_id": "validation/000068",
+        "instance": 5,
+        "before_rank": 228,
+        "after_rank": 166,
+        "before_score": 0.324887752532959,
+        "after_score": 0.28810375928878784,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000104",
+        "instance": 2,
+        "before_rank": 317,
+        "after_rank": 278,
+        "before_score": 0.2649976313114166,
+        "after_score": 0.18589076399803162,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000106",
+        "instance": 1,
+        "before_rank": 312,
+        "after_rank": 267,
+        "before_score": 0.2684997320175171,
+        "after_score": 0.19136019051074982,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000310",
+        "instance": 2,
+        "before_rank": 333,
+        "after_rank": 327,
+        "before_score": 0.261538565158844,
+        "after_score": 0.1532120257616043,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000378",
+        "instance": 0,
+        "before_rank": 173,
+        "after_rank": 109,
+        "before_score": 0.3561801016330719,
+        "after_score": 0.39833056926727295,
+        "same_class_geometric_quality50": false
+      },
+      {
+        "image_id": "validation/000554",
+        "instance": 2,
+        "before_rank": 281,
+        "after_rank": 266,
+        "before_score": 0.2901742458343506,
+        "after_score": 0.19219279289245605,
+        "same_class_geometric_quality50": false
+      }
+    ]
+  }
+}

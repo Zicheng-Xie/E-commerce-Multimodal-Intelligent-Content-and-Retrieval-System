@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "unique_images": 6012,
+  "counts": {
+    "train": {
+      "images": 512,
+      "dino": 512,
+      "sam_encode": 510,
+      "sam_decode": 542,
+      "empty_detections": 2
+    },
+    "development": {
+      "images": 500,
+      "dino": 500,
+      "sam_encode": 500,
+      "sam_decode": 534,
+      "empty_detections": 0
+    },
+    "formal": {
+      "images": 5000,
+      "dino": 5000,
+      "sam_encode": 4990,
+      "sam_decode": 5368,
+      "empty_detections": 10
+    }
+  },
+  "qa_forwards": 3,
+  "successful_committed_forwards_only": true
+}

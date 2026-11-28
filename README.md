@@ -1,26 +1,52 @@
-# E-commerce Multimodal Intelligent Content and Retrieval System
+<div align="center">
 
-## Overview
-An AI project for e-commerce content generation, multimodal product retrieval, and fine-grained fashion understanding.
+**MULTIMODAL E-COMMERCE / 01**
 
-## Current Stage
-Phase 1: Business Research and Technical Solution Design
+# Product Content Generation
 
-## Modules
-1. Intelligent Product Content Generation
-2. Multimodal Product Retrieval
-3. Fine-grained Fashion Semantic Understanding
+### 让商品事实成为清晰、可信的中文内容
 
-## Project Structure
-- docs/: research and technical documentation
-- src/: source code
-- notebooks/: experiments
-- scripts/: utility scripts
-- configs/: model and experiment configurations
+![Branch: shz-dev](https://img.shields.io/badge/Branch-shz--dev-2563eb?style=flat-square)
+![Model: Qwen3.5-4B](https://img.shields.io/badge/Model-Qwen3.5--4B-7c3aed?style=flat-square)
+![Inference: 4-bit%20optional](https://img.shields.io/badge/Inference-4--bit%20optional-059669?style=flat-square)
 
-## 商品内容智能生成子系统
+[能力与流程](#能力与流程) · [输入输出](#输入与输出) · [运行指南](#运行指南) · [质量目标](#质量目标与当前状态)
 
-### 功能与算法
+</div>
+
+---
+
+## 能力与流程
+
+从官方商品属性出发，生成**标题、详情和核心卖点**。把品类知识、事实约束与局部修复放进同一条流水线，覆盖 3C 数码、服饰穿搭、家居日用。
+
+| 事实驱动 | 品类适配 | 可追溯交付 |
+| :--- | :--- | :--- |
+| 解析品牌、规格与材质，检查事实和属性覆盖 | 按品类组织语言，自定义表达风格与长度 | 逐商品 JSON、修复尝试、耗时、独立评分文件 |
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
+flowchart LR
+ A["商品 JSON<br/>title · label · pv"] --> B["事实整理<br/>属性解析 + 品类规则"]
+ B --> C["Qwen3.5-4B<br/>受控提示词生成"]
+ C --> D{"格式 / 事实 / 覆盖检查"}
+ D -- "需修复且未超限" --> E["局部修复"] --> D
+ D -- "保存结果与状态" --> F["标题 · 详情 · 卖点<br/>JSON + 校验 + 耗时"]
+ F --> G["独立质量评分"]
+ classDef model fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+ classDef gate fill:#fff7ed,stroke:#fb923c,color:#7c2d12;
+ classDef out fill:#ecfdf5,stroke:#34d399,color:#065f46;
+ class C model;
+ class D,E gate;
+ class F,G out;
+```
+
+| 生成方式 | 推理资源 | 质量目标（待正式验收） |
+| :--- | :--- | :--- |
+| 预训练模型推理 + 规则约束 | CUDA · Accelerate · 可选 4-bit 量化 | 相关度 ≥80% · 通顺度 ≥85% |
+
+### 生成与修复机制
+
 
 使用 Qwen3.5-4B 预训练生成模型，结合商品属性解析、
 品类知识规则和提示词约束，生成三类简体中文电商内容：
@@ -40,6 +66,8 @@ Phase 1: Business Research and Technical Solution Design
 
 当前实现属于“预训练模型推理 + 规则约束”，未进行专门的模型微调。
 服饰标签来自商品属性映射，不是图像识别结果。
+
+## 输入与输出
 
 ### 输入格式
 
@@ -94,6 +122,8 @@ outputs/copywriting_v3/<运行时间>/
 records中的generation_seconds为该条文案的生成耗时，
 包含修复重试，不包含模型加载时间。
 attempts记录每次生成的耗时与输出token数量。
+
+## 运行指南
 
 ### 环境准备
 
@@ -175,7 +205,7 @@ style控制文案语气，不应作为商品本身的属性。
 .\.venv-generation\Scripts\python.exe .\scripts\test_copywriting_batch.py --help
 ```
 
-### 评测与限制
+## 质量目标与当前状态
 
 目标验收指标：
 
@@ -188,3 +218,7 @@ style控制文案语气，不应作为商品本身的属性。
 当前尚未完成正式验收。规则检查可能存在同义表达漏判、
 数值匹配误报和无依据效果表述漏检。
 官方商品属性也可能存在缺失或冲突，因此生成内容需复核后使用。
+
+---
+
+[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [模块 2：商品检索](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [模块 3：服饰理解](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) · [MIT License](LICENSE)

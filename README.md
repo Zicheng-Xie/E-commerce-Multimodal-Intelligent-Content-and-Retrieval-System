@@ -1,14 +1,62 @@
-# 模块二：多模态商品检索
+<div align="center">
 
-面向 **3C 数码、服饰穿搭、家居日用**的电商商品检索模块：接收中文文本或商品图片，将查询与图库映射到统一特征空间，通过区域召回、图文精排及可选业务融合输出 Top-N 商品及匹配解释。
+**MULTIMODAL E-COMMERCE / 02**
 
-本分支为独立的 `module2-dev`，模块一由 `shz-dev` 维护。当前已完成检索功能、若干业务适配实验及可复核评测；图片分支质量门槛仍未通过，原默认策略保留。以下进展与量化结果对应 **2026.10.19—11.04 双周报及已封存证据**。
+# Multimodal Product Retrieval
 
-## 工程逻辑架构
+### 用语言表达需求，用图片发现商品
+
+![Branch: module2-dev](https://img.shields.io/badge/Branch-module2--dev-2563eb?style=flat-square)
+![Embedding: 2048D](https://img.shields.io/badge/Embedding-2048D-7c3aed?style=flat-square)
+![Runtime: MPS%20%7C%20CUDA](https://img.shields.io/badge/Runtime-MPS%20%7C%20CUDA-059669?style=flat-square)
+
+[产品体验](#产品体验) · [工程架构](#工程架构) · [技术栈](#功能技术栈与代码位置) · [结果回放](#快速开始历史结果回放)
+
+</div>
+
+---
+
+## 产品体验
+
+面向 **3C 数码、服饰穿搭、家居日用**：中文需求、商品照片与局部 ROI，经统一图文编码、候选召回和独立模型精排，输出相关商品与区域证据。
+
+| 845 件开发商品 | 2048 维图文表征 | Top20 → Top10 |
+| :--- | :--- | :--- |
+| 统一图库 · 分页浏览 · 原图详情 | Qwen3-VL-Embedding-2B | Qwen3-VL-Reranker-2B · 固定排序规则 |
+
+**网页功能：** 文本查询、图片上传与拖入、36 张开发示例、商品浏览、相似商品查询、处理进度。服务只监听本机，适合本地演示与开发验证。845 件图库是已记录的开发演示范围，完整模型、索引与图片需在本地准备；DeepFashion2 扩容已停用。
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
+flowchart LR
+ U["中文需求 / 商品照片"] --> E["主体描述 + 图文编码"]
+ G["商品图片 · 主体图 · 标题索引"] --> R["全图库召回"]
+ E --> R --> C["Top20 图文精排"] --> P["保护与主体冲突规则"] --> O["Top10 商品卡片<br/>原图 / 标题 / 编号"]
+ classDef model fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+ classDef out fill:#ecfdf5,stroke:#34d399,color:#065f46;
+ class E,C model;
+ class O out;
+```
+
+```bash
+# 已准备 .venv-mac、Ollama、完整权重与演示索引后执行
+.venv-mac/bin/python scripts/serve_showcase.py --open
+```
+
+[网页运行与验证](docs/module2_showcase.md) · [通用推理 CLI 与工程冻结](docs/module2_selected_runtime.md)
+
+### 质量与工程证据
+
+开发文档记录选中候选的人工开发 P@10 为 **95.64%**；这是已反复使用的开发集结果，正式独立验收尚未运行。当前工程目标为 **P@10 ≥80%、R@10 ≥90%**，固定 Top10 的召回容量限制仍需处理。下方保留早期 AI 盲测及当时目标，按数据与版本分别阅读。
+
+冷启动小规模验证完成 **24 商品建索引 + 4 条图文查询**：分别用时 **202.80 秒 / 63.90 秒**。这些是工程冒烟记录，不能外推为生产延迟。[原始口径与收据](docs/module2_selected_runtime.md)
+
+## 工程架构
 
 下图展示主要目录、代码职责与数据流。图中 `core/` 统一指代实际目录 `src/multimodal_ecommerce/`。研究分支为可选对照，不会自动加入默认检索路径；常驻服务需要另备完整本地特征库。
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
 flowchart TB
     CFG["configs/<br/>固定模型版本、区域参数、目标口径"]
     RT["core/runtime_device.py<br/>MPS / CUDA 与本地权重路径"]
@@ -58,7 +106,7 @@ flowchart TB
 
 图中实线表示运行或数据依赖，虚线表示可选研究支路或封存证据关联。离线回放从冻结结果重算指标，不重新运行图像模型；当前新 SAM 掩码全局停用。
 
-## 当前技术进展
+## 研究与验证记录（双周报阶段）
 
 | 工作方向 | 已完成的进展 | 当前状态与结论 |
 |---|---|---|
@@ -85,7 +133,10 @@ flowchart TB
 | 指标与回归 | 六指标未知标签补全界、共享未知标签配对比较、pytest | `core/interval_retrieval_metrics.py`；`scripts/querywise_paired_bounds.py`、`replay_weekly.py` | K=10、完整图库 / 完整排序；不删困难查询，不缩正例分母 |
 | 服务与质量门禁 | 本地 HTTP、HTML、MPS / CUDA；Black、isort、flake8、mypy、Pylint、GitHub Actions | `scripts/serve_retrieval.py`、`check_quality.py`；`assets/`、`.github/workflows/` | 常驻服务需完整本地特征库；CI 不加载 GPU 模型 |
 
-上表的 `core/` 路径均相对 `src/multimodal_ecommerce/`；同一单元格后续文件名沿用该目录。仅 `scripts/` 项明确位于脚本目录。
+上表总结双周报阶段实现，`core/` 路径均相对 `src/multimodal_ecommerce/`；同一单元格后续文件名沿用该目录。仅 `scripts/` 项明确位于脚本目录。
+
+<details>
+<summary><strong>2026-10-19—11-04 历史评测：六指标、对照实验与性能收据</strong></summary>
 
 ## 关键质量指标
 
@@ -108,7 +159,7 @@ P@10 为硬目标 ≥60%，R@10 为偏好目标 ≥85%；同时查看 mAP、NDCG
 
 首次验证为 300 件图库 / 60 查询；第二次为 96 件 / 24 查询。开发 A/B 各 16 查询（8 文本 + 8 图片），C 为 8 图片查询；开发图库各 315 件，fresh 共享 tune 图库。当前开发关系共 12,600 条，不能把不同方法或版本的样本量累加。
 
-**结论：**首次盲测总体 P@10 / R@10 达到目标，但图片 P@10 未达；第二次总体 P 未达、R 偏好通过；角色扩池 fresh 严格退步。人工标签为 0，正式验收指标为 null，默认方法未升级。完整基线、分模态表和对应方法名见 [六指标明细](docs/weekly_metrics.md)。
+**当时结论：**首次盲测总体 P@10 / R@10 达到目标，但图片 P@10 未达；第二次总体 P 未达、R 偏好通过；角色扩池 fresh 严格退步。该阶段人工标签为 0，正式验收指标为 null，默认方法未升级。完整基线、分模态表和对应方法名见 [六指标明细](docs/weekly_metrics.md)。
 
 ## 工程规模与性能记录
 
@@ -126,7 +177,9 @@ P@10 为硬目标 ≥60%，R@10 为偏好目标 ≥85%；同时查看 mAP、NDCG
 
 Mac 计时是历史单次推理记录，不是 P50/P95 或端到端服务时延。当前精简版也已通过真实 MPS 图文编码、精排及 Ollama 连接检查；CPU 指标回放与模型性能分开验证。证据见 `evidence/runtime_receipts.json`、`evidence/provenance.json` 与 `release/verification.json`。
 
-## 先运行不需要模型的周报复核
+</details>
+
+## 快速开始：历史结果回放
 
 Python 3.12，在当前分支根目录执行：
 
@@ -138,7 +191,7 @@ python -m pytest -q
 python scripts/check_quality.py
 ```
 
-默认 101 项单元测试只依赖代码和小型夹具；另有 13 项数据集成测试，逐项复核两轮盲测、双图开发、角色扩池及主售修复的六项指标。
+首次精选发布记录为 101 项单元测试；另有 13 项数据集成测试，逐项复核两轮盲测、双图开发、角色扩池及主售修复的六项指标。
 
 本分支包含项目所有者明确授权公开的约 252 KB 精简回放数据。无需模型、GPU 或 Ollama，直接执行：
 
@@ -194,3 +247,8 @@ python scripts/retrieve_regions.py search --index data/index_regions --image dat
 模型回放、单元测试通过不代表检索业务目标通过。OOF 拼接只作开发诊断；两个盲测与开发结果不跨版本合并为迭代增益。
 
 `release/` 保存首个代码发布版本的验证与来源记录；后续 README 文档提交不回写历史收据。
+
+
+---
+
+[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [模块 1：内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [模块 3：服饰理解](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) · [MIT License](LICENSE)

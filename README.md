@@ -1,12 +1,32 @@
-# 模块三开发主线 · v4
+<div align="center">
 
-module3-dev · 同步日期2026-11-29
+**MULTIMODAL E-COMMERCE / 03**
 
-## 模块 3：细粒度服饰语义理解
+# Fine-grained Fashion Understanding
 
-**当前默认v4：GroundingDINO → 官方原生HQ-SAM（HQ-only、原框）→ 上装/下装MLP16评分＋连衣裙质量分档线性评分。** 输入图像，输出上装、下装、连衣裙的实例轮廓、类别、框和置信评分。更新于2026-11-29，开发与采用证据来自`module3-dev`。
+### 从服饰图片到实例轮廓、类别与质量评分
 
-### 3.1 当前结果与采用依据
+![Branch: module3-dev](https://img.shields.io/badge/Branch-module3--dev-2563eb?style=flat-square)
+![Release: v4](https://img.shields.io/badge/Release-v4-7c3aed?style=flat-square)
+![Segmentation: HQ--SAM](https://img.shields.io/badge/Segmentation-HQ----SAM-059669?style=flat-square)
+
+[评测快照](#评测快照) · [系统架构](#系统架构) · [推理流程](#推理流水线) · [运行复现](#运行与复现) · [Roadmap](#roadmap-与证据导航)
+
+</div>
+
+---
+
+输入一张服饰图片，输出**上装、下装、连衣裙的实例轮廓、类别、候选框与评分**。当前 v4 将冻结的开放词汇检测与原生 HQ-SAM 分割结合，再用分类别评分头调整候选排序。
+
+**主线：** GroundingDINO Tiny → HQ-SAM ViT-B / HQ-only / 原框 → 上下装 MLP16 + 连衣裙质量分档线性头。
+
+| 46.9318% AP | 69.2380% AP50 | 5,000 张 / 8,192 实例 |
+| :--- | :--- | :--- |
+| 当前 v4 总体结果 | 已知 validation 回归 | 项目内 AP 协议 · 非独立未见验收 |
+
+更新日期：2026-11-29。采用记录、精确配置与评测口径见下文。
+
+## 评测快照
 
 在同一批**已知5000张官方validation图片、8192个标注实例**上，当前v4总体AP为 **46.9318%**，AP50为 **69.2380%**。
 
@@ -26,9 +46,10 @@ module3-dev · 同步日期2026-11-29
 
 这些是项目内十个IoU阈值、101点的AP结果，非完整官方COCO协议；5000图已被开发分析，不是独立未见验收集，也不是全部32153张validation。原保留1000图与官方test继续隔离。
 
-### 3.2 中文工程结构图
+## 系统架构
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
 flowchart TB
     CLI["单图和批量图片入口<br/>scripts/module3_selected.py"]
     CFG["当前默认v4配置<br/>configs/module3_selected_v4.json"]
@@ -58,9 +79,10 @@ flowchart TB
     class OUT,EVAL,GT,REPORT result;
 ```
 
-### 3.3 中文推理逻辑图
+## 推理流水线
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryBorderColor":"#60a5fa","primaryTextColor":"#172554","secondaryColor":"#f5f3ff","tertiaryColor":"#ecfdf5","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":28,"rankSpacing":38}}}%%
 flowchart LR
     I["输入原图"] --> D["GroundingDINO<br/>固定服饰提示"]
     D --> B["原图候选框与类别<br/>阈值0.25 同类NMS0.5 最多20实例"]
@@ -84,7 +106,7 @@ flowchart LR
 
 ![当前v4主线与采用依据](https://raw.githubusercontent.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/module3-dev/artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
 
-### 3.4 已完成的开发过程
+## 实验与采用记录
 
 原512张train、500张开发图、5000张已知回归图，共 **6012张**，均重新运行GroundingDINO；有候选时真实执行HQ-SAM图像编码及mask解码，空检测如实保留。两进程、各两线程；同一轮内共享编码，没有用旧实验预测替代未运行图片。完整队列约 **5.47小时**，包含训练、评测和检查，早期接线另有逐图收据。
 
@@ -92,7 +114,7 @@ flowchart LR
 
 原工程41项测试、实际500图GT回放（三类mask/box AP均为1）、两图真实接口核对及6012图恢复检查通过，22108份预测及checkpoint文件保持不变。GT回放是评测器自检，不是模型成绩。用户决定采用v4后，又完成 **47项相关测试与两图默认CLI真实核对**，结果与已评测候选逐实例精确一致；采用环节没有重新训练或重跑5000图。
 
-### 3.5 环境、运行与复现资料
+## 运行与复现
 
 已验证环境：macOS ARM、Python 3.12.16、PyTorch 2.8.0、torchvision 0.23.0、Transformers 4.57.1、NumPy 2.5.3、timm 1.0.22、Pillow 12.3.0；本轮真实实验使用本机CPU。GroundingDINO缩放800/1333，HQ-SAM长边1024。设备与耗时是本轮记录，不是其他机器的性能承诺。
 
@@ -109,7 +131,7 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py \
 
 默认配置为`configs/module3_selected_v4.json`，默认输出为`artifacts/module3_selected_v4/predictions/`；支持一张或多张图像。统一Python入口为`quality_adoption_release.load_current_release`与`CurrentPredictor`，旧v1/v2/v3仍可显式加载。仓库保存小型评分头、清单、代码和实验汇总；原始图片、大模型权重及逐图推理缓存需按文档在本地准备。
 
-### 3.6 下一步与资料导航
+## Roadmap 与证据导航
 
 继续“预训练大模型＋服饰适配、三大类优先”。优先处理整件连衣裙错类、真实上下装搭配与缺少整件候选：同一5000图中218件没有正确达标候选，其中185件已有整件达标轮廓却类别错误。上述是可重叠的逐GT诊断，不等于一对一AP漏检数；不把自动拆分筛查当成人工确认。
 
@@ -126,3 +148,7 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py \
 | [上一轮D1实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_dress_repair_v1/report.md) | v3连衣裙线性评分与D2对照 |
 | [本次上传清单](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_upload_inventory_20261129.json) | 代码、数据清单、指标、图表与本地保留项 |
 
+
+---
+
+[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [模块 1：内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [模块 2：商品检索](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [MIT License](LICENSE)

@@ -1,31 +1,71 @@
 <div align="center">
-
-**MULTIMODAL E-COMMERCE / 03**
+<sub><b>MULTIMODAL E-COMMERCE &nbsp; / &nbsp; 03 / FASHION UNDERSTANDING</b></sub>
 
 # Fine-grained Fashion Understanding
 
-### 从服饰图片到实例轮廓、类别与质量评分
+**从服饰原图，到每件衣服的轮廓、类别与评分**
 
-![Branch: module3-dev](https://img.shields.io/badge/Branch-module3--dev-2563eb?style=flat-square)
-![Release: v4](https://img.shields.io/badge/Release-v4-7c3aed?style=flat-square)
-![Segmentation: HQ--SAM](https://img.shields.io/badge/Segmentation-HQ----SAM-059669?style=flat-square)
+<samp>GroundingDINO Tiny · HQ-SAM ViT-B · Class-specific Scoring · v4</samp>
 
-[评测快照](#评测快照) · [系统架构](#系统架构) · [推理流程](#推理流水线) · [运行复现](#运行与复现) · [Roadmap](#roadmap-与证据导航)
-
+<p><a href="#quickstart">单图推理</a> · <a href="#evaluation">结果</a> · <a href="#architecture">架构</a> · <a href="#experiments">实验</a> · <a href="#roadmap">下一步</a></p>
 </div>
 
 ---
 
-输入一张服饰图片，输出**上装、下装、连衣裙的实例轮廓、类别、候选框与评分**。当前 v4 将冻结的开放词汇检测与原生 HQ-SAM 分割结合，再用分类别评分头调整候选排序。
 
-**主线：** GroundingDINO Tiny → HQ-SAM ViT-B / HQ-only / 原框 → 上下装 MLP16 + 连衣裙质量分档线性头。
+对**上装、下装和连衣裙**做实例分割。冻结检测与分割骨干，使用分类别轻量评分头调整候选排序；输出每个实例的原图框、mask、类别、分数与来源收据。
 
-| 46.9318% AP | 69.2380% AP50 | 5,000 张 / 8,192 实例 |
-| :--- | :--- | :--- |
-| 当前 v4 总体结果 | 已知 validation 回归 | 项目内 AP 协议 · 非独立未见验收 |
+<table>
+<tr><th>AP · v4</th><th>AP50 · v4</th><th>已知回归集</th></tr>
+<tr><td align="center"><b>46.9318%</b></td><td align="center"><b>69.2380%</b></td><td align="center"><b>5,000 图 / 8,192 实例</b></td></tr>
+</table>
 
-更新日期：2026-11-29。采用记录、精确配置与评测口径见下文。
+项目内 AP 协议，数据已用于开发分析；完整评测范围与采用依据见下文。当前版本更新：**2026-11-29**。
 
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"sans-serif","lineColor":"#64748b"}}}%%
+flowchart LR
+ A["服饰原图"] --> B["GroundingDINO<br/>候选框 + 类别"] --> C["HQ-SAM HQ-only<br/>原框实例分割"] --> D["分类别评分头<br/>MLP16 / 质量分档"] --> E["框 · mask · 类别 · 分数"]
+ style B fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a
+ style C fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95
+ style D fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95
+ style E fill:#ecfdf5,stroke:#34d399,color:#065f46
+```
+
+<a id="quickstart"></a>
+## 对自己的图片做推理
+
+切换到 `module3-dev`，按[当前主线文档](docs/module3_mainline.md)准备对应依赖和固定预训练权重，在项目根目录执行：
+
+```bash
+PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
+```
+
+默认读取 `configs/module3_selected_v4.json`，结果写入 `artifacts/module3_selected_v4/predictions/`。可传入一张或多张图片；检查逐实例结果与来源收据。小型评分头、配置和汇总随仓库保存，原始图片、大模型权重和推理缓存按文档在本地准备。
+
+<details>
+<summary><strong>展开：已验证环境、分辨率、Python 接口与 v3 对照命令</strong></summary>
+
+## 运行与复现
+
+已验证环境：macOS ARM、Python 3.12.16、PyTorch 2.8.0、torchvision 0.23.0、Transformers 4.57.1、NumPy 2.5.3、timm 1.0.22、Pillow 12.3.0；本轮真实实验使用本机CPU。GroundingDINO缩放800/1333，HQ-SAM长边1024。设备与耗时是本轮记录，不是其他机器的性能承诺。
+
+在`module3-dev`准备对应依赖、固定版本预训练权重和本地数据后执行：
+
+```bash
+PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
+
+# 显式调用父版本作对照
+PYTHONPATH=src:scripts python scripts/module3_selected.py \
+  --config configs/module3_selected_v3.json \
+  --output artifacts/module3_selected_v3/comparison /path/to/image.jpg
+```
+
+默认配置为`configs/module3_selected_v4.json`，默认输出为`artifacts/module3_selected_v4/predictions/`；支持一张或多张图像。统一Python入口为`quality_adoption_release.load_current_release`与`CurrentPredictor`，旧v1/v2/v3仍可显式加载。仓库保存小型评分头、清单、代码和实验汇总；原始图片、大模型权重及逐图推理缓存需按文档在本地准备。
+
+</details>
+
+<a id="evaluation"></a>
 ## 评测快照
 
 在同一批**已知5000张官方validation图片、8192个标注实例**上，当前v4总体AP为 **46.9318%**，AP50为 **69.2380%**。
@@ -45,6 +85,26 @@
 上装、下装的AP/AP50/AP75精确不变。用户接受连衣裙三项共同小幅提高，明确采用`G0_quality`为v4；原“每项增加1个百分点、轮廓改善及种子复验”的自动条件仍记录为未通过。**此次采用改变评分排序，框、mask、类别和候选集合保持原样，不代表分割轮廓或检测召回提高。** v3及原实验记录保留。
 
 这些是项目内十个IoU阈值、101点的AP结果，非完整官方COCO协议；5000图已被开发分析，不是独立未见验收集，也不是全部32153张validation。原保留1000图与官方test继续隔离。
+
+
+![当前v4主线与采用依据](https://raw.githubusercontent.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/module3-dev/artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
+
+*仓库中的 v4 主线与采用依据图；完整数字见 [v4 报告](artifacts/module3_quality_adoption_v4/report.md)。*
+
+<a id="architecture"></a>
+## 模型与参数
+
+| 组件 | 当前设置 | 职责 |
+| :--- | :--- | :--- |
+| 检测 | GroundingDINO Tiny；800 / 1333 | 固定服饰提示生成候选 |
+| 候选过滤 | 阈值 0.25；同类 NMS 0.5；最多 20 实例 | 保持当前候选与类别策略 |
+| 分割 | 原生 HQ-SAM ViT-B；长边 1024；每批 4 框 | 原框、HQ-only、单 mask |
+| 上下装评分 | 36 维特征 → MLP16 | 分类别学习评分 |
+| 连衣裙评分 | 质量分档线性头；seed 42 | `G0_quality`，原框方案 |
+| 融合 | 检测 / 学习评分各 0.5 | 调整分数与排序 |
+
+<details>
+<summary><strong>展开：完整系统架构、实例数据流与质量目标</strong></summary>
 
 ## 系统架构
 
@@ -104,7 +164,11 @@ flowchart LR
 
 连衣裙质量目标是mask与同类标注的最大IoU通过0.50、0.55……0.95十个阈值的比例；训练仅使用官方train。当前采用**原框G0**，不启用5%/10%扩框、D2类别纠正或上下装mask拼接。检测提示、分辨率、候选集合与HQ-only后端保持原配置。
 
-![当前v4主线与采用依据](https://raw.githubusercontent.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/module3-dev/artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
+</details>
+
+<a id="experiments"></a>
+<details>
+<summary><strong>展开：6 组开发对照、6,012 图真实推理与测试记录</strong></summary>
 
 ## 实验与采用记录
 
@@ -114,23 +178,9 @@ flowchart LR
 
 原工程41项测试、实际500图GT回放（三类mask/box AP均为1）、两图真实接口核对及6012图恢复检查通过，22108份预测及checkpoint文件保持不变。GT回放是评测器自检，不是模型成绩。用户决定采用v4后，又完成 **47项相关测试与两图默认CLI真实核对**，结果与已评测候选逐实例精确一致；采用环节没有重新训练或重跑5000图。
 
-## 运行与复现
+</details>
 
-已验证环境：macOS ARM、Python 3.12.16、PyTorch 2.8.0、torchvision 0.23.0、Transformers 4.57.1、NumPy 2.5.3、timm 1.0.22、Pillow 12.3.0；本轮真实实验使用本机CPU。GroundingDINO缩放800/1333，HQ-SAM长边1024。设备与耗时是本轮记录，不是其他机器的性能承诺。
-
-在`module3-dev`准备对应依赖、固定版本预训练权重和本地数据后执行：
-
-```bash
-PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
-
-# 显式调用父版本作对照
-PYTHONPATH=src:scripts python scripts/module3_selected.py \
-  --config configs/module3_selected_v3.json \
-  --output artifacts/module3_selected_v3/comparison /path/to/image.jpg
-```
-
-默认配置为`configs/module3_selected_v4.json`，默认输出为`artifacts/module3_selected_v4/predictions/`；支持一张或多张图像。统一Python入口为`quality_adoption_release.load_current_release`与`CurrentPredictor`，旧v1/v2/v3仍可显式加载。仓库保存小型评分头、清单、代码和实验汇总；原始图片、大模型权重及逐图推理缓存需按文档在本地准备。
-
+<a id="roadmap"></a>
 ## Roadmap 与证据导航
 
 继续“预训练大模型＋服饰适配、三大类优先”。优先处理整件连衣裙错类、真实上下装搭配与缺少整件候选：同一5000图中218件没有正确达标候选，其中185件已有整件达标轮廓却类别错误。上述是可重叠的逐GT诊断，不等于一对一AP漏检数；不把自动拆分筛查当成人工确认。
@@ -151,4 +201,4 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py \
 
 ---
 
-[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [模块 1：内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [模块 2：商品检索](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [MIT License](LICENSE)
+[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [商品检索](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [合并实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/experiment/module1-module2-merge) · [增量集成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/integrate/module1-update) · [MIT License](LICENSE)

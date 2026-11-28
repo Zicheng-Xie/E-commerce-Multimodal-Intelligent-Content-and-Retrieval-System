@@ -1,28 +1,39 @@
 <div align="center">
+<sub><b>MULTIMODAL E-COMMERCE &nbsp; / &nbsp; INTEGRATION / MODULE 1 UPDATE</b></sub>
 
-**MULTIMODAL E-COMMERCE / INTEGRATION / MODULE 1 UPDATE**
+# Content Generation Integration
 
-# Content Generation · Integration Update
+**生成、独立展示与人工评测，进入同一工程工作流**
 
-### 从文案生成到人工评测，让模块一进入集成工作流
+<samp>Qwen3.5-4B + Qwen3-VL · Python 3.11 / 3.12 · Isolated Environments</samp>
 
-![Stage](https://img.shields.io/badge/Stage-Incremental_Integration-2563eb?style=flat-square)
-![Generation](https://img.shields.io/badge/Generation-Qwen3.5--4B-7c3aed?style=flat-square)
-![Retrieval](https://img.shields.io/badge/Retrieval-Qwen3--VL-059669?style=flat-square)
-
-[能力地图](#能力地图) · [架构与数据流](#架构与数据流) · [快速开始](#快速开始) · [验证与边界](#验证与边界) · [下一步](#下一步)
-
+<p><a href="#delivery">当前交付</a> · <a href="#quickstart">开始验证</a> · <a href="#architecture">架构</a> · <a href="#validation">验证记录</a> · <a href="#roadmap">下一步</a></p>
 </div>
 
 ---
 
-在模块 1 + 模块 2 合并基线上，补入**原标题编辑、完整型号保留、材质与功能声明校验、两维人工评测和离线 HTML 展示**。模块 1 使用独立生成环境，模块 2 保留检索与网页工程。
 
-| 模块 1 增量 | 独立环境 | 质量评测与展示 |
+基于模块 1 + 2 的合并工程，更新原标题编辑、完整型号保留、材质与功能声明校验，并增加**人工评测工具与离线 HTML 展示**。
+
+| 工程快照 | 工具与逻辑 | 交付记录 |
 | :--- | :--- | :--- |
-| **267 项**模块 1 单元测试通过记录 | **Python 3.11 / 3.12** 分别管理 | 20 条开发试评 → 30 条冻结验收流程；最终人工评分待完成 |
+| **267 项**模块 1 单元测试记录 | **20 → 30 条**试评 / 冻结流程 | **离线 HTML**结果展示 |
 
-> 当前分支：`integrate/module1-update`。源码与工具已接入；模块 2 网页中的文案生成入口、任务服务和真实模型联调仍待完成。本分支的离线 HTML 文案展示不等于统一网页入口。
+> [!IMPORTANT]
+> 当前分支为 `integrate/module1-update`。检索展示页已存在；统一网页中的文案生成入口、任务服务与真实模型联调仍待完成。离线 HTML 可独立打开。
+
+<a id="delivery"></a>
+
+## 这一分支增加了什么
+
+| 相对原始合并基线 | 当前能力 |
+| :--- | :--- |
+| 事实约束更细 | 编辑有依据的原题片段，保留完整型号，核验材质与功能声明 |
+| 结果可以独立查看 | 终端查看与离线 HTML 导出 |
+| 人工评测可执行 | 20 条开发试评 → 三品类各 10 条冻结样本 → 相关度 / 通顺度评分 |
+
+[对照原始合并基线](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/experiment/module1-module2-merge)；30 条正式评分与增量后的完整合并回归仍需单独完成。
+
 
 ## 能力地图
 
@@ -35,47 +46,9 @@
 | 两维人工评测 | 开发试评、冻结样本、评分模板与汇总 | [评测工具](scripts/evaluate_copywriting.py) |
 | 文案独立展示 | 终端查看、离线 HTML 导出 | [展示工具](scripts/show_copywriting_results.py) |
 
-## 架构与数据流
 
-实线表示已具备的独立链路；虚线表示下一步的统一网页集成。
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryTextColor":"#172554","primaryBorderColor":"#60a5fa","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":30,"rankSpacing":40}}}%%
-flowchart TB
- subgraph GEN["01 · 商品内容生成 / Python 3.11"]
-  A["商品 JSON<br/>title · label · pv"] --> B["Qwen3.5-4B<br/>品类提示词 + 事实约束"]
-  B --> C["校验与局部修复"] --> D["标题 / 详情 / 卖点<br/>逐商品 JSON 与运行记录"]
-  D --> H["离线 HTML 展示"]
-  D --> V["人工评测<br/>相关度 / 通顺度"]
- end
- subgraph RET["02 · 多模态商品检索 / Python 3.12"]
-  Q["中文需求 / 商品照片"] --> E["图文编码与候选召回"]
-  E --> F["候选精排与排序规则"] --> G["现有检索展示页"]
- end
- D -. "待接入任务服务" .-> W["统一网页中的文案生成入口<br/>输入 / 任务进度 / 结果展示"]
- G -. "待增加导航" .-> W
- classDef generation fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a;
- classDef retrieval fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
- classDef future fill:#fff7ed,stroke:#fb923c,color:#7c2d12,stroke-dasharray:5 5;
- class A,B,C,D,H,V generation;
- class Q,E,F,G retrieval;
- class W future;
- style GEN fill:#f8fafc,stroke:#cbd5e1
- style RET fill:#faf5ff,stroke:#ddd6fe
-```
-
-### 为什么分别管理环境
-
-| 项目 | 模块 1 · 生成 | 模块 2 · 检索 |
-| :--- | :--- | :--- |
-| Python | 3.11 生成环境 | 3.12 检索环境 |
-| 核心模型 | Qwen3.5-4B | Qwen3-VL-Embedding-2B / Reranker-2B |
-| Transformers | 5.3.0 | 4.57.1 |
-| 工程配置 | `configs/copywriting-quality.toml`、`configs/copywriting.flake8` | 根 `pyproject.toml`、`.flake8` |
-| 交付形式 | 脚本、逐商品 JSON、评测文件、离线 HTML | 检索脚本、网页展示与相关证据 |
-
-两个模块依赖版本不同。合并源码后继续分别安装模型环境；统一网页将通过独立任务服务调用生成环境，避免覆盖检索依赖。模型权重、原始数据和完整本地索引需要另行准备。
-
+<a id="quickstart"></a>
 ## 快速开始
 
 所有命令在当前分支根目录执行。先进入对应虚拟环境；下面的 `python` 应指向该模块的解释器。
@@ -123,6 +96,56 @@ python scripts/serve_showcase.py --open
 
 默认访问 `http://127.0.0.1:8766`。该地址仅供运行服务的本机使用，现有检索服务不会自动提供文案生成窗口。[检索环境与运行说明](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/README.md)
 
+
+
+<a id="architecture"></a>
+<details>
+<summary><strong>展开：两条独立链路、计划中的统一入口与依赖版本</strong></summary>
+
+## 架构与数据流
+
+实线表示已具备的独立链路；虚线表示下一步的统一网页集成。
+
+```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#eff6ff","primaryTextColor":"#172554","primaryBorderColor":"#60a5fa","lineColor":"#64748b","fontFamily":"sans-serif"},"flowchart":{"curve":"basis","nodeSpacing":30,"rankSpacing":40}}}%%
+flowchart TB
+ subgraph GEN["01 · 商品内容生成 / Python 3.11"]
+  A["商品 JSON<br/>title · label · pv"] --> B["Qwen3.5-4B<br/>品类提示词 + 事实约束"]
+  B --> C["校验与局部修复"] --> D["标题 / 详情 / 卖点<br/>逐商品 JSON 与运行记录"]
+  D --> H["离线 HTML 展示"]
+  D --> V["人工评测<br/>相关度 / 通顺度"]
+ end
+ subgraph RET["02 · 多模态商品检索 / Python 3.12"]
+  Q["中文需求 / 商品照片"] --> E["图文编码与候选召回"]
+  E --> F["候选精排与排序规则"] --> G["现有检索展示页"]
+ end
+ D -. "待接入任务服务" .-> W["统一网页中的文案生成入口<br/>输入 / 任务进度 / 结果展示"]
+ G -. "待增加导航" .-> W
+ classDef generation fill:#eff6ff,stroke:#60a5fa,color:#1e3a8a;
+ classDef retrieval fill:#f5f3ff,stroke:#a78bfa,color:#4c1d95;
+ classDef future fill:#fff7ed,stroke:#fb923c,color:#7c2d12,stroke-dasharray:5 5;
+ class A,B,C,D,H,V generation;
+ class Q,E,F,G retrieval;
+ class W future;
+ style GEN fill:#f8fafc,stroke:#cbd5e1
+ style RET fill:#faf5ff,stroke:#ddd6fe
+```
+
+### 为什么分别管理环境
+
+| 项目 | 模块 1 · 生成 | 模块 2 · 检索 |
+| :--- | :--- | :--- |
+| Python | 3.11 生成环境 | 3.12 检索环境 |
+| 核心模型 | Qwen3.5-4B | Qwen3-VL-Embedding-2B / Reranker-2B |
+| Transformers | 5.3.0 | 4.57.1 |
+| 工程配置 | `configs/copywriting-quality.toml`、`configs/copywriting.flake8` | 根 `pyproject.toml`、`.flake8` |
+| 交付形式 | 脚本、逐商品 JSON、评测文件、离线 HTML | 检索脚本、网页展示与相关证据 |
+
+两个模块依赖版本不同。合并源码后继续分别安装模型环境；统一网页将通过独立任务服务调用生成环境，避免覆盖检索依赖。模型权重、原始数据和完整本地索引需要另行准备。
+
+</details>
+
+<a id="validation"></a>
 ## 验证与边界
 
 | 验证层 | 已记录结果 | 范围 |
@@ -133,8 +156,11 @@ python scripts/serve_showcase.py --open
 | 最终人工验收 | **待完成** | 自动规则和单元测试不代替人工质量评分 |
 | 完整合并回归 / 真实模型联调 | **需单独确认** | 267 项仅对应模块 1 单元测试 |
 
-以上是已有验证记录，本次 README 润色不重新运行模型或业务验收。质量成绩、开发结果和工程测试按各自样本与版本阅读。
+以上是已有验证记录。质量成绩、开发结果和工程测试按各自样本与版本阅读。
 
+
+
+<a id="roadmap"></a>
 ## 下一步
 
 | 阶段 | 需要交付什么 | 当前状态 |
@@ -144,6 +170,8 @@ python scripts/serve_showcase.py --open
 | 统一网页入口 | 在检索页增加文案生成导航、输入表单与结果区 | 待开发 |
 | 本地生成任务服务 | 参数白名单、状态查询、错误展示、独立环境调用 | 待开发 |
 | 资源与端到端验证 | 模型加载 / GPU 资源互斥、真实生成与检索回归 | 待验证 |
+
+
 
 ## 代码与分支导航
 
@@ -158,6 +186,7 @@ python scripts/serve_showcase.py --open
 | [HTML 展示工具](scripts/show_copywriting_results.py) | 单独查看与导出生成结果 |
 | [另一集成阶段](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/experiment/module1-module2-merge) | 原始合并基线 |
 
+
 ---
 
-[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [模块 1](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [模块 2](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [模块 3](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) · [MIT License](LICENSE)
+[项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [商品检索](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [服饰理解](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) · [合并实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/experiment/module1-module2-merge) · [MIT License](LICENSE)

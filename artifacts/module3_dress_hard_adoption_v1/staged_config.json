@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "module3_hard_verifier",
+  "selected_candidate": "weighted_hard_append",
+  "baseline_release": "configs/module3_selected_conditional_lora.json",
+  "checkpoint": "artifacts/module3_dress_hard_verifier_v1/models/weighted_hard.npz",
+  "rule": {
+    "head": "weighted_hard",
+    "policy": {
+      "add": 0.5,
+      "veto": null
+    }
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "automatic_gate_passed": false,
+    "failed_checks": [
+      "supplement_precision"
+    ],
+    "minimum_precision": 0.8,
+    "paired_results": {
+      "formal": {
+        "images": 5000,
+        "dress_delta_pp": {
+          "ap": 1.95887786118068,
+          "ap50": 2.7509182436890156,
+          "ap75": 1.6570536666820734
+        },
+        "supplement_precision": 0.6358024691358025,
+        "correct_added": 63,
+        "unmatched_added": 52
+      },
+      "confirmation": {
+        "images": 1000,
+        "dress_delta_pp": {
+          "ap": 1.3732424562072798,
+          "ap50": 2.605056090140101,
+          "ap75": 1.307891691903007
+        },
+        "supplement_precision": 0.5757575757575758,
+        "correct_added": 9,
+        "unmatched_added": 14
+      }
+    }
+  },
+  "evidence": {
+    "configs/module3_selected_conditional_lora.json": "7b3731815a5e70749363266a7859aa6322e838f98a3186e25d82841cd91e645c",
+    "artifacts/module3_dress_hard_verifier_v1/followup_protocol.json": "954835d3e5dd48b291a8bc44848aaca775d3278b9c39911bf8ee48849df33712",
+    "artifacts/module3_dress_hard_verifier_v1/decision.json": "dd5c8f12032f6aaa6a4aecd5fc3cfea9e6c6bda4325371c6989cc19dc6357952",
+    "artifacts/module3_dress_hard_verifier_v1/capture_protocol.json": "2722606d4052cdbc68c893f9d914edd46ffd6f6b74cb04449dd223d939c4ac1c",
+    "artifacts/module3_dress_hard_verifier_v1/models/weighted_hard.npz": "06ce73c6b9c083be27a962124b760130224db42c94bb660d2896c06ac78ca5f9",
+    "artifacts/module3_dress_hard_verifier_v1/followup_formal_evaluation.json": "9f658a86ac62a80a598472dccff9be242adaa6cae7db1ffe89f24b7d13274e26",
+    "artifacts/module3_dress_hard_verifier_v1/formal.json": "6e4f315df78f24c73b23ab73374d7f4d66a4dc61d1affa08d585852c78079152",
+    "artifacts/module3_dress_hard_verifier_v1/followup_confirmation_evaluation.json": "2736a5748637930f37f1e396ed6971a5a9ec042116efb0170d2d236f7c8e5dff",
+    "artifacts/module3_dress_hard_verifier_v1/confirmation.json": "7e30390b3ba16b2553aa5a7c4e7bbab271b8cb7fc6b9b0b20c7c21670dac8231"
+  }
+}

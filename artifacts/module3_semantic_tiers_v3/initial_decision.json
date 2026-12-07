@@ -1,0 +1,269 @@
+{
+  "winner": "free_a4_b5_t0_cap2",
+  "selected_policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": false,
+    "cap": 2
+  },
+  "eligible": [
+    "free_a4_b1_t0_cap2",
+    "free_a4_b5_t0_cap2"
+  ],
+  "diagnostic_ranking": [
+    "free_a1_b5_t0_cap2",
+    "free_a1_b1_t0_cap2",
+    "semantic_a1_b1_t0_cap2",
+    "fit42_a1_b5_t0_cap2",
+    "free_a4_b5_t0_cap2",
+    "free_a4_b1_t0_cap2",
+    "semantic_a1_b1_t6_cap2",
+    "free_a4_b5_t3_cap2",
+    "free_a4_b1_t3_cap2",
+    "free_a1_b5_t3_cap2",
+    "free_a1_b1_t3_cap2",
+    "free_a4_b5_t6_cap2",
+    "free_a4_b1_t6_cap2",
+    "free_a1_b5_t6_cap2",
+    "free_a1_b1_t6_cap2",
+    "fit42_a4_b5_t0_cap2",
+    "fit42_a4_b1_t0_cap2",
+    "fit42_a1_b1_t0_cap2",
+    "fit42_a4_b5_t3_cap2",
+    "fit42_a4_b1_t3_cap2",
+    "fit42_a1_b5_t3_cap2",
+    "fit42_a1_b1_t3_cap2",
+    "fit42_a4_b5_t6_cap2",
+    "fit42_a4_b1_t6_cap2",
+    "fit42_a1_b5_t6_cap2",
+    "fit42_a1_b1_t6_cap2",
+    "semantic_a1_b1_t3_cap2"
+  ],
+  "checks": {
+    "fit42_a1_b1_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a1_b1_t3_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a1_b1_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a1_b5_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a1_b5_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a1_b5_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a4_b1_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a4_b1_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a4_b1_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a4_b5_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a4_b5_t3_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "fit42_a4_b5_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a1_b1_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a1_b1_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a1_b1_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a1_b5_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": true
+    },
+    "free_a1_b5_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a1_b5_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a4_b1_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": true
+    },
+    "free_a4_b1_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a4_b1_t6_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a4_b5_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": true
+    },
+    "free_a4_b5_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "free_a4_b5_t6_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "semantic_a1_b1_t0_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": false,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "semantic_a1_b1_t3_cap2": {
+      "natural_false_reduced": true,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "semantic_a1_b1_t6_cap2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": true,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    }
+  },
+  "status": "development_passed",
+  "automatic_adoption": false,
+  "evidence": {
+    "calibration.json": "872ee61c2c4fef4b44aa5e749930342987c55965252b2af372376bd323353571",
+    "mining.json": "f9bca6eb83a1118cc77a3031eaff649ca813d63a8e853c373dc6893444ccf2c0",
+    "development.json": "00c6fffabb8a20e6776bc95f97c3f151a4f2da00749f0bdf705bf0a188b4739e"
+  }
+}

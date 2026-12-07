@@ -1,0 +1,25 @@
+{
+  "winner": "margin",
+  "thresholds": [
+    0.3897037208080292,
+    0.4244285523891449
+  ],
+  "calibration_status": "fitted",
+  "evidence": {
+    "artifacts/module3_dress_rank_v1/protocol.json": "6f5c5e94e8887916947db46fd391eab25293b2e5182542b3af6b0e44e673d045",
+    "artifacts/module3_dress_rank_v1/evaluation/development.json": "f675253e9cdd0db0f511ede6fcffda66880e868965137d8ab9a09ebdae211ce7",
+    "artifacts/module3_dress_rank_v1/development_rows.json": "d716d9200b0563768dc89824e282334dc7c5c08826dd1c68edf6820e7c7c6cc8",
+    "artifacts/module3_dress_rank_v1/fresh/calibration/summary.json": "f2d36b7088939045788a57e2d74354d06e74693a736c864f2beb80a7eece37c2",
+    "artifacts/module3_dress_rank_v1/subsets/independence_audit.json": "00f9e8b0e3a0e8a2c48a2c4347a0420c84efeb352806134c98938a9ff501631a",
+    "artifacts/module3_dress_rank_v1/calibration.json": "79779f10298ee1d93960dba3da0adc0230a45978492d24a1626b403639369d75",
+    "artifacts/module3_dress_rank_v1/subsets/manifest.json": "4c5f8c365c32b3ccbec4fd71634aab14f071e4ad44c880e70a1d81a1a65c9788",
+    "artifacts/module3_dress_rank_v1/subsets/calibration.jsonl": "f2eb6f516e14ed69fe6008f1b0388bfa5d81872d41a5f516702b627359d8a890",
+    "artifacts/module3_dress_rank_v1/subsets/confirmation.jsonl": "78b2e011929d24e74ab43bd96df618f1fb31999bb0428eb6684f4786531dcbf9",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_dress_rank.py": "1f5d66737e2e9e8e0ff101951d508a7040baea98c68d722a129ab773a3c0e866",
+    "src/multimodal_ecommerce/dress_rank_calibration.py": "273c9ba4e76b74004ed0c7f50d02c5a40e486a5e0c0469ed14a0d37b10323485",
+    "src/multimodal_ecommerce/dress_rank_capture.py": "1225a52fca8110f068d99d4e8d37d50ba84483aee254c7e22086d5865e9b55ae",
+    "src/multimodal_ecommerce/dress_rank_evaluation.py": "0cb39d5d0fe4bba06530b1b574f5a114fde629408f1cbb830abfff8e1fe028ff",
+    "src/multimodal_ecommerce/dress_rank_study.py": "6c7c257393cb7bd61902c3b08dd3bff8ac7c56b98eaeec3236b97592c15a28f1"
+  },
+  "baseline_release_sha256": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5"
+}

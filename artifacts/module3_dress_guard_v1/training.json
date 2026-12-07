@@ -1,0 +1,66 @@
+{
+  "cached_crops": 1003,
+  "fresh_crops": 46,
+  "partial_negative": 46,
+  "identity": "6ad2acefffe35f41055d303af23abe75392d9a96f20141caff468f74b6038924",
+  "checkpoint_sha256": "672e643ef7e4f18027bf10bfd01b2ab380ff12e6cf4823759ed471c02aa909ac",
+  "official_train_images": 512,
+  "referenced_images": 490,
+  "positives": 69,
+  "negatives": 980,
+  "incremental_positives": 25,
+  "calibration_candidates": 497,
+  "training_target": "whole_dress",
+  "calibration_target": "incremental_unique_recovery",
+  "hard_negatives": 776,
+  "folds": [
+    {
+      "fold": 0,
+      "images": 98,
+      "candidates": 210,
+      "positives": 14
+    },
+    {
+      "fold": 1,
+      "images": 98,
+      "candidates": 210,
+      "positives": 14
+    },
+    {
+      "fold": 2,
+      "images": 98,
+      "candidates": 210,
+      "positives": 14
+    },
+    {
+      "fold": 3,
+      "images": 99,
+      "candidates": 210,
+      "positives": 14
+    },
+    {
+      "fold": 4,
+      "images": 97,
+      "candidates": 209,
+      "positives": 13
+    }
+  ],
+  "operating_point": null,
+  "trials": [
+    {
+      "visual_weight": 1.0,
+      "operating_point": null,
+      "best_precision_at_min_support": 0.6666666666666666
+    },
+    {
+      "visual_weight": 0.5,
+      "operating_point": null,
+      "best_precision_at_min_support": 0.7
+    },
+    {
+      "visual_weight": 0.25,
+      "operating_point": null,
+      "best_precision_at_min_support": 0.625
+    }
+  ]
+}

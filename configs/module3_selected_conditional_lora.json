@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "module3_conditional_lora",
+  "selected_candidate": "loose",
+  "baseline_release": "configs/module3_selected_guard.json",
+  "baseline_release_sha256": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+  "parent_inference_identity": "8d6f940de963e1359e372b74cf830f4edb7a323f7706dc8db831cb94ca87c65c",
+  "parent_config_identity": "63d5ec62b150d9db306aa9da0d70f38eed3ce64a7d29f79359c263aee6691aa2",
+  "native_config_identity": "e353a04db7a6e831e26f4caffe9b7e83af3e4b9d38813b7dc4b4f8eee58f8f68",
+  "model_bundles_identity": "c98779f896de700e4e485638976bd2195336d9cce9a12992aaf9ffdaf6a24065",
+  "policy": {
+    "name": "loose",
+    "mode": "and",
+    "quality_cutoff": 0.95,
+    "stability_cutoff": 0.95,
+    "logit_offset": 1.0,
+    "target_label": 3
+  },
+  "adapter": {
+    "path": "artifacts/module3_dress_guard_edges_v1/decoder_lora_rank4.pt",
+    "sha256": "c1b87549ddc3d26cd5b5f442e367142d7cae322d8ef78ca141b69f07d4fa7330",
+    "identity": "24b6f4c0ad074bf5658df0c0dd5cebd0aad12f6b153f3098a7399777d331ab11",
+    "rank": 4
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "automatic_gate_passed": false,
+    "prior_adapter_pilot_status": "pilot_gate_failed",
+    "failed_checks": [
+      "edge_hem_f1_gain",
+      "edge_ap75_gain"
+    ],
+    "pilot_images": 32,
+    "pilot_groups": {
+      "edge": 16,
+      "ordinary": 16
+    },
+    "triggered_instances": 1,
+    "required_edge_hem_f1_gain_pp": 2.0,
+    "observed_delta_pp": {
+      "edge": {
+        "hem_boundary_f1": 0.6503859248785826,
+        "whole_mask_iou": 0.23677389573110164,
+        "image_dress_ap75": 0.0,
+        "pilot_roi_ap75": 0.0
+      },
+      "ordinary": {
+        "hem_boundary_f1": 0.0,
+        "whole_mask_iou": 0.0,
+        "image_dress_ap75": 0.0,
+        "pilot_roi_ap75": 0.0
+      }
+    }
+  },
+  "evidence": {
+    "artifacts/module3_dress_conditional_lora_v1/result.json": "46783f06be5728bf0e4f49b9043a66193930143857163ea02b4cd879a731fd56",
+    "artifacts/module3_dress_conditional_lora_v1/protocol.json": "9f711545ef65e7f14f477b3d608ad90fcc87c8991b72a3b3f647712621183429",
+    "artifacts/module3_dress_conditional_lora_v1/evaluation/pilot.json": "e83e3ae9a27e4e205e7732949ceffd35db1fae13b9d22581154a55a2e55a6636",
+    "artifacts/module3_dress_conditional_lora_v1/decision.json": "07c9740b946523dcf344e85a5f2e1e137ab795e8b8ab693085abdff58a77d462",
+    "artifacts/module3_dress_conditional_lora_v1/fresh/pilot/summary.json": "b33224786d13abfdc7d5613256b307fbda4e202e090d6fc07ac56e217e8d9223",
+    "artifacts/module3_dress_conditional_lora_v1/report.md": "5e0938e3a014637b8a2ba55cfa5ea40cfbe7c0fe394b2fea6466eb512c4ebe27",
+    "artifacts/module3_dress_conditional_lora_v1/fresh/pilot/protocol.json": "2ae89be6366bc03b29f148bce14102cda582636c85f1fa141416d3e764b8832f",
+    "artifacts/module3_dress_guard_edges_v1/result.json": "44a9dd92741bae9141688f05cafe68d2388fcdbbca43c2c8fea6f1586ab943c9",
+    "artifacts/module3_dress_guard_edges_v1/pilot_manifest.json": "c328be0e39f8ec0f474c25bea6de6f8ab3f27db714723d06e03c21752b64e565",
+    "artifacts/module3_dress_guard_edges_v1/decoder_lora_rank4.pt": "c1b87549ddc3d26cd5b5f442e367142d7cae322d8ef78ca141b69f07d4fa7330",
+    "configs/module3_dress_guard_v1.json": "0cff6a1d4cc137eac422604f2aeee58b6ff3db912e9e30240a57c31cc9bc2976"
+  }
+}

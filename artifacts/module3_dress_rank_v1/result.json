@@ -1,0 +1,83 @@
+{
+  "stage": 1,
+  "status": "passed",
+  "candidate": "margin",
+  "release": "candidate",
+  "stages": {
+    "development": {
+      "images": 500,
+      "passed": true,
+      "checks": {
+        "protected_metrics_exact": true,
+        "prediction_counts_exact": true,
+        "frozen_recovery_exact": true,
+        "dress_ap_improved": true,
+        "dress_ap50_retained": true,
+        "dress_ap75_retained": true
+      },
+      "delta_pp": {
+        "ap": 0.1564918460740139,
+        "ap50": 0.26865665539128614,
+        "ap75": 0.28941147785991883
+      },
+      "evidence_sha256": "f675253e9cdd0db0f511ede6fcffda66880e868965137d8ab9a09ebdae211ce7"
+    },
+    "historical_formal": {
+      "images": 5000,
+      "passed": true,
+      "checks": {
+        "protected_metrics_exact": true,
+        "prediction_counts_exact": true,
+        "frozen_recovery_exact": true,
+        "dress_ap_improved": true,
+        "dress_ap50_retained": true,
+        "dress_ap75_retained": true
+      },
+      "delta_pp": {
+        "ap": 0.20647154083206498,
+        "ap50": 0.25144662447597055,
+        "ap75": 0.29535405998282194
+      },
+      "evidence_sha256": "01b4df72b206f6b2460debef9e94686932c3b5537286762e97ba1df5318c5259"
+    },
+    "historical_confirmation": {
+      "images": 1000,
+      "passed": true,
+      "checks": {
+        "protected_metrics_exact": true,
+        "prediction_counts_exact": true,
+        "frozen_recovery_exact": true,
+        "dress_ap_improved": true,
+        "dress_ap50_retained": true,
+        "dress_ap75_retained": true
+      },
+      "delta_pp": {
+        "ap": 0.1787180365218577,
+        "ap50": 0.1890118905958471,
+        "ap75": 0.20849794901727225
+      },
+      "evidence_sha256": "77ad8bdab5510a4101be34beb9e6443d5c6285ae20a7772144d47aaf75166e18"
+    },
+    "independent_confirmation": {
+      "images": 1000,
+      "passed": true,
+      "checks": {
+        "protected_metrics_exact": true,
+        "prediction_counts_exact": true,
+        "frozen_recovery_exact": true,
+        "dress_ap_improved": true,
+        "dress_ap50_retained": true,
+        "dress_ap75_retained": true
+      },
+      "delta_pp": {
+        "ap": 0.2403119564826084,
+        "ap50": 0.2521932645482061,
+        "ap75": 0.34778243692348276
+      },
+      "evidence_sha256": "4c24baa949ca8dc7f9a829cb801f540d3af0f8fe763f8ade07da8d92684a2150"
+    }
+  },
+  "test_count": 269,
+  "baseline_release_sha256": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+  "report_sha256": "8d33bc04d9d8bad445dabe793100a46be4817079764409dcfefdba2c64853eb1"
+}

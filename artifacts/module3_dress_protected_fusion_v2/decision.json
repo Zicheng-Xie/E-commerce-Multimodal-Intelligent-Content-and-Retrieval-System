@@ -1,0 +1,24 @@
+{
+  "identity": "658953303dfdbc82393a6768c8a02a4e9701cdc86f0a915d3ab2145978684791",
+  "winner": null,
+  "selected": null,
+  "ranked_variants": [
+    "local_fusion_w50_p80",
+    "local_fusion_w33_p80",
+    "local_consensus_fusion_w50_p80",
+    "local_consensus_fusion_w33_p80",
+    "conditional_fusion_w50_p80",
+    "conditional_fusion_w33_p80"
+  ],
+  "evidence": {
+    "artifacts/module3_dress_protected_fusion_v2/evaluation/development/metrics.json": "90da950f5fa6cbd5af4c2e5248fcb2c4d21d71cf1082ae2e46c5a427a401ea00",
+    "artifacts/module3_dress_protected_fusion_v2/evaluation/development/summary.json": "a46c9f8dc277a126f1f6277393fbaef5aa28b71b5b40203b96495532c8aaa708",
+    "artifacts/module3_dress_protected_fusion_v2/evaluation/development/gates.json": "c51abb2175c92a80591bee9cced96a2ff20ec973baf16cc4ec68fbba44c4975d",
+    "artifacts/module3_dress_protected_fusion_v2/evaluation/development/additions.json": "a91ef8bbce2380e1a8f1d847584a8ffbfabb74278314b7b9fceaa038f11f245e",
+    "artifacts/module3_dress_protected_fusion_v2/evaluation/development/run_receipt.json": "1a967cba7209c40ba4f39527aab1cd29c48ede61dc4d7fd81e7b2249157ded9b",
+    "artifacts/module3_dress_protected_fusion_v2/training_receipt.json": "5f4ef072fb5ab0bf97cff8d32bcf397f89ff5bcd5b090276f1aa2120c9e87516"
+  },
+  "known5000_role": "exposed_regression",
+  "confirmation_used": false,
+  "test_used": false
+}

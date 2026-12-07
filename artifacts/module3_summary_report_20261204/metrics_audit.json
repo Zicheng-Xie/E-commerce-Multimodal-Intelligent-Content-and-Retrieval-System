@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "units": "Raw AP fractions 0–1; delta_pp is percentage points; formatting percent requires multiply by100.",
+  "historical_5000": [
+    {
+      "stage": "历史Mask R-CNN",
+      "source": "artifacts/module3_ap50_formal_v1/metrics.json",
+      "key": "legacy",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.3672923904093575,
+      "overall_ap50": 0.6199442771502494,
+      "overall_ap75_derived": 0.4038507053191644,
+      "per_class": {
+        "1": {
+          "ap": 0.3814351823059412,
+          "ap50": 0.680338340698214,
+          "ap75": 0.3913631408617003,
+          "ground_truth": 3637,
+          "predictions": 21886
+        },
+        "2": {
+          "ap": 0.4342022945433496,
+          "ap50": 0.7241478252985691,
+          "ap75": 0.48305805889315473,
+          "ground_truth": 3157,
+          "predictions": 11031
+        },
+        "3": {
+          "ap": 0.2862396943787818,
+          "ap50": 0.45534666545396507,
+          "ap75": 0.3371309162026382,
+          "ground_truth": 1398,
+          "predictions": 14424
+        }
+      }
+    },
+    {
+      "stage": "B0 GroundingDINO与融合掩码",
+      "source": "artifacts/module3_ap50_formal_v1/metrics.json",
+      "key": "grounded",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.3803805634302934,
+      "overall_ap50": 0.5988511758577284,
+      "overall_ap75_derived": 0.40446098198063535,
+      "per_class": {
+        "1": {
+          "ap": 0.3900102636897817,
+          "ap50": 0.5775111279570747,
+          "ap75": 0.41976357994459523,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.3820498760994709,
+          "ap50": 0.6872627273477095,
+          "ap75": 0.36912167107442456,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.3690815505016277,
+          "ap50": 0.531779672268401,
+          "ap75": 0.42449769492288636,
+          "ground_truth": 1398,
+          "predictions": 3475
+        }
+      }
+    },
+    {
+      "stage": "H1 HQ-only原评分",
+      "source": "artifacts/module3_ap50_formal_v1/metrics.json",
+      "key": "H1",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.39246974120300565,
+      "overall_ap50": 0.6061224447764743,
+      "overall_ap75_derived": 0.4240207057798873,
+      "per_class": {
+        "1": {
+          "ap": 0.4008635575483807,
+          "ap50": 0.590347352091632,
+          "ap75": 0.43670087700627,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.3965672839548412,
+          "ap50": 0.6955031209412958,
+          "ap75": 0.3916728376319604,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.37997838210579504,
+          "ap50": 0.5325168612964948,
+          "ap75": 0.4436884027014316,
+          "ground_truth": 1398,
+          "predictions": 3475
+        }
+      }
+    },
+    {
+      "stage": "H1_AP50 分类别评分",
+      "source": "artifacts/module3_ap50_formal_v1/metrics.json",
+      "key": "H1_AP50",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.45250521885196576,
+      "overall_ap50": 0.6712952033039059,
+      "overall_ap75_derived": 0.49659026878544194,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.37997838210579504,
+          "ap50": 0.5325168612964948,
+          "ap75": 0.4436884027014316,
+          "ground_truth": 1398,
+          "predictions": 3475
+        }
+      }
+    },
+    {
+      "stage": "v3 D1连衣裙二元质量评分",
+      "source": "artifacts/module3_dress_repair_v1/evaluation/formal/metrics.json",
+      "key": "candidate",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.46828900170283183,
+      "overall_ap50": 0.6922839280434459,
+      "overall_ap75_derived": 0.5158380241237466,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.4273297306583933,
+          "ap50": 0.5954830355151145,
+          "ap75": 0.5014316687163458,
+          "ground_truth": 1398,
+          "predictions": 3475
+        }
+      }
+    },
+    {
+      "stage": "v4 连衣裙质量分档评分",
+      "source": "artifacts/module3_dress_quality_v2/evaluation/formal/metrics.json",
+      "key": "candidate",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.46931780210150054,
+      "overall_ap50": 0.6923795634140036,
+      "overall_ap75_derived": 0.5170765403457057,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.4304161318543994,
+          "ap50": 0.5957699416267876,
+          "ap75": 0.5051472173822229,
+          "ground_truth": 1398,
+          "predictions": 3475
+        }
+      }
+    },
+    {
+      "stage": "双视觉核验 只追加",
+      "source": "artifacts/module3_dress_protected_dual_v3/evaluation/formal/metrics.json",
+      "key": "dual_clip_local",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.4746446394003499,
+      "overall_ap50": 0.6996273739188847,
+      "overall_ap75_derived": 0.5238492221300072,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.4463966437509475,
+          "ap50": 0.6175133731414311,
+          "ap75": 0.5254652627351276,
+          "ground_truth": 1398,
+          "predictions": 3526
+        }
+      }
+    },
+    {
+      "stage": "单向包含去重 containment",
+      "source": "artifacts/module3_dress_guard_v1/evaluation/formal/metrics.json",
+      "key": "candidate",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.4746485604558038,
+      "overall_ap50": 0.6996348948768695,
+      "overall_ap75_derived": 0.5238534561691716,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.4464084069173092,
+          "ap50": 0.617535936015385,
+          "ap75": 0.5254779648526207,
+          "ground_truth": 1398,
+          "predictions": 3522
+        }
+      }
+    },
+    {
+      "stage": "含条件LoRA的已测父链",
+      "source": "artifacts/module3_dress_hard_verifier_v1/followup_formal_evaluation.json",
+      "key": "baseline",
+      "images": 5000,
+      "note": "来自随后难例核验实验的同图基线，不把与上一历史记录的微小差异全部归因LoRA。",
+      "overall_ap": 0.474593404426573,
+      "overall_ap50": 0.69936837186535,
+      "overall_ap75_derived": 0.5242053132692801,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.4462429388296168,
+          "ap50": 0.6167363669808269,
+          "ap75": 0.5265335361529463,
+          "ground_truth": 1398,
+          "predictions": 3522
+        }
+      }
+    },
+    {
+      "stage": "难例加权核验 0.50父链",
+      "source": "artifacts/module3_dress_hard_verifier_v1/followup_formal_evaluation.json",
+      "key": "candidate",
+      "images": 5000,
+      "note": "",
+      "overall_ap": 0.4811229972971753,
+      "overall_ap50": 0.7085380993443134,
+      "overall_ap75_derived": 0.5297288254915536,
+      "per_class": {
+        "1": {
+          "ap": 0.5215094607711923,
+          "ap50": 0.738080997714165,
+          "ap75": 0.5737016894782828,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.4560278136789099,
+          "ap50": 0.7432877509010581,
+          "ap75": 0.4723807141766112,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.4658317174414236,
+          "ap50": 0.6442455494177171,
+          "ap75": 0.543104072819767,
+          "ground_truth": 1398,
+          "predictions": 3637
+        }
+      }
+    }
+  ],
+  "current_default": {
+    "candidate": "expanded_2",
+    "policy": {
+      "head": "free",
+      "alpha": 4.0,
+      "beta": 5.0,
+      "threshold": 0.0,
+      "allow_new": true,
+      "cap": 2
+    },
+    "separate_cohorts": {
+      "calibration": {
+        "source": "artifacts/module3_semantic_tiers_v3/calibration_expanded.json",
+        "images": 1024,
+        "baseline": {
+          "overall_ap": 0.46164818249031864,
+          "overall_ap50": 0.7258024804763338,
+          "overall_ap75_derived": 0.5180898408009313,
+          "per_class": {
+            "1": {
+              "ap": 0.49272064105032565,
+              "ap50": 0.7615010281695823,
+              "ap75": 0.5525770384255667,
+              "ground_truth": 712,
+              "predictions": 1416
+            },
+            "2": {
+              "ap": 0.4278837852505356,
+              "ap50": 0.7403912045408093,
+              "ap75": 0.44146781539182295,
+              "ground_truth": 645,
+              "predictions": 787
+            },
+            "3": {
+              "ap": 0.46434012117009466,
+              "ap50": 0.67551520871861,
+              "ap75": 0.5602246685854043,
+              "ground_truth": 258,
+              "predictions": 753
+            }
+          }
+        },
+        "selected": {
+          "overall_ap": 0.46318372273779534,
+          "overall_ap50": 0.7283257067434352,
+          "overall_ap75_derived": 0.518944992267962,
+          "per_class": {
+            "1": {
+              "ap": 0.49272064105032565,
+              "ap50": 0.7615010281695823,
+              "ap75": 0.5525770384255667,
+              "ground_truth": 712,
+              "predictions": 1416
+            },
+            "2": {
+              "ap": 0.4278837852505356,
+              "ap50": 0.7403912045408093,
+              "ap75": 0.44146781539182295,
+              "ground_truth": 645,
+              "predictions": 787
+            },
+            "3": {
+              "ap": 0.4689467419125249,
+              "ap50": 0.6830848875199141,
+              "ap75": 0.5627901229864963,
+              "ground_truth": 258,
+              "predictions": 782
+            }
+          }
+        },
+        "dress_delta_pp": {
+          "ap": 0.4606620742430234,
+          "ap50": 0.7569678801304103,
+          "ap75": 0.25654544010920155
+        },
+        "supplement": {
+          "predicted": 55,
+          "correct": 14,
+          "false_positives": 41,
+          "lost_correct": 0,
+          "net_new_targets": 4,
+          "new_accepted": 33,
+          "new_correct": 4,
+          "removed": 4,
+          "removed_false": 4,
+          "removed_correct": 0,
+          "precision": 0.2545454545454545,
+          "new_precision": 0.12121212121212122
+        },
+        "baseline_supplement": {
+          "predicted": 26,
+          "correct": 10,
+          "false_positives": 16,
+          "lost_correct": 0,
+          "net_new_targets": 0,
+          "new_accepted": 0,
+          "new_correct": 0,
+          "removed": 0,
+          "removed_false": 0,
+          "removed_correct": 0,
+          "precision": 0.38461538461538464,
+          "new_precision": null
+        },
+        "failed_checks": [
+          "fewer_formal_false_positives",
+          "supplement_precision_improved",
+          "new_precision"
+        ],
+        "protected_arrays_exact": true,
+        "all_nine_metrics": {
+          "1": {
+            "ap": 0.49272064105032565,
+            "ap50": 0.7615010281695823,
+            "ap75": 0.5525770384255667
+          },
+          "2": {
+            "ap": 0.4278837852505356,
+            "ap50": 0.7403912045408093,
+            "ap75": 0.44146781539182295
+          },
+          "3": {
+            "ap": 0.4689467419125249,
+            "ap50": 0.6830848875199141,
+            "ap75": 0.5627901229864963
+          }
+        }
+      },
+      "mining": {
+        "source": "artifacts/module3_semantic_tiers_v3/mining_expanded.json",
+        "images": 3072,
+        "baseline": {
+          "overall_ap": 0.4195244194981049,
+          "overall_ap50": 0.676851924410136,
+          "overall_ap75_derived": 0.4718816726764989,
+          "per_class": {
+            "1": {
+              "ap": 0.4797284694161107,
+              "ap50": 0.7723231520789586,
+              "ap75": 0.5265978946913178,
+              "ground_truth": 2380,
+              "predictions": 4176
+            },
+            "2": {
+              "ap": 0.43593391576742613,
+              "ap50": 0.7388461264888089,
+              "ap75": 0.47093176902323863,
+              "ground_truth": 2255,
+              "predictions": 2573
+            },
+            "3": {
+              "ap": 0.34291087331077763,
+              "ap50": 0.5193864946626402,
+              "ap75": 0.4181153543149402,
+              "ground_truth": 785,
+              "predictions": 2596
+            }
+          }
+        },
+        "selected": {
+          "overall_ap": 0.42052410635534637,
+          "overall_ap50": 0.6787486769689828,
+          "overall_ap75_derived": 0.4722130317877416,
+          "per_class": {
+            "1": {
+              "ap": 0.4797284694161107,
+              "ap50": 0.7723231520789586,
+              "ap75": 0.5265978946913178,
+              "ground_truth": 2380,
+              "predictions": 4176
+            },
+            "2": {
+              "ap": 0.43593391576742613,
+              "ap50": 0.7388461264888089,
+              "ap75": 0.47093176902323863,
+              "ground_truth": 2255,
+              "predictions": 2573
+            },
+            "3": {
+              "ap": 0.34590993388250213,
+              "ap50": 0.5250767523391809,
+              "ap75": 0.4191094316486685,
+              "ground_truth": 785,
+              "predictions": 2660
+            }
+          }
+        },
+        "dress_delta_pp": {
+          "ap": 0.2999060571724499,
+          "ap50": 0.5690257676540744,
+          "ap75": 0.09940773337283049
+        },
+        "supplement": {
+          "predicted": 155,
+          "correct": 60,
+          "false_positives": 95,
+          "lost_correct": 0,
+          "net_new_targets": 10,
+          "new_accepted": 73,
+          "new_correct": 10,
+          "removed": 9,
+          "removed_false": 9,
+          "removed_correct": 0,
+          "precision": 0.3870967741935484,
+          "new_precision": 0.136986301369863
+        },
+        "baseline_supplement": {
+          "predicted": 91,
+          "correct": 50,
+          "false_positives": 41,
+          "lost_correct": 0,
+          "net_new_targets": 0,
+          "new_accepted": 0,
+          "new_correct": 0,
+          "removed": 0,
+          "removed_false": 0,
+          "removed_correct": 0,
+          "precision": 0.5494505494505495,
+          "new_precision": null
+        },
+        "failed_checks": [
+          "fewer_formal_false_positives",
+          "supplement_precision_improved",
+          "new_precision"
+        ],
+        "protected_arrays_exact": true,
+        "all_nine_metrics": {
+          "1": {
+            "ap": 0.4797284694161107,
+            "ap50": 0.7723231520789586,
+            "ap75": 0.5265978946913178
+          },
+          "2": {
+            "ap": 0.43593391576742613,
+            "ap50": 0.7388461264888089,
+            "ap75": 0.47093176902323863
+          },
+          "3": {
+            "ap": 0.34590993388250213,
+            "ap50": 0.5250767523391809,
+            "ap75": 0.4191094316486685
+          }
+        }
+      },
+      "development": {
+        "source": "artifacts/module3_semantic_tiers_v3/development_expanded.json",
+        "images": 500,
+        "baseline": {
+          "overall_ap": 0.45855392563068226,
+          "overall_ap50": 0.6753128627539504,
+          "overall_ap75_derived": 0.4969724672359009,
+          "per_class": {
+            "1": {
+              "ap": 0.47071807529304877,
+              "ap50": 0.6920354349277527,
+              "ap75": 0.51297963084275,
+              "ground_truth": 363,
+              "predictions": 671
+            },
+            "2": {
+              "ap": 0.4805893460682447,
+              "ap50": 0.7524494514495929,
+              "ap75": 0.4929544507899067,
+              "ground_truth": 335,
+              "predictions": 400
+            },
+            "3": {
+              "ap": 0.4243543555307531,
+              "ap50": 0.5814537018845057,
+              "ap75": 0.484983320075046,
+              "ground_truth": 140,
+              "predictions": 379
+            }
+          }
+        },
+        "selected": {
+          "overall_ap": 0.4623932798648098,
+          "overall_ap50": 0.6826162909472435,
+          "overall_ap75_derived": 0.5009687463246596,
+          "per_class": {
+            "1": {
+              "ap": 0.47071807529304877,
+              "ap50": 0.6920354349277527,
+              "ap75": 0.51297963084275,
+              "ground_truth": 363,
+              "predictions": 671
+            },
+            "2": {
+              "ap": 0.4805893460682447,
+              "ap50": 0.7524494514495929,
+              "ap75": 0.4929544507899067,
+              "ground_truth": 335,
+              "predictions": 400
+            },
+            "3": {
+              "ap": 0.43587241823313594,
+              "ap50": 0.6033639864643853,
+              "ap75": 0.4969721573413219,
+              "ground_truth": 140,
+              "predictions": 393
+            }
+          }
+        },
+        "dress_delta_pp": {
+          "ap": 1.1518062702382814,
+          "ap50": 2.1910284579879535,
+          "ap75": 1.1988837266275865
+        },
+        "supplement": {
+          "predicted": 38,
+          "correct": 21,
+          "false_positives": 17,
+          "lost_correct": 0,
+          "net_new_targets": 4,
+          "new_accepted": 15,
+          "new_correct": 4,
+          "removed": 1,
+          "removed_false": 1,
+          "removed_correct": 0,
+          "precision": 0.5526315789473685,
+          "new_precision": 0.26666666666666666
+        },
+        "baseline_supplement": {
+          "predicted": 24,
+          "correct": 17,
+          "false_positives": 7,
+          "lost_correct": 0,
+          "net_new_targets": 0,
+          "new_accepted": 0,
+          "new_correct": 0,
+          "removed": 0,
+          "removed_false": 0,
+          "removed_correct": 0,
+          "precision": 0.7083333333333334,
+          "new_precision": null
+        },
+        "failed_checks": [
+          "fewer_formal_false_positives",
+          "supplement_precision_improved",
+          "new_precision"
+        ],
+        "protected_arrays_exact": true,
+        "all_nine_metrics": {
+          "1": {
+            "ap": 0.47071807529304877,
+            "ap50": 0.6920354349277527,
+            "ap75": 0.51297963084275
+          },
+          "2": {
+            "ap": 0.4805893460682447,
+            "ap50": 0.7524494514495929,
+            "ap75": 0.4929544507899067
+          },
+          "3": {
+            "ap": 0.43587241823313594,
+            "ap50": 0.6033639864643853,
+            "ap75": 0.4969721573413219
+          }
+        }
+      }
+    },
+    "formal_5000": "not_evaluated",
+    "confirmation_1000": "not_evaluated"
+  },
+  "notes": [
+    "项目内AP评测，不等同完整COCO协议；总体AP为三类等权平均。",
+    "历史5000固定官方validation子集，8192 GT，不等于全32153张验证。",
+    "不同1000图清单不能混用：guard confirmation与hard followup confirmation的三类GT/指标不同。",
+    "补报精度采用增量独有GT信用；分母全部补报。未计信用含重复、歧义与原生已覆盖，不等于视觉上全部错类或标准AP FP。",
+    "当前expanded2依用户采用；80%新增精度等原自动门槛未通过。"
+  ],
+  "source_sha256": {
+    "artifacts/module3_ap50_formal_v1/metrics.json": "907bd9b13ef03c2d458b0462a10bd36a38b5cbcb3c3fab28037103148ecbf469",
+    "artifacts/module3_dress_guard_v1/evaluation/formal/metrics.json": "b8a7d5545439cc681fa6ee921ac122792cb965e75247f5e562555902c68e9210",
+    "artifacts/module3_dress_hard_verifier_v1/followup_formal_evaluation.json": "9f658a86ac62a80a598472dccff9be242adaa6cae7db1ffe89f24b7d13274e26",
+    "artifacts/module3_dress_protected_dual_v3/evaluation/formal/metrics.json": "9d3f761a8d018801d945c1fdab9a46be07a47f2523bc84b10fd65c2c7d7b4f62",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/metrics.json": "9fd45bdfb4fdc52c578a31ad2086cf8005aa7ec5506c79108bc231bca7e7d8b4",
+    "artifacts/module3_dress_repair_v1/evaluation/formal/metrics.json": "e1c1e1c389c29dbc2ba5ad0dd8f639f255f9e32c73850b52edcf139d4b1ee331",
+    "artifacts/module3_semantic_tiers_v3/calibration_expanded.json": "5ae1ba007174915ad168063dcbea2f9796b5c23da925655c32525f493754b9b8",
+    "artifacts/module3_semantic_tiers_v3/development_expanded.json": "cd9a05ad5792119bb9e87672c3f3898542067b72861d6a7ec9755b19bc926513",
+    "artifacts/module3_semantic_tiers_v3/mining_expanded.json": "913c3f095e2ad40a0e0b9852b230a6987d563968bd205fe22c302868a5f4b2cb"
+  }
+}

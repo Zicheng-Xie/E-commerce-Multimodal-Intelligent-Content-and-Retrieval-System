@@ -1,0 +1,49 @@
+{
+  "status": "active",
+  "release": "configs/module3_selected_conditional_lora.json",
+  "release_sha256": "7b3731815a5e70749363266a7859aa6322e838f98a3186e25d82841cd91e645c",
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "automatic_gate_passed": false,
+    "prior_adapter_pilot_status": "pilot_gate_failed",
+    "failed_checks": [
+      "edge_hem_f1_gain",
+      "edge_ap75_gain"
+    ],
+    "pilot_images": 32,
+    "pilot_groups": {
+      "edge": 16,
+      "ordinary": 16
+    },
+    "triggered_instances": 1,
+    "required_edge_hem_f1_gain_pp": 2.0,
+    "observed_delta_pp": {
+      "edge": {
+        "hem_boundary_f1": 0.6503859248785826,
+        "whole_mask_iou": 0.23677389573110164,
+        "image_dress_ap75": 0.0,
+        "pilot_roi_ap75": 0.0
+      },
+      "ordinary": {
+        "hem_boundary_f1": 0.0,
+        "whole_mask_iou": 0.0,
+        "image_dress_ap75": 0.0,
+        "pilot_roi_ap75": 0.0
+      }
+    }
+  },
+  "parity_sha256": "14ca8df56a428441dd218813a9296318f26b21beda70188c2c7025293f95f4a9",
+  "tests_passed": 303,
+  "predictor_checks": {
+    "default_cli": {
+      "config": "configs/module3_selected_conditional_lora.json",
+      "config_sha256": "7b3731815a5e70749363266a7859aa6322e838f98a3186e25d82841cd91e645c",
+      "prediction_sha256": "648b13189c74186e3ecb0f5d95b712c06915bedf3d855cc0a240149ae88c7f14"
+    },
+    "explicit_guard_cli": {
+      "config": "configs/module3_selected_guard.json",
+      "config_sha256": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+      "prediction_sha256": "09fdae7e115051924905c38ba3c00ee63b696eea3edd6262986e4f08867b5ea9"
+    }
+  }
+}

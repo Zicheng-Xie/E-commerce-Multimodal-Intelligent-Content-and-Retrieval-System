@@ -1,0 +1,55 @@
+{
+  "completed_utc": "2026-12-04T02:19:59.051189+00:00",
+  "status": "adopted_and_verified",
+  "selected_candidate": "expanded_2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": true,
+    "cap": 2
+  },
+  "default_marker": "configs/module3_selected_semantic_tiers.json",
+  "marker_sha256": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+  "adoption_basis": "explicit_user_acceptance",
+  "automatic_gate_passed": false,
+  "failed_checks": {
+    "calibration": [
+      "fewer_formal_false_positives",
+      "supplement_precision_improved",
+      "new_precision"
+    ],
+    "mining": [
+      "fewer_formal_false_positives",
+      "supplement_precision_improved",
+      "new_precision"
+    ],
+    "development": [
+      "fewer_formal_false_positives",
+      "supplement_precision_improved",
+      "new_precision"
+    ]
+  },
+  "cached_replay_images": 4596,
+  "real_default_qa_images": 3,
+  "regression_tests_passed": 241,
+  "resume_real_model_calls_added": 0,
+  "historical_evaluation": {
+    "formal_5000": "not_evaluated_for_expanded_2",
+    "confirmation_1000": "not_evaluated_for_expanded_2"
+  },
+  "official_test_used": false,
+  "github_upload": false,
+  "experiment_core_sources_unchanged": true,
+  "artifact_sha256": {
+    "user_decision.json": "03459265c54135c1f0ad6b55310c28c2f96ed37811a208f03d4670d6d4676c59",
+    "activation.json": "cc811f6ae30e841fd401f13bf6b177552c35e1ba014ed7afb2efca90c6eff80a",
+    "protocol.json": "b682969c8e20e099e0d5180924048f8c8b7c0120e8466a6935267caee13f90b6",
+    "replay.json": "56a94bdf955d4b67fb7aec99843ce35e14a5fb7e9e9dd001bd83f545e13ef743",
+    "smoke_manifest.json": "71ed3018dc103c2445f95e2f7e4521907a934ba6e6e3139a19beab49a1687a8c",
+    "smoke.json": "12b137436c18dba2a8912d2b43ae01521c99b8f3d67864b3aaef2d94c263bce9",
+    "resume_check.json": "22f1ca95a57ed783de1e5dfcf507b9f4b312a134f7ee99f844a1f1d8bdb92767",
+    "regression_tests.json": "136c5e3edca35c862ae994b56f50289ff890694809524bd0b8486c3e761e4cac"
+  }
+}

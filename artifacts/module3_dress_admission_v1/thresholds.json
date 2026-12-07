@@ -1,0 +1,18 @@
+{
+  "recipes": {
+    "weighted": {
+      "method": "weighted",
+      "cutoff": 0.2,
+      "calibration_supported": true,
+      "grid_arm": "weighted@0.20"
+    },
+    "weighted_with_geometry": {
+      "method": "weighted_with_geometry",
+      "cutoff": 0.2,
+      "calibration_supported": true,
+      "grid_arm": "weighted_with_geometry@0.20"
+    }
+  },
+  "protocol_sha256": "944f4d64e3e77f890923340bc29406c5f66a12977ebb55896353c9a942d6442b",
+  "evidence_sha256": "23585c802c0bf4100a1a01590c1e2448ad2e145ebb5644044443062e774ed16c"
+}

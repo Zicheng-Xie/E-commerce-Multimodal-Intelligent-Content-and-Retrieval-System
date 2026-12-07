@@ -1,0 +1,211 @@
+{
+  "stage": 2,
+  "status": "completed_precision_below_floor",
+  "candidate": "weighted@0.00",
+  "adoption": "experiment_only",
+  "test_count": 277,
+  "attempts": [
+    "initial_calibration_selection",
+    "development_grid_selection"
+  ],
+  "decision_sha256": "952860df88e5f2b909d30fa298cbcdb4046b75423d2c68393c294b6e174af245",
+  "stages": {
+    "calibration": {
+      "images": 1000,
+      "total": {
+        "added": 16,
+        "recovered": 14,
+        "counts": {
+          "recovered_wrong_class": 14,
+          "real_upper_or_lower": 1,
+          "other_or_ambiguous": 1
+        },
+        "incremental_precision": 0.875
+      },
+      "additional": {
+        "added": 2,
+        "recovered": 1,
+        "counts": {
+          "other_or_ambiguous": 1,
+          "recovered_wrong_class": 1
+        },
+        "incremental_precision": 0.5
+      },
+      "gate": {
+        "passed": true,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": true,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 0.3177587571423113,
+          "ap50": 0.4263354475496306,
+          "ap75": 0.43714289543531626
+        }
+      },
+      "evidence_sha256": "23585c802c0bf4100a1a01590c1e2448ad2e145ebb5644044443062e774ed16c"
+    },
+    "development_diagnostic": {
+      "images": 500,
+      "total": {
+        "added": 14,
+        "recovered": 13,
+        "counts": {
+          "recovered_wrong_class": 13,
+          "real_upper_or_lower": 1
+        },
+        "incremental_precision": 0.9285714285714286
+      },
+      "additional": {
+        "added": 4,
+        "recovered": 4,
+        "counts": {
+          "recovered_wrong_class": 4
+        },
+        "incremental_precision": 1.0
+      },
+      "gate": {
+        "passed": true,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": true,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 1.609474324070348,
+          "ap50": 2.3135726418837876,
+          "ap75": 2.2079426604764416
+        }
+      },
+      "evidence_sha256": "f7299e3f915b896657210bf3e20297f3c33b872b56322a210acb5eef249ce359"
+    },
+    "formal": {
+      "images": 5000,
+      "total": {
+        "added": 83,
+        "recovered": 63,
+        "counts": {
+          "real_upper_or_lower": 14,
+          "recovered_wrong_class": 63,
+          "other_or_ambiguous": 6
+        },
+        "incremental_precision": 0.7590361445783133
+      },
+      "additional": {
+        "added": 36,
+        "recovered": 23,
+        "counts": {
+          "real_upper_or_lower": 8,
+          "recovered_wrong_class": 23,
+          "other_or_ambiguous": 5
+        },
+        "incremental_precision": 0.6388888888888888
+      },
+      "gate": {
+        "passed": false,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": false,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 0.9995620559521912,
+          "ap50": 1.0856908421950306,
+          "ap75": 0.866564633089062
+        }
+      },
+      "evidence_sha256": "1bb79f5bf036b9fd869f8b9ee85aee1eb47290cbfa0669cb1d06dbb82f49f256"
+    },
+    "confirmation": {
+      "images": 1000,
+      "total": {
+        "added": 17,
+        "recovered": 14,
+        "counts": {
+          "recovered_wrong_class": 14,
+          "other_or_ambiguous": 2,
+          "real_upper_or_lower": 1
+        },
+        "incremental_precision": 0.8235294117647058
+      },
+      "additional": {
+        "added": 5,
+        "recovered": 5,
+        "counts": {
+          "recovered_wrong_class": 5
+        },
+        "incremental_precision": 1.0
+      },
+      "gate": {
+        "passed": true,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": true,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 0.9245228137659045,
+          "ap50": 1.0455561965355686,
+          "ap75": 1.3031559546715532
+        }
+      },
+      "evidence_sha256": "2b18fd612c73a0558493e0849ce371a5f5db069696968403fdd99274e67aa759"
+    },
+    "independent": {
+      "images": 1000,
+      "total": {
+        "added": 15,
+        "recovered": 10,
+        "counts": {
+          "recovered_wrong_class": 10,
+          "real_upper_or_lower": 5
+        },
+        "incremental_precision": 0.6666666666666666
+      },
+      "additional": {
+        "added": 6,
+        "recovered": 4,
+        "counts": {
+          "real_upper_or_lower": 2,
+          "recovered_wrong_class": 4
+        },
+        "incremental_precision": 0.6666666666666666
+      },
+      "gate": {
+        "passed": false,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": false,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 0.7488792226684415,
+          "ap50": 1.4061465656273087,
+          "ap75": 0.8137980728056604
+        }
+      },
+      "evidence_sha256": "6621675e1e264f0b3ffe75de12c1c1811edc42051f5da847f750f4f2bb67f165"
+    }
+  },
+  "capture_sha256": {
+    "calibration": "58640bd22df1cb6a3f0704fd50cf009598cf4a175a4809507821f160ea44edc0",
+    "confirmation": "cf511571ba4ba7f478566fa7ec8a51fa000bc8f66d66f96df9f338baa3c951ac"
+  },
+  "report_sha256": "6d8601e5b91c004271686e551e79903c3bebb4fe69f1ae4b73ceb2bd114de9b3"
+}

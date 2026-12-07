@@ -1,0 +1,35 @@
+{
+  "related_tests_passed": 331,
+  "flake8_passed": true,
+  "replay_images": {
+    "calibration": 1024,
+    "development": 500,
+    "formal": 5000,
+    "confirmation": 1000
+  },
+  "real_image_checks": 5,
+  "export_manifests_complete": true,
+  "default_changed": false,
+  "default": "configs/module3_selected_hard_verifier.json",
+  "diagnostic_config": "configs/module3_supplement_tiers_diagnostic.json",
+  "diagnostic_config_sha256": "5be7996158acee07a6d7c63fe350b9dbc368d2ee503f09f0e0a6810af2b3b8f0",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "numpy": "2.5.3"
+  },
+  "evidence": {
+    "protocol.json": "35977f5ab6ff1808424ec51fdf7d7badd4f7bb6e5d5665babb20e35b9b68fe7f",
+    "decision.json": "47bfe20f050a5cb9608fb5e2f52686c646213694905d92e6a13b3788551f7fe3",
+    "calibration.json": "78a4d574c3893298a3f7b56ed4fd564388f11f1c01e8ee6b21a4b80b5ce66225",
+    "development.json": "47173e5f4b73c731f3b57ac7dd29a819172dc84382503a2c4c9d2eaac8c6154d",
+    "formal.json": "3052e8cf00cc2e343332aea3f9400ee4f48930a3277cbccd50e68f314ca77303",
+    "confirmation.json": "3cd4b9ec79cb8affb4292e643da244261e9f3010cbb886f8d5c875821ebf3fc3",
+    "adoption.json": "2aa71859cab4800cc275c7fb0832f4699803a4762d5954d023af6d9008e45a8f",
+    "runtime_verification.json": "011f103ae5b246636b4822b1229444fb41d65eee8eaa0d24ee1d9e0aa8d8af0e",
+    "resume_verification.json": "eb1d4e80cd3e8b9ba82ad49a9d364c5fa36efa68d7ddec852674cf82bf08d221",
+    "conclusions.md": "715b839721a67298e8da496f3898725404abddeb3998b630d79d7de704e2fa3c",
+    "metrics.csv": "866e7811997f237b93976f8e9df27c46cdcf9173d7170335416c309c10579944",
+    "cases/manifest.json": "0540bb8ade0e8dce9195054f343642aee2040e96d3ff3befddf23b168d6ce7f6"
+  }
+}

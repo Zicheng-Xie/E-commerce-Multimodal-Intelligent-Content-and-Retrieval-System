@@ -1,0 +1,18 @@
+{
+  "prior_study": "artifacts/module3_dress_class_v1",
+  "baseline_release": "configs/module3_selected_v4.json",
+  "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+  "visual_backend": "laion_openclip",
+  "visual_checkpoint": ".cache/open_source_models/openclip-vit-b32-laion/1a25a446712ba5ee05982a381eed697ef9b435cf",
+  "workers": 3,
+  "max_supplements": 2,
+  "dress_dedup_iou": 0.5,
+  "min_dev_recoveries": 5,
+  "min_added_precision": 0.8,
+  "min_dress_ap_gain": 0.005,
+  "min_dress_ap50_gain": 0.005,
+  "calibration_precision": [0.90, 0.80],
+  "calibration_min_accepts": 8,
+  "seed": 42,
+  "folds": 5
+}

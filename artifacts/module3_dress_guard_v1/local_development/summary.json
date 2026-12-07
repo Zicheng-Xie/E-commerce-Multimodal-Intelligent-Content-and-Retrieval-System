@@ -1,0 +1,26 @@
+{
+  "v4": {
+    "added": 0,
+    "recovered": 0,
+    "counts": {},
+    "incremental_precision": 0.0
+  },
+  "dual": {
+    "added": 10,
+    "recovered": 9,
+    "counts": {
+      "recovered_wrong_class": 9,
+      "real_upper_or_lower": 1
+    },
+    "incremental_precision": 0.9
+  },
+  "containment": {
+    "added": 10,
+    "recovered": 9,
+    "counts": {
+      "recovered_wrong_class": 9,
+      "real_upper_or_lower": 1
+    },
+    "incremental_precision": 0.9
+  }
+}

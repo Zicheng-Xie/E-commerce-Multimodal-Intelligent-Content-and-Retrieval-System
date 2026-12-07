@@ -1,0 +1,44 @@
+{
+  "winner": "weighted@0.00",
+  "historical": {
+    "formal": {
+      "gate": {
+        "passed": false,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": false,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 0.9995620559521912,
+          "ap50": 1.0856908421950306,
+          "ap75": 0.866564633089062
+        }
+      },
+      "evidence_sha256": "1bb79f5bf036b9fd869f8b9ee85aee1eb47290cbfa0669cb1d06dbb82f49f256"
+    },
+    "confirmation": {
+      "gate": {
+        "passed": true,
+        "checks": {
+          "protected_metrics_exact": true,
+          "dress_ap_improved": true,
+          "dress_ap50_retained": true,
+          "dress_ap75_retained": true,
+          "total_supplement_precision": true,
+          "more_true_recoveries": true
+        },
+        "delta_pp": {
+          "ap": 0.9245228137659045,
+          "ap50": 1.0455561965355686,
+          "ap75": 1.3031559546715532
+        }
+      },
+      "evidence_sha256": "2b18fd612c73a0558493e0849ce371a5f5db069696968403fdd99274e67aa759"
+    }
+  },
+  "decision_sha256": "952860df88e5f2b909d30fa298cbcdb4046b75423d2c68393c294b6e174af245"
+}

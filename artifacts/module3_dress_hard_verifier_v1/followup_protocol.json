@@ -1,0 +1,16 @@
+{
+  "arm": "weighted_hard_append",
+  "rule": {
+    "head": "weighted_hard",
+    "policy": {
+      "add": 0.5,
+      "veto": null
+    }
+  },
+  "checkpoint": "models/weighted_hard.npz",
+  "checkpoint_sha256": "06ce73c6b9c083be27a962124b760130224db42c94bb660d2896c06ac78ca5f9",
+  "original_decision_sha256": "dd5c8f12032f6aaa6a4aecd5fc3cfea9e6c6bda4325371c6989cc19dc6357952",
+  "script_sha256": "9c4beacbdeb7c2a4a29bb48582e76ae4acef6276e97a135d614a6cefefa7df09",
+  "capture_identity": "f21e91f059cd98a2c563bf06a6048c9d244a8a01953275c9fab5ba21637c3af2",
+  "purpose": "user-authorized diagnostic comparison after failed development gate"
+}

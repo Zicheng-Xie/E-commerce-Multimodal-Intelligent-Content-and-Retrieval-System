@@ -1,0 +1,96 @@
+{
+  "images": 5,
+  "elapsed_seconds": 47.488522792002186,
+  "config_sha256": "5be7996158acee07a6d7c63fe350b9dbc368d2ee503f09f0e0a6810af2b3b8f0",
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_selected.py",
+    "--config",
+    "configs/module3_supplement_tiers_diagnostic.json",
+    "--output",
+    "artifacts/module3_supplement_tiers_v1/real_cli",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000136.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/001028.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/001750.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/002277.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000645.jpg"
+  ],
+  "records": [
+    {
+      "image_id": "validation/000136",
+      "formal": 2,
+      "supplemental": 0,
+      "exact_arrays": true,
+      "decisions": [
+        {
+          "row_index": 1,
+          "native_index": 0,
+          "probability": 0.9720150828361511,
+          "area_fraction": 0.06832456140350877,
+          "independent_iou": 0.0,
+          "decision": "formal",
+          "reason": "high_confidence"
+        }
+      ],
+      "gt_used": false,
+      "receipt_sha256": "476090057000ca0f7f1a5a1da401143d8a49274bec99676e909f455d00b3f97b"
+    },
+    {
+      "image_id": "validation/001028",
+      "formal": 2,
+      "supplemental": 1,
+      "exact_arrays": true,
+      "decisions": [
+        {
+          "row_index": 2,
+          "native_index": 1,
+          "probability": 0.5452587604522705,
+          "area_fraction": 0.06236666666666667,
+          "independent_iou": 0.0,
+          "decision": "supplemental",
+          "reason": "low_confidence"
+        }
+      ],
+      "gt_used": false,
+      "receipt_sha256": "cb4458d036a0784a7bd62843a31a01a082dcfec4ff5db8e2dba30c78b99f634f"
+    },
+    {
+      "image_id": "validation/001750",
+      "formal": 3,
+      "supplemental": 1,
+      "exact_arrays": true,
+      "decisions": [
+        {
+          "row_index": 3,
+          "native_index": 2,
+          "probability": 0.5280576348304749,
+          "area_fraction": 0.042830922638614946,
+          "independent_iou": 0.0,
+          "decision": "supplemental",
+          "reason": "low_confidence"
+        }
+      ],
+      "gt_used": false,
+      "receipt_sha256": "e36dadce3478cd363ba477fe57f1e969f9e6511be23b13c9bd12a951ca658e60"
+    },
+    {
+      "image_id": "validation/002277",
+      "formal": 0,
+      "supplemental": 0,
+      "exact_arrays": true,
+      "decisions": [],
+      "gt_used": false,
+      "receipt_sha256": "068bc14ccf7443d0ed23c614cf546aa2b94480b2d92fb7458a6a5e0b6fb90296"
+    },
+    {
+      "image_id": "validation/000645",
+      "formal": 4,
+      "supplemental": 0,
+      "exact_arrays": true,
+      "decisions": [],
+      "gt_used": false,
+      "receipt_sha256": "2874cb5f5fac1cf77d7b913fce7971d16d8a61c2e0dd6fad98b71ecc92f311cc"
+    }
+  ],
+  "main_evaluation_reads_formal_only": true
+}

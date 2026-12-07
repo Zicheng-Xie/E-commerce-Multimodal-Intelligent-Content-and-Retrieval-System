@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "baseline_release": "configs/module3_selected_hard_verifier.json",
+  "high_confidence": 0.9,
+  "penalties": [0.0, 0.25],
+  "cutoffs": [0.35, 0.5],
+  "views": {"v0": {"padding": 0.15, "flip": false}, "v1": {"padding": 0.15, "flip": true}, "v2": {"padding": 0.3, "flip": false}},
+  "pilot_candidates": 20,
+  "v0_absolute_tolerance": 0.000001,
+  "device": "cpu",
+  "threads": 2,
+  "default_adoption": false
+}

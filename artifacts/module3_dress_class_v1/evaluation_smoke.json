@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "scope": "first five wiring check, not selection",
+  "rows": [
+    {
+      "image_id": "validation/024630",
+      "counts": {
+        "v4": 3,
+        "one_piece": 4
+      },
+      "attribution": {
+        "image_id": "validation/024630",
+        "restored": [],
+        "lost": [],
+        "edits": [
+          {
+            "image_id": "validation/024630",
+            "instance": 2,
+            "baseline_instance": null,
+            "original_class": null,
+            "new_class": 3,
+            "outcome": "incorrect_or_ambiguous_dress",
+            "target": null,
+            "probability": null,
+            "matched_class": -1,
+            "best_mask_iou": 0.44197743032604647
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/025070",
+      "counts": {
+        "v4": 1,
+        "one_piece": 2
+      },
+      "attribution": {
+        "image_id": "validation/025070",
+        "restored": [],
+        "lost": [],
+        "edits": []
+      }
+    },
+    {
+      "image_id": "validation/027266",
+      "counts": {
+        "v4": 3,
+        "one_piece": 4
+      },
+      "attribution": {
+        "image_id": "validation/027266",
+        "restored": [],
+        "lost": [],
+        "edits": [
+          {
+            "image_id": "validation/027266",
+            "instance": 2,
+            "baseline_instance": null,
+            "original_class": null,
+            "new_class": 3,
+            "outcome": "incorrect_or_ambiguous_dress",
+            "target": null,
+            "probability": null,
+            "matched_class": 2,
+            "best_mask_iou": 0.6416952712741432
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/019546",
+      "counts": {
+        "v4": 2,
+        "one_piece": 2
+      },
+      "attribution": {
+        "image_id": "validation/019546",
+        "restored": [],
+        "lost": [],
+        "edits": [
+          {
+            "image_id": "validation/019546",
+            "instance": 0,
+            "baseline_instance": 0,
+            "original_class": 1,
+            "new_class": 3,
+            "outcome": "incorrect_or_ambiguous_dress",
+            "target": null,
+            "probability": null,
+            "matched_class": 1,
+            "best_mask_iou": 0.9224156242624498
+          }
+        ]
+      }
+    },
+    {
+      "image_id": "validation/016910",
+      "counts": {
+        "v4": 5,
+        "one_piece": 5
+      },
+      "attribution": {
+        "image_id": "validation/016910",
+        "restored": [],
+        "lost": [],
+        "edits": []
+      }
+    }
+  ]
+}

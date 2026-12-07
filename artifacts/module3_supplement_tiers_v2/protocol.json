@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "config": {
+    "schema_version": 1,
+    "baseline_release": "configs/module3_selected_hard_verifier.json",
+    "high_confidence": 0.9,
+    "penalties": [
+      0.0,
+      0.25
+    ],
+    "cutoffs": [
+      0.35,
+      0.5
+    ],
+    "views": {
+      "v0": {
+        "padding": 0.15,
+        "flip": false
+      },
+      "v1": {
+        "padding": 0.15,
+        "flip": true
+      },
+      "v2": {
+        "padding": 0.3,
+        "flip": false
+      }
+    },
+    "pilot_candidates": 20,
+    "v0_absolute_tolerance": 1e-06,
+    "device": "cpu",
+    "threads": 2,
+    "default_adoption": false
+  },
+  "images": {
+    "calibration": 1024,
+    "development": 500,
+    "mining": 3072,
+    "formal": 5000,
+    "confirmation": 1000,
+    "image_confirmation": 2000,
+    "group_confirmation": 341
+  },
+  "source_sha256": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_tier_v2_capture.py": "c0289aeda568b4ea1cdee21a083e2a6613059e05b2cf64696ab6d3d1b5673d2c",
+    "scripts/module3_supplement_tiers_v2.py": "e458ee13364404fb927f6e3a3af378943ba7fccd12431ebaff8fe74239a41721",
+    "src/multimodal_ecommerce/dress_supplement_tiers_v2.py": "56564d486c848643cfcbb1ea7d887fcec001278f80d85f93f25e14911adeb185",
+    "src/multimodal_ecommerce/dress_tier_views_v2.py": "b04a0b06f0d6484a2bbe600c137ac255cf876a4f12ed9c37e72e0e8fe1685148",
+    "src/multimodal_ecommerce/module3_tier_v2_runtime.py": "7f9cea2cc5269f414a1b678e6df882c5dc03f64b84f25088e1351ce515cc3f49"
+  },
+  "input_sha256": {
+    "configs/module3_selected_hard_verifier.json": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+    "configs/module3_supplement_tiers_v2.json": "2792449153ee9eea0ec35d8a4cd3589f0ae26626ae4ecb61a54132421a130064",
+    "artifacts/module3_dress_hard_verifier_v1/models/weighted_hard.npz": "06ce73c6b9c083be27a962124b760130224db42c94bb660d2896c06ac78ca5f9",
+    "artifacts/module3_dress_precision_v2/subsets/manifest.json": "59214069224347e0af42910b2dbe426acab99a9754c847850ef4d19b17726d75",
+    "artifacts/module3_dress_hard_verifier_v1/capture_protocol.json": "2722606d4052cdbc68c893f9d914edd46ffd6f6b74cb04449dd223d939c4ac1c",
+    "artifacts/module3_dress_precision_v2/capture_protocol.json": "84668f3152256462310eb8ddb04916edbbba07556284e4923ceb519406e25b2e",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/calibration.jsonl": "11d5ffc1b490f67bf0d1611a066f103d48853ee369aee8c22b6039b8ba4d76bc",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/development.jsonl": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94",
+    "artifacts/module3_dress_precision_v2/subsets/mining.jsonl": "456af2a2f594c2d49ff6668f794af8e4815addf32482ced779cda6be2d772344",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795",
+    "artifacts/module3_dress_precision_v2/subsets/image_confirmation.jsonl": "3cd352680116d7235e501f8318578a02b71270a93b2bc1112b2832afa385dca7",
+    "artifacts/module3_dress_precision_v2/subsets/group_confirmation.jsonl": "749e6e4ea766cbd1ccb9301803a8288b9946e9c1e333cd63ab63a7dbe2ea6b1f"
+  },
+  "model_weight_updates": 0,
+  "adoption": "experiment_only",
+  "inference_gt_used": false
+}

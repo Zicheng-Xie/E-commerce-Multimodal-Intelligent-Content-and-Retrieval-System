@@ -1,0 +1,185 @@
+{
+  "images": 1024,
+  "groups": {
+    "positive": 12,
+    "negative": 7
+  },
+  "selected": {
+    "positive": [
+      {
+        "image_id": "train/075015",
+        "pair_id": 5926,
+        "native_index": 0,
+        "score": 0.31261539459228516,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.6226225154215216
+      },
+      {
+        "image_id": "train/150683",
+        "pair_id": 11819,
+        "native_index": 0,
+        "score": 0.30891355872154236,
+        "matched_target": 1,
+        "matched_label": 3,
+        "matched_iou": 0.7934899162783025
+      },
+      {
+        "image_id": "train/077202",
+        "pair_id": 6089,
+        "native_index": 1,
+        "score": 0.3042815625667572,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.5386883617410548
+      },
+      {
+        "image_id": "train/012802",
+        "pair_id": 1034,
+        "native_index": 1,
+        "score": 0.23755642771720886,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.8054288185617791
+      },
+      {
+        "image_id": "train/028079",
+        "pair_id": 2221,
+        "native_index": 0,
+        "score": 0.20147603750228882,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.5133999365683476
+      },
+      {
+        "image_id": "train/148663",
+        "pair_id": 11663,
+        "native_index": 0,
+        "score": 0.19294333457946777,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.9243070084817127
+      },
+      {
+        "image_id": "train/176805",
+        "pair_id": 13861,
+        "native_index": 1,
+        "score": 0.13400360941886902,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.9222925920349319
+      },
+      {
+        "image_id": "train/043188",
+        "pair_id": 3412,
+        "native_index": 0,
+        "score": 0.0926436111330986,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.9796958049031689
+      },
+      {
+        "image_id": "train/167282",
+        "pair_id": 13114,
+        "native_index": 1,
+        "score": 0.029550325125455856,
+        "matched_target": 1,
+        "matched_label": 3,
+        "matched_iou": 0.5507650074684106
+      },
+      {
+        "image_id": "train/170433",
+        "pair_id": 13357,
+        "native_index": 2,
+        "score": 0.006921275518834591,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.7534425940092979
+      },
+      {
+        "image_id": "train/146747",
+        "pair_id": 11505,
+        "native_index": 0,
+        "score": 0.005047121085226536,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.820004971257452
+      },
+      {
+        "image_id": "train/009625",
+        "pair_id": 775,
+        "native_index": 1,
+        "score": 0.0014478947268798947,
+        "matched_target": 0,
+        "matched_label": 3,
+        "matched_iou": 0.8768456652643735
+      }
+    ],
+    "negative": [
+      {
+        "image_id": "train/147696",
+        "pair_id": 11589,
+        "native_index": 1,
+        "score": 0.9716699123382568,
+        "matched_target": 0,
+        "matched_label": 1,
+        "matched_iou": 0.9287848112018802
+      },
+      {
+        "image_id": "train/018489",
+        "pair_id": 1467,
+        "native_index": 0,
+        "score": 0.9375683665275574,
+        "matched_target": 0,
+        "matched_label": 2,
+        "matched_iou": 0.8908267423781518
+      },
+      {
+        "image_id": "train/158596",
+        "pair_id": 12425,
+        "native_index": 1,
+        "score": 0.7767212390899658,
+        "matched_target": 0,
+        "matched_label": 1,
+        "matched_iou": 0.9244181331603276
+      },
+      {
+        "image_id": "train/106456",
+        "pair_id": 8420,
+        "native_index": 0,
+        "score": 0.7534376382827759,
+        "matched_target": 0,
+        "matched_label": 1,
+        "matched_iou": 0.5656210300009772
+      },
+      {
+        "image_id": "train/050383",
+        "pair_id": 3987,
+        "native_index": 0,
+        "score": 0.6717939972877502,
+        "matched_target": 1,
+        "matched_label": 1,
+        "matched_iou": 0.8242654555565854
+      },
+      {
+        "image_id": "train/131595",
+        "pair_id": 10385,
+        "native_index": 1,
+        "score": 0.5639234185218811,
+        "matched_target": 0,
+        "matched_label": 1,
+        "matched_iou": 0.8728141305880693
+      },
+      {
+        "image_id": "train/074789",
+        "pair_id": 5907,
+        "native_index": 0,
+        "score": 0.5292361974716187,
+        "matched_target": 1,
+        "matched_label": 2,
+        "matched_iou": 0.5459868564487494
+      }
+    ]
+  },
+  "capture_sha256": "a3c0554fc7be7f3206a24df9cbd4755859ae675d48339f497c34580b25ecb210"
+}

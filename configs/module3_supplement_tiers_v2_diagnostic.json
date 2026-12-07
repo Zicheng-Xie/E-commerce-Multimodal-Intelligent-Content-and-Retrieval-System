@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "baseline_release": "configs/module3_selected_hard_verifier.json",
+  "policy": {
+    "penalty": 0.0,
+    "cutoff": 0.35
+  },
+  "selected_candidate": "pen0_cut35",
+  "adoption": {
+    "basis": "diagnostic_only_no_development_winner",
+    "default_changed": false
+  },
+  "evidence": {
+    "artifacts/module3_supplement_tiers_v2/protocol.json": "785a948ca2dfdccbdd68b5c2e3467edbd090a95de01c4c1e236f5acd3bc2272d",
+    "artifacts/module3_supplement_tiers_v2/decision.json": "eadd4694ec04d253ceabe0d2ee405868327ecd5837e88f18f4eac5c06d5e764f",
+    "artifacts/module3_supplement_tiers_v2/calibration_decision.json": "9d0ca74cd05259dcff641e9ae4064b858fd4930a136c180bb4b6946996eb92b8",
+    "artifacts/module3_supplement_tiers_v2/calibration.json": "97c867d6a4d811ef304e0db77aea46bc226fd86ea8d80382ac8914df9a4af6cc",
+    "artifacts/module3_supplement_tiers_v2/mining.json": "77c0cfa02153b8fc90beffefda35bd5edaa037a07f09e310bf8268d0c3f3cf55",
+    "artifacts/module3_supplement_tiers_v2/development.json": "a01120ead60e4abe26785c9d363f4900bc5e54c504ab9650fd773d9ba9ea8fdf",
+    "configs/module3_selected_hard_verifier.json": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007"
+  }
+}

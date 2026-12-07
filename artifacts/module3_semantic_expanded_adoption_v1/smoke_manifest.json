@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "role": "development",
+  "images": 3,
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": true,
+    "cap": 2
+  },
+  "selected_candidate": "expanded_2",
+  "config_path": "configs/module3_selected_semantic_tiers.json",
+  "config_sha256": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+  "identity": "5f0d1ac6b61604a4f57980c179c0f48c1666493485558dd0aaab43205da2a96a",
+  "cases": [
+    {
+      "image_id": "validation/000831",
+      "image_sha256": "d340ee825f52a633d9972d44f74505a196b7e8c492d35cfb124fe26a71e6b45d",
+      "new_formal": false,
+      "hard_demoted": false,
+      "has_old_dual": true,
+      "empty_candidates": false,
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000831.jpg",
+      "native_count": 1,
+      "candidate_count": 1,
+      "teacher_requested": [
+        0
+      ],
+      "expected": {
+        "current": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_000831/current.npz",
+          "sha256": "2b34f587f049ccd533532e7512ade94f28b2725cebcadf9a29246696b2d39e31"
+        },
+        "formal": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_000831/formal.npz",
+          "sha256": "2b34f587f049ccd533532e7512ade94f28b2725cebcadf9a29246696b2d39e31"
+        },
+        "supplemental": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_000831/supplemental.npz",
+          "sha256": "dfa96fa41c416337011d11dbecb749d8aee141a843bab05fa00b8e2a4ec2d703"
+        }
+      }
+    },
+    {
+      "image_id": "validation/001308",
+      "image_sha256": "db269084d36b820eb62bff94f7754063791042b19b969067c51604782de510eb",
+      "new_formal": true,
+      "hard_demoted": false,
+      "has_old_dual": false,
+      "empty_candidates": false,
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/001308.jpg",
+      "native_count": 2,
+      "candidate_count": 1,
+      "teacher_requested": [
+        1
+      ],
+      "expected": {
+        "current": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_001308/current.npz",
+          "sha256": "9bbf2d66acb3148e93d3afcda86747726a909ea10ae3bb6944afcb39d018222b"
+        },
+        "formal": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_001308/formal.npz",
+          "sha256": "e98cdf39384eb07d660a69da4f78c5d9862d3f52c7f0eb9f612b2cf60c8816c6"
+        },
+        "supplemental": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_001308/supplemental.npz",
+          "sha256": "ddf1e2038a33f39e7968da2972d8f2988fadcb1e6d61928d0e291ddc58d6e1ce"
+        }
+      }
+    },
+    {
+      "image_id": "validation/010902",
+      "image_sha256": "0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751",
+      "new_formal": false,
+      "hard_demoted": true,
+      "has_old_dual": false,
+      "empty_candidates": false,
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/010902.jpg",
+      "native_count": 3,
+      "candidate_count": 3,
+      "teacher_requested": [
+        1
+      ],
+      "expected": {
+        "current": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_010902/current.npz",
+          "sha256": "d2dd3801251d3a6e14532a23fba7f687b9c962c5f06a587e74b81a06238b7830"
+        },
+        "formal": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_010902/formal.npz",
+          "sha256": "a645b685839579592ed6b605b1dc999e61536f683c1a5cf56f27e97500a4293f"
+        },
+        "supplemental": {
+          "path": "artifacts/module3_semantic_expanded_adoption_v1/expected/validation_010902/supplemental.npz",
+          "sha256": "07517b2912af98c9631afdfb8233fde1662c857bb6325042a6d9495ddae3cbaf"
+        }
+      }
+    }
+  ],
+  "coverage": {
+    "new_formal": true,
+    "hard_demotion": true,
+    "old_dual": true,
+    "empty_candidates": false
+  },
+  "prediction_gt_used": false,
+  "real_large_model_calls": 0
+}

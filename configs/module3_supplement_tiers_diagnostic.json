@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "module3_supplement_tiers",
+  "selected_candidate": "p55_a0_i0",
+  "baseline_release": "configs/module3_selected_hard_verifier.json",
+  "selection_evidence": "artifacts/module3_supplement_tiers_v1/decision.json",
+  "policy": {
+    "high_confidence": 0.55,
+    "min_area_fraction": 0.0,
+    "max_independent_iou": null
+  },
+  "adoption": {
+    "default_changed": false,
+    "current_default": "configs/module3_selected_hard_verifier.json",
+    "diagnostic": "p55_a0_i0",
+    "automatic_gate_passed": false,
+    "checks": {
+      "formal": {
+        "protected_arrays_exact": true,
+        "protected_curves_exact": true,
+        "dress_metrics_retained": false,
+        "fewer_formal_false_positives": true,
+        "correct_supplements_preserved": false
+      },
+      "confirmation": {
+        "protected_arrays_exact": true,
+        "protected_curves_exact": true,
+        "dress_metrics_retained": false,
+        "fewer_formal_false_positives": true,
+        "correct_supplements_preserved": false
+      }
+    },
+    "reason": "held_out_regression_reduced_false_positives_but_lost_correct_supplements_and_dress_AP"
+  },
+  "evidence": {
+    "configs/module3_selected_hard_verifier.json": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+    "artifacts/module3_supplement_tiers_v1/protocol.json": "35977f5ab6ff1808424ec51fdf7d7badd4f7bb6e5d5665babb20e35b9b68fe7f",
+    "artifacts/module3_supplement_tiers_v1/decision.json": "47bfe20f050a5cb9608fb5e2f52686c646213694905d92e6a13b3788551f7fe3",
+    "artifacts/module3_supplement_tiers_v1/calibration.json": "78a4d574c3893298a3f7b56ed4fd564388f11f1c01e8ee6b21a4b80b5ce66225",
+    "artifacts/module3_supplement_tiers_v1/development.json": "47173e5f4b73c731f3b57ac7dd29a819172dc84382503a2c4c9d2eaac8c6154d",
+    "artifacts/module3_supplement_tiers_v1/formal.json": "3052e8cf00cc2e343332aea3f9400ee4f48930a3277cbccd50e68f314ca77303",
+    "artifacts/module3_supplement_tiers_v1/confirmation.json": "3cd4b9ec79cb8affb4292e643da244261e9f3010cbb886f8d5c875821ebf3fc3",
+    "artifacts/module3_supplement_tiers_v1/adoption.json": "2aa71859cab4800cc275c7fb0832f4699803a4762d5954d023af6d9008e45a8f",
+    "src/multimodal_ecommerce/dress_supplement_tiers.py": "4e33cc1f6612bca5d44a5f4aab58041b2c76ae7f5f7f9982db48fb037c86128d",
+    "src/multimodal_ecommerce/module3_tier_release.py": "45ac23287a3e7eda1cf3f7a190df32dfc19a0d7860c493838c38a9b92d48d4f2",
+    "src/multimodal_ecommerce/module3_tier_runtime.py": "3b62d7f8b3aea773d361f1750c6c0420dc6f0cc6170fb7315e8148eb650a122b"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "base": {
+    "schema_version": 1,
+    "device": "cpu",
+    "threads": 2,
+    "dino_path": ".cache/module3_grounded/dino",
+    "sam_path": ".cache/module3_grounded/hqsam_native",
+    "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+    "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+    "box_threshold": 0.25,
+    "text_threshold": 0.25,
+    "nms_threshold": 0.5,
+    "max_detections": 20,
+    "box_batch_size": 4,
+    "hq_token_only": false,
+    "multimask_output": false,
+    "formal_images": 5000,
+    "seed_tag": "module3-grounded-v1",
+    "test_used": false,
+    "sam_backend": "native",
+    "sam_source": "vendor/hq_sam",
+    "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+  },
+  "upstream_identity": "8d6f940de963e1359e372b74cf830f4edb7a323f7706dc8db831cb94ca87c65c",
+  "phrases": [
+    "dress",
+    "one-piece dress",
+    "long one-piece dress"
+  ],
+  "recovery": {
+    "min_part_score": 0.35,
+    "min_x_overlap": 0.55,
+    "min_width_ratio": 0.45,
+    "max_gap_ratio": 0.3,
+    "min_center_separation": 0.2,
+    "max_part_mask_overlap": 0.75,
+    "trustworthy_dress_score": 0.6,
+    "min_span_height": 0.8,
+    "min_part_coverage": 0.5,
+    "min_long_score": 0.4
+  },
+  "files": {
+    "artifacts/module3_dress_class_v1/subsets/development.jsonl": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_dress_guard_prompt.py": "35bca4b20609645a22bde370d90bc6bc05b49ec33c405deec215d0347f5446f4",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_prompt.py": "3e796e61286a11190eeaab27f74c684afaf6f5a928eb6753d9541c7d2853337d"
+  },
+  "development_images": 500,
+  "input_role": "development",
+  "inference_gt_used": false,
+  "native_hq_only": true,
+  "shared_hq_encoding": true,
+  "detector_labels": [
+    3
+  ],
+  "identity": "97131f3115b6394ddefa081ba92cb54bd54a6209ab530e7a6c5a90d208b11c5f"
+}

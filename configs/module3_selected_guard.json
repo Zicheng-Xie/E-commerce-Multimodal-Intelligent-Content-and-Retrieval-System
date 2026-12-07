@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "module3_dress_guard",
+  "study": "artifacts/module3_dress_guard_v1",
+  "config": "configs/module3_dress_guard_v1.json",
+  "selected_candidate": "containment",
+  "evidence": {
+    "artifacts/module3_dress_guard_v1/decision.json": "6b893c5ce6a3c0126b7881515fdb98f38dd8cb08fd58fa72a598f993f14e64f7",
+    "artifacts/module3_dress_guard_v1/evaluation/formal/seal.json": "9e0cd93c37f2e4a57567476c7230f4ad22c339429e19c0ef885573039239675a",
+    "artifacts/module3_dress_guard_v1/evaluation/formal/gates.json": "d30454ef91078a8c0a64f2497ab00128a7946c64db0a7dcf83bbb227f5bab22e",
+    "artifacts/module3_dress_guard_v1/evaluation/confirmation/seal.json": "09ce7a810cf0f728dddbdd371d674452242cc663510fb61d36c06460bb1e0918",
+    "artifacts/module3_dress_guard_v1/evaluation/confirmation/gates.json": "dc66dc50eeea158f719894fa99055a229fea02cdc28208dcc4d1f9a5b7bd875d"
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "formal_images": 5000,
+    "confirmation_images": 1000,
+    "protected_metrics_exact": true,
+    "test_used": false,
+    "previous_default": "v4",
+    "automatic_gate_passed": false,
+    "failed_check": "new_candidate_precision",
+    "confirmation_precision": 0.75,
+    "required_confirmation_precision": 0.8
+  }
+}

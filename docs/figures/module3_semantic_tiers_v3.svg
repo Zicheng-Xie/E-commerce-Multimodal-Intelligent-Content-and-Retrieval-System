@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+  <title id="title">分级 V3 完整语义、强模型裁决与服饰记忆库</title>
+  <desc id="desc">当前冻结主链产生原生、双核验与难例候选。完整 FG-CLIP2 的掩码前景、区域和上下文证据配对 short、box 和 long 文本，形成原始语义或 Tip 服饰缓存得分；Qwen 从原图与区域两次核验衣物类型。独立策略保护原生和原双核验实例，生成正式与补充结果，GT 只进入训练和离线评测。开发筛选后才启动已知回归和新确认。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#526277"/></marker>
+    <marker id="greenArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#287c68"/></marker>
+    <marker id="orangeArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#ac7038"/></marker>
+    <style>
+      text{font-family:"Times New Roman","Songti SC","STSong",serif;fill:#20314a}
+      .title{font-size:35px;font-weight:700}.section{font-size:25px;font-weight:700}.label{font-size:23px}.small{font-size:20px}.tiny{font-size:18px}
+      .node{stroke-width:1.5}.frozen{fill:#edf3fb;stroke:#a5bad4}.semantic{fill:#ecf6f2;stroke:#82b3a1}.teacher{fill:#fff2e5;stroke:#d6b18b}.policy{fill:#f2eef8;stroke:#b2a0ca}.output{fill:#ecf4f8;stroke:#8fb6cb}.plain{fill:white;stroke:#bbc7d2}
+      .line{fill:none;stroke:#526277;stroke-width:2;marker-end:url(#arrow)}.green{fill:none;stroke:#287c68;stroke-width:2.3;marker-end:url(#greenArrow)}.orange{fill:none;stroke:#ac7038;stroke-width:2;marker-end:url(#orangeArrow)}.dash{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1600" height="1120" fill="#ffffff"/>
+  <text x="48" y="60" class="title">分级 V3　完整语义与服饰适配</text>
+  <text x="48" y="95" class="small">图像与候选形成预测证据，标注进入训练与离线评测；各阶段结果独立冻结</text>
+
+  <g id="frozen-source">
+    <rect x="48" y="136" width="312" height="160" rx="10" class="node frozen"/>
+    <text x="72" y="174" class="section">当前冻结主链</text>
+    <text x="72" y="211" class="small">GroundingDINO → HQ-SAM</text>
+    <text x="72" y="246" class="small">评分、双核验、条件 LoRA</text>
+    <text x="72" y="277" class="small">原图 · 掩码 · 框 · 分数 · 来源</text>
+  </g>
+  <g id="candidate-pool">
+    <rect x="48" y="354" width="312" height="139" rx="10" class="node plain"/>
+    <text x="72" y="392" class="section">语义实验候选</text>
+    <text x="72" y="429" class="label">现有新增难例补报</text>
+    <text x="72" y="459" class="small">扩候选对照</text>
+    <text x="72" y="484" class="small">开放旧核验拒绝区域</text>
+  </g>
+  <path d="M204 296 V354" class="line"/>
+  <g id="protected-source">
+    <rect x="48" y="551" width="312" height="118" rx="10" class="node frozen"/>
+    <text x="72" y="592" class="section">逐实例保护</text>
+    <text x="72" y="627" class="small">原生结果</text>
+    <text x="72" y="654" class="small">原双核验补报</text>
+  </g>
+  <path d="M48 216 H24 V610 H48" class="line"/>
+
+  <g id="semantic-region-input">
+    <rect x="418" y="136" width="506" height="184" rx="10" class="node semantic"/>
+    <text x="442" y="174" class="section">完整 FG-CLIP2 图文对齐</text>
+    <text x="442" y="212" class="label">掩码前景　　原生 ROI　　上下文</text>
+    <path d="M482 229 V247 M663 229 V247 M827 229 V247" stroke="#82b3a1" stroke-width="1.5"/>
+    <text x="450" y="281" class="label">short 文本　 box 文本　 long 文本</text>
+    <text x="442" y="308" class="tiny">官方 13 类中英描述与独立上下装、长上衣、叠穿等难负描述</text>
+  </g>
+  <path d="M360 423 H389 V228 H418" class="green"/>
+  <g id="semantic-scoring">
+    <rect x="418" y="376" width="230" height="132" rx="9" class="node semantic"/>
+    <text x="442" y="417" class="section">原始语义对照</text>
+    <text x="442" y="455" class="small">连衣裙－最高负类</text>
+    <rect x="677" y="376" width="247" height="132" rx="9" class="node semantic"/>
+    <text x="701" y="417" class="section">服饰记忆库</text>
+    <text x="701" y="455" class="label">Tip 缓存／轻量训练</text>
+    <text x="701" y="486" class="tiny">仅更新缓存键</text>
+  </g>
+  <path d="M533 320 V376" class="green"/>
+  <path d="M800 320 V376" class="green"/>
+
+  <g id="teacher">
+    <rect x="982" y="136" width="570" height="184" rx="10" class="node teacher"/>
+    <text x="1006" y="174" class="section">本地 Qwen 强语义裁决</text>
+    <text x="1006" y="211" class="label">原图＋含完整轮廓的局部图</text>
+    <text x="1006" y="248" class="label">两次固定提问 · 衣物类型一致性</text>
+    <text x="1006" y="285" class="small">可见腰部连接、区域完整性与中文证据</text>
+    <text x="1006" y="310" class="tiny">教师试跑冻结 9B Q8／27B Q4 中的一个模型</text>
+  </g>
+  <path d="M360 179 H389 V113 H1267 V136" class="orange"/>
+  <g id="semantic-policy">
+    <rect x="982" y="376" width="570" height="176" rx="10" class="node policy"/>
+    <text x="1006" y="415" class="section">语义分级与候选去重</text>
+    <text x="1006" y="452" class="label">语义差值＋双次一致裁决</text>
+    <text x="1006" y="487" class="small">原补报保留或降级，新假设检查来源与重复</text>
+    <text x="1006" y="522" class="small">不确定与失败分别留痕 · 每图 2／4 件对照</text>
+  </g>
+  <path d="M1267 320 V376" class="orange"/>
+  <path d="M648 442 H662 V538 H953 V433 H982" class="green"/>
+  <path d="M924 442 H982" class="green"/>
+
+  <g id="outputs">
+    <rect x="982" y="610" width="265" height="111" rx="9" class="node output"/>
+    <text x="1006" y="651" class="section">正式预测</text>
+    <text x="1006" y="688" class="small">实例、原分数与来源</text>
+    <rect x="1287" y="610" width="265" height="111" rx="9" class="node output"/>
+    <text x="1311" y="651" class="section">补充候选</text>
+    <text x="1311" y="688" class="small">语义证据与去向记录</text>
+  </g>
+  <path d="M1114 552 V610" class="line"/>
+  <path d="M1419 552 V610" class="line"/>
+  <path d="M204 669 V748 H944 V665 H982" class="line"/>
+  <g id="offline-supervision">
+    <rect x="418" y="600" width="506" height="121" rx="9" class="node plain"/>
+    <text x="442" y="640" class="section">官方 train 标注与配对掩码</text>
+    <text x="442" y="677" class="small">训练监督 · 难负例加权 · GT／预测一致性</text>
+    <text x="442" y="706" class="tiny">区域标签和匹配结果只用于监督与独立计分</text>
+  </g>
+  <path d="M800 600 V508" class="green dash"/>
+
+  <g id="evaluation">
+    <rect x="982" y="778" width="570" height="100" rx="9" class="node plain"/>
+    <text x="1006" y="817" class="section">独立评测与错误分析</text>
+    <text x="1006" y="854" class="label">九项 AP · 正确目标保留 · 误报 · 新增精度</text>
+  </g>
+  <path d="M1114 721 V778" class="line"/>
+  <path d="M418 660 H389 V827 H982" class="line dash"/>
+  <text x="418" y="809" class="small">离线 GT</text>
+  <text x="48" y="774" class="small">实线　图像与预测证据</text>
+  <text x="48" y="812" class="small">虚线　训练监督与离线评测</text>
+  <text x="48" y="850" class="small">模型顺序加载，完整保存可恢复收据</text>
+
+  <path d="M48 916 H1552" stroke="#dce3eb" stroke-width="1.5"/>
+  <text x="48" y="958" class="section">阶段推进</text>
+  <text x="48" y="1002" class="label">64 区域教师试跑 → 2,048 张 train 适配 → 自然校准／定向难例／500 图开发</text>
+  <text x="48" y="1042" class="label">冻结唯一候选与必要种子复验 → 已知 5,000／1,000 图回归 → 新 2,000／341 图确认</text>
+  <text x="48" y="1080" class="small">各阶段保存单独判定，完整回归通过后才进入新确认；采用决定由用户审阅</text>
+</svg>

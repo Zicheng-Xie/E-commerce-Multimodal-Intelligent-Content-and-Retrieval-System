@@ -1,0 +1,16 @@
+{
+  "identity": "cb0b30f0fb73cdaa3f7619d98ed87967c5f03ef12c9bc544855210ff2fed49f7",
+  "train_only": true,
+  "training_images": 512,
+  "garments": 69,
+  "negatives": 934,
+  "hard_negatives": 730,
+  "models": {
+    "dual": {
+      "checkpoint": "artifacts/module3_dress_protected_dual_v3/dual_bundle.json",
+      "sha256": "45d69250318630efaee0d5813cc9240c79f072af41f133ccc16a2f399bd4654c",
+      "threshold": 0.8,
+      "threshold_role": "gate_metadata_each_actual_cutoff_in_bundle"
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "identity": "441167dddccf03c47d0f96be1ae9cd2cfdb0ab220ad192e35410a68353f57ea2",
+  "training_images": 512,
+  "images_with_samples": 482,
+  "garments": 69,
+  "negatives": 934,
+  "hard_negatives": 730,
+  "models": {
+    "overall_p90": {
+      "checkpoint": "artifacts/module3_dress_protected_fgclip2_v1/verifier_overall_p90.npz",
+      "sha256": "a0470ff2aef13669ebaa9b012b935c1666af0b026b347519efd36fee36fe5179",
+      "threshold": null,
+      "calibration": {
+        "method": "regularized_logistic_grouped_train_oof",
+        "seed": 42,
+        "folds": [
+          {
+            "fold": 0,
+            "heldout_images": 96,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 1,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 2,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 3,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 14
+          },
+          {
+            "fold": 4,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 13
+          }
+        ],
+        "train_images": 482,
+        "positives": 69,
+        "negatives": 934,
+        "ignored": 0,
+        "hard_negatives": 730,
+        "l2": 0.03,
+        "hard_negative_weight": 2.0,
+        "min_precision": 0.9,
+        "min_accepts": 8,
+        "max_hard_negative_fpr": null,
+        "operating_point": {
+          "threshold": null,
+          "accepted": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "precision": null,
+          "recall": 0.0,
+          "hard_negative_accepted": 0,
+          "hard_negative_total": 730,
+          "hard_negative_fpr": 0.0
+        }
+      }
+    },
+    "overall_p80": {
+      "checkpoint": "artifacts/module3_dress_protected_fgclip2_v1/verifier_overall_p80.npz",
+      "sha256": "2c62b3e08853f652e3e48ab249ad61728a2a64e00aa5b6f1df997e8c01a7542f",
+      "threshold": 0.4244285523891449,
+      "calibration": {
+        "method": "regularized_logistic_grouped_train_oof",
+        "seed": 42,
+        "folds": [
+          {
+            "fold": 0,
+            "heldout_images": 96,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 1,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 2,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 3,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 14
+          },
+          {
+            "fold": 4,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 13
+          }
+        ],
+        "train_images": 482,
+        "positives": 69,
+        "negatives": 934,
+        "ignored": 0,
+        "hard_negatives": 730,
+        "l2": 0.03,
+        "hard_negative_weight": 2.0,
+        "min_precision": 0.8,
+        "min_accepts": 8,
+        "max_hard_negative_fpr": null,
+        "operating_point": {
+          "threshold": 0.4244285523891449,
+          "accepted": 43,
+          "correct": 35,
+          "incorrect": 8,
+          "precision": 0.813953488372093,
+          "recall": 0.5072463768115942,
+          "hard_negative_accepted": 5,
+          "hard_negative_total": 730,
+          "hard_negative_fpr": 0.00684931506849315
+        }
+      }
+    },
+    "incremental_p90": {
+      "checkpoint": "artifacts/module3_dress_protected_fgclip2_v1/verifier_incremental_p90.npz",
+      "sha256": "39c239c28289dbc92290fdbd0dfe3a74864b077389685bed8550301fd307a05a",
+      "threshold": null,
+      "calibration": {
+        "method": "regularized_logistic_grouped_train_oof",
+        "seed": 42,
+        "folds": [
+          {
+            "fold": 0,
+            "heldout_images": 85,
+            "candidates": 156,
+            "positives": 6
+          },
+          {
+            "fold": 1,
+            "heldout_images": 86,
+            "candidates": 155,
+            "positives": 6
+          },
+          {
+            "fold": 2,
+            "heldout_images": 85,
+            "candidates": 155,
+            "positives": 5
+          },
+          {
+            "fold": 3,
+            "heldout_images": 85,
+            "candidates": 155,
+            "positives": 5
+          },
+          {
+            "fold": 4,
+            "heldout_images": 86,
+            "candidates": 155,
+            "positives": 5
+          }
+        ],
+        "train_images": 427,
+        "positives": 27,
+        "negatives": 749,
+        "ignored": 227,
+        "hard_negatives": 597,
+        "l2": 0.03,
+        "hard_negative_weight": 2.0,
+        "min_precision": 0.9,
+        "min_accepts": 8,
+        "max_hard_negative_fpr": null,
+        "operating_point": {
+          "threshold": null,
+          "accepted": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "precision": null,
+          "recall": 0.0,
+          "hard_negative_accepted": 0,
+          "hard_negative_total": 597,
+          "hard_negative_fpr": 0.0
+        }
+      }
+    },
+    "incremental_p80": {
+      "checkpoint": "artifacts/module3_dress_protected_fgclip2_v1/verifier_incremental_p80.npz",
+      "sha256": "39c239c28289dbc92290fdbd0dfe3a74864b077389685bed8550301fd307a05a",
+      "threshold": null,
+      "calibration": {
+        "method": "regularized_logistic_grouped_train_oof",
+        "seed": 42,
+        "folds": [
+          {
+            "fold": 0,
+            "heldout_images": 85,
+            "candidates": 156,
+            "positives": 6
+          },
+          {
+            "fold": 1,
+            "heldout_images": 86,
+            "candidates": 155,
+            "positives": 6
+          },
+          {
+            "fold": 2,
+            "heldout_images": 85,
+            "candidates": 155,
+            "positives": 5
+          },
+          {
+            "fold": 3,
+            "heldout_images": 85,
+            "candidates": 155,
+            "positives": 5
+          },
+          {
+            "fold": 4,
+            "heldout_images": 86,
+            "candidates": 155,
+            "positives": 5
+          }
+        ],
+        "train_images": 427,
+        "positives": 27,
+        "negatives": 749,
+        "ignored": 227,
+        "hard_negatives": 597,
+        "l2": 0.03,
+        "hard_negative_weight": 2.0,
+        "min_precision": 0.8,
+        "min_accepts": 8,
+        "max_hard_negative_fpr": null,
+        "operating_point": {
+          "threshold": null,
+          "accepted": 0,
+          "correct": 0,
+          "incorrect": 0,
+          "precision": null,
+          "recall": 0.0,
+          "hard_negative_accepted": 0,
+          "hard_negative_total": 597,
+          "hard_negative_fpr": 0.0
+        }
+      }
+    }
+  },
+  "train_only": true
+}

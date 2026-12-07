@@ -1,0 +1,17 @@
+{
+  "stage": "existing_only",
+  "name": "free_a4_b5_t0_cap2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": false,
+    "cap": 2
+  },
+  "automatic_adoption": false,
+  "evidence": {
+    "initial_decision.json": "0f4d71cd158ef17705a1498da20568d75ae0010e333a1385ca81c731e3b2d0a2",
+    "expansion_decision.json": "a979f300bc4d32d711ebf0295374908629c771ab2aaaa1e492c698d4140129c7"
+  }
+}

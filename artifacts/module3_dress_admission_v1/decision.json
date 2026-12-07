@@ -1,0 +1,27 @@
+{
+  "winner": "weighted@0.00",
+  "recipe": {
+    "method": "weighted",
+    "cutoff": 0.0
+  },
+  "development_selected_after_initial_no_winner": true,
+  "eligible_prespecified_arms": [
+    "weighted@0.00",
+    "weighted@0.05",
+    "weighted@0.10",
+    "weighted@0.15",
+    "weighted_with_geometry@0.00",
+    "weighted_with_geometry@0.05",
+    "weighted_with_geometry@0.10",
+    "weighted_with_geometry@0.15"
+  ],
+  "untouched_confirmation_pending": true,
+  "evidence": {
+    "protocol.json": "944f4d64e3e77f890923340bc29406c5f66a12977ebb55896353c9a942d6442b",
+    "thresholds.json": "8f0ba28e516c7329d0734b8146e06c0129aec6384ef3e7ce14d1d618f69cc409",
+    "evaluation/calibration.json": "23585c802c0bf4100a1a01590c1e2448ad2e145ebb5644044443062e774ed16c",
+    "evaluation/development.json": "34d6ed885906d851a72ccc7be8541baaed5355224ccac1d9085542cd72348c9f",
+    "evaluation/development_diagnostic.json": "f7299e3f915b896657210bf3e20297f3c33b872b56322a210acb5eef249ce359",
+    "decision_initial.json": "2b936cdf398bce922841be005c47e15afc1e9e7a9cf0180a29fb30d7b8d374fd"
+  }
+}

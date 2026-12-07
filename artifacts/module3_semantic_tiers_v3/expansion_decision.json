@@ -1,0 +1,34 @@
+{
+  "winner": null,
+  "selected_policy": null,
+  "eligible": [],
+  "diagnostic_ranking": [
+    "expanded_2",
+    "expanded_4"
+  ],
+  "checks": {
+    "expanded_2": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": false,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    },
+    "expanded_4": {
+      "natural_false_reduced": false,
+      "natural_correct_preserved": true,
+      "stress_correct_preserved": true,
+      "stress_false_not_increased": false,
+      "protected_and_review_complete": true,
+      "development_passed": false
+    }
+  },
+  "status": "stopped_after_development",
+  "automatic_adoption": false,
+  "evidence": {
+    "calibration_expanded.json": "5ae1ba007174915ad168063dcbea2f9796b5c23da925655c32525f493754b9b8",
+    "mining_expanded.json": "913c3f095e2ad40a0e0b9852b230a6987d563968bd205fe22c302868a5f4b2cb",
+    "development_expanded.json": "cd9a05ad5792119bb9e87672c3f3898542067b72861d6a7ec9755b19bc926513"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "created_utc": "2026-12-03T18:49:29.613264+00:00",
+  "protocol_sha256": "d2b206841e7510929f8c8169ee3314b900de6197d29155db734d5348f57b5743",
+  "files": [
+    {
+      "source": "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_tiers_v3.py",
+      "archive": "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_tiers_v3.py",
+      "sha256": "e099500c6519328ade99ac025daa7b932ee94d0158955023e782120ee243566b",
+      "bytes": 18551
+    },
+    {
+      "source": "scripts/module3_semantic_v3_data.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/scripts/module3_semantic_v3_data.py",
+      "sha256": "0f7b2c650e8b69cd28635794dfe07261122c172f284207aeb4a770a8919ed507",
+      "bytes": 10691
+    },
+    {
+      "source": "scripts/module3_semantic_v3_features.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/scripts/module3_semantic_v3_features.py",
+      "sha256": "efccbe10977a46280385eb1d68fca60a8869bd06925915e42616f8777aba89fe",
+      "bytes": 9340
+    },
+    {
+      "source": "scripts/module3_semantic_v3_eval.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/scripts/module3_semantic_v3_eval.py",
+      "sha256": "7448a9acc0cb615fa0468045cf1586e9eeca467ab0ada3845dd9d75e12b24238",
+      "bytes": 24500
+    },
+    {
+      "source": "scripts/module3_semantic_v3_review.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/scripts/module3_semantic_v3_review.py",
+      "sha256": "7010a270607bf275a318eb83f957f509aa370a45a21b85a3df59296157eb1ce3",
+      "bytes": 13898
+    },
+    {
+      "source": "scripts/module3_semantic_v3_fresh.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/scripts/module3_semantic_v3_fresh.py",
+      "sha256": "cc3070c54b137f892b756fc4d44d068b84c2998d379b058b5ccc8e6c37747271",
+      "bytes": 5450
+    },
+    {
+      "source": "scripts/module3_semantic_teacher_v3.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/scripts/module3_semantic_teacher_v3.py",
+      "sha256": "1002d343f44065ffbb4c251b5f15996efa29bb9263b9bd9061f6dcda6ce79611",
+      "bytes": 10160
+    },
+    {
+      "source": "src/multimodal_ecommerce/semantic_tier_encoder.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/src/multimodal_ecommerce/semantic_tier_encoder.py",
+      "sha256": "7ba8719b4b2a1140a90709c4b622a7d8e2d364a24b4e57ecf1d2a00b2522c494",
+      "bytes": 16955
+    },
+    {
+      "source": "src/multimodal_ecommerce/semantic_tier_teacher.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/src/multimodal_ecommerce/semantic_tier_teacher.py",
+      "sha256": "f4eb5b395d0eda31ed7e56d894d8028c9d64e20824a87249fa15e3ec3d3fc7c9",
+      "bytes": 16173
+    },
+    {
+      "source": "src/multimodal_ecommerce/semantic_tier_adapter.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/src/multimodal_ecommerce/semantic_tier_adapter.py",
+      "sha256": "2421811943eb6b3e38423e3ee7b30d0c938415579bde4cbf338b4a28abae2654",
+      "bytes": 15385
+    },
+    {
+      "source": "src/multimodal_ecommerce/semantic_tier_policy.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/src/multimodal_ecommerce/semantic_tier_policy.py",
+      "sha256": "042e09c16d4090a732f36355f2aaca84389954a7ff1904bcf26656757f5c229c",
+      "bytes": 10310
+    },
+    {
+      "source": "src/multimodal_ecommerce/semantic_tier_runtime.py",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/src/multimodal_ecommerce/semantic_tier_runtime.py",
+      "sha256": "3384eaf7d00259a0e3d9fe4d0ca4f16c5c9e972615c5e5cba5a0152f66e85a6c",
+      "bytes": 14622
+    },
+    {
+      "source": "configs/module3_semantic_tiers_v3.json",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/configs/module3_semantic_tiers_v3.json",
+      "sha256": "c307603002daf2a5bb6d45425ffd98a4295a9dd318baa759bfb6d24f395e6a2a",
+      "bytes": 662
+    },
+    {
+      "source": "configs/module3_selected_hard_verifier.json",
+      "archive": "artifacts/module3_semantic_tiers_v3/source_snapshot/configs/module3_selected_hard_verifier.json",
+      "sha256": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+      "bytes": 2466
+    }
+  ],
+  "note": "Current reproducible sources; earlier live-loaded revisions retained separately in source_revisions/ and protocol_revision files."
+}

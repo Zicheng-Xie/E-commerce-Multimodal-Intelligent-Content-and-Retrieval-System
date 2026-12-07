@@ -1,0 +1,21 @@
+{
+  "version": "H1_AP50 historical 5000 only",
+  "images": 5000,
+  "gt_instances": 8192,
+  "raw_metrics": {
+    "mask_iou": 0.7197615256595469,
+    "dice": 0.7738882998168444,
+    "bbox_iou": 0.7675383633977617
+  },
+  "source": "artifacts/module3_ap50_formal_v1/supporting_metrics.json",
+  "source_sha256": "76c6dad470b99e271c5dbf4fc2856a1ceeff7a908920abb5f90273d102f522cc",
+  "implementation": {
+    "summary": "src/multimodal_ecommerce/ap50_batch_report.py:36-82",
+    "matcher": "scripts/module3_grounded.py:259-274"
+  },
+  "matching": "Class-aware confidence descending stable greedy one-to-one, geometry IoU>=0.5; unmatched GT=0",
+  "aggregation": "Micro average over all8192 GT instances, not equal three-class mean",
+  "mask_and_box_matching": "Independent matching with respective mask and box IoU matrices",
+  "dice": "For each GT matched mask IoU u compute2*u/(1+u), then average including0; not Dice computed from overall meanIoU",
+  "not_current_expanded_2": true
+}

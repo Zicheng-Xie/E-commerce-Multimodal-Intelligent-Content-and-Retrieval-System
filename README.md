@@ -1,4 +1,85 @@
 <div align="center">
+
+<sub><b>MULTIMODAL E-COMMERCE / 03 / EXPANDED REGION VERIFICATION</b></sub>
+
+# Fine-grained Fashion Understanding
+
+**从服饰图像到实例轮廓、类别、可信补报与可追溯收据**
+
+<samp>GroundingDINO · HQ-SAM · FG-CLIP2 · Conditional LoRA · Qwen3.5-9B</samp>
+
+[最新回归](#当前主线与最新回归--2026-12-07) · [运行入口](#运行与复现) · [工程交付](#本次同步范围)
+
+</div>
+
+---
+
+## 当前主线与最新回归 · 2026-12-07
+
+默认采用 **`expanded_2`**：GroundingDINO Tiny → 原生 HQ-SAM HQ-only → 分类别评分、双视觉核验、单向去重、条件 LoRA → 0.50 难例核验 → FG-CLIP2 完整语义、服饰记忆库与 9B 双提示区域核验。保护原生及旧双核验预测，可信区域追加为连衣裙，并输出正式实例、补充候选与原因收据。
+
+固定 **α=4、β=5、τ=0、`allow_new=true`、每图新旧补报合计最多 2 件**。保留用户明确采用记录；本次同步不训练、不调参、不回滚默认算法。
+
+| 已知回归集 | 连衣裙 AP | AP50 | AP75 | 相对 HARD 0.50 的变化（百分点） | 上下装六项 | 补报目标记账精度 |
+| :--- | ---: | ---: | ---: | :--- | :--- | ---: |
+| 原 5,000 图 | **46.8361%** | **64.9437%** | **54.5082%** | **+0.2529 / +0.5191 / +0.1978** | 精确一致 | 43.01% |
+| 原 1,000 图 | **45.9117%** | **66.4256%** | **51.2525%** | **−0.3064 / −0.2606 / −0.5490** | 精确一致 | 43.64% |
+
+两批均为已曝光的**已知回归**，使用项目内实例 AP 协议，不是独立未见验收。5,000 图比父链多覆盖 17 个目标，但失去 3 个旧正确目标；1,000 图多覆盖 5 个，连衣裙三项 AP 仍下降。两批均未通过原 80% 自动条件，保留原判定。补报记账精度衡量新增覆盖的不同 GT；未获记账还可能包含重复覆盖，不能直接等同标准 AP 的误报数。
+
+本轮复用哈希校验的检测、HQ-SAM 和语义特征，缺失的双提示核验真实执行：5,000／1,000 图分别新增 **4,770／1,000 次**核验请求，累计请求耗时 **429.93／94.96 分钟**。模型驻留最大 7.37 GiB；Ollama RSS 观测最大 20.57／19.65 GiB，不是整机峰值。官方 test 未使用。
+
+[完整逐类对照与诊断](artifacts/module3_semantic_expanded_regression_v1/report.md) · [结构化指标](artifacts/module3_semantic_expanded_regression_v1/summary.json) · [当前主线](docs/module3_mainline.md) · [采用配置](configs/module3_selected_semantic_tiers.json)
+
+## 当前推理链路
+
+```mermaid
+flowchart TB
+ A[商品服饰图像] --> B[GroundingDINO + HQ-SAM HQ-only]
+ B --> C[分类别评分 / 双核验 / 去重 / 条件 LoRA]
+ C --> D[0.50 难例核验父链]
+ D --> P[保护原生及旧双核验实例]
+ D --> E[FG-CLIP2 完整语义 + 服饰记忆库]
+ E --> F[9B 双提示区域核验]
+ F --> G[复核已有补报 / 追加可信区域]
+ G --> H[掩码去重 / 新旧补报最多两件]
+ P --> I[正式三大类实例结果]
+ H --> I
+ G --> J[补充候选 + 原因收据]
+ style B fill:#eff6ff,stroke:#60a5fa
+ style E fill:#f5f3ff,stroke:#a78bfa
+ style F fill:#f5f3ff,stroke:#a78bfa
+ style I fill:#ecfdf5,stroke:#34d399
+```
+
+## 运行与复现
+
+准备固定版本权重、依赖与所需证据文件后，在 `module3-dev` 根目录执行：
+
+```bash
+PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
+```
+
+不传 `--config` 时优先读取 `configs/module3_selected_semantic_tiers.json`。正式结果和低置信补充候选分开保存，路径与收据按 CLI 的配置及 `--output` 参数核对。当前链路还需要 FG-CLIP2、两路视觉特征及 Ollama 的 `qwen3.5:9b-q8_0`；旧 v4 仍可显式使用 `--config configs/module3_selected_v4.json`。
+
+[完整环境与版本历史](docs/module3_mainline.md) · [expanded_2 采用与工程验证](docs/module3_semantic_expanded_adoption.md) · [中文工程架构](docs/module3_architecture.md)
+
+## 本次同步范围
+
+同步模块三代码、配置、测试、轻量学习头、实验 JSON / CSV、协议、汇报与复现材料。原始数据图片、完整预训练权重及未纳入清单的逐图掩码和特征缓存仍留在本地；clone 后需按文档准备这些依赖，清单引用不表示大文件已上传。
+
+本次重新执行最新回归相关四个测试文件：**34 项通过**。原采用阶段 **241 项测试、4,596 张缓存回放、3 张真实默认入口检查与恢复核验**属于原工程记录，分别保留。没有重新运行大规模模型实验。
+
+[本次上传清单](docs/module3_upload_inventory_20261207.json) · [统一进度](docs/module3_status.md) · [最新完整报告](artifacts/module3_semantic_expanded_regression_v1/report.md)
+
+## 历史 v4 与早期实验
+
+<details>
+<summary><strong>展开：原 2026-11-29 v4 架构、参数与评测（历史版本）</strong></summary>
+
+下方是原 v4 快照，其中“当前”“默认”均指当时版本；最新主线及回归以上方 `expanded_2` 为准。
+
+<div align="center">
 <sub><b>MULTIMODAL E-COMMERCE &nbsp; / &nbsp; 03 / FASHION UNDERSTANDING</b></sub>
 
 # Fine-grained Fashion Understanding
@@ -202,3 +283,5 @@ flowchart LR
 ---
 
 [项目首页](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/main) · [内容生成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) · [商品检索](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) · [合并实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/experiment/module1-module2-merge) · [增量集成](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/integrate/module1-update) · [MIT License](LICENSE)
+
+</details>

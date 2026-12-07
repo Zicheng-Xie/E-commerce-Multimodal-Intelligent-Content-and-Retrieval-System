@@ -1,0 +1,135 @@
+{
+  "rule": "intersect_two_frozen_post_dedup_local_addition_sets_by_v4_index",
+  "models": [
+    {
+      "key": "fusion_w50_p80",
+      "protocol": "658953303dfdbc82393a6768c8a02a4e9701cdc86f0a915d3ab2145978684791",
+      "checkpoint": "artifacts/module3_dress_protected_fusion_v2/verifier_fusion_w50_p80.npz",
+      "sha256": "5ef64d1e64a8436e3e67a612b45d76c80b2d25e8caddfe78c4104ac247d6b328",
+      "threshold": 0.3897037208080292,
+      "calibration": {
+        "method": "regularized_geometry_openclip_grouped_train_oof",
+        "seed": 42,
+        "folds": [
+          {
+            "fold": 0,
+            "heldout_images": 96,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 1,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 2,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 3,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 14
+          },
+          {
+            "fold": 4,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 13
+          }
+        ],
+        "geometry_dim": 36,
+        "visual_dim": 1024,
+        "visual_weight": 0.5,
+        "train_images": 482,
+        "positives": 69,
+        "negatives": 934,
+        "ignored": 0,
+        "hard_negatives": 730,
+        "l2": 0.03,
+        "hard_negative_weight": 2.0,
+        "min_precision": 0.8,
+        "min_accepts": 8,
+        "operating_point": {
+          "threshold": 0.3897037208080292,
+          "accepted": 21,
+          "correct": 17,
+          "incorrect": 4,
+          "precision": 0.8095238095238095,
+          "recall": 0.2463768115942029,
+          "hard_negative_accepted": 2,
+          "hard_negative_total": 730,
+          "hard_negative_fpr": 0.0027397260273972603
+        }
+      }
+    },
+    {
+      "key": "overall_p80",
+      "protocol": "441167dddccf03c47d0f96be1ae9cd2cfdb0ab220ad192e35410a68353f57ea2",
+      "checkpoint": "artifacts/module3_dress_protected_fgclip2_v1/verifier_overall_p80.npz",
+      "sha256": "2c62b3e08853f652e3e48ab249ad61728a2a64e00aa5b6f1df997e8c01a7542f",
+      "threshold": 0.4244285523891449,
+      "calibration": {
+        "method": "regularized_logistic_grouped_train_oof",
+        "seed": 42,
+        "folds": [
+          {
+            "fold": 0,
+            "heldout_images": 96,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 1,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 2,
+            "heldout_images": 97,
+            "candidates": 201,
+            "positives": 14
+          },
+          {
+            "fold": 3,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 14
+          },
+          {
+            "fold": 4,
+            "heldout_images": 96,
+            "candidates": 200,
+            "positives": 13
+          }
+        ],
+        "train_images": 482,
+        "positives": 69,
+        "negatives": 934,
+        "ignored": 0,
+        "hard_negatives": 730,
+        "l2": 0.03,
+        "hard_negative_weight": 2.0,
+        "min_precision": 0.8,
+        "min_accepts": 8,
+        "max_hard_negative_fpr": null,
+        "operating_point": {
+          "threshold": 0.4244285523891449,
+          "accepted": 43,
+          "correct": 35,
+          "incorrect": 8,
+          "precision": 0.813953488372093,
+          "recall": 0.5072463768115942,
+          "hard_negative_accepted": 5,
+          "hard_negative_total": 730,
+          "hard_negative_fpr": 0.00684931506849315
+        }
+      }
+    }
+  ]
+}

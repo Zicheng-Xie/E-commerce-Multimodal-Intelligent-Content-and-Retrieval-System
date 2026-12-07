@@ -1,0 +1,22 @@
+{
+  "winner": null,
+  "diagnostic": "A",
+  "eligible": [],
+  "checkpoints": {
+    "A": "artifacts/module3_dress_hard_verifier_v1/models/weighted_hard.npz"
+  },
+  "checkpoint_sha256": {
+    "A": "06ce73c6b9c083be27a962124b760130224db42c94bb660d2896c06ac78ca5f9"
+  },
+  "thresholds": {
+    "A": 0.55
+  },
+  "evidence": {
+    "study_protocol.json": "4e4b51fc4d29be57e8fb035b59153576b954b2d28cbfb00367b1c1736334a19c",
+    "training.json": "bde7fafe4eff9857739020da572472a1dfba14178d7f48239679a092272a16be",
+    "calibration.json": "dd6d4e415c912b3fef7143213b76f66695fae1c4706d9069d89fb814f298a636",
+    "development.json": "f298f13690532067258724bcc023393bbd52a022a719ce8a4b4c3ca2c2b58081",
+    "mining_3072.json": "4a413aba5908a7f3ac77cf24b19195c20d98e0ae85db002c928a929bb5eb7215",
+    "mining_3072_selection.json": "76657f05a2b6cb5f3d6419bdeb9ac940edb63ffcc382397a5c69ecb7a32056db"
+  }
+}

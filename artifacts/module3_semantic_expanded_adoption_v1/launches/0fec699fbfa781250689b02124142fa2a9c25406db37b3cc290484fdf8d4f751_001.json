@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_selected.py",
+    "--output",
+    "artifacts/module3_semantic_expanded_adoption_v1/predictions",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/010902.jpg"
+  ],
+  "image_id": "validation/010902",
+  "image_sha256": "0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751",
+  "manifest_sha256": "71ed3018dc103c2445f95e2f7e4521907a934ba6e6e3139a19beab49a1687a8c",
+  "config_sha256": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+  "started_utc": "2026-12-04T02:15:20.985783+00:00",
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 41.22804295900278,
+  "log_path": "artifacts/module3_semantic_expanded_adoption_v1/launches/0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751_001.log",
+  "log_sha256": "3b392750e14069404f5f0b5ef50d2302fa12c08f26518b66ff9edce09be5bb56",
+  "prediction_receipt_sha256": "365d69bdda1da4e3658cc372ddb24196bba9b2e7d22471b3b622191c43863464"
+}

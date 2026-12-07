@@ -1,0 +1,51 @@
+{
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_semantic_expanded_adoption.py",
+    "smoke"
+  ],
+  "returncode": 0,
+  "stdout": "passed\n",
+  "stderr": "",
+  "seconds": 4.588485041982494,
+  "before": {
+    "launches": 3,
+    "prompt_receipts": 6,
+    "smoke_sha256": "12b137436c18dba2a8912d2b43ae01521c99b8f3d67864b3aaef2d94c263bce9",
+    "files": {
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751_001.json": "0d8a35c869757aa4b15d68d495883219925bc3c9d63b1d020f1172e2080c3ad7",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751_001.log": "3b392750e14069404f5f0b5ef50d2302fa12c08f26518b66ff9edce09be5bb56",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/d340ee825f52a633d9972d44f74505a196b7e8c492d35cfb124fe26a71e6b45d_001.json": "d89a4ebe0ee6726234e2b61ecdff90656213247f0c6bf9d7379e5f308eb21fe6",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/d340ee825f52a633d9972d44f74505a196b7e8c492d35cfb124fe26a71e6b45d_001.log": "6be99024932552d182f371e7e8b456e4142287dada6c74762f9f2f44aefea0d5",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/db269084d36b820eb62bff94f7754063791042b19b969067c51604782de510eb_001.json": "cf2e7f370eab6e1dc39c3a2a017cf4b5fab15bdebbdda5e248aaab593f995208",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/db269084d36b820eb62bff94f7754063791042b19b969067c51604782de510eb_001.log": "9acf58857a7260a021793538c599492e4e6d0394fe338a973698e572ba403a11",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/634d0808919870ba5c1faabe0fcb1e28a4a7d52118d403fb65ed938b49dbd1c4/prompt_0.json": "0b090833f00c08c930eebad0924a2d763f4276a059d7c65e8d939dd97886fee1",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/634d0808919870ba5c1faabe0fcb1e28a4a7d52118d403fb65ed938b49dbd1c4/prompt_1.json": "ed1e13519c357de5e525f88b0646d202432d69a636fdacfb41ea16a8906d9af7",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/9fa68dffe7d70db578ee671f6e9b318453cdd7c69bb69ed30f32bd03547efbea/prompt_0.json": "01e9b9c719576f64b2b24f5519af6eb63f1cd569af252fa4c8b2ca8546df7ce7",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/9fa68dffe7d70db578ee671f6e9b318453cdd7c69bb69ed30f32bd03547efbea/prompt_1.json": "01dda94773f4a9d987c4cc1d3bee3ae3c897d74a468238b0f2019ed1cc8a0f76",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/f02bc57428d9aba34f44745c028dff2fc517bb97a090682f8f0ddefe8c77ee98/prompt_0.json": "a796507428810971a7f2f471ce6d3584a1cdce28720c8025dfc2e30f59b0d707",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/f02bc57428d9aba34f44745c028dff2fc517bb97a090682f8f0ddefe8c77ee98/prompt_1.json": "a7af4e28c32be783471c3c00efbcfdbee27da14279f1801e56f4bd3d8e3c15e0"
+    }
+  },
+  "after": {
+    "launches": 3,
+    "prompt_receipts": 6,
+    "smoke_sha256": "12b137436c18dba2a8912d2b43ae01521c99b8f3d67864b3aaef2d94c263bce9",
+    "files": {
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751_001.json": "0d8a35c869757aa4b15d68d495883219925bc3c9d63b1d020f1172e2080c3ad7",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/0fec699fbfa781250689b02124142fa2a9c25406db37b3cc290484fdf8d4f751_001.log": "3b392750e14069404f5f0b5ef50d2302fa12c08f26518b66ff9edce09be5bb56",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/d340ee825f52a633d9972d44f74505a196b7e8c492d35cfb124fe26a71e6b45d_001.json": "d89a4ebe0ee6726234e2b61ecdff90656213247f0c6bf9d7379e5f308eb21fe6",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/d340ee825f52a633d9972d44f74505a196b7e8c492d35cfb124fe26a71e6b45d_001.log": "6be99024932552d182f371e7e8b456e4142287dada6c74762f9f2f44aefea0d5",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/db269084d36b820eb62bff94f7754063791042b19b969067c51604782de510eb_001.json": "cf2e7f370eab6e1dc39c3a2a017cf4b5fab15bdebbdda5e248aaab593f995208",
+      "artifacts/module3_semantic_expanded_adoption_v1/launches/db269084d36b820eb62bff94f7754063791042b19b969067c51604782de510eb_001.log": "9acf58857a7260a021793538c599492e4e6d0394fe338a973698e572ba403a11",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/634d0808919870ba5c1faabe0fcb1e28a4a7d52118d403fb65ed938b49dbd1c4/prompt_0.json": "0b090833f00c08c930eebad0924a2d763f4276a059d7c65e8d939dd97886fee1",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/634d0808919870ba5c1faabe0fcb1e28a4a7d52118d403fb65ed938b49dbd1c4/prompt_1.json": "ed1e13519c357de5e525f88b0646d202432d69a636fdacfb41ea16a8906d9af7",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/9fa68dffe7d70db578ee671f6e9b318453cdd7c69bb69ed30f32bd03547efbea/prompt_0.json": "01e9b9c719576f64b2b24f5519af6eb63f1cd569af252fa4c8b2ca8546df7ce7",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/9fa68dffe7d70db578ee671f6e9b318453cdd7c69bb69ed30f32bd03547efbea/prompt_1.json": "01dda94773f4a9d987c4cc1d3bee3ae3c897d74a468238b0f2019ed1cc8a0f76",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/f02bc57428d9aba34f44745c028dff2fc517bb97a090682f8f0ddefe8c77ee98/prompt_0.json": "a796507428810971a7f2f471ce6d3584a1cdce28720c8025dfc2e30f59b0d707",
+      "artifacts/module3_semantic_expanded_adoption_v1/runtime_teacher/qwen3.5_9b-q8_0/f02bc57428d9aba34f44745c028dff2fc517bb97a090682f8f0ddefe8c77ee98/prompt_1.json": "a7af4e28c32be783471c3c00efbcfdbee27da14279f1801e56f4bd3d8e3c15e0"
+    }
+  },
+  "passed": true,
+  "real_model_calls_added": 0
+}

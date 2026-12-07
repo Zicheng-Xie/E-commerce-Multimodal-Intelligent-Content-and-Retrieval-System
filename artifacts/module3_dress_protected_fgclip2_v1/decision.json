@@ -1,0 +1,21 @@
+{
+  "identity": "441167dddccf03c47d0f96be1ae9cd2cfdb0ab220ad192e35410a68353f57ea2",
+  "winner": null,
+  "selected": null,
+  "ranked_variants": [
+    "local_overall_p80",
+    "local_consensus_overall_p80",
+    "conditional_overall_p80"
+  ],
+  "evidence": {
+    "artifacts/module3_dress_protected_fgclip2_v1/evaluation/development/metrics.json": "15d25a60977154d3abd4a6bbe79573427c698bb80d9011dc2c9acdbf5c3a7e17",
+    "artifacts/module3_dress_protected_fgclip2_v1/evaluation/development/summary.json": "76fbf13b8b029b7825dcdbefb067176845a7b0ccbd824bdd3829601809ca4c76",
+    "artifacts/module3_dress_protected_fgclip2_v1/evaluation/development/gates.json": "5a091d059365fbf5751268221bbc796c4432fd77d339870f69bbbfb3ce0591cd",
+    "artifacts/module3_dress_protected_fgclip2_v1/evaluation/development/additions.json": "c97371c95c19d959c340fe2c154c02c8f1b49a7c896b3f37eaaebb7efb8f95b5",
+    "artifacts/module3_dress_protected_fgclip2_v1/evaluation/development/run_receipt.json": "1a967cba7209c40ba4f39527aab1cd29c48ede61dc4d7fd81e7b2249157ded9b",
+    "artifacts/module3_dress_protected_fgclip2_v1/training_receipt.json": "96eb008630061d742cf6684c7d5dbaf50efa1265fc2d2ec87ba9ecad008777b4"
+  },
+  "known5000_role": "exposed_regression",
+  "confirmation_used": false,
+  "test_used": false
+}

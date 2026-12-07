@@ -1,0 +1,17 @@
+{
+  "role": "formal",
+  "images": 5000,
+  "workers": 3,
+  "run_wall_seconds": 2553.3719889579806,
+  "summed_image_seconds": 7509.338624138269,
+  "calls": {
+    "dino": 0,
+    "sam_encode": 1132,
+    "sam_decode": 1135,
+    "lora_decode": 797
+  },
+  "fresh_images": 0,
+  "exact": null,
+  "max_worker_rss": 7174815744,
+  "receipts_sha256": "09d3b981eea9282311c6c73100f2fa7cf225429a63e7cd071c28e9621ad3d9b6"
+}

@@ -1,0 +1,109 @@
+{
+  "stage": 3,
+  "baseline": "strict_dual_containment_with_stage_1_margin",
+  "phrases": [
+    "long dress",
+    "one-piece gown",
+    "short dress"
+  ],
+  "image_trigger": "every_image",
+  "supplemental_forward_count": 1,
+  "recipes": {
+    "dress_dedup@0.25": {
+      "min_confidence": 0.25,
+      "novel_only": false,
+      "min_phrase_votes": 1
+    },
+    "dress_dedup@0.35": {
+      "min_confidence": 0.35,
+      "novel_only": false,
+      "min_phrase_votes": 1
+    },
+    "dress_dedup@0.45": {
+      "min_confidence": 0.45,
+      "novel_only": false,
+      "min_phrase_votes": 1
+    },
+    "dress_dedup@0.55": {
+      "min_confidence": 0.55,
+      "novel_only": false,
+      "min_phrase_votes": 1
+    },
+    "dress_dedup@0.65": {
+      "min_confidence": 0.65,
+      "novel_only": false,
+      "min_phrase_votes": 1
+    },
+    "novel@0.25": {
+      "min_confidence": 0.25,
+      "novel_only": true,
+      "min_phrase_votes": 1
+    },
+    "novel@0.35": {
+      "min_confidence": 0.35,
+      "novel_only": true,
+      "min_phrase_votes": 1
+    },
+    "novel@0.45": {
+      "min_confidence": 0.45,
+      "novel_only": true,
+      "min_phrase_votes": 1
+    },
+    "novel@0.55": {
+      "min_confidence": 0.55,
+      "novel_only": true,
+      "min_phrase_votes": 1
+    },
+    "novel@0.65": {
+      "min_confidence": 0.65,
+      "novel_only": true,
+      "min_phrase_votes": 1
+    },
+    "novel_two_phrases@0.25": {
+      "min_confidence": 0.25,
+      "novel_only": true,
+      "min_phrase_votes": 2
+    },
+    "novel_two_phrases@0.35": {
+      "min_confidence": 0.35,
+      "novel_only": true,
+      "min_phrase_votes": 2
+    },
+    "novel_two_phrases@0.45": {
+      "min_confidence": 0.45,
+      "novel_only": true,
+      "min_phrase_votes": 2
+    },
+    "novel_two_phrases@0.55": {
+      "min_confidence": 0.55,
+      "novel_only": true,
+      "min_phrase_votes": 2
+    },
+    "novel_two_phrases@0.65": {
+      "min_confidence": 0.65,
+      "novel_only": true,
+      "min_phrase_votes": 2
+    }
+  },
+  "min_total_precision": 0.8,
+  "selection_roles": [
+    "development"
+  ],
+  "eligible_requires_novel_filter": true,
+  "evidence": {
+    "scripts/module3_dress_prompt_supplement.py": "b2fd0c5fe221b2d6a5d904db9497aea60e6785c26b58d4b843a87229bf80d54a",
+    "scripts/module3_dress_prompt_supplement_baseline.py": "1898ee9303d0c81e3ed8c2015bde5dd9d74d73ab72d78698b9b094a0c91cff8d",
+    "scripts/module3_dress_prompt_supplement_capture.py": "9fcad7c45356e84000f9ae69a4b30b41c1ac7fb47130dadbdd453d49aa5dca5c",
+    "scripts/module3_dress_prompt_supplement_isolate.py": "d9882f390bd222589f91b82f66e8a18206bfaeb0d99f02df4b75b957efda2e3d",
+    "src/multimodal_ecommerce/dress_prompt_supplement.py": "25e3e23710c64da34726dceadf056816197c4357a92a79239f732b19870f8814",
+    "src/multimodal_ecommerce/dress_prompt_supplement_baseline.py": "7c10ccbdb91bada41b7b24c5c679bc78a2163c5bd9aeb6213b339d50d37fdd7c",
+    "src/multimodal_ecommerce/dress_prompt_supplement_capture.py": "841f32dca48cc1b04289c53b35cd06cce5309f44ce663bb52c7998ecaad0fa4c",
+    "src/multimodal_ecommerce/dress_prompt_supplement_evaluation.py": "95226862d0d7c3dce13369fd97b6efc33f078bd6dc456f677dba7ae75cd0361b",
+    "artifacts/module3_dress_rank_v1/result.json": "ca658a125747abd0ca9c5d007c80e9052be47372da78fc6c00eeb4ed187374d1",
+    "artifacts/module3_dress_rank_v1/decision.json": "7f22d428f53b7e5a0fb3b7264a2b12bbb2c48b00a2dd6360c76bb629cff2faa3",
+    "artifacts/module3_dress_admission_v1/result.json": "c9725683b9fa5cb61e2374c3cf166f14c0604ec987c21900e5d22aedaf8ca956",
+    "configs/module3_selected_guard.json": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+    "artifacts/module3_dress_prompt_supplement_v1/subsets/confirmation.jsonl": "d210c2d585cc7af356ed74d385aa9032a42a2f2bcaa967129433e26d6b3fc4b9",
+    "artifacts/module3_dress_prompt_supplement_v1/subsets/confirmation_manifest.json": "b2070eeae752467fca96a6228b92ea64da1d5eaa75c72292107e494598cf8cb3"
+  }
+}

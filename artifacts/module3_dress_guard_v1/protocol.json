@@ -1,0 +1,21 @@
+{
+  "identity_parent": "cb0b30f0fb73cdaa3f7619d98ed87967c5f03ef12c9bc544855210ff2fed49f7",
+  "inputs": {
+    "configs/module3_dress_guard_v1.json": "0cff6a1d4cc137eac422604f2aeee58b6ff3db912e9e30240a57c31cc9bc2976",
+    "scripts/module3_dress_guard.py": "2464189d9ac50ec963f647226e67c3c1217c223759269e8eac641cf7ba081d3c",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_model.py": "99b96f9e1ff082123d123b7127d5f8d40139af512e0b468ade6bd97e931767d8",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_study.py": "59adeb7b75600e1bfdd9c780ac8ddb1e9546e6abf34ac61a1a5da1be0c8dc2d8",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_decision.py": "8d56605528c1e3115e4519c68444738caf970bca63c999b4bbd81e60e95e732c",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_fresh.py": "3c22794610bd3703ac4029aacb5e5153252df09f685adb97a62d4afae5bc0cb6",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_prompt.py": "3e796e61286a11190eeaab27f74c684afaf6f5a928eb6753d9541c7d2853337d",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_guard_edges.py": "4cdb069d1c6de0ae2beec42ba11de92867b53f398285e47c122a2aa7b0de30b8"
+  },
+  "manifests": {
+    "train": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6",
+    "development": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2",
+    "formal": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "confirmation": "c31b7a7470765ba9c9cd50f0c6d1081ec13a344edca8eabdcaf381ffb6508c14"
+  },
+  "gate": "protected_exact_and_all_dress_at_least_paired_dual",
+  "inference_uses_gt": false
+}

@@ -1,0 +1,9 @@
+{
+  "reason": "Runtime-only strict-threshold float parity correction before training and evaluation; feature generation code and evidence unchanged",
+  "old_protocol_sha256": "8d3bbfad5da2f7d1f98752a7c0feb233028d3edea473fbd989f85984b8e813d3",
+  "new_protocol_sha256": "f9e91e68e80ab0bad842dd37fa8f572592f9975b63c181cc211ffa057d533564",
+  "changed_sources": [
+    "src/multimodal_ecommerce/semantic_tier_runtime.py"
+  ],
+  "features_reused_under_unchanged_feature_protocol": true
+}

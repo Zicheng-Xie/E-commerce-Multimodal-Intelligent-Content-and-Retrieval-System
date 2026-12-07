@@ -1,0 +1,31 @@
+{
+  "stage": 3,
+  "status": "completed_development_gate_failed",
+  "adoption": "experiment_only",
+  "selected_candidate": null,
+  "protected_metrics_exact": true,
+  "coverage": {
+    "stage1_missed_dress_targets": 22,
+    "missed_with_original_whole": 19,
+    "missed_without_original_whole": 3,
+    "genuinely_missing_with_prompt_diagnostics": 3,
+    "genuinely_missing_with_raw_box_at_50": 3,
+    "genuinely_missing_with_raw_mask_at_50": 1,
+    "genuinely_missing_with_retained_mask_at_50": 1,
+    "missing_whole_recovered": 1,
+    "original_whole_wrong_class_recovered": 0
+  },
+  "capture_calls": {
+    "dino": 500,
+    "sam_encode": 500,
+    "sam_decode": 500
+  },
+  "tests_passed": 288,
+  "evidence_sha256": {
+    "capture": "bbe0536f8685c6510a2c99b2c71390bee1a49e325abf1daa9c2e28c1700e1b3f",
+    "development": "b25afe1ad9ed694c67c5c8b0aecce05a04dec446cc53e116962b74cc08fc2bbb",
+    "diagnostic": "627e4e0e8b4c8ab2330dcbb8a368632c4b3d2913df231c4217e4685b2f5bbbbe",
+    "report": "e7fb3ae31718b38ad763e9b41b3ac9fb076843e16756e3d891180deef3e36e4a",
+    "decision": "c287ceeb5e40bb914880e2ce3cbd0ad68cbd98d3a1a061020a69a4185da8adc2"
+  }
+}

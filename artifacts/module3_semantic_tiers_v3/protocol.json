@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "config": {
+    "schema_version": 1,
+    "baseline_release": "configs/module3_selected_hard_verifier.json",
+    "train_images": 2048,
+    "teacher_pilot_per_class": 32,
+    "teacher_models": [
+      "qwen3.5:9b-q8_0",
+      "qwen3.5:27b-q4_K_M"
+    ],
+    "semantic_thresholds": [
+      0.0,
+      0.03,
+      0.06
+    ],
+    "cache_alpha": [
+      1.0,
+      4.0
+    ],
+    "cache_beta": [
+      1.0,
+      5.0
+    ],
+    "cache_per_class": 128,
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "hard_negative_weight": 2.0,
+    "consistency_weight": 0.1,
+    "paired_mask_iou": 0.75,
+    "seeds": [
+      42,
+      7
+    ],
+    "supplement_caps": [
+      2,
+      4
+    ],
+    "new_precision_minimum": 0.8,
+    "default_adoption": false,
+    "device": "cpu",
+    "threads": 2
+  },
+  "source_sha256": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_tiers_v3.py": "e099500c6519328ade99ac025daa7b932ee94d0158955023e782120ee243566b",
+    "scripts/module3_semantic_v3_data.py": "0f7b2c650e8b69cd28635794dfe07261122c172f284207aeb4a770a8919ed507",
+    "scripts/module3_semantic_v3_features.py": "efccbe10977a46280385eb1d68fca60a8869bd06925915e42616f8777aba89fe",
+    "scripts/module3_semantic_v3_eval.py": "7448a9acc0cb615fa0468045cf1586e9eeca467ab0ada3845dd9d75e12b24238",
+    "scripts/module3_semantic_v3_review.py": "7010a270607bf275a318eb83f957f509aa370a45a21b85a3df59296157eb1ce3",
+    "scripts/module3_semantic_v3_fresh.py": "cc3070c54b137f892b756fc4d44d068b84c2998d379b058b5ccc8e6c37747271",
+    "scripts/module3_semantic_teacher_v3.py": "1002d343f44065ffbb4c251b5f15996efa29bb9263b9bd9061f6dcda6ce79611",
+    "src/multimodal_ecommerce/semantic_tier_encoder.py": "7ba8719b4b2a1140a90709c4b622a7d8e2d364a24b4e57ecf1d2a00b2522c494",
+    "src/multimodal_ecommerce/semantic_tier_teacher.py": "f4eb5b395d0eda31ed7e56d894d8028c9d64e20824a87249fa15e3ec3d3fc7c9",
+    "src/multimodal_ecommerce/semantic_tier_adapter.py": "2421811943eb6b3e38423e3ee7b30d0c938415579bde4cbf338b4a28abae2654",
+    "src/multimodal_ecommerce/semantic_tier_policy.py": "042e09c16d4090a732f36355f2aaca84389954a7ff1904bcf26656757f5c229c",
+    "src/multimodal_ecommerce/semantic_tier_runtime.py": "3384eaf7d00259a0e3d9fe4d0ca4f16c5c9e972615c5e5cba5a0152f66e85a6c"
+  },
+  "input_sha256": {
+    "configs/module3_semantic_tiers_v3.json": "c307603002daf2a5bb6d45425ffd98a4295a9dd318baa759bfb6d24f395e6a2a",
+    "configs/module3_selected_hard_verifier.json": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/train.jsonl": "674ee16ed32307e12e95966fe35583e6139d3166d8f1dc6479334d807eca6014",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/calibration.jsonl": "11d5ffc1b490f67bf0d1611a066f103d48853ee369aee8c22b6039b8ba4d76bc",
+    "artifacts/module3_dress_precision_v2/subsets/mining.jsonl": "456af2a2f594c2d49ff6668f794af8e4815addf32482ced779cda6be2d772344",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/development.jsonl": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795",
+    "artifacts/module3_dress_precision_v2/subsets/image_confirmation.jsonl": "3cd352680116d7235e501f8318578a02b71270a93b2bc1112b2832afa385dca7",
+    "artifacts/module3_dress_precision_v2/subsets/group_confirmation.jsonl": "749e6e4ea766cbd1ccb9301803a8288b9946e9c1e333cd63ab63a7dbe2ea6b1f"
+  },
+  "selection_roles": [
+    "calibration",
+    "mining",
+    "development"
+  ],
+  "training_split": "train",
+  "cohort_isolation": {
+    "images": {
+      "train": 2048,
+      "calibration": 1024,
+      "mining": 3072,
+      "development": 500,
+      "formal": 5000,
+      "confirmation": 1000,
+      "image_confirmation": 2000,
+      "group_confirmation": 341
+    },
+    "image_id_and_bytes_disjoint": true,
+    "train_calibration_mining_groups_disjoint": true,
+    "cross_split_numeric_product_ids_not_used_for_global_group_claim": true
+  },
+  "automatic_adoption": false,
+  "forecast_targets": {
+    "false_positive_reduction": 0.25,
+    "dress_ap_gain_pp": 1.0
+  },
+  "prediction_gt_used": false
+}

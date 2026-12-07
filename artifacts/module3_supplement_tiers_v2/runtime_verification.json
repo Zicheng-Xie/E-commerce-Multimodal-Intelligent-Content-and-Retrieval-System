@@ -1,0 +1,46 @@
+{
+  "images": 3,
+  "records": [
+    {
+      "image_id": "train/075505",
+      "formal": 2,
+      "supplemental": 0,
+      "exact_predictions": true,
+      "gt_used": false,
+      "requested": 1,
+      "receipt_sha256": "918c20ee5cf9c4fb28051e1c78dddf29bd567141a7be879902b8ac5b2354d1c8"
+    },
+    {
+      "image_id": "train/085891",
+      "formal": 3,
+      "supplemental": 1,
+      "exact_predictions": true,
+      "gt_used": false,
+      "requested": 1,
+      "receipt_sha256": "daae16a1b9a7d71c7f48b4e23fbe237340979b9851e92f3ed5ef603b8a5ab661"
+    },
+    {
+      "image_id": "validation/002277",
+      "formal": 0,
+      "supplemental": 0,
+      "exact_predictions": true,
+      "gt_used": false,
+      "requested": 0,
+      "receipt_sha256": "d20ed5440a2d43cf0f0da88af2877aab9978e4df541cd36e4fb1e2305d8a1568"
+    }
+  ],
+  "command": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "scripts/module3_supplement_tiers_v2_predict.py",
+    "--config",
+    "configs/module3_supplement_tiers_v2_diagnostic.json",
+    "--output",
+    "artifacts/module3_supplement_tiers_v2/real_cli",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/train/image/075505.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/train/image/085891.jpg",
+    "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/002277.jpg"
+  ],
+  "config_sha256": "4c6c3ca2f36889569dfec36cda0cc180710f366edc2375084193890a263eddca",
+  "seconds": 25.19586887501646,
+  "current_default_sha256": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007"
+}

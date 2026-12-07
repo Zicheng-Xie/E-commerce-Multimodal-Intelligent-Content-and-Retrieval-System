@@ -1,0 +1,48 @@
+{
+  "capture_identity": "f01c800c2b6c8d00a367aa173f5f94abc4d46ca222b032d383290ee6850beb40",
+  "source_sha256": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_supplement_tiers_v2.py": "e458ee13364404fb927f6e3a3af378943ba7fccd12431ebaff8fe74239a41721",
+    "src/multimodal_ecommerce/dress_supplement_tiers_v2.py": "56564d486c848643cfcbb1ea7d887fcec001278f80d85f93f25e14911adeb185",
+    "scripts/module3_dress_supplement_tiers.py": "6131bb0ec646726dee0af3c062a5119dbc16d3c210a6eeaeb801d2d1d309eff4",
+    "src/multimodal_ecommerce/regression_metrics.py": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983"
+  },
+  "policies": {
+    "pen0_cut35": {
+      "penalty": 0.0,
+      "cutoff": 0.35
+    },
+    "pen0_cut50": {
+      "penalty": 0.0,
+      "cutoff": 0.5
+    },
+    "pen25_cut35": {
+      "penalty": 0.25,
+      "cutoff": 0.35
+    },
+    "pen25_cut50": {
+      "penalty": 0.25,
+      "cutoff": 0.5
+    }
+  },
+  "reference_v1": {
+    "high_confidence": 0.55,
+    "min_area_fraction": 0.0,
+    "max_independent_iou": null
+  },
+  "default_adoption": false,
+  "ranking_scores_changed": false,
+  "model_training_updates": 0,
+  "selection_roles": [
+    "calibration",
+    "mining",
+    "development"
+  ],
+  "regression_roles": [
+    "formal",
+    "confirmation"
+  ],
+  "fresh_confirmation_roles": [
+    "image_confirmation",
+    "group_confirmation"
+  ]
+}

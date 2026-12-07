@@ -1,0 +1,1106 @@
+{
+  "status": "train_only_diagnostic",
+  "train_images": 512,
+  "labeled_images": 482,
+  "geometry_columns": [
+    "dino_score",
+    "native_quality",
+    "phrase_0",
+    "phrase_1",
+    "phrase_2",
+    "phrase_3",
+    "phrase_4",
+    "phrase_5",
+    "phrase_6",
+    "phrase_7",
+    "phrase_8",
+    "phrase_9",
+    "box_x0",
+    "box_y0",
+    "box_x1",
+    "box_y1",
+    "box_area",
+    "box_log_aspect",
+    "mask_area",
+    "mask_box_fill",
+    "mask_outside_box",
+    "mask_extent_x",
+    "mask_extent_y",
+    "mask_centroid_x",
+    "mask_centroid_y",
+    "mask_edge_density",
+    "mask_image_border",
+    "mask_mean_r",
+    "mask_mean_g",
+    "mask_mean_b",
+    "mask_std_r",
+    "mask_std_g",
+    "mask_std_b",
+    "ring_mean_r",
+    "ring_mean_g",
+    "ring_mean_b"
+  ],
+  "visual_columns": [
+    "masked[0:512]",
+    "context[512:1024]"
+  ],
+  "visual_scaling": "multiply fold-standardized visual columns only",
+  "threshold_data": "five image-grouped train folds",
+  "development_predictions_read": false,
+  "source_hashes": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/artifacts/module3_dress_protected_fusion_diagnostic_v1/train_oof_diagnostic.py": "dc4d0fe818503f12ef2771245e2da28be4f4d17668a73ebe44935dc7d5cca97b",
+    "configs/module3_dress_protected_v1.json": "c2540d159a56469d5c50e874afc6c252306e43e237943d7f4677c34e0c05ba41",
+    "artifacts/module3_dress_protected_v1/protocol.json": "0fb9a73b4c6dcc27f797ed6862b3b26550d9f8074698acb66f32d26a95266f40",
+    "artifacts/module3_dress_protected_v1/training_receipt.json": "967687838b93ecf5b5d6c74a273e7af737c1d6cc3b722ddf2c87c2aaf4ecfe28",
+    "artifacts/module3_dress_class_v1/subsets/train.jsonl": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_visual_verifier.py": "d3e0322f73afe2acb03ba371193e926a48e90a1d6d227f89bd268c67d33a4cd6"
+  },
+  "per_image_feature_markers_digest": "8ecc3b09f056cab313f1304197bc06bc978ac187bdb847c6ee7e59111393091d",
+  "groups_identity": "de79f3a7975ef22f73ade7188b771135a040133a228aa83037575d44b5ccc5ab",
+  "results": {
+    "overall": {
+      "0.0": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.34375,
+          "best_eligible_accepted": 32,
+          "best_eligible_correct": 11,
+          "diagnostic_rank_ap": 0.2725463194402938
+        }
+      },
+      "0.03": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.3548387096774194,
+          "best_eligible_accepted": 31,
+          "best_eligible_correct": 11,
+          "diagnostic_rank_ap": 0.28017866158560967
+        }
+      },
+      "0.1": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.5,
+          "best_eligible_accepted": 14,
+          "best_eligible_correct": 7,
+          "diagnostic_rank_ap": 0.3356449480983648
+        }
+      },
+      "0.25": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.7857142857142857,
+          "best_eligible_accepted": 14,
+          "best_eligible_correct": 11,
+          "diagnostic_rank_ap": 0.5003481862694813
+        }
+      },
+      "0.33": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": 0.32269489765167236,
+            "accepted": 23,
+            "correct": 19,
+            "incorrect": 4,
+            "precision": 0.8260869565217391,
+            "recall": 0.2753623188405797,
+            "hard_negative_accepted": 2,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.0027397260273972603
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.8260869565217391,
+          "best_eligible_accepted": 23,
+          "best_eligible_correct": 19,
+          "diagnostic_rank_ap": 0.5394868459277116
+        }
+      },
+      "0.5": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": 0.3897037208080292,
+            "accepted": 21,
+            "correct": 17,
+            "incorrect": 4,
+            "precision": 0.8095238095238095,
+            "recall": 0.2463768115942029,
+            "hard_negative_accepted": 2,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.0027397260273972603
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.85,
+          "best_eligible_accepted": 20,
+          "best_eligible_correct": 17,
+          "diagnostic_rank_ap": 0.5746087990081514
+        }
+      },
+      "0.75": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": 0.45604437589645386,
+            "accepted": 25,
+            "correct": 20,
+            "incorrect": 5,
+            "precision": 0.8,
+            "recall": 0.2898550724637681,
+            "hard_negative_accepted": 4,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.005479452054794521
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.8260869565217391,
+          "best_eligible_accepted": 23,
+          "best_eligible_correct": 19,
+          "diagnostic_rank_ap": 0.5726011637768903
+        }
+      },
+      "1.0": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 96,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 1,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 2,
+              "heldout_images": 97,
+              "candidates": 201,
+              "positives": 14
+            },
+            {
+              "fold": 3,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 14
+            },
+            {
+              "fold": 4,
+              "heldout_images": 96,
+              "candidates": 200,
+              "positives": 13
+            }
+          ],
+          "train_images": 482,
+          "positives": 69,
+          "negatives": 934,
+          "ignored": 0,
+          "hard_negatives": 730,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": 0.5337600111961365,
+            "accepted": 25,
+            "correct": 20,
+            "incorrect": 5,
+            "precision": 0.8,
+            "recall": 0.2898550724637681,
+            "hard_negative_accepted": 4,
+            "hard_negative_total": 730,
+            "hard_negative_fpr": 0.005479452054794521
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.8,
+          "best_eligible_accepted": 25,
+          "best_eligible_correct": 20,
+          "diagnostic_rank_ap": 0.5613202795682029
+        }
+      }
+    },
+    "incremental": {
+      "0.0": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.4444444444444444,
+          "best_eligible_accepted": 18,
+          "best_eligible_correct": 8,
+          "diagnostic_rank_ap": 0.336787288428069
+        }
+      },
+      "0.03": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.4444444444444444,
+          "best_eligible_accepted": 18,
+          "best_eligible_correct": 8,
+          "diagnostic_rank_ap": 0.3411060229450836
+        }
+      },
+      "0.1": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.5,
+          "best_eligible_accepted": 10,
+          "best_eligible_correct": 5,
+          "diagnostic_rank_ap": 0.37318477674093165
+        }
+      },
+      "0.25": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.6,
+          "best_eligible_accepted": 10,
+          "best_eligible_correct": 6,
+          "diagnostic_rank_ap": 0.44860649162607696
+        }
+      },
+      "0.33": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.6666666666666666,
+          "best_eligible_accepted": 9,
+          "best_eligible_correct": 6,
+          "diagnostic_rank_ap": 0.4717917558436564
+        }
+      },
+      "0.5": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.7777777777777778,
+          "best_eligible_accepted": 9,
+          "best_eligible_correct": 7,
+          "diagnostic_rank_ap": 0.5054120787780599
+        }
+      },
+      "0.75": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.75,
+          "best_eligible_accepted": 8,
+          "best_eligible_correct": 6,
+          "diagnostic_rank_ap": 0.5200675685912027
+        }
+      },
+      "1.0": {
+        "calibration": {
+          "method": "regularized_logistic_grouped_train_oof",
+          "seed": 42,
+          "folds": [
+            {
+              "fold": 0,
+              "heldout_images": 85,
+              "candidates": 156,
+              "positives": 6
+            },
+            {
+              "fold": 1,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 6
+            },
+            {
+              "fold": 2,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 3,
+              "heldout_images": 85,
+              "candidates": 155,
+              "positives": 5
+            },
+            {
+              "fold": 4,
+              "heldout_images": 86,
+              "candidates": 155,
+              "positives": 5
+            }
+          ],
+          "train_images": 427,
+          "positives": 27,
+          "negatives": 749,
+          "ignored": 227,
+          "hard_negatives": 597,
+          "l2": 0.03,
+          "hard_negative_weight": 2.0,
+          "min_precision": 0.8,
+          "min_accepts": 8,
+          "max_hard_negative_fpr": null,
+          "operating_point": {
+            "threshold": null,
+            "accepted": 0,
+            "correct": 0,
+            "incorrect": 0,
+            "precision": null,
+            "recall": 0.0,
+            "hard_negative_accepted": 0,
+            "hard_negative_total": 597,
+            "hard_negative_fpr": 0.0
+          }
+        },
+        "diagnostics": {
+          "best_eligible_precision": 0.75,
+          "best_eligible_accepted": 8,
+          "best_eligible_correct": 6,
+          "diagnostic_rank_ap": 0.48622300894962805
+        }
+      }
+    }
+  }
+}

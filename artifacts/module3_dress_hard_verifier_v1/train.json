@@ -1,0 +1,17 @@
+{
+  "role": "train",
+  "images": 2048,
+  "workers": 3,
+  "run_wall_seconds": 3829.058179875021,
+  "summed_image_seconds": 11418.18967218569,
+  "calls": {
+    "dino": 1536,
+    "sam_encode": 1534,
+    "sam_decode": 1696,
+    "lora_decode": 326
+  },
+  "fresh_images": 1536,
+  "exact": null,
+  "max_worker_rss": 11432394752,
+  "receipts_sha256": "751620e5e48fdf4288215792d8c5756bf58beef935947b6f67280b7dfac66e70"
+}

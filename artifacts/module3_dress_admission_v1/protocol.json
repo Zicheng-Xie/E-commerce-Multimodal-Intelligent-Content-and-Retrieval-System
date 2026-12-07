@@ -1,0 +1,37 @@
+{
+  "stage": 2,
+  "equal_weight": 0.5,
+  "minimum_total_precision": 0.8,
+  "cutoffs": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3
+  ],
+  "methods": [
+    "weighted",
+    "weighted_with_geometry"
+  ],
+  "ground_truth_for_inference": false,
+  "baseline": "frozen_stage_1_margin",
+  "upstream": "current_containment",
+  "evidence": {
+    "scripts/module3_dress_admission.py": "5e9c359abc579a24e53661922e74b4094d8883d2f3eccf871fb24c8bb482ba52",
+    "scripts/module3_dress_admission_capture.py": "7f4858f90c94dc0047b945e9651d3c670b7073b5d90bb74cd8e7c5f9f18f9b0e",
+    "scripts/module3_dress_admission_confirmation.py": "40da613f3c92e327e4cdd7bc7d77d84902a2dc82898e77d1aa0030ef5db1c693",
+    "scripts/module3_dress_admission_isolate.py": "aa6347caf7550d9eae4e0605f6da8ec3b4358e41ac7f050c234cc187979c7385",
+    "src/multimodal_ecommerce/dress_admission.py": "4ce8ac4e0721b2895c29700d731c704f317de4ac4776f0f2033fe635c2667d7e",
+    "src/multimodal_ecommerce/dress_admission_confirmation.py": "507deed80a59a5e19b2a00e6305b83f7b1ceba29683bd8a92d973171c9669d62",
+    "src/multimodal_ecommerce/dress_admission_evaluation.py": "e376a1cb3874ecd39f3076df963fb133d295014058f2dbb66d7ee6119a13a9af",
+    "src/multimodal_ecommerce/dress_admission_study.py": "9e6839693e9f2a5b63d729242fc30d2168e16bf2b473b9e635ffc849ca198bf1",
+    "artifacts/module3_dress_rank_v1/result.json": "ca658a125747abd0ca9c5d007c80e9052be47372da78fc6c00eeb4ed187374d1",
+    "artifacts/module3_dress_rank_v1/decision.json": "7f22d428f53b7e5a0fb3b7264a2b12bbb2c48b00a2dd6360c76bb629cff2faa3",
+    "artifacts/module3_dress_rank_v1/subsets/calibration.jsonl": "f2eb6f516e14ed69fe6008f1b0388bfa5d81872d41a5f516702b627359d8a890",
+    "configs/module3_selected_guard.json": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+    "artifacts/module3_dress_admission_v1/inputs/calibration/summary.json": "58640bd22df1cb6a3f0704fd50cf009598cf4a175a4809507821f160ea44edc0",
+    "artifacts/module3_dress_admission_v1/subsets/confirmation_manifest.json": "12d4849a229ac863b55a52eba0709afc3f9ce6f5421c90b84bbbf6c8b096c6df",
+    "artifacts/module3_dress_admission_v1/subsets/confirmation.jsonl": "08ec4beb7e7990ef09020832f03d47a209ffbfda41da4b5fcf394c175fc17c7f"
+  }
+}

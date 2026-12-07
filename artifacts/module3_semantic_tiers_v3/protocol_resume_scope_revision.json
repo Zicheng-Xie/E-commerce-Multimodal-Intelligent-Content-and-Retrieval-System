@@ -1,0 +1,16 @@
+{
+  "reason": "Restoration-only scope of teacher evidence; model inputs, labels, policies and evaluation math unchanged",
+  "previous_protocol_sha256": "f9e91e68e80ab0bad842dd37fa8f572592f9975b63c181cc211ffa057d533564",
+  "current_protocol_sha256": "d2b206841e7510929f8c8169ee3314b900de6197d29155db734d5348f57b5743",
+  "changed_sources": [
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_tiers_v3.py"
+  ],
+  "initial_teacher_regions": 17,
+  "expanded_teacher_regions": 532,
+  "completed_results_sha256": {
+    "calibration.json": "872ee61c2c4fef4b44aa5e749930342987c55965252b2af372376bd323353571",
+    "calibration_expanded.json": "5ae1ba007174915ad168063dcbea2f9796b5c23da925655c32525f493754b9b8"
+  },
+  "completed_results_unchanged": true,
+  "no_new_teacher_inference": true
+}

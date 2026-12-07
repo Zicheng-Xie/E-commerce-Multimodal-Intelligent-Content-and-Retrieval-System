@@ -1,0 +1,28 @@
+{
+  "identity": "2b8511f5ef506210b2209c13f1a6a4a91e1bcfb1aa3f2864b0ede4d9af96b009",
+  "winner": "containment",
+  "selected": {
+    "contain": true,
+    "whole": false,
+    "prompt": null,
+    "edge": false
+  },
+  "evidence": {
+    "artifacts/module3_dress_guard_v1/evaluation/development/metrics.json": "35aa1d24e524bab0917ece9b5467a2cb869544ab933052a88d9b5d09f907b86c",
+    "artifacts/module3_dress_guard_v1/evaluation/development/summary.json": "1de4d038199eff677b4dedc35563774334cb2bbef43e4e5e8303772032376e83",
+    "artifacts/module3_dress_guard_v1/evaluation/development/gates.json": "3965ee51102fcc2a7ab51184c7b4e04838a084caf1f462bf124d9b9b8965d614",
+    "artifacts/module3_dress_guard_v1/evaluation/development/additions.json": "d661039274dca7951dc286f660c09271f70f289f292d5aee30a5a922e9d9a9f2",
+    "artifacts/module3_dress_guard_v1/evaluation/development/containment_removed.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "artifacts/module3_dress_guard_v1/evaluation/development/branches.json": "998a75ea6fa42df1bbf484fff9f9aea170cba4df2d6afbde933d340c519be862",
+    "artifacts/module3_dress_guard_v1/training.json": "29edc3d1884053d673121bc5aa4646340adb21250a774c9317109196e52b94c4",
+    "artifacts/module3_dress_guard_v1/whole_verifier.npz": "672e643ef7e4f18027bf10bfd01b2ab380ff12e6cf4823759ed471c02aa909ac",
+    "artifacts/module3_dress_guard_edges_v1/result.json": "44a9dd92741bae9141688f05cafe68d2388fcdbbca43c2c8fea6f1586ab943c9",
+    "artifacts/module3_dress_guard_prompts_v1/protocol.json": "fd2b002faffdcb8420146bbedb91822d6abf430362b961b6d79317ac4675818e",
+    "artifacts/module3_dress_guard_prompts_v1/execution.json": "d36da965a50a038c89446cbfcebf1225e1fcb1183da7aa39b2d835ce4cacb4ae"
+  },
+  "ranked_variants": [
+    "containment"
+  ],
+  "confirmation_used": false,
+  "test_used": false
+}

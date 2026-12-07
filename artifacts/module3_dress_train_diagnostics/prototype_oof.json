@@ -1,0 +1,384 @@
+{
+  "role": "train_only",
+  "images": 512,
+  "evaluated_rows": [
+    {
+      "target": "overall",
+      "view": "mask",
+      "k": 1,
+      "best_over_8": {
+        "precision": 0.25,
+        "accepted": 8,
+        "correct": 2
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "mask",
+      "k": 3,
+      "best_over_8": {
+        "precision": 0.35294117647058826,
+        "accepted": 17,
+        "correct": 6
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "mask",
+      "k": 5,
+      "best_over_8": {
+        "precision": 0.2898550724637681,
+        "accepted": 69,
+        "correct": 20
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "context",
+      "k": 1,
+      "best_over_8": {
+        "precision": 0.4666666666666667,
+        "accepted": 15,
+        "correct": 7
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "context",
+      "k": 3,
+      "best_over_8": {
+        "precision": 0.6363636363636364,
+        "accepted": 11,
+        "correct": 7
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "context",
+      "k": 5,
+      "best_over_8": {
+        "precision": 0.7,
+        "accepted": 10,
+        "correct": 7
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "mean",
+      "k": 1,
+      "best_over_8": {
+        "precision": 0.4,
+        "accepted": 15,
+        "correct": 6
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "mean",
+      "k": 3,
+      "best_over_8": {
+        "precision": 0.625,
+        "accepted": 8,
+        "correct": 5
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "overall",
+      "view": "mean",
+      "k": 5,
+      "best_over_8": {
+        "precision": 0.7,
+        "accepted": 10,
+        "correct": 7
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "mask",
+      "k": 1,
+      "best_over_8": {
+        "precision": 0.125,
+        "accepted": 24,
+        "correct": 3
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "mask",
+      "k": 3,
+      "best_over_8": {
+        "precision": 0.36363636363636365,
+        "accepted": 11,
+        "correct": 4
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "mask",
+      "k": 5,
+      "best_over_8": {
+        "precision": 0.375,
+        "accepted": 8,
+        "correct": 3
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "context",
+      "k": 1,
+      "best_over_8": {
+        "precision": 0.3333333333333333,
+        "accepted": 15,
+        "correct": 5
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "context",
+      "k": 3,
+      "best_over_8": {
+        "precision": 0.5555555555555556,
+        "accepted": 9,
+        "correct": 5
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "context",
+      "k": 5,
+      "best_over_8": {
+        "precision": 0.5,
+        "accepted": 8,
+        "correct": 4
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "mean",
+      "k": 1,
+      "best_over_8": {
+        "precision": 0.2545454545454545,
+        "accepted": 55,
+        "correct": 14
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "mean",
+      "k": 3,
+      "best_over_8": {
+        "precision": 0.3076923076923077,
+        "accepted": 26,
+        "correct": 8
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    },
+    {
+      "target": "incremental",
+      "view": "mean",
+      "k": 5,
+      "best_over_8": {
+        "precision": 0.3333333333333333,
+        "accepted": 21,
+        "correct": 7
+      },
+      "calibration": {
+        "threshold": null,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "precision": null,
+        "recall": 0.0,
+        "hard_negative_accepted": 0,
+        "hard_negative_total": 0,
+        "hard_negative_fpr": null
+      }
+    }
+  ]
+}

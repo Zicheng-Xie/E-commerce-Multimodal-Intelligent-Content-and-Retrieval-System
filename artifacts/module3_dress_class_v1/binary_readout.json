@@ -1,0 +1,268 @@
+{
+  "images": 500,
+  "scope": "binary arm readout, frozen selection after all prompt arms",
+  "results": {
+    "(42, 0.85)": {
+      "metrics": {
+        "1": {
+          "ap": 0.45148616779274686,
+          "ap50": 0.659160716105968,
+          "ap75": 0.49007222508168036
+        },
+        "2": {
+          "ap": 0.45343752561951883,
+          "ap50": 0.7076330475331392,
+          "ap75": 0.4609677284119336
+        },
+        "3": {
+          "ap": 0.4013177443279859,
+          "ap50": 0.5508347701009438,
+          "ap75": 0.4625464601132146
+        }
+      },
+      "counts": {
+        "gt": 140,
+        "reverse_geometric": 194,
+        "whole_dress_wrong_class": 51,
+        "no_correct_mask50": 21,
+        "whole_wrong_without_correct": 18,
+        "correct_class_box75_mask_under75": 11,
+        "correct_candidate_present": 119,
+        "split_geometric_candidate": 14,
+        "same_class_box_mask_low": 4,
+        "no_covering_box50": 1,
+        "linked_original_wrong_mask_recovered": 10,
+        "lost_targets": 0,
+        "incorrect_or_ambiguous_dress": 56,
+        "whole_wrong_class_recovered": 10,
+        "correct_dress": 28,
+        "redundant_dress": 1
+      },
+      "gate": {
+        "passed": false,
+        "deltas": {
+          "1": {
+            "ap": -0.019231907500301904,
+            "ap50": -0.03287471882178461,
+            "ap75": -0.022907405761069644
+          },
+          "2": {
+            "ap": -0.027151820448725883,
+            "ap50": -0.044816403916453695,
+            "ap75": -0.031986722377973065
+          },
+          "3": {
+            "ap": 0.018826335533108918,
+            "ap50": 0.03301146220799267,
+            "ap75": 0.029215683621199418
+          }
+        },
+        "checks": {
+          "dress_ap": true,
+          "dress_ap50": true,
+          "dress_ap75": true,
+          "protected_ap50": false,
+          "protected_ap_and_ap75": false,
+          "fewer_unresolved_whole_wrong_targets": true,
+          "more_correct_repairs_than_false_changes": false
+        }
+      }
+    },
+    "(42, 0.95)": {
+      "metrics": {
+        "1": {
+          "ap": 0.4590921990945443,
+          "ap50": 0.6724169754673945,
+          "ap75": 0.4960509807264906
+        },
+        "2": {
+          "ap": 0.4625861923480675,
+          "ap50": 0.7217100518216948,
+          "ap75": 0.46835842337026223
+        },
+        "3": {
+          "ap": 0.3943388339905324,
+          "ap50": 0.5393813154630103,
+          "ap75": 0.45362247736760364
+        }
+      },
+      "counts": {
+        "gt": 140,
+        "reverse_geometric": 188,
+        "whole_dress_wrong_class": 64,
+        "no_correct_mask50": 25,
+        "whole_wrong_without_correct": 22,
+        "correct_class_box75_mask_under75": 11,
+        "correct_candidate_present": 115,
+        "split_geometric_candidate": 19,
+        "same_class_box_mask_low": 3,
+        "no_covering_box50": 1,
+        "linked_original_wrong_mask_recovered": 6,
+        "lost_targets": 0,
+        "incorrect_or_ambiguous_dress": 32,
+        "correct_dress": 16,
+        "whole_wrong_class_recovered": 6
+      },
+      "gate": {
+        "passed": false,
+        "deltas": {
+          "1": {
+            "ap": -0.01162587619850447,
+            "ap50": -0.019618459460358117,
+            "ap75": -0.01692865011625938
+          },
+          "2": {
+            "ap": -0.01800315372017719,
+            "ap50": -0.030739399627898067,
+            "ap75": -0.02459602741964445
+          },
+          "3": {
+            "ap": 0.011847425195655403,
+            "ap50": 0.0215580075700591,
+            "ap75": 0.02029170087558846
+          }
+        },
+        "checks": {
+          "dress_ap": true,
+          "dress_ap50": true,
+          "dress_ap75": true,
+          "protected_ap50": false,
+          "protected_ap_and_ap75": false,
+          "fewer_unresolved_whole_wrong_targets": true,
+          "more_correct_repairs_than_false_changes": false
+        }
+      }
+    },
+    "(7, 0.85)": {
+      "metrics": {
+        "1": {
+          "ap": 0.4532743250428538,
+          "ap50": 0.6596500220599615,
+          "ap75": 0.4916629135440357
+        },
+        "2": {
+          "ap": 0.453738537943069,
+          "ap50": 0.7073898646170182,
+          "ap75": 0.4613472046815275
+        },
+        "3": {
+          "ap": 0.4097171725507132,
+          "ap50": 0.5601642299270202,
+          "ap75": 0.4751648844304774
+        }
+      },
+      "counts": {
+        "gt": 140,
+        "reverse_geometric": 192,
+        "whole_dress_wrong_class": 50,
+        "no_correct_mask50": 19,
+        "whole_wrong_without_correct": 16,
+        "correct_class_box75_mask_under75": 10,
+        "correct_candidate_present": 121,
+        "split_geometric_candidate": 14,
+        "same_class_box_mask_low": 5,
+        "no_covering_box50": 1,
+        "linked_original_wrong_mask_recovered": 12,
+        "lost_targets": 0,
+        "incorrect_or_ambiguous_dress": 55,
+        "whole_wrong_class_recovered": 12,
+        "correct_dress": 29,
+        "redundant_dress": 1
+      },
+      "gate": {
+        "passed": false,
+        "deltas": {
+          "1": {
+            "ap": -0.017443750250194956,
+            "ap50": -0.032385412867791175,
+            "ap75": -0.021316717298714316
+          },
+          "2": {
+            "ap": -0.026850808125175707,
+            "ap50": -0.045059586832574605,
+            "ap75": -0.03160724610837917
+          },
+          "3": {
+            "ap": 0.02722576375583624,
+            "ap50": 0.04234092203406903,
+            "ap75": 0.041834107938462206
+          }
+        },
+        "checks": {
+          "dress_ap": true,
+          "dress_ap50": true,
+          "dress_ap75": true,
+          "protected_ap50": false,
+          "protected_ap_and_ap75": false,
+          "fewer_unresolved_whole_wrong_targets": true,
+          "more_correct_repairs_than_false_changes": false
+        }
+      }
+    },
+    "(7, 0.95)": {
+      "metrics": {
+        "1": {
+          "ap": 0.4625759470381582,
+          "ap50": 0.6785513757927266,
+          "ap75": 0.502073226888475
+        },
+        "2": {
+          "ap": 0.46350214764804976,
+          "ap50": 0.7237502520887743,
+          "ap75": 0.4688680697943242
+        },
+        "3": {
+          "ap": 0.395589551199205,
+          "ap50": 0.5384976009720784,
+          "ap75": 0.454127433048106
+        }
+      },
+      "counts": {
+        "gt": 140,
+        "reverse_geometric": 187,
+        "whole_dress_wrong_class": 64,
+        "no_correct_mask50": 24,
+        "whole_wrong_without_correct": 21,
+        "correct_class_box75_mask_under75": 10,
+        "correct_candidate_present": 116,
+        "split_geometric_candidate": 15,
+        "same_class_box_mask_low": 5,
+        "no_covering_box50": 1,
+        "linked_original_wrong_mask_recovered": 7,
+        "lost_targets": 0,
+        "incorrect_or_ambiguous_dress": 33,
+        "correct_dress": 16,
+        "whole_wrong_class_recovered": 7
+      },
+      "gate": {
+        "passed": false,
+        "deltas": {
+          "1": {
+            "ap": -0.00814212825489058,
+            "ap50": -0.013484059135026039,
+            "ap75": -0.010906403954275001
+          },
+          "2": {
+            "ap": -0.01708719842019496,
+            "ap50": -0.02869919936081855,
+            "ap75": -0.024086380995582468
+          },
+          "3": {
+            "ap": 0.01309814240432805,
+            "ap50": 0.02067429307912727,
+            "ap75": 0.02079665655609081
+          }
+        },
+        "checks": {
+          "dress_ap": true,
+          "dress_ap50": true,
+          "dress_ap75": true,
+          "protected_ap50": false,
+          "protected_ap_and_ap75": false,
+          "fewer_unresolved_whole_wrong_targets": true,
+          "more_correct_repairs_than_false_changes": false
+        }
+      }
+    }
+  }
+}

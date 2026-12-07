@@ -1,0 +1,22 @@
+{
+  "selected_candidate": "free_a4_b5_t0_cap2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": false,
+    "cap": 2
+  },
+  "teacher_model": "qwen3.5:9b-q8_0",
+  "automatic_adoption": false,
+  "seed_check": {
+    "required": false,
+    "passed": true
+  },
+  "baseline_release": "configs/module3_selected_hard_verifier.json",
+  "evidence": {
+    "selection.json": "e4a95c8bc1878439e086c53c08170a36a4cdb77379228833e942cf8566a6f05b",
+    "decision.json": "a64b9873a33a19f335c8ff023bad66bd6a2def4c9b30ac0120270dac05ebdc61"
+  }
+}

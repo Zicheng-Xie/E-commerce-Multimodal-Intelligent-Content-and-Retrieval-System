@@ -1,19 +1,21 @@
 # 模块三技术架构与运行逻辑
 
-<!-- quality-rendered-overview:begin -->
-## 当前v4中文架构总图
+当前架构在双核验、单向去重与条件 LoRA 后，使用难例加权核验器以 0.50 追加连衣裙实例，作为本阶段定稿。新增可显式调用的补报分级分支，配有面积和独立上下装重叠检查、正式与低置信双出口。中文逻辑图、工程结构图及完整回归结论见[补报分级与主线收尾](module3_supplement_tiers.md)。主线入口见[模块三当前主线](module3_mainline.md)，以下保留各父阶段架构。
 
-![已采用v4的当前主线与采用依据](../artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
+<!-- quality-rendered-overview:begin -->
+## 历史 v4 中文架构总图
+
+![历史 v4 推理主线与采用依据](../artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.png)
 
 [可编辑SVG](../artifacts/module3_quality_adoption_v4/figures/module3_quality_mainline.svg)。原自动条件未通过的记录保留；本次按用户接受三项共同小幅提高采用。仅更新连衣裙评分，mask、框、类别和上装下装保持原样。
 <!-- quality-rendered-overview:end -->
 
-更新：2026-11-28。当前默认为schema v4的HQ-only＋上装/下装MLP16＋连衣裙十阈值质量分档线性评分，配置`configs/module3_selected_v4.json`。D2纠错未启用；框、mask、类别与候选集合保持原样。完整6012图真实推理与500/5000图条件检查已完成，详见[当前结果](module3_status.md)。
+2026-11-28 采用 schema v4 的 HQ-only、上装／下装 MLP16 和连衣裙十阈值质量分档线性评分，配置为 `configs/module3_selected_v4.json`。完整 6012 图真实推理与 500／5000 图条件检查见对应进度记录。[模块三进度](module3_status.md)
 
 ## 总体架构
 
 <!-- dress-current-default-graph:begin -->
-### 当前默认v4：三类评分、连衣裙质量分档
+### 历史 v4：三类评分与连衣裙质量分档
 
 ```mermaid
 flowchart LR

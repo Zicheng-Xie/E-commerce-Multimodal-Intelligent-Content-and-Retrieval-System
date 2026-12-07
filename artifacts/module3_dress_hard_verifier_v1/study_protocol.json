@@ -1,0 +1,30 @@
+{
+  "capture_identity": "f21e91f059cd98a2c563bf06a6048c9d244a8a01953275c9fab5ba21637c3af2",
+  "source_hashes": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_dress_hard_verifier.py": "ad861e00d3d732b19bc9d8c87b1e01ea1be9db6ebd6fb71781e68b21f9b5700a",
+    "src/multimodal_ecommerce/dress_hard_verifier.py": "b0d5992609ff41ba0408859e150f03d6397480f24b712ced38c6c5a480c2dbb2"
+  },
+  "heads": [
+    "original",
+    "relations",
+    "weighted_hard"
+  ],
+  "add": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "veto": [
+    0.02,
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "min_total_precision": 0.8,
+  "release_on_pass": false,
+  "history_before_confirmation": true
+}

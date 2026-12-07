@@ -1,0 +1,23 @@
+{
+  "image_id": "validation/012489",
+  "candidate": "containment",
+  "smoke": {
+    "default_candidate": {
+      "predicts_exactly_as_sealed": true,
+      "predictions": 4,
+      "sha256": "85f76976e6bc6012f96ec470026caa31a03f9a12696b66bf1d501867b49f1e71"
+    },
+    "explicit_v4": {
+      "predicts_exactly_as_sealed": true,
+      "predictions": 4,
+      "sha256": "2e6d89e6e9c3ef8d23ce37409192e81b5a92a053226205c98ab46c0302f430a3"
+    }
+  },
+  "config_sha256": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+  "evidence_sha256": {
+    "artifacts/module3_dress_guard_v1/result.json": "d76b85f270d824c9d4df9ef40ec05676ba0d1e1e621794b4ee8ee21cd3ced7e2",
+    "artifacts/module3_dress_guard_v1/evaluation/development/metrics.json": "35aa1d24e524bab0917ece9b5467a2cb869544ab933052a88d9b5d09f907b86c",
+    "artifacts/module3_dress_guard_v1/evaluation/formal/seal.json": "9e0cd93c37f2e4a57567476c7230f4ad22c339429e19c0ef885573039239675a",
+    "artifacts/module3_dress_guard_v1/evaluation/confirmation/seal.json": "09ce7a810cf0f728dddbdd371d674452242cc663510fb61d36c06460bb1e0918"
+  }
+}

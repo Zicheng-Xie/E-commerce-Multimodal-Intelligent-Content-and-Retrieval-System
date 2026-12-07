@@ -1,0 +1,18 @@
+{
+  "winner": null,
+  "selected_policy": null,
+  "eligible": [],
+  "diagnostic_ranking": [
+    "pen25_cut50",
+    "pen0_cut35",
+    "pen0_cut50",
+    "pen25_cut35"
+  ],
+  "status": "stopped_after_development",
+  "evidence": {
+    "calibration_decision.json": "9d0ca74cd05259dcff641e9ae4064b858fd4930a136c180bb4b6946996eb92b8",
+    "development.json": "a01120ead60e4abe26785c9d363f4900bc5e54c504ab9650fd773d9ba9ea8fdf"
+  },
+  "automatic_adoption": false,
+  "no_history_or_confirmation_when_no_winner": true
+}

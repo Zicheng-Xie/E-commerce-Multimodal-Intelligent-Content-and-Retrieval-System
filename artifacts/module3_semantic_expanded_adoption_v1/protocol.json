@@ -1,0 +1,38 @@
+{
+  "selected_candidate": "expanded_2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": true,
+    "cap": 2
+  },
+  "images": {
+    "calibration": 1024,
+    "mining": 3072,
+    "development": 500
+  },
+  "input_sha256": {
+    "configs/module3_selected_semantic_tiers.json": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+    "artifacts/module3_semantic_expanded_adoption_v1/user_decision.json": "03459265c54135c1f0ad6b55310c28c2f96ed37811a208f03d4670d6d4676c59",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_expanded_adoption.py": "8fd0c61f064acb9b84af6477619b13819b8bbdc0f3e233d6544c70c45c20cc6d",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_selected.py": "780d69ca0a21695250c9dafe2d6b4588c6925618ef52ba35bc7a3fc1256e92d7",
+    "artifacts/module3_semantic_tiers_v3/calibration_expanded.json": "5ae1ba007174915ad168063dcbea2f9796b5c23da925655c32525f493754b9b8",
+    "artifacts/module3_semantic_tiers_v3/calibration_expanded.replay.jsonl": "80292b7475453ccaa49d9d40174912b95d71fbd71dc102076580647ac681dc12",
+    "artifacts/module3_semantic_tiers_v3/catalog/calibration.json": "ea8b07c12578ecba90682a7ed0300394aa5157fd634b409cb36f2f8ff69708be",
+    "artifacts/module3_semantic_tiers_v3/calibration_features.json": "d333819363a2aa0fe157560d0ec1b969adbb251099aa93f773a9786dc9b97d0b",
+    "artifacts/module3_semantic_tiers_v3/mining_expanded.json": "913c3f095e2ad40a0e0b9852b230a6987d563968bd205fe22c302868a5f4b2cb",
+    "artifacts/module3_semantic_tiers_v3/mining_expanded.replay.jsonl": "cdbb627bb7c89e54d1cb8e9d1275a56dfe9611e45a1aed93a35053d5edcfaf26",
+    "artifacts/module3_semantic_tiers_v3/catalog/mining.json": "e25efe9f109cf20173ad99a2fe45e139fcf58ea1600e9d5bf04dad0d51cde551",
+    "artifacts/module3_semantic_tiers_v3/mining_features.json": "a4bb9e22aea0b2ef7c9cf392d8380a628a651344035bd7972929565645ddfca3",
+    "artifacts/module3_semantic_tiers_v3/development_expanded.json": "cd9a05ad5792119bb9e87672c3f3898542067b72861d6a7ec9755b19bc926513",
+    "artifacts/module3_semantic_tiers_v3/development_expanded.replay.jsonl": "20a0c1d015aa338613488f1f3ce401ff9d7a480d3170ad7847ddc4f2ad99316c",
+    "artifacts/module3_semantic_tiers_v3/catalog/development.json": "45a7de9c66ed79e8a7142195bd63ffa8dfdfb68d15137b373224c8f15e13cd6f",
+    "artifacts/module3_semantic_tiers_v3/development_features.json": "5756c58718e933a566c4acd2b41d9bc287a49ecb85c6ee8d24ec75f3fe434e76",
+    "artifacts/module3_semantic_tiers_v3/feature_protocol.json": "a84d0f90ab0238e10d8f3fcaf0cbcc63d4c5b2744a1647148c376c219b8d007e",
+    "artifacts/module3_semantic_tiers_v3/models/free.npz": "60b36881a9d28fd7d289f493761df82825dc33b8b2c36e4fd2e7328d496d06e7"
+  },
+  "replay_is_real_inference": false,
+  "prediction_gt_used": false
+}

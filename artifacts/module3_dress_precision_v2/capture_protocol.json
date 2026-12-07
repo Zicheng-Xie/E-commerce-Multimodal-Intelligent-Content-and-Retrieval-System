@@ -1,0 +1,23 @@
+{
+  "active_release_sha256": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+  "active_evidence": {
+    "configs/module3_selected_conditional_lora.json": "7b3731815a5e70749363266a7859aa6322e838f98a3186e25d82841cd91e645c",
+    "artifacts/module3_dress_hard_verifier_v1/followup_protocol.json": "954835d3e5dd48b291a8bc44848aaca775d3278b9c39911bf8ee48849df33712",
+    "artifacts/module3_dress_hard_verifier_v1/decision.json": "dd5c8f12032f6aaa6a4aecd5fc3cfea9e6c6bda4325371c6989cc19dc6357952",
+    "artifacts/module3_dress_hard_verifier_v1/capture_protocol.json": "2722606d4052cdbc68c893f9d914edd46ffd6f6b74cb04449dd223d939c4ac1c",
+    "artifacts/module3_dress_hard_verifier_v1/models/weighted_hard.npz": "06ce73c6b9c083be27a962124b760130224db42c94bb660d2896c06ac78ca5f9",
+    "artifacts/module3_dress_hard_verifier_v1/followup_formal_evaluation.json": "9f658a86ac62a80a598472dccff9be242adaa6cae7db1ffe89f24b7d13274e26",
+    "artifacts/module3_dress_hard_verifier_v1/formal.json": "6e4f315df78f24c73b23ab73374d7f4d66a4dc61d1affa08d585852c78079152",
+    "artifacts/module3_dress_hard_verifier_v1/followup_confirmation_evaluation.json": "2736a5748637930f37f1e396ed6971a5a9ec042116efb0170d2d236f7c8e5dff",
+    "artifacts/module3_dress_hard_verifier_v1/confirmation.json": "7e30390b3ba16b2553aa5a7c4e7bbab271b8cb7fc6b9b0b20c7c21670dac8231"
+  },
+  "manifests": "f68e2899124c9e1a286cc93273d5fcfbe4e05cd791eb3a8482620e60213690b9",
+  "source_sha256": {
+    "module3_dress_precision_capture.py": "45f5880e3a75193206ed41395208d1b835d7698e1d942ccc557d01c22d6bdf86",
+    "module3_dress_precision_data.py": "79bb9507664e32fd9434e9f00be1f26f1db75934f65f22d4bc5416351400d61b",
+    "module3_dress_hard_capture.py": "83a30741f57fcbc75e26caca26e4ee1f635d10c22cdae949b8113cf29cb3a1d0",
+    "module3_conditional_runtime.py": "cabf472386a331b2e0b23230a0fb84191c7d896c54a60836fa89889ca381d26e",
+    "module3_hard_runtime.py": "cfce351fa0b4a0e6754a72aaf50206575e52bbffea977536e9707b8493c225ab"
+  },
+  "gt_at_inference": false
+}

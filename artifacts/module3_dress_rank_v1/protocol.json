@@ -1,0 +1,20 @@
+{
+  "scope": "stage_1_retained_dress_supplement_scores",
+  "date": "2026-12-01",
+  "baseline": "module3_selected_guard:containment",
+  "apply_after": "frozen_acceptance_quota_and_deduplication",
+  "preserve": ["native_scores", "candidate_membership", "output_order", "classes", "boxes", "masks"],
+  "arms": {
+    "baseline": "current supplement score",
+    "margin": "mean of both threshold-relative confidence margins, added to the old score",
+    "platt": "regularized monotone calibration from supplement confidence to the native score scale"
+  },
+  "maximum_absolute_score_change": 0.10,
+  "calibration_target": "fraction of the ten standard mask IoU thresholds matched with frozen original ranks",
+  "calibration_minimum_per_source": {"rows": 8, "positive_mass": 1, "negative_mass": 1},
+  "images": {"development": 500, "calibration": 1000, "historical_replay": [5000, 1000], "independent_confirmation": 1000},
+  "gate": {"upper_lower_metrics_exact": true, "candidate_counts_exact": true, "recovery_exact": true, "dress_ap_strict_increase": true, "dress_ap50_ap75_nondecreasing": true},
+  "selection_order": ["dress_ap", "dress_ap75", "dress_ap50", "prefer_margin_on_exact_tie"],
+  "isolated": ["official_test", "stages_2_to_4"],
+  "adoption": "review_stage_1_results_before_changing_default"
+}

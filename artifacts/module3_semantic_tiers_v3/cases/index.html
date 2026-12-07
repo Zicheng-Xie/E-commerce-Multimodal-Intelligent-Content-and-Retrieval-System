@@ -1,0 +1,10 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>分级 V3 语义裁决案例</title>
+<style>body{font:16px/1.65 system-ui,sans-serif;color:#26364b;background:#f5f7fa;max-width:1440px;margin:28px auto;padding:0 18px}article{background:white;border:1px solid #dbe2eb;border-radius:10px;padding:18px;margin:24px 0}img{width:100%;height:auto}h2{font-size:21px}.tag{color:#8c5727;font-weight:600}</style>
+<h1>分级 V3 语义裁决案例</h1><p class="tag">入选实验方案，尚未并入主线 · free_a4_b5_t0_cap2</p>
+<p>原 500 张开发图。每类按图像 ID 与来源实例排序，轮流选择，最多每类 4 个、合计 12 个不同来源。绿色标注只参与离线核查，教师只见原图及预测区域。正式输出保留原生上下装，候选中文证据保持原文。</p>
+<p>“独有 GT 信用”沿用既有离线口径。候选须明确匹配连衣裙、mask IoU 至少为 0.5，且对应目标尚未被原生连衣裙或先处理的补报覆盖，每件 GT 最多记一条补报信用。“未获信用”也可能来自重复补报、已有目标的更佳掩码或匹配歧义，不能直接解释为视觉错类或错误轮廓；AP 的独立排序与匹配计算仍以完整评测为准。</p>
+<p>本页同时展示不同去向，案例不代表总体比例。模型前向调用为 0，来自冻结回放和真实裁决收据。</p><article><h2>未获独有 GT 信用的旧补报被降级</h2><p>validation/010902 · source 1</p><img src='false_hard_demoted_validation_010902_1.png' alt='未获独有 GT 信用的旧补报被降级'></article>
+<article><h2>未获独有 GT 信用的旧补报仍保留</h2><p>validation/000378 · source 2</p><img src='false_old_retained_validation_000378_2.png' alt='未获独有 GT 信用的旧补报仍保留'></article>
+<article><h2>未获独有 GT 信用的旧补报仍保留</h2><p>validation/007034 · source 0</p><img src='false_old_retained_validation_007034_0.png' alt='未获独有 GT 信用的旧补报仍保留'></article>
+<article><h2>未获独有 GT 信用的旧补报仍保留</h2><p>validation/013686 · source 2</p><img src='false_old_retained_validation_013686_2.png' alt='未获独有 GT 信用的旧补报仍保留'></article>
+<article><h2>未获独有 GT 信用的旧补报仍保留</h2><p>validation/027487 · source 1</p><img src='false_old_retained_validation_027487_1.png' alt='未获独有 GT 信用的旧补报仍保留'></article></html>

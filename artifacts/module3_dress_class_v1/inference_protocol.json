@@ -1,0 +1,145 @@
+{
+  "config": {
+    "baseline_release": "configs/module3_selected_v4.json",
+    "parent_study": "artifacts/module3_dress_quality_v2",
+    "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+    "counts": {
+      "train": 512,
+      "development": 500,
+      "formal": 5000
+    },
+    "prompts": {
+      "v4": "dress",
+      "one_piece": "one-piece dress",
+      "long_one_piece": "long one-piece dress"
+    },
+    "thresholds": [
+      0.85,
+      0.95
+    ],
+    "seeds": [
+      42,
+      7
+    ],
+    "epochs": 100,
+    "batch_size": 128,
+    "learning_rate": 0.003,
+    "weight_decay": 0.0001,
+    "minimum_per_class": 20,
+    "min_dress_gain": 0.005,
+    "max_protected_ap_drop": 0.005,
+    "workers": 2
+  },
+  "base": {
+    "schema_version": 1,
+    "device": "cpu",
+    "threads": 2,
+    "dino_path": ".cache/module3_grounded/dino",
+    "sam_path": ".cache/module3_grounded/hqsam_native",
+    "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+    "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+    "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+    "box_threshold": 0.25,
+    "text_threshold": 0.25,
+    "nms_threshold": 0.5,
+    "max_detections": 20,
+    "box_batch_size": 4,
+    "hq_token_only": false,
+    "multimask_output": false,
+    "formal_images": 5000,
+    "seed_tag": "module3-grounded-v1",
+    "test_used": false,
+    "sam_backend": "native",
+    "sam_source": "vendor/hq_sam",
+    "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+  },
+  "models": {
+    "dino": {
+      "repository": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "origin": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+      "transport": "https://hf-mirror.com",
+      "files": {
+        "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+        "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+      },
+      "published_lfs_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+    },
+    "sam": {
+      "repository": "https://github.com/SysCV/sam-hq",
+      "revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "weight_repository": "https://huggingface.co/lkeab/hq-sam",
+      "weight_revision": "09b02a333b37772133eff3997bdba997867374b7",
+      "published_lfs_sha256": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57",
+      "files": {
+        "sam_hq_vit_b.pth": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57"
+      },
+      "source_dir": "vendor/hq_sam",
+      "source_files": {
+        "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "segment_anything/__init__.py": "d5765077c2f040ced187f309717d5233b387ab98",
+        "segment_anything/automatic_mask_generator.py": "427ebebd831f848dfff219f695c45302228e449a",
+        "segment_anything/build_sam.py": "8de5898f6987c0da311179fcbad6df4567fd1f9e",
+        "segment_anything/build_sam_baseline.py": "b1d34d702821ef49dd451daa20bb3897e76357f2",
+        "segment_anything/modeling/__init__.py": "aa0a07c7f8b75a3d1882bd4e7a4a3bc83e9da51c",
+        "segment_anything/modeling/common.py": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+        "segment_anything/modeling/image_encoder.py": "7048651eb05d44bb427601be26963d6232ce812a",
+        "segment_anything/modeling/mask_decoder.py": "242ecb769555913252ee8d60cdc88af5d1cdfb16",
+        "segment_anything/modeling/mask_decoder_hq.py": "1e365e33a0a34290645309a7df69acb51636fd41",
+        "segment_anything/modeling/prompt_encoder.py": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+        "segment_anything/modeling/sam.py": "b928dfd40507b059908ef8676ac35b90779366ad",
+        "segment_anything/modeling/tiny_vit_sam.py": "65f04aa374599f6bb70fe69c81660df9d4e786e1",
+        "segment_anything/modeling/transformer.py": "28fafea52288603fea275f3a100790471825c34a",
+        "segment_anything/predictor.py": "31458fbe31d92947896a662c0664c2e83def44e1",
+        "segment_anything/utils/__init__.py": "5277f46157403e47fd830fc519144b97ef69d4ae",
+        "segment_anything/utils/amg.py": "be064071ef399fea96c673ad173689656c23534a",
+        "segment_anything/utils/onnx.py": "8013dc43d0373f1d84cd7ff7950822ff12b82a82",
+        "segment_anything/utils/transforms.py": "c08ba1e3db751f3a5483a003be38c69c2cf2df85"
+      }
+    }
+  },
+  "files": {
+    "configs/module3_dress_class_v1.json": "5eaa07af39bac4b1c8a7455c4e4853c4daec4541df9aa2c337723a20500a6cf3",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_class_inference.py": "4b13f359357ea9862742b6bd2384e938aeffd0d18e85c9521cfd9c0b645b29a3",
+    "configs/module3_selected_v4.json": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f",
+    "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl": "c31b7a7470765ba9c9cd50f0c6d1081ec13a344edca8eabdcaf381ffb6508c14",
+    "artifacts/module3_dress_quality_v2/subsets/train.jsonl": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6",
+    "artifacts/module3_dress_quality_v2/subsets/development.jsonl": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2",
+    "artifacts/module3_dress_quality_v2/subsets/formal.jsonl": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "artifacts/module3_quality_adoption_v4/user_acceptance.json": "7a18cc4a867a33c8fdf68d008438656e3873d8a2bad0fbbd0eba047d598ae3a3",
+    "configs/module3_selected_v3.json": "8d8cf54678cd631972b0687927eca7582c962f0932a9b196bee46270137aa973",
+    "src/multimodal_ecommerce/quality_adoption_release.py": "6837c436b71e73119cfdda45ef1e850c2acecac30f8127949259d3750526be7c",
+    "artifacts/module3_dress_quality_v2/decision.json": "0523a9aa69e67584531ce5ed8cdef81e219e065dddf3bf826c48562d6b7ce61f",
+    "artifacts/module3_dress_quality_v2/experiment_protocol.json": "e56c17a93270760debf4395a6a3528ac13c74bf4cd85a332752ad9c60d0f0b56",
+    "artifacts/module3_dress_quality_v2/inference_protocol.json": "3be4b8bdbe5f13e7af10547e7eb569c174822943bd303ea875c8c8b6d06875bf",
+    "artifacts/module3_dress_quality_v2/adoption.json": "63c0ca9c33b8076bfc60e854ecb6a6eaedb1255260e605ace92c19491cd34243",
+    "artifacts/module3_dress_quality_v2/completed.json": "7b779ed0c344fe849e8c03cc0a8529ae9c50cb72e10177f52a0a79e4f303f0ba",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/gate.json": "dc755acde83746dcef22ae27bd3f11379ae32074ace54385c38bf49be6cfa587",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/metrics.json": "9fd45bdfb4fdc52c578a31ad2086cf8005aa7ec5506c79108bc231bca7e7d8b4",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/geometry.json": "996e39c63acf545c7b1bbc8c3ddd7f9b0414c0a935debde53963d0448ef465e9",
+    "artifacts/module3_dress_quality_v2/evaluation/formal/run_receipt.json": "8a547cd312d5ed782d2ce73f709cd06728b805eab3d7f4e0bc62baa64332e16c",
+    "artifacts/module3_dress_quality_v2/test_receipt.json": "5118f94835d8ad2339422243153ada08d006288541d46c0e4fa325b663585884",
+    "artifacts/module3_dress_quality_v2/resume_receipt.json": "ae8be8c6050dcd447d0a92503076a45aa9a38683fca2a216af1f2567947cf7fc",
+    "artifacts/module3_dress_quality_v2/runtime_check.json": "be7856443c5fda3235325530e8efce5dfa36396a63c4f037d042b2f2707ca1a1",
+    "artifacts/module3_dress_quality_v2/checkpoints/G0_quality_42.pt": "a8a4bb260223dd689b83e6bead82ca7b04b6833c46f3272d84433b9fe43b4f38",
+    "src/multimodal_ecommerce/grounded_segmentation.py": "ff4633da2120bec7513889d2b5c215b25a501fe63fd6e0109a5a539dacbf4df1",
+    "src/multimodal_ecommerce/grounded_prompt.py": "7056d511c8b127de24b6b17764bc9bd5bab93d556b0175dcf862b3e83887c2a1",
+    "src/multimodal_ecommerce/dress_quality.py": "531bf9269a647e1edefedc3912d3b7df52fd78c763214cad728217c22114a349",
+    "src/multimodal_ecommerce/dress_inference.py": "dc0490f08f7d351974fafb95c2899fb33c070a5bb63d025705f715ba8f2895fd",
+    "src/multimodal_ecommerce/ap50_head.py": "8dbfea29f07cc2ac1b52cbf47b4145c1ae6ecc4b0f83c65c1fa048fdb30b650d",
+    "src/multimodal_ecommerce/segmentation.py": "c06505deb77341f3254b9b4b90e6a4586e4031c02f9d2628c6717342462e2649",
+    "src/multimodal_ecommerce/segmentation_release.py": "de81174de662315761ed6ee0dd9657aabbf34365f654bf6168d294b3e9e22308"
+  },
+  "manifests": {
+    "train": "artifacts/module3_dress_quality_v2/subsets/train.jsonl",
+    "development": "artifacts/module3_dress_quality_v2/subsets/development.jsonl",
+    "formal": "artifacts/module3_dress_quality_v2/subsets/formal.jsonl"
+  },
+  "created_unix": 1795969850.173244
+}

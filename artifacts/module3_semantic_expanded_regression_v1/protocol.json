@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "candidate": "expanded_2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": true,
+    "cap": 2
+  },
+  "cohorts": {
+    "formal": {
+      "images": 5000,
+      "teacher_regions": 2500,
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl",
+      "jobs_sha256": "0bb423fd83f65a55b4a7513a24a0510caddf065ab2b0df152cd5afa4941735a9"
+    },
+    "confirmation": {
+      "images": 1000,
+      "teacher_regions": 523,
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl",
+      "jobs_sha256": "b1f764ac098550fdb9f4afc3993fcfb3132d1b553d291ec29645995f78e2aa99"
+    }
+  },
+  "baseline": "same-image HARD add=0.50 parent",
+  "order": [
+    "formal",
+    "confirmation"
+  ],
+  "input_sha256": {
+    "configs/module3_selected_semantic_tiers.json": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_expanded_regression.py": "80000be17fcad06b1238f4fca56adcbbced088d3f37b937459065bee50fe58ab",
+    "configs/module3_selected_hard_verifier.json": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+    "artifacts/module3_semantic_tiers_v3/models/free.npz": "60b36881a9d28fd7d289f493761df82825dc33b8b2c36e4fd2e7328d496d06e7",
+    "artifacts/module3_semantic_tiers_v3/feature_protocol.json": "a84d0f90ab0238e10d8f3fcaf0cbcc63d4c5b2744a1647148c376c219b8d007e",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce",
+    "artifacts/module3_semantic_expanded_regression_v1/formal_jobs.json": "f8580162a94292f323c98cf88a08c7fe511e244179389a4c121ba0f648315354",
+    "artifacts/module3_semantic_tiers_v3/catalog/formal.json": "188c35804a793e75d946dfe3ce5978c3e21a2f1fe4a2b5869c13580b266e150e",
+    "artifacts/module3_semantic_tiers_v3/catalog/formal.jsonl": "226d9c7f4dc6103d86583b1a7e9cb475e0a91d3db2e1e2d59b79d09aa2de4529",
+    "artifacts/module3_semantic_tiers_v3/formal_features.json": "a9180bcb54157119c18694e894528d47d9918913c05def06fc01d58db52c50bb",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795",
+    "artifacts/module3_semantic_expanded_regression_v1/confirmation_jobs.json": "a7864c2827910eb9d27c7d3df7bf76ea3fca95e20590e46789a10fbe705d93c4",
+    "artifacts/module3_semantic_tiers_v3/catalog/confirmation.json": "316a6d1af60889d42cbc90fcc8035f649f8c982b54088ba1f690e434aa2ca22a",
+    "artifacts/module3_semantic_tiers_v3/catalog/confirmation.jsonl": "70fc26d2708159bb7fe4a8a91e287621c3c9f2df6218c2496eff15f401d6989b",
+    "artifacts/module3_semantic_tiers_v3/confirmation_features.json": "6d83d7dc545df55514bd8329caf4debde56f6f7797a8b9b0f3a52a1b6f7f0610"
+  },
+  "release_evidence_sha256": null,
+  "cache_policy": "reuse hash-validated geometry/features and identical teacher requests",
+  "missing_teacher_requests": "real local image-only inference, two fixed prompts",
+  "tuning_allowed": false,
+  "default_change_allowed": false,
+  "cohorts_are_previously_exposed": true,
+  "official_test_used": false
+}

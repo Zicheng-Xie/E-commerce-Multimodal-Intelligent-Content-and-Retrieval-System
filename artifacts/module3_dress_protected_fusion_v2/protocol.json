@@ -1,0 +1,48 @@
+{
+  "config": {
+    "prior_study": "artifacts/module3_dress_class_v1",
+    "baseline_release": "configs/module3_selected_v4.json",
+    "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+    "reference_study": "artifacts/module3_dress_protected_v1",
+    "reference_config": "configs/module3_dress_protected_v1.json",
+    "visual_backend": "laion_openclip",
+    "visual_checkpoint": ".cache/open_source_models/openclip-vit-b32-laion/1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "visual_weights": [
+      0.33,
+      0.5
+    ],
+    "workers": 3,
+    "max_supplements": 2,
+    "dress_dedup_iou": 0.5,
+    "min_dev_recoveries": 5,
+    "min_added_precision": 0.8,
+    "min_dress_ap_gain": 0.005,
+    "min_dress_ap50_gain": 0.005,
+    "calibration_precision": [
+      0.9,
+      0.8
+    ],
+    "calibration_min_accepts": 8,
+    "seed": 42,
+    "folds": 5
+  },
+  "upstream_identity": "8d6f940de963e1359e372b74cf830f4edb7a323f7706dc8db831cb94ca87c65c",
+  "visual_identity": "de79f3a7975ef22f73ade7188b771135a040133a228aa83037575d44b5ccc5ab",
+  "files": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_fusion_study.py": "13f5afab209d284906ea3074763f11f8daf20a35800e073e35e0f47fcbf6e7bc",
+    "configs/module3_dress_protected_fusion_v2.json": "9008c4c44de545d18353682b157eaeecf0f7dd98e255d46279409018320757e2",
+    "scripts/module3_dress_protected_fusion.py": "6f4a815b18f1d0fc6b092d551a992c11a2abdb5aa136ee79fd27798cba176315",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_fusion_runtime.py": "218fdcca84e561e1eefe8ba7e19021862ec49043c0b25899f98433bd808c4dd7",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_fusion_model.py": "dc9ace6fdd38f48e3e17eebb4f8cf4d9e95bec85a32c12200c42380f18da578f",
+    "artifacts/module3_dress_protected_v1/protocol.json": "0fb9a73b4c6dcc27f797ed6862b3b26550d9f8074698acb66f32d26a95266f40",
+    "artifacts/module3_dress_protected_v1/training_receipt.json": "967687838b93ecf5b5d6c74a273e7af737c1d6cc3b722ddf2c87c2aaf4ecfe28"
+  },
+  "feature_order": [
+    "v4_36_features",
+    "masked_512",
+    "context_512"
+  ],
+  "development_from_verified_prior_model_outputs": true,
+  "inference_uses_gt": false,
+  "device": "cpu"
+}

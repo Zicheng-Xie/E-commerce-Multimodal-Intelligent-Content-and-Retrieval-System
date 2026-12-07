@@ -1,0 +1,24 @@
+{
+  "activated_utc": "2026-12-04T02:04:36.222264+00:00",
+  "default_marker": "configs/module3_selected_semantic_tiers.json",
+  "sha256": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+  "selected_candidate": "expanded_2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": true,
+    "cap": 2
+  },
+  "basis": "explicit_user_acceptance",
+  "automatic_gate_passed": false,
+  "verification_status": "passed",
+  "previous_default": "configs/module3_selected_hard_verifier.json",
+  "github_upload": false,
+  "verification_completed_utc": "2026-12-04T02:19:59.050995+00:00",
+  "cached_replay_images": 4596,
+  "real_default_qa_images": 3,
+  "regression_tests_passed": 241,
+  "resume_real_model_calls_added": 0
+}

@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "role": "formal",
+  "images": 5000,
+  "selected_candidate": "free_a4_b5_t0_cap2",
+  "policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": false,
+    "cap": 2
+  },
+  "scope": "formal_5000_only",
+  "passed": false,
+  "checks": {
+    "protected_arrays_exact": true,
+    "protected_curves_exact": true,
+    "dress_metrics_retained": false,
+    "dress_any_improved": true,
+    "fewer_formal_false_positives": true,
+    "correct_supplements_preserved": false,
+    "supplement_precision_improved": true,
+    "complete_teacher_review": true
+  },
+  "trained_or_inferred_during_audit": false,
+  "default_changed": false,
+  "evidence": {
+    "formal.json": {
+      "path": "artifacts/module3_semantic_tiers_v3/formal.json",
+      "sha256": "2f6bbd41231f76d75c432eb852c448be92085f07e23126973ca3cd377651cf68"
+    },
+    "formal.replay.jsonl": {
+      "path": "artifacts/module3_semantic_tiers_v3/formal.replay.jsonl",
+      "sha256": "63fa162d450e7d5ec5fe9155af36c4610ef9ae8d23ecb148a737b468e999f9f6"
+    },
+    "frozen_candidate.json": {
+      "path": "artifacts/module3_semantic_tiers_v3/frozen_candidate.json",
+      "sha256": "c7320714d94f9f8df0e65906ecb18dcfb45b0adfbe38821f63f1641da7170812"
+    },
+    "catalog": {
+      "path": "artifacts/module3_semantic_tiers_v3/catalog/formal.jsonl",
+      "sha256": "226d9c7f4dc6103d86583b1a7e9cb475e0a91d3db2e1e2d59b79d09aa2de4529"
+    },
+    "frozen_gt_manifest": {
+      "path": "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl",
+      "sha256": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce"
+    }
+  },
+  "metrics": {
+    "上装": {
+      "baseline": {
+        "ap": 0.5215094607711923,
+        "ap50": 0.738080997714165,
+        "ap75": 0.5737016894782828
+      },
+      "candidate": {
+        "ap": 0.5215094607711923,
+        "ap50": 0.738080997714165,
+        "ap75": 0.5737016894782828
+      },
+      "delta_pp": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      }
+    },
+    "下装": {
+      "baseline": {
+        "ap": 0.4560278136789099,
+        "ap50": 0.7432877509010581,
+        "ap75": 0.4723807141766112
+      },
+      "candidate": {
+        "ap": 0.4560278136789099,
+        "ap50": 0.7432877509010581,
+        "ap75": 0.4723807141766112
+      },
+      "delta_pp": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      }
+    },
+    "连衣裙": {
+      "baseline": {
+        "ap": 0.4658317174414236,
+        "ap50": 0.6442455494177171,
+        "ap75": 0.543104072819767
+      },
+      "candidate": {
+        "ap": 0.4653859414170388,
+        "ap50": 0.6442147005432767,
+        "ap75": 0.5431150406803261
+      },
+      "delta_pp": {
+        "ap": -0.04457760243847808,
+        "ap50": -0.00308488744403812,
+        "ap75": 0.001096786055909682
+      }
+    }
+  },
+  "supplements": {
+    "baseline": {
+      "predicted": 162,
+      "correct": 103,
+      "false_positives": 59,
+      "lost_correct": 0,
+      "net_new_targets": 0,
+      "new_accepted": 0,
+      "new_correct": 0,
+      "removed": 0,
+      "removed_false": 0,
+      "removed_correct": 0,
+      "precision": 0.6358024691358025,
+      "new_precision": null
+    },
+    "candidate": {
+      "predicted": 148,
+      "correct": 100,
+      "false_positives": 48,
+      "lost_correct": 3,
+      "net_new_targets": 0,
+      "new_accepted": 0,
+      "new_correct": 0,
+      "removed": 14,
+      "removed_false": 11,
+      "removed_correct": 3,
+      "precision": 0.6756756756756757,
+      "new_precision": null
+    },
+    "decisions": {
+      "formal": 101,
+      "supplemental": 14
+    }
+  },
+  "lost_targets": [
+    {
+      "image_id": "validation/000244",
+      "native_index": 1,
+      "baseline_target": 1,
+      "native_label": 1,
+      "gt_category": "long sleeve dress",
+      "gt_category_id": 11,
+      "gt_annotation_sha256": "92a3a23d8e5a3b3e141e46be16c22bcd20c738e3bdd8098f8b457b1d33671fbc",
+      "gt_mask_iou": 0.9576461720404954,
+      "gt_mask_iou_verified_against_catalog": true,
+      "margin": -0.005934638902544975,
+      "margin_source": "immutable_formal_replay_decision",
+      "final_score": 0.3407633304595947,
+      "teacher_label": "non_dress",
+      "teacher_prompts": [
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2b67011f099cc751232542ad21b4709be76161024c4324cd9f398ca7255abc60/prompt_0.json",
+          "sha256": "625b6b76e7d6a95072b805cdb15c0a48d7443a52b0a18af82e060c47483b08a1",
+          "garment_type": "upper_garment",
+          "waist_connection": "uncertain",
+          "region_complete": "yes",
+          "evidence_cn": "标记区域完整覆盖了一件深色花纹长袖上衣，下摆位于腰部以下，未包含独立下装。"
+        },
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2b67011f099cc751232542ad21b4709be76161024c4324cd9f398ca7255abc60/prompt_1.json",
+          "sha256": "4fc6b2fd7cefc3fa766dfff81688b17e02cc3d1a1302206276290c877ba9c416",
+          "garment_type": "upper_garment",
+          "waist_connection": "uncertain",
+          "region_complete": "yes",
+          "evidence_cn": "目标区域完整覆盖了深色花纹上衣的躯干和袖子部分，下摆位于腰部以下。虽然轮廓线在腰部位置截断了与蓝色裤子的连接处，但根据可见结构判断，该衣物为独立的上装。"
+        }
+      ],
+      "decision": "supplemental",
+      "reason": "semantic_non_dress",
+      "review_sha256": "015d680c203d17900d5bfd342b8b1381d39fc6b8956f291511049bd68e058f8c",
+      "input_views": [
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2b67011f099cc751232542ad21b4709be76161024c4324cd9f398ca7255abc60/input_0.png",
+          "sha256": "f778d987d2e1ffcc2a76fd6857eafc45b65cdf08d12b77dc1486badd7627f92d",
+          "visual_reviewed": true
+        },
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2b67011f099cc751232542ad21b4709be76161024c4324cd9f398ca7255abc60/input_1.png",
+          "sha256": "b6cfa4585cc317362b4dc05e98e948a3859e771a45af3b8ed6fe19a38406761d",
+          "visual_reviewed": false
+        }
+      ],
+      "visual_observation": "轮廓包围整段深色碎花长袖衣物，从肩至大腿，牛仔裤在其下方露出。可见叠穿，画面未给出把目标衣物判为独立上装的确定证据。"
+    },
+    {
+      "image_id": "validation/001397",
+      "native_index": 0,
+      "baseline_target": 0,
+      "native_label": 1,
+      "gt_category": "long sleeve dress",
+      "gt_category_id": 11,
+      "gt_annotation_sha256": "e8e07cac21342f11252b37f265ccef9f3d02671fa64068378d1e09eee097571a",
+      "gt_mask_iou": 0.7419729544975612,
+      "gt_mask_iou_verified_against_catalog": true,
+      "margin": -0.021627044305205345,
+      "margin_source": "immutable_formal_replay_decision",
+      "final_score": 0.2742384076118469,
+      "teacher_label": "non_dress",
+      "teacher_prompts": [
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2355a892c522c96d52847942c8ff247565292e59d44ffafc716c1306ac034d35/prompt_0.json",
+          "sha256": "88fd22cfdba563bdc048bd08565dae72ad84b67fcbb9e4e265e8a44c8d7a5193",
+          "garment_type": "upper_garment",
+          "waist_connection": "uncertain",
+          "region_complete": "uncertain",
+          "evidence_cn": "图中仅显示人物上半身及衣物上部，无腰部或下摆可见，无法判断是否为一件式连衣裙。"
+        },
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2355a892c522c96d52847942c8ff247565292e59d44ffafc716c1306ac034d35/prompt_1.json",
+          "sha256": "1ddbc43f2446e24b127a5372766c8d6d6a027e621c7de83d8e2bf1d05a7f5869",
+          "garment_type": "upper_garment",
+          "waist_connection": "uncertain",
+          "region_complete": "uncertain",
+          "evidence_cn": "图中仅显示人物上半身及衣物胸部区域，可见白色长袖上衣带有黑色字母印花。目标轮廓未覆盖腰部及以下部分，无法判断该上衣是否为连衣裙或独立上衣，故腰部连接关系及区域完整性均判定为不确定。"
+        }
+      ],
+      "decision": "supplemental",
+      "reason": "semantic_non_dress",
+      "review_sha256": "334dbe1d0f501f48a0ec31d08f0be65b54bd7f3471e8ffe8e86413e4dd8e4444",
+      "input_views": [
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2355a892c522c96d52847942c8ff247565292e59d44ffafc716c1306ac034d35/input_0.png",
+          "sha256": "5c5cc9676fc4579033a358e2293b209fdda2febae9a0f3063280101e915f1a09",
+          "visual_reviewed": true
+        },
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/2355a892c522c96d52847942c8ff247565292e59d44ffafc716c1306ac034d35/input_1.png",
+          "sha256": "96ba534b33f2aa042634809153172871cc2e84a8627e72dfe159856e4789c4a1",
+          "visual_reviewed": false
+        }
+      ],
+      "visual_observation": "人物上半身特写，摄影画面在衣物中途裁断，腰线和下摆不可见。画面支持无法确认整件类型的描述。"
+    },
+    {
+      "image_id": "validation/029922",
+      "native_index": 1,
+      "baseline_target": 0,
+      "native_label": 1,
+      "gt_category": "long sleeve dress",
+      "gt_category_id": 11,
+      "gt_annotation_sha256": "4a83f0c87fe194af74cef87c57b5f49553c3d6c307a23e45de0ca0ba2ca0be8c",
+      "gt_mask_iou": 0.9316476157487588,
+      "gt_mask_iou_verified_against_catalog": true,
+      "margin": -0.009150314144790173,
+      "margin_source": "immutable_formal_replay_decision",
+      "final_score": 0.2149689495563507,
+      "teacher_label": "non_dress",
+      "teacher_prompts": [
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/a53a4b6912a5d2e96a135f1497a291075619014078565d598043ce14dd24d54b/prompt_0.json",
+          "sha256": "b7210bd1877c98e00a29a3f5a34ff5739243afb8650191c2dbfec304b3468af0",
+          "garment_type": "upper_garment",
+          "waist_connection": "uncertain",
+          "region_complete": "yes",
+          "evidence_cn": "标记区域为黑白条纹长袖上衣，轮廓完整覆盖可见部分；下摆处虽有白色布料垂落，但无法确认是同一件连衣裙的下摆还是独立下装，故腰部连接判定为不确定。"
+        },
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/a53a4b6912a5d2e96a135f1497a291075619014078565d598043ce14dd24d54b/prompt_1.json",
+          "sha256": "e66c96fcd70128e9036ae5aa8dc424b921794ab491ddc2d9b6f9a78137a0b06c",
+          "garment_type": "upper_garment",
+          "waist_connection": "uncertain",
+          "region_complete": "yes",
+          "evidence_cn": "目标区域完整覆盖了条纹上衣的可见部分（包括衣身、袖子和下摆），该衣物为独立的上装，与下方的白色裤子在视觉上属于分开的两件衣物。"
+        }
+      ],
+      "decision": "supplemental",
+      "reason": "semantic_non_dress",
+      "review_sha256": "859d8bebebbad03463e9638593935cc32e60ca5c7481a3d74f5a3599007c8526",
+      "input_views": [
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/a53a4b6912a5d2e96a135f1497a291075619014078565d598043ce14dd24d54b/input_0.png",
+          "sha256": "f9b461054bf19aae262dbfd58e60acbb03d77163a314d81e306bf058c6a81528",
+          "visual_reviewed": true
+        },
+        {
+          "path": "artifacts/module3_semantic_tiers_v3/teacher_calls/qwen3.5_9b-q8_0/a53a4b6912a5d2e96a135f1497a291075619014078565d598043ce14dd24d54b/input_1.png",
+          "sha256": "e74eda665f483ef9e03b6ec3246b9999a2390b8cfd047a4fba54d64c5197c050",
+          "visual_reviewed": false
+        }
+      ],
+      "visual_observation": "黑白条纹衣物延伸至大腿并有白色边缘，下方可见白色紧身下装。画面可见叠穿，白色边缘是否属同一件衣物难从这张图确定。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "role": "calibration",
+  "images": 1024,
+  "workers": 3,
+  "run_wall_seconds": 2497.0558223749977,
+  "summed_image_seconds": 7450.880306990643,
+  "calls": {
+    "dino": 1024,
+    "sam_encode": 1024,
+    "sam_decode": 1085,
+    "lora_decode": 191
+  },
+  "fresh_images": 1024,
+  "exact": null,
+  "max_worker_rss": 11386945536,
+  "receipts_sha256": "62778a75cd7dfbff34dd039546a1da4b8edb401cd2b341ae6a974d3049c42a1d"
+}

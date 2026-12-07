@@ -1,0 +1,852 @@
+{
+  "reviewer": "assistant_visual_review",
+  "method": "Use apparent hem relative to knee; uncertain, cropped and flat-lay cases stay unknown",
+  "source": "independent of model predictions",
+  "counts": {
+    "above_knee": 38,
+    "unknown": 83,
+    "at_or_below_knee": 19
+  },
+  "targets": [
+    {
+      "index": 1,
+      "image_id": "validation/000091",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 2,
+      "image_id": "validation/000650",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 3,
+      "image_id": "validation/000686",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 4,
+      "image_id": "validation/000709",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 5,
+      "image_id": "validation/000831",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 6,
+      "image_id": "validation/000995",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 7,
+      "image_id": "validation/001528",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 8,
+      "image_id": "validation/001579",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 9,
+      "image_id": "validation/001600",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 10,
+      "image_id": "validation/001999",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 11,
+      "image_id": "validation/002066",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 12,
+      "image_id": "validation/002362",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 13,
+      "image_id": "validation/002799",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 14,
+      "image_id": "validation/002910",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 15,
+      "image_id": "validation/002985",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 16,
+      "image_id": "validation/003111",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 17,
+      "image_id": "validation/003235",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 18,
+      "image_id": "validation/003311",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 19,
+      "image_id": "validation/003371",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 20,
+      "image_id": "validation/003551",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 21,
+      "image_id": "validation/003589",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 22,
+      "image_id": "validation/003622",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 23,
+      "image_id": "validation/003886",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 24,
+      "image_id": "validation/003944",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 25,
+      "image_id": "validation/003990",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 26,
+      "image_id": "validation/004088",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 27,
+      "image_id": "validation/004129",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 28,
+      "image_id": "validation/004213",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 29,
+      "image_id": "validation/004225",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 30,
+      "image_id": "validation/004233",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 31,
+      "image_id": "validation/004600",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 32,
+      "image_id": "validation/005324",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 33,
+      "image_id": "validation/005840",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 34,
+      "image_id": "validation/006064",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 35,
+      "image_id": "validation/006102",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 36,
+      "image_id": "validation/006116",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 37,
+      "image_id": "validation/007077",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 38,
+      "image_id": "validation/007424",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 39,
+      "image_id": "validation/007931",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 40,
+      "image_id": "validation/007933",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 41,
+      "image_id": "validation/008125",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 42,
+      "image_id": "validation/008128",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 43,
+      "image_id": "validation/008877",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 44,
+      "image_id": "validation/008978",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 45,
+      "image_id": "validation/009453",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 46,
+      "image_id": "validation/009610",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 47,
+      "image_id": "validation/009895",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 48,
+      "image_id": "validation/010115",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 49,
+      "image_id": "validation/010161",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 50,
+      "image_id": "validation/010392",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 51,
+      "image_id": "validation/010392",
+      "target": 2,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 52,
+      "image_id": "validation/010867",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 53,
+      "image_id": "validation/010948",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 54,
+      "image_id": "validation/011003",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 55,
+      "image_id": "validation/011035",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 56,
+      "image_id": "validation/011156",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 57,
+      "image_id": "validation/011704",
+      "target": 1,
+      "length": "unknown"
+    },
+    {
+      "index": 58,
+      "image_id": "validation/011912",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 59,
+      "image_id": "validation/012278",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 60,
+      "image_id": "validation/012929",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 61,
+      "image_id": "validation/012943",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 62,
+      "image_id": "validation/012981",
+      "target": 1,
+      "length": "unknown"
+    },
+    {
+      "index": 63,
+      "image_id": "validation/013461",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 64,
+      "image_id": "validation/013766",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 65,
+      "image_id": "validation/014048",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 66,
+      "image_id": "validation/014377",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 67,
+      "image_id": "validation/014578",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 68,
+      "image_id": "validation/014767",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 69,
+      "image_id": "validation/015096",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 70,
+      "image_id": "validation/015363",
+      "target": 1,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 71,
+      "image_id": "validation/015735",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 72,
+      "image_id": "validation/015853",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 73,
+      "image_id": "validation/015950",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 74,
+      "image_id": "validation/016211",
+      "target": 1,
+      "length": "unknown"
+    },
+    {
+      "index": 75,
+      "image_id": "validation/016437",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 76,
+      "image_id": "validation/016535",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 77,
+      "image_id": "validation/016706",
+      "target": 1,
+      "length": "unknown"
+    },
+    {
+      "index": 78,
+      "image_id": "validation/017038",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 79,
+      "image_id": "validation/017046",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 80,
+      "image_id": "validation/017101",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 81,
+      "image_id": "validation/017971",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 82,
+      "image_id": "validation/017985",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 83,
+      "image_id": "validation/018095",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 84,
+      "image_id": "validation/018318",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 85,
+      "image_id": "validation/018536",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 86,
+      "image_id": "validation/018667",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 87,
+      "image_id": "validation/018761",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 88,
+      "image_id": "validation/018763",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 89,
+      "image_id": "validation/019111",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 90,
+      "image_id": "validation/019265",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 91,
+      "image_id": "validation/019295",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 92,
+      "image_id": "validation/019317",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 93,
+      "image_id": "validation/019850",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 94,
+      "image_id": "validation/019852",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 95,
+      "image_id": "validation/020308",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 96,
+      "image_id": "validation/020437",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 97,
+      "image_id": "validation/021080",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 98,
+      "image_id": "validation/021336",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 99,
+      "image_id": "validation/021742",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 100,
+      "image_id": "validation/021761",
+      "target": 1,
+      "length": "unknown"
+    },
+    {
+      "index": 101,
+      "image_id": "validation/022608",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 102,
+      "image_id": "validation/022861",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 103,
+      "image_id": "validation/023002",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 104,
+      "image_id": "validation/023165",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 105,
+      "image_id": "validation/024778",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 106,
+      "image_id": "validation/025070",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 107,
+      "image_id": "validation/025153",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 108,
+      "image_id": "validation/025376",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 109,
+      "image_id": "validation/025382",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 110,
+      "image_id": "validation/025617",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 111,
+      "image_id": "validation/025704",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 112,
+      "image_id": "validation/025851",
+      "target": 1,
+      "length": "above_knee"
+    },
+    {
+      "index": 113,
+      "image_id": "validation/025888",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 114,
+      "image_id": "validation/026050",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 115,
+      "image_id": "validation/026196",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 116,
+      "image_id": "validation/026674",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 117,
+      "image_id": "validation/026755",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 118,
+      "image_id": "validation/026848",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 119,
+      "image_id": "validation/026887",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 120,
+      "image_id": "validation/026985",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 121,
+      "image_id": "validation/027087",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 122,
+      "image_id": "validation/027245",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 123,
+      "image_id": "validation/027301",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 124,
+      "image_id": "validation/027301",
+      "target": 2,
+      "length": "above_knee"
+    },
+    {
+      "index": 125,
+      "image_id": "validation/027487",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 126,
+      "image_id": "validation/027489",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 127,
+      "image_id": "validation/027491",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 128,
+      "image_id": "validation/027632",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 129,
+      "image_id": "validation/027883",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 130,
+      "image_id": "validation/028273",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 131,
+      "image_id": "validation/028893",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 132,
+      "image_id": "validation/030362",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 133,
+      "image_id": "validation/030374",
+      "target": 1,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 134,
+      "image_id": "validation/030656",
+      "target": 0,
+      "length": "above_knee"
+    },
+    {
+      "index": 135,
+      "image_id": "validation/031557",
+      "target": 1,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 136,
+      "image_id": "validation/031600",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 137,
+      "image_id": "validation/031664",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 138,
+      "image_id": "validation/031774",
+      "target": 0,
+      "length": "at_or_below_knee"
+    },
+    {
+      "index": 139,
+      "image_id": "validation/031982",
+      "target": 0,
+      "length": "unknown"
+    },
+    {
+      "index": 140,
+      "image_id": "validation/032151",
+      "target": 0,
+      "length": "at_or_below_knee"
+    }
+  ]
+}

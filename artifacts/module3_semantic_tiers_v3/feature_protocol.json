@@ -1,0 +1,198 @@
+{
+  "encoder": {
+    "repository": "qihoo360/fg-clip2-base",
+    "revision": "430fbc8a912c86fd4de601381b6245a0edab22f0",
+    "files": {
+      "config.json": "030a2f607e2090c2bd580be40361f228e7849381f025e5e2dc8955c84d53fb8f",
+      "preprocessor_config.json": "1125703e5446d5b6ff4d5893a33bac128cdd21dc12e3dad2469a648fb0ae3bf7",
+      "model.safetensors": "5328bf1538afb4b7f4aa844f749655285d0d79490f31a25aeefc5603d9b173fe",
+      "configuration_fgclip2.py": "a554895ce535aacb123cbca527376b8bf97186201f80130d4925b44895674187",
+      "modeling_fgclip2.py": "190fd0710336a885b74a1a2b3a7054824cd095d28348833ff45f5c0a3458c2d1",
+      "tokenizer.json": "58a1696e79c9d97937389ed116f552a15c84811d7b8023918b86f4bc5775b1b0",
+      "tokenizer_config.json": "607049b4766b302a66e31906a6b4729e01f623597c82262fb52e552f0d4f7fb4",
+      "special_tokens_map.json": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351"
+    },
+    "device": "cpu",
+    "threads": 2,
+    "global_views": "whole_mask_and_context_15_percent",
+    "region_view": "native_dense_roi_align_full_image_256_patches_mask_union_box",
+    "roi_box_rule": "original_xyxy_union_complete_mask_bounds",
+    "channels": [
+      "short_foreground",
+      "box_roi",
+      "long_context"
+    ],
+    "groups": [
+      "top",
+      "bottom",
+      "dress",
+      "separates",
+      "long_upper",
+      "layered"
+    ],
+    "text_bank": {
+      "short": {
+        "top": [
+          "a photo of a short-sleeved top",
+          "一张短袖上衣的照片",
+          "a photo of a long-sleeved top",
+          "一张长袖上衣的照片",
+          "a photo of a short-sleeved jacket",
+          "一张短袖外套的照片",
+          "a photo of a long-sleeved jacket",
+          "一张长袖外套的照片",
+          "a photo of a vest",
+          "一张背心的照片",
+          "a photo of a camisole top",
+          "一张吊带上衣的照片"
+        ],
+        "bottom": [
+          "a photo of shorts",
+          "一张短裤的照片",
+          "a photo of trousers",
+          "一张长裤的照片",
+          "a photo of a separate skirt",
+          "一张半身裙的照片"
+        ],
+        "dress": [
+          "a photo of a short-sleeved one-piece dress",
+          "一张短袖连衣裙的照片",
+          "a photo of a long-sleeved one-piece dress",
+          "一张长袖连衣裙的照片",
+          "a photo of a sleeveless one-piece dress",
+          "一张无袖连衣裙的照片",
+          "a photo of a camisole one-piece dress",
+          "一张吊带连衣裙的照片"
+        ],
+        "separates": [
+          "a photo of a separate top and skirt worn together",
+          "一张独立的上衣与半身裙搭配的照片",
+          "a photo of a long top worn over trousers",
+          "一张长上衣搭配长裤的照片"
+        ],
+        "long_upper": [
+          "a photo of a long coat",
+          "一张长外套的照片",
+          "a photo of a long shirt",
+          "一张长款衬衫的照片"
+        ],
+        "layered": [
+          "a photo of several separate garments worn in layers",
+          "一张多件独立衣物叠穿的照片",
+          "a photo of a jacket worn over a separate top",
+          "一张外套与独立上衣叠穿的照片"
+        ]
+      },
+      "box": {
+        "top": [
+          "the marked clothing region shows a short-sleeved top",
+          "标记的服饰区域是短袖上衣",
+          "the marked clothing region shows a long-sleeved top",
+          "标记的服饰区域是长袖上衣",
+          "the marked clothing region shows a short-sleeved jacket",
+          "标记的服饰区域是短袖外套",
+          "the marked clothing region shows a long-sleeved jacket",
+          "标记的服饰区域是长袖外套",
+          "the marked clothing region shows a vest",
+          "标记的服饰区域是背心",
+          "the marked clothing region shows a camisole top",
+          "标记的服饰区域是吊带上衣"
+        ],
+        "bottom": [
+          "the marked clothing region shows shorts",
+          "标记的服饰区域是短裤",
+          "the marked clothing region shows trousers",
+          "标记的服饰区域是长裤",
+          "the marked clothing region shows a separate skirt",
+          "标记的服饰区域是半身裙"
+        ],
+        "dress": [
+          "the marked clothing region shows a short-sleeved one-piece dress",
+          "标记的服饰区域是短袖连衣裙",
+          "the marked clothing region shows a long-sleeved one-piece dress",
+          "标记的服饰区域是长袖连衣裙",
+          "the marked clothing region shows a sleeveless one-piece dress",
+          "标记的服饰区域是无袖连衣裙",
+          "the marked clothing region shows a camisole one-piece dress",
+          "标记的服饰区域是吊带连衣裙"
+        ],
+        "separates": [
+          "the marked clothing region shows a separate top and skirt worn together",
+          "标记的服饰区域是独立的上衣与半身裙搭配",
+          "the marked clothing region shows a long top worn over trousers",
+          "标记的服饰区域是长上衣搭配长裤"
+        ],
+        "long_upper": [
+          "the marked clothing region shows a long coat",
+          "标记的服饰区域是长外套",
+          "the marked clothing region shows a long shirt",
+          "标记的服饰区域是长款衬衫"
+        ],
+        "layered": [
+          "the marked clothing region shows several separate garments worn in layers",
+          "标记的服饰区域是多件独立衣物叠穿",
+          "the marked clothing region shows a jacket worn over a separate top",
+          "标记的服饰区域是外套与独立上衣叠穿"
+        ]
+      },
+      "long": {
+        "top": [
+          "The image shows a short-sleeved top. Identify the visible clothing by its whole structure.",
+          "图中展示短袖上衣。根据可见衣物的整体结构识别服饰。",
+          "The image shows a long-sleeved top. Identify the visible clothing by its whole structure.",
+          "图中展示长袖上衣。根据可见衣物的整体结构识别服饰。",
+          "The image shows a short-sleeved jacket. Identify the visible clothing by its whole structure.",
+          "图中展示短袖外套。根据可见衣物的整体结构识别服饰。",
+          "The image shows a long-sleeved jacket. Identify the visible clothing by its whole structure.",
+          "图中展示长袖外套。根据可见衣物的整体结构识别服饰。",
+          "The image shows a vest. Identify the visible clothing by its whole structure.",
+          "图中展示背心。根据可见衣物的整体结构识别服饰。",
+          "The image shows a camisole top. Identify the visible clothing by its whole structure.",
+          "图中展示吊带上衣。根据可见衣物的整体结构识别服饰。"
+        ],
+        "bottom": [
+          "The image shows shorts. Identify the visible clothing by its whole structure.",
+          "图中展示短裤。根据可见衣物的整体结构识别服饰。",
+          "The image shows trousers. Identify the visible clothing by its whole structure.",
+          "图中展示长裤。根据可见衣物的整体结构识别服饰。",
+          "The image shows a separate skirt. Identify the visible clothing by its whole structure.",
+          "图中展示半身裙。根据可见衣物的整体结构识别服饰。"
+        ],
+        "dress": [
+          "The image shows a short-sleeved one-piece dress. Identify the visible clothing by its whole structure.",
+          "图中展示短袖连衣裙。根据可见衣物的整体结构识别服饰。",
+          "The image shows a long-sleeved one-piece dress. Identify the visible clothing by its whole structure.",
+          "图中展示长袖连衣裙。根据可见衣物的整体结构识别服饰。",
+          "The image shows a sleeveless one-piece dress. Identify the visible clothing by its whole structure.",
+          "图中展示无袖连衣裙。根据可见衣物的整体结构识别服饰。",
+          "The image shows a camisole one-piece dress. Identify the visible clothing by its whole structure.",
+          "图中展示吊带连衣裙。根据可见衣物的整体结构识别服饰。"
+        ],
+        "separates": [
+          "The image shows a separate top and skirt worn together. Identify the visible clothing by its whole structure.",
+          "图中展示独立的上衣与半身裙搭配。根据可见衣物的整体结构识别服饰。",
+          "The image shows a long top worn over trousers. Identify the visible clothing by its whole structure.",
+          "图中展示长上衣搭配长裤。根据可见衣物的整体结构识别服饰。"
+        ],
+        "long_upper": [
+          "The image shows a long coat. Identify the visible clothing by its whole structure.",
+          "图中展示长外套。根据可见衣物的整体结构识别服饰。",
+          "The image shows a long shirt. Identify the visible clothing by its whole structure.",
+          "图中展示长款衬衫。根据可见衣物的整体结构识别服饰。"
+        ],
+        "layered": [
+          "The image shows several separate garments worn in layers. Identify the visible clothing by its whole structure.",
+          "图中展示多件独立衣物叠穿。根据可见衣物的整体结构识别服饰。",
+          "The image shows a jacket worn over a separate top. Identify the visible clothing by its whole structure.",
+          "图中展示外套与独立上衣叠穿。根据可见衣物的整体结构识别服饰。"
+        ]
+      }
+    },
+    "source_sha256": "7ba8719b4b2a1140a90709c4b622a7d8e2d364a24b4e57ecf1d2a00b2522c494"
+  },
+  "text_sha256": "2f6fa197a91a964a23edd8ea27a3c11701af1429b9f6f89a7f460c3a4b817620",
+  "config_sha256": "c307603002daf2a5bb6d45425ffd98a4295a9dd318baa759bfb6d24f395e6a2a",
+  "source_sha256": "efccbe10977a46280385eb1d68fca60a8869bd06925915e42616f8777aba89fe",
+  "gt_pairing": "train_only_iou_at_least_0.75",
+  "prediction_gt_used": false
+}

@@ -1,0 +1,11 @@
+{
+  "memory_bytes": 51539607552,
+  "memory_gib": 48,
+  "physical_cpu": 14,
+  "logical_cpu": 14,
+  "cpu": "Apple M4 Pro",
+  "source": "sysctl -n hw.memsize hw.physicalcpu hw.logicalcpu machdep.cpu.brand_string",
+  "ollama": {
+    "version": "0.40.18"
+  }
+}

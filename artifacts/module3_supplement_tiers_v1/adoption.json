@@ -1,0 +1,23 @@
+{
+  "default_changed": false,
+  "current_default": "configs/module3_selected_hard_verifier.json",
+  "diagnostic": "p55_a0_i0",
+  "automatic_gate_passed": false,
+  "checks": {
+    "formal": {
+      "protected_arrays_exact": true,
+      "protected_curves_exact": true,
+      "dress_metrics_retained": false,
+      "fewer_formal_false_positives": true,
+      "correct_supplements_preserved": false
+    },
+    "confirmation": {
+      "protected_arrays_exact": true,
+      "protected_curves_exact": true,
+      "dress_metrics_retained": false,
+      "fewer_formal_false_positives": true,
+      "correct_supplements_preserved": false
+    }
+  },
+  "reason": "held_out_regression_reduced_false_positives_but_lost_correct_supplements_and_dress_AP"
+}

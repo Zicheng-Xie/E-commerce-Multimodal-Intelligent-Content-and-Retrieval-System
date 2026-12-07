@@ -1,0 +1,241 @@
+{
+  "as_of": "2026-12-04",
+  "current_mainline": {
+    "selected_candidate": "expanded_2",
+    "policy": {
+      "head": "free",
+      "alpha": 4.0,
+      "beta": 5.0,
+      "threshold": 0.0,
+      "allow_new": true,
+      "cap": 2
+    },
+    "default_marker": "configs/module3_selected_semantic_tiers.json",
+    "parent": "configs/module3_selected_hard_verifier.json",
+    "adoption_basis": "explicit_user_acceptance",
+    "automatic_gate_passed": false,
+    "historical_evaluation": {
+      "formal_5000": "not_evaluated_for_expanded_2",
+      "confirmation_1000": "not_evaluated_for_expanded_2"
+    },
+    "latest_engineering_verification": {
+      "cached_replay_images": 4596,
+      "real_default_qa_images": 3,
+      "regression_tests_passed": 241,
+      "resume_real_model_calls_added": 0,
+      "github_upload": false
+    }
+  },
+  "models": [
+    {
+      "name": "GroundingDINO Tiny",
+      "repository": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "use": "固定10条类别短语检测服饰框与三大类",
+      "frozen": true,
+      "source": "docs/module3_grounded_baseline.md"
+    },
+    {
+      "name": "官方原生 HQ-SAM ViT-B",
+      "repository": "SysCV/sam-hq",
+      "revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "weight_repository": "lkeab/hq-sam",
+      "weight_revision": "09b02a333b37772133eff3997bdba997867374b7",
+      "use": "以检测框提示输出HQ-only实例掩码，非SAM2、非SAM3",
+      "frozen_base": true,
+      "source": "configs/module3_grounded_v1.json; configs/module3_selected_v4.json"
+    },
+    {
+      "name": "LAION OpenCLIP ViT-B/32",
+      "repository": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+      "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+      "use": "父链的服饰区域双视觉核验一路；通过Transformers视觉模型加载",
+      "source": "src/multimodal_ecommerce/dress_visual_verifier.py"
+    },
+    {
+      "name": "FG-CLIP2 base",
+      "repository": "qihoo360/fg-clip2-base",
+      "revision": "430fbc8a912c86fd4de601381b6245a0edab22f0",
+      "use": "父链第二视觉核验；当前新增文本+掩码前景/原生ROI/上下文三路语义",
+      "source": "artifacts/module3_semantic_tiers_v3/feature_protocol.json"
+    },
+    {
+      "name": "Qwen3.5 9B Q8_0",
+      "model": "qwen3.5:9b-q8_0",
+      "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+      "use": "原图加区域图，两条冻结提示核验是否连衣裙；类型一致不是正确保证",
+      "backend": "本机Ollama GPU",
+      "trainable": false,
+      "source": "configs/module3_selected_semantic_tiers.json"
+    },
+    {
+      "name": "Qwen3.5 27B Q4_K_M",
+      "model": "qwen3.5:27b-q4_K_M",
+      "use": "64个训练难例区域的教师试跑对照，未采用当前推理",
+      "source": "artifacts/module3_semantic_tiers_v3/teacher_pilot/decision.json"
+    },
+    {
+      "name": "36维区域质量评分小头",
+      "use": "上装/下装各MLP16；连衣裙原框线性质量分档头，沿用train拟合权重",
+      "frozen_current": true,
+      "source": "src/multimodal_ecommerce/ap50_head.py; configs/module3_selected_v2.json; configs/module3_selected_v4.json"
+    },
+    {
+      "name": "难例加权线性核验头",
+      "use": "父链在双视觉+几何+同图上下装关系特征上以0.50阈值追加；仅小头训练，大模型冻结",
+      "source": "src/multimodal_ecommerce/dress_hard_verifier.py; configs/module3_selected_hard_verifier.json"
+    },
+    {
+      "name": "Tip-Adapter式免训练服饰记忆库",
+      "use": "从2048训练图中明确候选按商品组去重，每类128，共256记忆项；融合alpha4 beta5；当前free方案无额外梯度训练",
+      "comparison_only": "Tip-Adapter-F20轮880更新有实现并对照，但非采用分支",
+      "source": "artifacts/module3_semantic_tiers_v3/training.json; src/multimodal_ecommerce/semantic_tier_adapter.py"
+    },
+    {
+      "name": "条件裙摆LoRA",
+      "rank": 4,
+      "target": "HQ-SAM mask_decoder.transformer注意力q_proj和v_proj",
+      "trainable_parameters": 23552,
+      "training_images": 32,
+      "training_updates": 96,
+      "smoke_updates": 2,
+      "evaluation_images": 32,
+      "evaluation_groups": {
+        "edge": 16,
+        "ordinary": 16
+      },
+      "trigger": "原生连衣裙HQ质量分与裙摆稳定度同时小于0.95",
+      "use": "仅触发难例同框掩码微调；不动底座，不用于所有实例",
+      "source": "src/multimodal_ecommerce/dress_guard_edges.py; artifacts/module3_dress_guard_edges_v1/result.json; configs/module3_selected_conditional_lora.json"
+    },
+    {
+      "name": "Mask R-CNN",
+      "use": "历史13类训练、CPU/MPS、冻结/恢复与顺序等诊断验证；不属于当前默认链",
+      "source": "docs/module3_segmentation.md"
+    }
+  ],
+  "environment": {
+    "observed": {
+      "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+      "executable": "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+      "platform": "macOS-15.6.1-arm64-arm-64bit",
+      "machine": "arm64",
+      "macos": "15.6.1",
+      "packages": {
+        "torch": "2.8.0",
+        "torchvision": "0.23.0",
+        "numpy": "2.5.3",
+        "transformers": "4.57.1",
+        "safetensors": "0.8.0",
+        "open_clip_torch": null,
+        "Pillow": "12.3.0",
+        "scipy": "1.18.1",
+        "scikit-learn": null
+      },
+      "declared_visual_cpu_threads": 2,
+      "teacher_backend": "local Ollama; recorded GPU residency in per-prompt memory receipts",
+      "default_adoption": false
+    },
+    "hardware": {
+      "memory_bytes": 51539607552,
+      "memory_gib": 48,
+      "physical_cpu": 14,
+      "logical_cpu": 14,
+      "cpu": "Apple M4 Pro",
+      "source": "sysctl -n hw.memsize hw.physicalcpu hw.logicalcpu machdep.cpu.brand_string",
+      "ollama": {
+        "version": "0.40.18"
+      }
+    },
+    "actual_current_compute": "视觉模型与特征CPU两线程；9B教师经Ollama使用本机GPU；不能称全CPU或无GPU",
+    "mps": "历史四图服饰训练确认可用，但当前链未选MPS；不能把CPU/MPS单次小样本速度外推全量",
+    "cloud": "本阶段未租服务器、未使用NVIDIA CUDA云GPU"
+  },
+  "data": {
+    "official_split_counts": {
+      "train": 191961,
+      "validation": 32153,
+      "test": 62629
+    },
+    "train_eligible": 189381,
+    "train_excluded_images": 2580,
+    "validation_eligible": 32153,
+    "objects": {
+      "train": 312186,
+      "validation": 52490,
+      "test": null
+    },
+    "source_leaf_classes": 13,
+    "active_top_classes": {
+      "1": "上装",
+      "2": "下装",
+      "3": "连衣裙"
+    },
+    "official_ratio": "按原有标签图官方划分约85.7%:14.3%，不重切",
+    "metadata_fields": "image_id、split、13类category、bbox xywh、polygon、occlusion、viewpoint、scale、zoom_in、source、annotation_quality、图像/标注SHA256",
+    "source": "data/module3_segmentation_official_v2/scan_report.json;manifest.json;categories.json",
+    "current_cohorts": {
+      "images": {
+        "train": 2048,
+        "calibration": 1024,
+        "mining": 3072,
+        "development": 500,
+        "formal": 5000,
+        "confirmation": 1000,
+        "image_confirmation": 2000,
+        "group_confirmation": 341
+      },
+      "image_id_and_bytes_disjoint": true,
+      "train_calibration_mining_groups_disjoint": true,
+      "cross_split_numeric_product_ids_not_used_for_global_group_claim": true
+    },
+    "cohort_sources": {
+      "train_2048": "official train，旧512+新增1536；拟合轻量核验/记忆库",
+      "calibration_1024": "official train，独立自然抽取，用于阈值/方案选择",
+      "mining_3072": "official train，定向难例挖样/压力测试，不等同自然验证分布",
+      "development_500": "official validation，固定开发选择",
+      "formal_5000": "official validation，反复使用的已知回归；8192实例：上装3637、下装3157、连衣裙1398；3065多目标图",
+      "confirmation_1000": "official validation，父链和旧保守方案已用，当前expanded_2未跑；如今为已知数据，不能再称未见",
+      "image_confirmation_2000": "official validation，新图片确认已冻结未启动",
+      "group_confirmation_341": "official validation，新商品组确认已冻结未启动"
+    },
+    "test": "62629图无本地GT；数据契约已生成，尚未正式test推理，不参与训练/选择",
+    "additional_sources": "FashionAI8属性与179条clean样例已整理，属性模型尚未训练交付；鞋包帽仅数据和标签策略预研"
+  },
+  "implemented_functions": [
+    "全量官方数据契约、异常报告、标签映射、图像标注哈希与清单冻结",
+    "三大类服饰实例检测分割，单张与多图片CLI，bbox与原图尺寸无损mask",
+    "分类别质量评分；原生与旧双核验结果保护；新旧补报来源关联",
+    "双视觉核验、单向包含去重、难例加权核验、同图上下装关系、条件裙摆LoRA",
+    "完整图文语义、免训练服饰记忆库、双提示区域核验、正式/补充分流、每图总补报2件",
+    "总体/逐类AP、AP50、AP75，mask IoU/Dice、bbox IoU/AP，遮挡/视角/尺度/zoom与单多目标分组，以及错误归因",
+    "GT回放、空预测/错类/重复/漏检测试；图像预测不接收GT，GT仅训练或离线评测",
+    "逐图片原子保存、配置/数据/权重/源码身份校验、缓存恢复、错误显式记录、模型真实调用与运行收据",
+    "历史监督训练checkpoint保存模型/优化器/RNG/配置/样本哈希，以及连续/恢复一致性检查",
+    "固定失败/改善案例HTML/PNG、混淆/分组/逐目标记录、中文文档及可调用默认入口"
+  ],
+  "not_delivered": [
+    "当前预训练主线13细类输出与13类正式AP（旧Mask R-CNN有历史13类结果，不代表新链已交付）",
+    "袖口/领口/口袋等自由自然语言局部定位业务",
+    "FashionAI8属性多任务模型与分割区域属性关联",
+    "证据约束商品事实层与面向用户的多模态问答（当前区域VLM核验不是该问答模块）",
+    "鞋包帽检测分割实测、六类统一发布及小目标AP",
+    "最新expanded_2的5000/1000完整回归、新2000/341独立确认、完整32153官方validation与test正式推理",
+    "生产服务上线/业务验收；最新采用接入未上传GitHub"
+  ],
+  "metric_scope": {
+    "ap": "项目内AP；IoU0.50至0.95共10档，101点precision envelope，不是完整COCO官方协议",
+    "iou_dice": "同类按置信顺序一对一mask IoU>=0.5匹配，未匹配GT记0；AP与IoU不是同一指标",
+    "grouping": "按图像包含属性分组，整图实例保留，各组可重叠，非严格逐实例条件AP",
+    "supplement_precision": "增量独有目标信用/全部补报，不等于标准检测精度；重复、歧义、原生已覆盖均可能无信用",
+    "times": "并行工作进程耗时求和不等于墙钟；缓存回放和真实模型推理分开，teacher区域核验与原生检测分割调用分开，旧GT框辅助诊断不能称端到端效果"
+  },
+  "recommended_report_conclusions": [
+    "工程成果是预训练检测分割＋服饰垂类适配＋可审计评测链，尚不是模块三四类业务全部完成。",
+    "主要改善路径从质量排序转为保护原有结果的错类补报，最新采用进一步扩大候选；AP收益和误报/补报精度取舍必须同时列出。",
+    "下一步先用同一冻结expanded_2完成5000/1000同图回归，再决定新确认；不要把旧free false的成绩借给当前版本。",
+    "针对裁切、叠穿和腰部连接不明的误降做核查，先明确分类证据与精度/召回发布目标，再继续加阈值或模型。",
+    "轮廓LoRA只作难例分支；32图小样本收益有限，训练标注质量与独立轮廓测试应先核实。",
+    "三大类稳定后再分阶段接13细类和鞋包帽；属性与证据问答保持明确的后续边界。"
+  ]
+}

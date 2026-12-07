@@ -1,0 +1,17 @@
+{
+  "role": "development",
+  "images": 500,
+  "workers": 3,
+  "run_wall_seconds": 149.76641974999802,
+  "summed_image_seconds": 380.91604517254746,
+  "calls": {
+    "dino": 0,
+    "sam_encode": 109,
+    "sam_decode": 110,
+    "lora_decode": 75
+  },
+  "fresh_images": 0,
+  "exact": null,
+  "max_worker_rss": 6207406080,
+  "receipts_sha256": "311bfa9c855eb12bbbc7e028517ad6c9d408266bd279ea99b7e21c2cc5981288"
+}

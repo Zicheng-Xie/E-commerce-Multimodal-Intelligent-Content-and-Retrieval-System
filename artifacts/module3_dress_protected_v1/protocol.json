@@ -1,0 +1,51 @@
+{
+  "config": {
+    "prior_study": "artifacts/module3_dress_class_v1",
+    "baseline_release": "configs/module3_selected_v4.json",
+    "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+    "visual_backend": "laion_openclip",
+    "visual_checkpoint": ".cache/open_source_models/openclip-vit-b32-laion/1a25a446712ba5ee05982a381eed697ef9b435cf",
+    "workers": 3,
+    "max_supplements": 2,
+    "dress_dedup_iou": 0.5,
+    "min_dev_recoveries": 5,
+    "min_added_precision": 0.8,
+    "min_dress_ap_gain": 0.005,
+    "min_dress_ap50_gain": 0.005,
+    "calibration_precision": [
+      0.9,
+      0.8
+    ],
+    "calibration_min_accepts": 8,
+    "seed": 42,
+    "folds": 5
+  },
+  "upstream_identity": "8d6f940de963e1359e372b74cf830f4edb7a323f7706dc8db831cb94ca87c65c",
+  "files": {
+    "configs/module3_dress_protected_v1.json": "c2540d159a56469d5c50e874afc6c252306e43e237943d7f4677c34e0c05ba41",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_study.py": "4537500adc1664139b48b2c10e52b4e60ff54cc7fb8f3bf7e0a15e60c4fc5a4f",
+    "scripts/module3_dress_protected.py": "5606cbd3863e1816ad772a54e3cb4b3ab32e187a629a9dea963717c988d6e95b",
+    "configs/module3_selected_v4.json": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f",
+    "artifacts/module3_dress_class_v1/training.json": "356599601c6e7322e2be7f33e4c2ef82b403fece0db07ba2f9a0ed2d97fe7f1d",
+    "artifacts/module3_dress_class_v1/evaluation/development/metrics.json": "83f26aacd2a68c63a7b4fc8e29af6e5389f7d59bd1e9629f6e8db995885e6ee6",
+    "scripts/module3_class_regression.py": "1d079aaae9e9ac57a516f90108d956ee789840847f9146de0e3ec5097fc2ec00",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_output.py": "c09a68c568799a970162041f0353fdc723aeb1b24888371dba48189d29be3286",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_retrieval.py": "d79743d2c8033a8cb0617182fe7dd2f461a5a8c75217f15605143a0edb5768cb",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_visual_verifier.py": "d3e0322f73afe2acb03ba371193e926a48e90a1d6d227f89bd268c67d33a4cd6",
+    "artifacts/module3_dress_class_v1/subsets/train.jsonl": "043f37bc3e9981e87f782f3dd3a2b35640ac6b2c19c9bbe502226c7c3e0baff6",
+    "artifacts/module3_dress_class_v1/subsets/development.jsonl": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2",
+    "artifacts/module3_dress_class_v1/subsets/formal.jsonl": "bb4d20162004615095d8e371859b6b423917356e46aef816c5c7d8996934ffba",
+    "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl": "c31b7a7470765ba9c9cd50f0c6d1081ec13a344edca8eabdcaf381ffb6508c14",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_binary.py": "b75c45a6caf47b48af4bf04d2a17734f3aeb795920c16c4e7ed3a0c4b44e25cb",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_class_study.py": "3fb4f1ae2f90205b16731c3cd5d68e0d3a5f6ae6187261e20b14a8a07dbbf25e",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_repair.py": "fa07cfbb8fae13aaf27c6284e2f68e536449564d79c6ae85c110ed94ed51b79f",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/regression_metrics.py": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_protected_runtime.py": "23d8f2b951dd1e1536451bfe15e3465098533887fc7b2864b433c48bb7c309ad",
+    ".cache/open_source_models/openclip-vit-b32-laion/1a25a446712ba5ee05982a381eed697ef9b435cf/config.json": "1284cbff35169abb23a1c5525a8b0f543c7bd191d4b9aed63880c1571bc4191c",
+    ".cache/open_source_models/openclip-vit-b32-laion/1a25a446712ba5ee05982a381eed697ef9b435cf/model.safetensors": "74813fbcdc750f235c9784c367ca1394d2a5c25eb0aac92761752ac239db7cff",
+    ".cache/open_source_models/openclip-vit-b32-laion/1a25a446712ba5ee05982a381eed697ef9b435cf/preprocessor_config.json": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+  },
+  "device": "cpu",
+  "inference_uses_gt": false,
+  "development_from_verified_prior_model_outputs": true
+}

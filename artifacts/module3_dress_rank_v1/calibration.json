@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "thresholds": [
+    0.3897037208080292,
+    0.4244285523891449
+  ],
+  "max_delta": 0.1,
+  "status": "fitted",
+  "native": {
+    "rows": 692,
+    "positive_mass": 187.0,
+    "negative_mass": 505.0,
+    "status": "fitted",
+    "intercept": -1.14906645290744,
+    "slope": 0.8992509249549561,
+    "center": 0.31033075979851577,
+    "scale": 0.1423364628405966,
+    "low": 0.12954215705394745,
+    "high": 0.6875593066215515
+  },
+  "supplement": {
+    "rows": 14,
+    "positive_mass": 11.5,
+    "negative_mass": 2.500000000000001,
+    "status": "fitted",
+    "intercept": 1.5339608404338998,
+    "slope": 0.15669092259772757,
+    "center": 0.4637802246313883,
+    "scale": 0.1069497712702633,
+    "low": 0.282979130562183,
+    "high": 0.6162929635062065
+  },
+  "calibration_images": 1000,
+  "manifest_sha256": "f2eb6f516e14ed69fe6008f1b0388bfa5d81872d41a5f516702b627359d8a890"
+}

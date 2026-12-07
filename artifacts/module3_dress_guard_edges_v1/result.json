@@ -1,0 +1,36 @@
+{
+  "status": "pilot_gate_failed",
+  "identity": "24b6f4c0ad074bf5658df0c0dd5cebd0aad12f6b153f3098a7399777d331ab11",
+  "adapter_sha256": "c1b87549ddc3d26cd5b5f442e367142d7cae322d8ef78ca141b69f07d4fa7330",
+  "sample_counts": {
+    "train": 32,
+    "edge": 16,
+    "ordinary": 16
+  },
+  "training_updates": 96,
+  "smoke_updates": 2,
+  "checked": {
+    "hem_f1_gain": false,
+    "hard_ap75_gain": false,
+    "hard_iou_maintained": false,
+    "normal_ap75_maintained": true
+  },
+  "groups": {
+    "edge": {
+      "iou_before": 0.8626457596203232,
+      "iou_after": 0.8605702431409354,
+      "f1_before": 0.7051953124553674,
+      "f1_after": 0.711110461850036,
+      "ap75_before": 0.911509900990099,
+      "ap75_after": 0.911509900990099
+    },
+    "ordinary": {
+      "iou_before": 0.9007871513191474,
+      "iou_after": 0.9016404616307085,
+      "f1_before": 0.9614049844648056,
+      "f1_after": 0.9576292280791963,
+      "ap75_before": 0.8867404387497575,
+      "ap75_after": 0.8867404387497575
+    }
+  }
+}

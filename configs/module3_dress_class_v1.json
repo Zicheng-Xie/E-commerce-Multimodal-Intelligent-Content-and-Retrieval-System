@@ -1,0 +1,17 @@
+{
+  "baseline_release": "configs/module3_selected_v4.json",
+  "parent_study": "artifacts/module3_dress_quality_v2",
+  "reserved_manifest": "artifacts/module3_grounded_prompt_v1/subsets/confirmation.jsonl",
+  "counts": {"train": 512, "development": 500, "formal": 5000},
+  "prompts": {"v4": "dress", "one_piece": "one-piece dress", "long_one_piece": "long one-piece dress"},
+  "thresholds": [0.85, 0.95],
+  "seeds": [42, 7],
+  "epochs": 100,
+  "batch_size": 128,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "minimum_per_class": 20,
+  "min_dress_gain": 0.005,
+  "max_protected_ap_drop": 0.005,
+  "workers": 2
+}

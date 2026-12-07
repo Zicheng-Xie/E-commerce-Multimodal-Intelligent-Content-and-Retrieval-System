@@ -1,0 +1,76 @@
+{
+  "identity": "97131f3115b6394ddefa081ba92cb54bd54a6209ab530e7a6c5a90d208b11c5f",
+  "images": 500,
+  "triggered_images": 235,
+  "triggered_pairs": 253,
+  "actual_calls": {
+    "dino": 705,
+    "sam_encode": 234,
+    "sam_decode": 672
+  },
+  "verified_head_used": false,
+  "protected_metrics_exact": true,
+  "arms": {
+    "dress": {
+      "detector": 304,
+      "decoded": 233,
+      "coverage_both": 207,
+      "added": 74,
+      "recovered": 1,
+      "counts": {
+        "real_upper_or_lower": 61,
+        "other_or_ambiguous": 12,
+        "recovered_wrong_class": 1
+      },
+      "incremental_precision": 0.013513513513513514
+    },
+    "one-piece dress": {
+      "detector": 283,
+      "decoded": 224,
+      "coverage_both": 186,
+      "added": 56,
+      "recovered": 2,
+      "counts": {
+        "real_upper_or_lower": 43,
+        "recovered_wrong_class": 2,
+        "other_or_ambiguous": 11
+      },
+      "incremental_precision": 0.03571428571428571
+    },
+    "long one-piece dress": {
+      "detector": 263,
+      "decoded": 228,
+      "coverage_both": 185,
+      "added": 54,
+      "recovered": 2,
+      "counts": {
+        "real_upper_or_lower": 41,
+        "other_or_ambiguous": 11,
+        "recovered_wrong_class": 2
+      },
+      "incremental_precision": 0.037037037037037035
+    }
+  },
+  "dress_metrics": {
+    "v4": {
+      "ap": 0.382491408794877,
+      "ap50": 0.5178233078929512,
+      "ap75": 0.4333307764920152
+    },
+    "dress": {
+      "ap": 0.2113129936887205,
+      "ap50": 0.29803226925678,
+      "ap75": 0.23424833439900714
+    },
+    "one-piece dress": {
+      "ap": 0.23541650679256804,
+      "ap50": 0.33501199964698325,
+      "ap75": 0.2575819163226374
+    },
+    "long one-piece dress": {
+      "ap": 0.2395788011663255,
+      "ap50": 0.34096169259271053,
+      "ap75": 0.26224588385365066
+    }
+  }
+}

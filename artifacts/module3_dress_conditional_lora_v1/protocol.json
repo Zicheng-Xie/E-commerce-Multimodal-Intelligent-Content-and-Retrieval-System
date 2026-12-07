@@ -1,0 +1,47 @@
+{
+  "stage": 4,
+  "prior_pilot": "24b6f4c0ad074bf5658df0c0dd5cebd0aad12f6b153f3098a7399777d331ab11",
+  "scenes": {
+    "edge": 16,
+    "ordinary": 16
+  },
+  "adapter_retrained": false,
+  "only_class": 3,
+  "threshold_offset": 1.0,
+  "policies": {
+    "strict": [
+      "and",
+      0.85,
+      0.9
+    ],
+    "loose": [
+      "and",
+      0.95,
+      0.95
+    ],
+    "quality_only": [
+      "quality",
+      0.85,
+      0.9
+    ],
+    "stability_only": [
+      "stability",
+      0.85,
+      0.9
+    ]
+  },
+  "min_edge_hem_f1_gain": 0.02,
+  "edge_ap75_must_improve": true,
+  "edge_whole_iou_and_ordinary_ap75_must_not_decrease": true,
+  "trigger_reads_gt": false,
+  "evidence": {
+    "scripts/module3_dress_conditional_lora.py": "0d6937c61c8c47e07ba2cb1c0089e1ce6e44829d8787a2729faac3c99f1e7f2b",
+    "scripts/module3_dress_conditional_lora_capture.py": "4bd52eb7cdc914b89d18bd6a67e75aaf14d3a7acd82509d3aa05b84b081fa005",
+    "src/multimodal_ecommerce/dress_conditional_lora.py": "e4abb6a75d4fb33986d3e701dca5ba908be4b6de977939331fad5c43c34b59aa",
+    "src/multimodal_ecommerce/dress_conditional_lora_capture.py": "f850981bf5c0ee155d4d297c4e227b6c2fa26b01ebf139073ed695c3bf72fe13",
+    "src/multimodal_ecommerce/dress_conditional_lora_evaluation.py": "e3d041b8c08afd1d257b8053aa57e3b42fc3a204956fee819877d3839cb50d10",
+    "artifacts/module3_dress_guard_edges_v1/result.json": "44a9dd92741bae9141688f05cafe68d2388fcdbbca43c2c8fea6f1586ab943c9",
+    "artifacts/module3_dress_guard_edges_v1/pilot_manifest.json": "c328be0e39f8ec0f474c25bea6de6f8ab3f27db714723d06e03c21752b64e565",
+    "artifacts/module3_dress_guard_edges_v1/decoder_lora_rank4.pt": "c1b87549ddc3d26cd5b5f442e367142d7cae322d8ef78ca141b69f07d4fa7330"
+  }
+}

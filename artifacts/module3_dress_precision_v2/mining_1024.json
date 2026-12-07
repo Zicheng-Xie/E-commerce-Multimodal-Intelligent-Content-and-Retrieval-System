@@ -1,0 +1,16 @@
+{
+  "role": "mining",
+  "images": 1024,
+  "receipt_sha256": "c7f9b0da63889a4864d754b89a0fa1e001d0cff44f0d7e760c44eb9b861ee6dc",
+  "identity": "e8b580792ccf3b2df84754b848c346244533954f4f3a0ae225b6a8fabe7d904c",
+  "run_wall_seconds": 3295.9988092500134,
+  "summed_image_seconds": 9807.692295494198,
+  "calls": {
+    "dino": 1024,
+    "sam_encode": 1023,
+    "sam_decode": 1112,
+    "lora_decode": 210
+  },
+  "max_worker_rss": 8036007936,
+  "workers": 3
+}

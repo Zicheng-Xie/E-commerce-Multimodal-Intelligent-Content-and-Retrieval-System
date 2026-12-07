@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "unique_images": 1012,
+  "actual_image_forwards": 2012,
+  "actual_model_calls": {
+    "dino": 2012,
+    "sam_encode": 2010,
+    "sam_decode": 2184
+  },
+  "tested": 83,
+  "default": "v4",
+  "stage_decision": "no_eligible_development_candidate",
+  "known5000_run": false,
+  "reserved1000_used": false,
+  "official_test_used": false,
+  "lora_started": false,
+  "known_split_review_images": 22,
+  "evaluation_identity": "2a15cd9be2e15c306d6078ddb380a1886d506358e79b26e375d968dd05a61e70",
+  "v4_release_sha256": "aae63299a71e693a73b187045694db4c7a3573f721461a9c5438f055546c099f",
+  "prediction_receipts_verified": true
+}

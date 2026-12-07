@@ -17,7 +17,7 @@
 
 <table>
 <tr><th align="left">01 &nbsp; GENERATE</th><th align="left">02 &nbsp; RETRIEVE</th><th align="left">03 &nbsp; UNDERSTAND</th></tr>
-<tr><td><b>从属性到内容</b><br>标题 · 详情 · 核心卖点<br>事实校验、局部修复与批量续跑</td><td><b>从需求到商品</b><br>中文 · 图片 · 局部 ROI<br>图文召回、独立精排与本地网页</td><td><b>从图片到实例</b><br>上装 · 下装 · 连衣裙<br>候选框、分割轮廓与质量评分</td></tr>
+<tr><td><b>从属性到内容</b><br>标题 · 详情 · 核心卖点<br>事实校验、局部修复与批量续跑</td><td><b>从需求到商品</b><br>中文 · 图片 · 局部 ROI<br>图文召回、独立精排与本地网页</td><td><b>从图片到实例</b><br>上装 · 下装 · 连衣裙<br>候选框、实例轮廓、语义核验与连衣裙补报</td></tr>
 <tr><td><a href="https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev">模块 1 →</a></td><td><a href="https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev">模块 2 →</a></td><td><a href="https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev">模块 3 →</a></td></tr>
 </table>
 
@@ -72,7 +72,7 @@ flowchart LR
 | 内容生成 | 相关度 **≥80%** / 通顺度 **≥85%** | 人工质量验收目标；正式验收待完成 | [生成分支](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/shz-dev/README.md#evaluation) |
 | 商品检索 | **845** 件开发商品 / **2048** 维表征 / **Top20 → Top10** | 已记录的开发演示规模与选中链路配置 | [网页说明](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/docs/module2_showcase.md) |
 | 商品检索 | 开发人工 **P@10 95.64%** | 选中候选的开发成绩；独立验收尚未运行 | [运行与冻结口径](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/docs/module2_selected_runtime.md) |
-| 服饰理解 v4 | **AP 46.9318% / AP50 69.2380%** | 5,000 张已知验证图、8,192 实例；项目内 AP 协议 | [v4 采用报告](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_quality_adoption_v4/report.md) |
+| 服饰理解 expanded_2 | 连衣裙 AP **46.8361% / 45.9117%** | 原 5,000 / 1,000 张已知回归；后者相对父链下降，上下装六项一致 | [最新完整报告](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_semantic_expanded_regression_v1/report.md) |
 | 合并实验 | **4** 个冲突文件 / **5** 个冲突块 | 已解决的源码合并冲突；与 CI 失败数量分别统计 | [合并记录](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/experiment/module1-module2-merge/docs/module12-merge-experiment.md) |
 
 生成质量目标、检索开发成绩与分割回归成绩采用不同数据和协议，不能横向比较为统一准确率。历史检索六指标、失败实验及完整参数保留在下方。
@@ -425,6 +425,49 @@ flowchart TB
 
 ## 模块 3：细粒度服饰语义理解
 
+### 当前主线与最新回归 · 2026-12-07
+
+默认采用 **`expanded_2`**：GroundingDINO Tiny → 原生 HQ-SAM HQ-only → 分类别评分、双视觉核验、单向去重、条件 LoRA → 0.50 难例核验 → FG-CLIP2 完整语义、服饰记忆库与 9B 双提示区域核验。保护原生及旧双核验预测，可信区域追加为连衣裙，并输出正式实例、补充候选与原因收据。
+
+固定 **α=4、β=5、τ=0、`allow_new=true`、每图新旧补报合计最多 2 件**。保留用户明确采用记录；本次同步不训练、不调参、不回滚默认算法。
+
+| 已知回归集 | 连衣裙 AP | AP50 | AP75 | 相对 HARD 0.50 的变化（百分点） | 上下装六项 | 补报目标记账精度 |
+| :--- | ---: | ---: | ---: | :--- | :--- | ---: |
+| 原 5,000 图 | **46.8361%** | **64.9437%** | **54.5082%** | **+0.2529 / +0.5191 / +0.1978** | 精确一致 | 43.01% |
+| 原 1,000 图 | **45.9117%** | **66.4256%** | **51.2525%** | **−0.3064 / −0.2606 / −0.5490** | 精确一致 | 43.64% |
+
+两批均为已曝光的**已知回归**，使用项目内实例 AP 协议，不是独立未见验收。5,000 图比父链多覆盖 17 个目标，但失去 3 个旧正确目标；1,000 图多覆盖 5 个，连衣裙三项 AP 仍下降。两批均未通过原 80% 自动条件，保留原判定。补报记账精度衡量新增覆盖的不同 GT；未获记账还可能包含重复覆盖，不能直接等同标准 AP 的误报数。
+
+本轮复用哈希校验的检测、HQ-SAM 和语义特征，缺失的双提示核验真实执行：5,000／1,000 图分别新增 **4,770／1,000 次**核验请求，累计请求耗时 **429.93／94.96 分钟**。模型驻留最大 7.37 GiB；Ollama RSS 观测最大 20.57／19.65 GiB，不是整机峰值。官方 test 未使用。
+
+[完整逐类对照与诊断](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_semantic_expanded_regression_v1/report.md) · [结构化指标](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_semantic_expanded_regression_v1/summary.json) · [当前主线](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_mainline.md) · [采用配置](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/configs/module3_selected_semantic_tiers.json)
+
+```mermaid
+flowchart TB
+ A[商品服饰图像] --> B[GroundingDINO + HQ-SAM HQ-only]
+ B --> C[分类别评分 / 双核验 / 去重 / 条件 LoRA]
+ C --> D[0.50 难例核验父链]
+ D --> P[保护原生及旧双核验实例]
+ D --> E[FG-CLIP2 完整语义 + 服饰记忆库]
+ E --> F[9B 双提示区域核验]
+ F --> G[复核已有补报 / 追加可信区域]
+ G --> H[掩码去重 / 新旧补报最多两件]
+ P --> I[正式三大类实例结果]
+ H --> I
+ G --> J[补充候选 + 原因收据]
+ style B fill:#eff6ff,stroke:#60a5fa
+ style E fill:#f5f3ff,stroke:#a78bfa
+ style F fill:#f5f3ff,stroke:#a78bfa
+ style I fill:#ecfdf5,stroke:#34d399
+```
+
+<details>
+<summary><strong>展开历史 v4 参数、流程与结果</strong></summary>
+
+原 v4 快照保留如下，其“默认”指历史阶段。
+
+### 历史 v4：细粒度服饰语义理解
+
 **把服饰图片变成实例级视觉证据。** GroundingDINO + HQ-SAM HQ-only + 分类别评分；当前 v4 在已知 5,000 图上 AP 46.9318%、AP50 69.2380%，使用项目内协议。
 
 [进入模块 3：架构、运行与证据](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev)
@@ -555,6 +598,9 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py \
 | [6012图完整实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_dress_quality_v2/report.md) | 六组开发表、5000图指标、失败案例与运行收据 |
 | [上一轮D1实验](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/artifacts/module3_dress_repair_v1/report.md) | v3连衣裙线性评分与D2对照 |
 | [本次上传清单](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module3-dev/docs/module3_upload_inventory_20261129.json) | 代码、数据清单、指标、图表与本地保留项 |
+
+</details>
+
 
 </details>
 
@@ -755,7 +801,7 @@ PYTHONPATH=src:scripts python scripts/module3_selected.py /path/to/image.jpg
 | 内容生成 | 三类中文内容、品类适配、属性规则、局部修复、批量与续跑 | 完成独立样本质量评分，报告相关度/通顺度与分品类结果 |
 | 多模态检索 | 文本/图片/ROI、区域解释、独立模型精排、历史评测回放 | 提高图片查询 P@10，在新的独立数据上检验当前业务目标 |
 | 主体与业务学习 | 检测/分割适配、双图匹配、主售/道具对照 | 改进结构保留和语义核验；对有退步的方法继续保留原策略 |
-| 服饰语义理解 | 默认v4、连衣裙质量分档、原6012图真实推理与5000图回归、47项测试及恢复 | 优先整件连衣裙错类与候选补检；后续接入13类识别、鞋包帽及属性问答 |
+| 服饰语义理解 | 默认 expanded_2、语义记忆库与双提示核验、原5000/1000图回归、正式与补充双出口 | 优先整件连衣裙错类与候选补检；后续接入13类识别、鞋包帽及属性问答 |
 | 性能与交付 | Mac MPS/CUDA 路径、单次真实推理记录、单元/集成验证 | 用明确的硬件、样本和冷热启动条件补充端到端时延与吞吐统计 |
 
 

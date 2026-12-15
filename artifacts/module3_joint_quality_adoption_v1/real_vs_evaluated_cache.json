@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "images": 3,
+  "cases": [
+    {
+      "image_id": "validation/006531",
+      "formal": {
+        "passed": true,
+        "bitwise_exact": false,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 2.384185791015625e-07
+        }
+      },
+      "supplemental": {
+        "passed": true,
+        "bitwise_exact": false,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 2.2351741790771484e-08
+        }
+      }
+    },
+    {
+      "image_id": "validation/000008",
+      "formal": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "supplemental": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      }
+    },
+    {
+      "image_id": "validation/000082",
+      "formal": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "supplemental": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      }
+    }
+  ],
+  "gt_only_in_comparison": true
+}

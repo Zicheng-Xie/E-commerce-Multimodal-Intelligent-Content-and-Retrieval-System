@@ -1,0 +1,22 @@
+{
+  "kind": "module3_classwise_candidate",
+  "baseline_sha256": "9b3931fb2c818c25b182ce6e1708ecf2760f57096d9456e2e17dbd227889279c",
+  "branches": [
+    {
+      "category": 1,
+      "method": "U-A",
+      "alpha": 0.5,
+      "seed": 42,
+      "checkpoint": "artifacts/module3_upper_lower_v1/models/U2_42_class1.pt",
+      "checkpoint_sha256": "f2346f148e31b68134b2be5efcb6284ab39658addfe5856bf997ca1ee56488c8"
+    }
+  ],
+  "evidence": {
+    "artifacts/module3_classwise_quality_v1/results.json": "5072bab5734d6641c1ed2d6081553a96e479a443970a3ecaedc996a328ad6a0a",
+    "artifacts/module3_classwise_quality_v1/selection_1.json": "c6ee888b203dad4baa332abf904c4d1836f64014b3751f65ac8d20c78fc321dc",
+    "artifacts/module3_classwise_quality_v1/regression_formal.json": "8dc6b74d25b0627852a8282ca9cc572a228cd214a8026e3d81c8d55aa251fcb7",
+    "artifacts/module3_classwise_quality_v1/regression_confirmation.json": "abe0ca4cd603168a26b94e62be6ade8267066e94a17cedfaab51ef7bc3ebb1ea",
+    "src/multimodal_ecommerce/classwise_quality.py": "8c78b64fef5b3315f87a75250d41c3d43d5aadb8688a5de9dab3a6e75e2dc973",
+    "scripts/module3_classwise_predict.py": "bd8a2ddb90c41c7914863995f58b111fe46b5f6df2ceffa490465206a091ba6f"
+  }
+}

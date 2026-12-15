@@ -1,0 +1,18 @@
+{
+  "variant": "U2",
+  "seed": 42,
+  "alphas": {
+    "1": 0.75,
+    "2": 0.5
+  },
+  "protocol_id": "2b62871e867c1907315333a84d2d79518985ecf58fe675690609e4cb636a1470",
+  "models": {
+    "artifacts/module3_upper_lower_v1/models/U2_42_class1.pt": "f2346f148e31b68134b2be5efcb6284ab39658addfe5856bf997ca1ee56488c8",
+    "artifacts/module3_upper_lower_v1/models/U2_42_class2.pt": "160e03fc3c5fae12aad296ce0345ba05177a9e53df82386cac02d70799a9aed5"
+  },
+  "automatic_adoption": false,
+  "required_regressions": [
+    "formal",
+    "confirmation"
+  ]
+}

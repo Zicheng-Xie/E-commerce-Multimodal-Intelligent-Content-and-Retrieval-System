@@ -1,0 +1,4864 @@
+{
+  "formal": {
+    "metrics": {
+      "baseline": {
+        "ground_truth": 1398,
+        "predictions": 3637,
+        "ap": 0.4658317174414236,
+        "ap50": 0.6442455494177171,
+        "ap75": 0.543104072819767
+      },
+      "candidate": {
+        "ground_truth": 1398,
+        "predictions": 3754,
+        "ap": 0.46836121599937125,
+        "ap50": 0.6494365227749143,
+        "ap75": 0.5450820705153877
+      },
+      "new_only_no_demote": {
+        "ground_truth": 1398,
+        "predictions": 3768,
+        "ap": 0.46868903515132787,
+        "ap50": 0.6529222318532023,
+        "ap75": 0.5449611525323386
+      },
+      "demote_only_no_new": {
+        "ground_truth": 1398,
+        "predictions": 3623,
+        "ap": 0.4653859414170388,
+        "ap50": 0.6442147005432767,
+        "ap75": 0.5431150406803261
+      },
+      "new_gt_supported_oracle": {
+        "ground_truth": 1398,
+        "predictions": 3657,
+        "ap": 0.4712016440703519,
+        "ap50": 0.6567208833555179,
+        "ap75": 0.5477519395843159
+      }
+    },
+    "summary": {
+      "credited": {
+        "count": 20,
+        "score_quantiles": [
+          0.1484067440032959,
+          0.21036889031529427,
+          0.3110039234161377,
+          0.41709931194782257,
+          0.543566882610321
+        ],
+        "margin_quantiles": [
+          0.005790901370346546,
+          0.022139673586934805,
+          0.03410968743264675,
+          0.05017627775669098,
+          0.09737502783536911
+        ],
+        "native_classes": {
+          "1": 18,
+          "2": 2
+        },
+        "complete_pairs": {
+          "uncertain/uncertain": 7,
+          "yes/uncertain": 4,
+          "yes/yes": 9
+        },
+        "waist_pairs": {
+          "uncertain/uncertain": 10,
+          "continuous/continuous": 9,
+          "uncertain/continuous": 1
+        },
+        "gt_best_classes": {
+          "3": 20
+        }
+      },
+      "uncredited": {
+        "count": 111,
+        "score_quantiles": [
+          0.12735971808433533,
+          0.1560136303305626,
+          0.18484172224998474,
+          0.2303958237171173,
+          0.605279803276062
+        ],
+        "margin_quantiles": [
+          0.0008458900265395641,
+          0.006993827875703573,
+          0.020802155137062073,
+          0.03410375490784645,
+          0.12484794855117798
+        ],
+        "native_classes": {
+          "2": 16,
+          "1": 95
+        },
+        "complete_pairs": {
+          "uncertain/uncertain": 25,
+          "yes/uncertain": 52,
+          "yes/yes": 34
+        },
+        "waist_pairs": {
+          "uncertain/uncertain": 44,
+          "continuous/uncertain": 8,
+          "continuous/continuous": 52,
+          "separate/separate": 2,
+          "uncertain/continuous": 2,
+          "separate/continuous": 2,
+          "separate/uncertain": 1
+        },
+        "gt_best_classes": {
+          "1": 28,
+          "3": 77,
+          "2": 6
+        }
+      }
+    },
+    "new_events": [
+      {
+        "image_id": "validation/000410",
+        "index": 2,
+        "score": 0.15620093047618866,
+        "margin": 0.0057290648110210896,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.3563418185699365,
+        "native_class": 2,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为白色蕾丝下摆，上方可见同花色面料的裙身部分，虽腰部连接处被遮挡无法确认，但基于花纹一致性及结构判断属于同一件连衣裙。",
+          "图中可见一件带有花卉图案的连衣裙，腰部位置拼接有白色蕾丝花边。目标区域仅框选了该蕾丝部分，未包含裙身主体或上衣部分，无法判断其是否为完整衣物或是否与其他部件相连。"
+        ]
+      },
+      {
+        "image_id": "validation/000572",
+        "index": 1,
+        "score": 0.1448872834444046,
+        "margin": 0.0056485747918486595,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为白色底卡通印花衣物，与左侧主体部分花纹、颜色一致且无接缝，轮廓覆盖可见完整部分。",
+          "目标区域为白色印花衣物局部，可见袖口及衣身部分，因裁切无法判断腰部连接结构，且花纹与主体一致，推测为同一件连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/000751",
+        "index": 0,
+        "score": 0.4654375910758972,
+        "margin": 0.05435863509774208,
+        "credited": true,
+        "max_dress_iou": 0.6751774602082616,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.6751774602082616,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见红白格纹连体衣的肩带、胸襟及腰部结构，虽未展示完整下摆，但整体为同一件衣物。",
+          "图中可见红白格纹的连体衣上半部分（肩带、胸腹部），因画面裁切无法看到腰部及下摆，故无法判断是否为完整连衣裙或上下装搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/001560",
+        "index": 3,
+        "score": 0.13035525381565094,
+        "margin": 0.007121848873794079,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "原图显示白色连衣裙的领口、纽扣及腰部褶皱结构完整，局部图轮廓覆盖该衣物可见部分且无裁切",
+          "局部图仅显示衣物下半部分，无法判断腰部连接结构；原图中连衣裙为白色且无腰带等分隔特征，但目标区域裁切严重，无法确认是否为同一件衣物的完整部分。"
+        ]
+      },
+      {
+        "image_id": "validation/001596",
+        "index": 0,
+        "score": 0.2896665036678314,
+        "margin": 0.029388580471277237,
+        "credited": true,
+        "max_dress_iou": 0.9752022325055636,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9752022325055636,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "图中可见衣物为上下连体结构，腰部无接缝或断开，花纹与颜色一致，符合连衣裙特征。",
+          "可见衣物为同一花色图案，从胸部延伸至腰部以下并带有褶皱，无接缝表明是两件搭配；因画面裁切至大腿处，无法确认是否包含裙摆末端，故完整度不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/001717",
+        "index": 1,
+        "score": 0.2344922423362732,
+        "margin": 0.02141311578452587,
+        "credited": false,
+        "max_dress_iou": 0.10233055159780174,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.10233055159780174,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见黑白条纹连衣裙与黑色长袖上衣在腰部无缝连接，无接缝或分界，构成一件式结构。",
+          "可见黑白条纹连衣裙与黑色长袖上衣在腰部无接缝，为同一件衣物；但目标轮廓未覆盖至裙摆底部，无法确认是否为完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/001784",
+        "index": 6,
+        "score": 0.14434592425823212,
+        "margin": 0.030871354043483734,
+        "credited": false,
+        "max_dress_iou": 0.0007079684572822725,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.0021238391288398045,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "separate",
+          "separate"
+        ],
+        "evidence": [
+          "原图显示灰色上衣与碎花下装为独立两件衣物，腰部无连接；目标区域位于左侧边缘，仅包含部分背景及衣物侧面，无法判断该侧是否为一件式连衣裙的完整结构。",
+          "原图显示灰色上衣与碎花下装为两件独立衣物，腰部无连接。目标区域位于左侧边缘，仅包含部分背景布料，无法判断其是否属于该连衣裙的完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/001872",
+        "index": 3,
+        "score": 0.13655732572078705,
+        "margin": 0.037961196154356,
+        "credited": false,
+        "max_dress_iou": 0.1410411622276029,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.1410411622276029,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "原图中可见白色连衣裙为无袖款式，领口有红蓝条纹装饰，裙身从胸部自然垂落至脚踝，腰部无明显接缝或分体结构，轮廓覆盖完整可见部分。",
+          "原图显示人物穿着白色无袖连衣裙，领口有红蓝条纹装饰。目标轮廓覆盖了从胸部到脚踝的完整可见部分，且上下身颜色、款式一致，符合一件式连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/002202",
+        "index": 0,
+        "score": 0.2810463011264801,
+        "margin": 0.027985496446490288,
+        "credited": true,
+        "max_dress_iou": 0.9201239237302216,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9201239237302216,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见深蓝色底白色几何图案的衣物，包含露肩上衣部分及下方同花色裙摆，花纹与颜色一致表明为同一件连衣裙，但腰部连接处被裁切遮挡无法确认。",
+          "图中可见深蓝色底白色几何图案的衣物，包含露肩上衣部分及下方同花色面料，因裁切无法判断腰部连接结构。"
+        ]
+      },
+      {
+        "image_id": "validation/002368",
+        "index": 1,
+        "score": 0.2287055402994156,
+        "margin": 0.004098930396139622,
+        "credited": false,
+        "max_dress_iou": 0.0010873714016883106,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0010873714016883106,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为白色蕾丝面料，与人物身上穿着的浅绿色碎花连衣裙在颜色、花纹及材质上均不一致，属于不同衣物。由于该区域未显示腰部连接结构且被裁切，无法判断其与主体衣物的关系，故判定为不确定。",
+          "目标区域为白色蕾丝织物，与人物身上穿着的浅绿色碎花连衣裙在颜色、材质及花纹上均不一致。由于无法判断该蕾丝部分是否属于同一件连衣裙的下摆或装饰，且腰部连接处被遮挡不可见，故判定为不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/002368",
+        "index": 2,
+        "score": 0.16008810698986053,
+        "margin": 0.0025419616140425205,
+        "credited": false,
+        "max_dress_iou": 0.001101973768904772,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.001101973768904772,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为手臂，可见连衣裙的裙摆部分与上半身花色、材质一致，且无接缝或腰带分隔，符合一件式连衣裙特征；但腰部连接处被裁切遮挡，无法确认完整结构。",
+          "局部特写仅显示手臂及裙摆，无法判断腰部连接结构或整体款式。"
+        ]
+      },
+      {
+        "image_id": "validation/002588",
+        "index": 3,
+        "score": 0.13220395147800446,
+        "margin": 0.0077949524857103825,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.8034394994520838,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见白色上衣与黑色下装颜色差异明显，但轮廓连续无接缝，且裁切处无法判断腰部连接结构，依据规则判定为连衣裙。",
+          "可见白色上衣与黑色下装颜色差异明显，但目标轮廓未覆盖腰部连接处，无法判断是否为同一件连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/002804",
+        "index": 1,
+        "score": 0.2080485224723816,
+        "margin": 0.015240516513586044,
+        "credited": true,
+        "max_dress_iou": 0.5494081670526154,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.5494081670526154,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见白色无袖连衣裙的上半部分及腰部黑色条纹，轮廓覆盖该衣物所有可见区域。",
+          "可见白色无袖上衣与同色下装，腰部有黑色条纹装饰，但无法确认是否为同一件连衣裙或独立搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/003020",
+        "index": 1,
+        "score": 0.15219348669052124,
+        "margin": 0.026436157524585724,
+        "credited": false,
+        "max_dress_iou": 0.05899302986643822,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.48778931492545974,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见深蓝色背带裙与白色内搭，腰部无接缝或分界，为同一件连衣裙。",
+          "可见深蓝色背带裙与白色内搭上衣，腰部无接缝或腰带分隔，为典型连衣裙结构。"
+        ]
+      },
+      {
+        "image_id": "validation/003032",
+        "index": 1,
+        "score": 0.204952210187912,
+        "margin": 0.027127685025334358,
+        "credited": false,
+        "max_dress_iou": 0.0013526530444940873,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0013526530444940873,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "该区域为白色连衣裙的下摆部分，与上半身图案一致且无接缝，属于同一件连衣裙。",
+          "目标区域为白色连衣裙的下摆部分，可见其带有波点图案的拼接设计。由于该衣物在原图中已确认为一件式连衣裙，且目标轮廓完整覆盖了该衣物的下半部分可见区域，故判定为one_piece_dress。"
+        ]
+      },
+      {
+        "image_id": "validation/003184",
+        "index": 0,
+        "score": 0.3448978066444397,
+        "margin": 0.005236930679529905,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.8008555926544241,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见黑色上衣与黑白条纹下装为同一件连衣裙，腰部连接处被遮挡无法确认。",
+          "可见黑色上衣与黑白条纹下装为同一件衣物，腰部无接缝或腰带分隔，且目标轮廓覆盖了该连衣裙在图中的所有可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/003497",
+        "index": 0,
+        "score": 0.37415826320648193,
+        "margin": 0.03312934935092926,
+        "credited": true,
+        "max_dress_iou": 0.8949222452796352,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.8949222452796352,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见衣物为长袖连身款式，花纹与颜色一致，无腰部接缝或分体结构，符合连衣裙特征。",
+          "图中可见人物上半身穿着带有卡通图案的深色衣物，轮廓包含躯干和袖子，但下摆被裁切，无法判断腰部连接情况或是否为连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/003499",
+        "index": 2,
+        "score": 0.13460959494113922,
+        "margin": 0.021484261378645897,
+        "credited": false,
+        "max_dress_iou": 0.03662815732334106,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.03662815732334106,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为带有相同印花图案的袖子，与躯干部分花纹一致且无接缝，表明属于同一件连衣裙；但图像裁切导致腰部连接处不可见，无法确认轮廓完整性。",
+          "原图显示为带有印花图案的连衣裙，目标区域位于左侧袖子处，轮廓仅覆盖袖部局部，未包含完整衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/004119",
+        "index": 4,
+        "score": 0.15796880424022675,
+        "margin": 0.02282211370766163,
+        "credited": false,
+        "max_dress_iou": 0.3067278221917397,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.3067278221917397,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示粉色荷叶边上衣与同色A字裙在腰部自然连接，无接缝或腰带分隔，为同一件连衣裙。",
+          "原图显示粉色荷叶边上衣与同色A字裙在腰部自然连接，无接缝或腰带分隔，为连衣裙结构；但目标轮廓仅覆盖上半身至大腿中部，未包含完整下摆。"
+        ]
+      },
+      {
+        "image_id": "validation/004211",
+        "index": 0,
+        "score": 0.4197106957435608,
+        "margin": 0.034379538148641586,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.9788956851763145,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见完整的花纹连衣裙，无腰部接缝或分体结构，轮廓覆盖整件衣物。",
+          "图中仅显示一件深蓝色底白色碎花衣物的主体部分，未见腰部连接结构或完整轮廓，无法判断是否为连衣裙或上下装搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/004346",
+        "index": 1,
+        "score": 0.21114234626293182,
+        "margin": 0.03509002551436424,
+        "credited": true,
+        "max_dress_iou": 0.5168002590883329,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.5168002590883329,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为红色裙身，与上方带有卡通图案的深色上衣在视觉上呈现同一件衣物的连续结构，且轮廓完整覆盖可见部分。",
+          "目标区域为红色裙身部分，局部图显示该区域轮廓完整。原图中红色裙身与上半身的卡通图案在视觉上属于同一件衣物（无接缝或分体迹象），符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/004346",
+        "index": 2,
+        "score": 0.17720575630664825,
+        "margin": 0.022515373304486275,
+        "credited": false,
+        "max_dress_iou": 0.0013696128560993425,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0013696128560993425,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为粉色裙摆，与上衣图案连贯且颜色一致，符合连衣裙特征；轮廓覆盖可见部分。",
+          "目标区域为粉色裙摆部分，轮廓完整覆盖可见下装。原图中该粉色部分与上半身的深色印花上衣通过横向接缝连接，构成一件式连衣裙结构。"
+        ]
+      },
+      {
+        "image_id": "validation/004403",
+        "index": 1,
+        "score": 0.1521272510290146,
+        "margin": 0.041053276509046555,
+        "credited": false,
+        "max_dress_iou": 0.09382778886759291,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.26749516277740987,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见蓝色背带与白色上衣领口相连，且背带裤为典型连体结构，虽腰部被手遮挡但整体为一件式连衣裙。",
+          "图中可见白色短袖上衣与蓝色背带裙在肩部及躯干处无缝连接，符合连衣裙结构特征。"
+        ]
+      },
+      {
+        "image_id": "validation/004504",
+        "index": 2,
+        "score": 0.22375188767910004,
+        "margin": 0.015467491000890732,
+        "credited": false,
+        "max_dress_iou": 0.006972429253653562,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.006972429253653562,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示腰部无接缝，上下部分花纹与颜色一致，为同一件连衣裙。",
+          "原图中可见腰部有收腰褶皱设计，且上下部分花纹、颜色完全一致，表明为同一件连衣裙。目标区域仅覆盖了该连衣裙的右侧局部，未包含完整轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/004677",
+        "index": 3,
+        "score": 0.13525336980819702,
+        "margin": 0.01837383210659027,
+        "credited": false,
+        "max_dress_iou": 0.004458916908730967,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.004458916908730967,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "原图显示该区域为浅蓝色连衣裙的下摆部分，与上半身属于同一件衣物；局部图完整呈现了裙摆轮廓。",
+          "原图显示该人物穿着一件浅蓝色连衣裙，目标区域为裙摆部分。由于裁切遮挡了腰部连接处，无法确认轮廓是否覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/005073",
+        "index": 2,
+        "score": 0.15582633018493652,
+        "margin": 0.019754067063331604,
+        "credited": false,
+        "max_dress_iou": 0.25065039921054993,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.25065039921054993,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为米色手提包，非服饰类物品；背景中人物所穿黑色长裙从肩部延伸至脚踝，无腰部接缝或分体结构，符合一件式连衣裙特征。",
+          "目标区域为米色手提包，非服饰类物品；原图中人物穿着黑色无袖长裙，腰部无明显接缝或腰带，呈现为一件式连衣裙结构。"
+        ]
+      },
+      {
+        "image_id": "validation/005329",
+        "index": 1,
+        "score": 0.16029863059520721,
+        "margin": 0.07255622744560242,
+        "credited": false,
+        "max_dress_iou": 0.22476712870308602,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.22476712870308602,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图及局部图均显示该服饰为上下连体结构，无腰部接缝或分界，花纹与面料一致，符合连衣裙特征。",
+          "图中可见花卉图案从胸部区域自然向下延伸至裙摆，无腰部接缝或衣物边缘，表明为同一件连衣裙；但目标轮廓未覆盖人物全身（如头部和脚部被裁切），因此无法确认是否包含完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/005484",
+        "index": 3,
+        "score": 0.1715957373380661,
+        "margin": 0.008603591471910477,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "目标区域为连衣裙的下半部分，可见其裙摆及与上半身的无缝连接，且上下部分花纹一致，确认为同一件连衣裙。",
+          "原图显示该服饰为上下连体设计，腰部无接缝或独立衣物边界，图案连贯；目标区域仅覆盖下半部分，无法确认整体轮廓完整性。"
+        ]
+      },
+      {
+        "image_id": "validation/006337",
+        "index": 1,
+        "score": 0.1471719890832901,
+        "margin": 0.014096030965447426,
+        "credited": false,
+        "max_dress_iou": 0.21139949859902668,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.21139949859902668,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见粉色长裙与上衣颜色花纹一致，且无腰带或明显接缝分隔，符合连衣裙特征；但裁剪区域未包含腰部连接处，无法确认上下装是否真正分离。",
+          "图中可见粉色长裙与上衣颜色、花纹一致，且无腰带或明显接缝分隔，符合连衣裙特征；但目标区域裁切至腰部以上，无法确认腰部连接结构。"
+        ]
+      },
+      {
+        "image_id": "validation/006368",
+        "index": 1,
+        "score": 0.16369199752807617,
+        "margin": 0.04109981656074524,
+        "credited": false,
+        "max_dress_iou": 0.2446194829337473,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.2446194829337473,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示红色连衣裙为上下连体结构，腰部无接缝或分界，轮廓覆盖完整可见部分。",
+          "原图显示红色衣物为上下连体结构，腰部无接缝；目标区域仅覆盖上半身，无法判断下摆是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/006440",
+        "index": 4,
+        "score": 0.1457080841064453,
+        "margin": 0.006385307293385267,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.647450306872427,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见黑色衣物为连体结构，包含V领上衣与下摆裙装，腰部连接处被遮挡无法确认是否独立。",
+          "图中可见黑色衣物为连体结构，上印白色字母及花卉图案，下摆呈裙状散开。由于目标区域轮廓未覆盖至腰部以下完整结构，无法确认是连衣裙还是上下装搭配，故判定为不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/006481",
+        "index": 0,
+        "score": 0.3622758984565735,
+        "margin": 0.05033836513757706,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.9901323695036497,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "图中可见黑色连衣裙整体，包含短袖、领口及下摆，腰部无接缝或断开，为完整一件式结构。",
+          "可见黑色连衣裙的完整躯干、短袖及下摆，腰部无接缝或断开，为同一件衣物；但图像裁切导致无法确认裙长是否覆盖至脚踝，故轮廓完整性不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/006495",
+        "index": 2,
+        "score": 0.15670999884605408,
+        "margin": 0.0041208649054169655,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为左侧女士所穿连衣裙的腰部，该衣物为花色连体裙，腰部无独立上衣或下装结构，轮廓覆盖完整可见部分。",
+          "目标区域为左侧女士的连衣裙下半部分，原图显示该连衣裙为上下连体结构，无独立下装，故为一件式连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/006531",
+        "index": 0,
+        "score": 0.3040917217731476,
+        "margin": 0.027620086446404457,
+        "credited": true,
+        "max_dress_iou": 0.9160788569361549,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9160788569361549,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "轮廓覆盖从肩部至脚踝的完整纵向结构，无腰部接缝或分体迹象，符合连衣裙特征。",
+          "可见的蕾丝长款衣物从肩部一直延伸至脚踝，腰部无接缝或分体结构，呈现为一件式连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/006671",
+        "index": 3,
+        "score": 0.1541995257139206,
+        "margin": 0.014218940399587154,
+        "credited": false,
+        "max_dress_iou": 0.000304119295862457,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.000304119295862457,
+        "native_class": 2,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为深色碎花连衣裙的下摆部分，花纹与主体一致，虽腰部连接不可见，但依据原图整体结构可判断为同一件连衣裙。",
+          "局部裁剪图仅显示裙摆部分，无法判断腰部连接结构；原图中该区域被右侧衣物遮挡，且整体为碎花连衣裙样式，符合一件式特征。"
+        ]
+      },
+      {
+        "image_id": "validation/006798",
+        "index": 0,
+        "score": 0.3886628746986389,
+        "margin": 0.05461689084768295,
+        "credited": true,
+        "max_dress_iou": 0.7700310509299273,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.7700310509299273,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "轮廓覆盖从肩部至大腿的完整衣物，颜色与纹理一致，无接缝或分体结构，符合连衣裙特征。",
+          "可见深蓝色衣物从肩部自然延伸至大腿中部，腰部无接缝或分体结构，整体为同一面料与剪裁。"
+        ]
+      },
+      {
+        "image_id": "validation/006801",
+        "index": 0,
+        "score": 0.23032855987548828,
+        "margin": 0.0069303130730986595,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.43468948606315366,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "粉色上衣与波点下装在腰部处无缝连接，无接缝或腰带分隔，构成一件式连衣裙。",
+          "粉色上衣与黑色波点下装在腰部处无接缝直接相连，且颜色花纹均不相同，表明为同一件连衣裙；但目标轮廓未覆盖裙摆底部，无法确认是否为完整可见。"
+        ]
+      },
+      {
+        "image_id": "validation/007193",
+        "index": 1,
+        "score": 0.15332472324371338,
+        "margin": 0.016632957383990288,
+        "credited": false,
+        "max_dress_iou": 0.0015523550938496046,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0015523550938496046,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见连衣裙的胸部至腰部区域，花纹与面料连续无接缝，符合一件式连衣裙特征；但图像裁切未包含完整轮廓。",
+          "原图显示该衣物为连体裙装，花纹与结构一致；目标区域位于领口处，未包含腰部连接信息，且局部图无法判断整体完整性。"
+        ]
+      },
+      {
+        "image_id": "validation/007236",
+        "index": 4,
+        "score": 0.16782182455062866,
+        "margin": 0.012826385907828808,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为粉色渐变至紫色的垂坠长裙，包含完整的裙摆和腰部装饰带。原图中人物穿着白色T恤和牛仔背带裤，与目标衣物颜色、款式完全不同，且目标衣物覆盖了从腰部到地面的完整结构，无裁切或遮挡，确认为一件式连衣裙。",
+          "目标区域为粉色渐变至紫色的垂坠长裙，包含完整的裙摆和腰部装饰带。原图中人物穿着白色T恤和牛仔背带裤，与目标衣物颜色、款式完全不同，且目标衣物覆盖了从腰部到地面的完整结构，无裁切或遮挡，确认为一件式连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/007514",
+        "index": 1,
+        "score": 0.25941357016563416,
+        "margin": 0.02127605490386486,
+        "credited": false,
+        "max_dress_iou": 0.0004450689538972145,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0004450689538972145,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "continuous"
+        ],
+        "evidence": [
+          "图中可见白色露肩连衣裙的上半部分，腰部被遮挡且无完整轮廓展示，无法判断是否为一件式连衣裙的完整结构。",
+          "图中可见白色衣物为连肩设计，领口与袖口结构一致，腰部无接缝或分体迹象，符合连衣裙特征；但目标轮廓未覆盖至下摆，无法确认是否为完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/007704",
+        "index": 1,
+        "score": 0.1533268839120865,
+        "margin": 0.02490539476275444,
+        "credited": false,
+        "max_dress_iou": 0.04068120963323636,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.04068120963323636,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为带有花卉图案的布料，花纹与右侧人物所穿连衣裙一致，且该连衣裙为露肩款式，无法从裁剪处判断腰部连接情况。",
+          "目标区域为带有花卉图案的布料，花纹与人物所穿连衣裙一致，但仅显示局部且无腰部连接细节可见。"
+        ]
+      },
+      {
+        "image_id": "validation/007772",
+        "index": 3,
+        "score": 0.17319639027118683,
+        "margin": 0.01043746992945671,
+        "credited": false,
+        "max_dress_iou": 0.0022945695188054936,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0022945695188054936,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为连体裙装，腰部无分割，轮廓覆盖完整可见部分。",
+          "原图显示该衣物为连体裙装结构，腰部无分割线。目标区域仅覆盖了下摆部分，无法确认是否包含完整可见的衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/007772",
+        "index": 1,
+        "score": 0.24137794971466064,
+        "margin": 0.006047515664249659,
+        "credited": false,
+        "max_dress_iou": 0.000952376324702018,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.000952376324702018,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图清晰显示白色衣物为连体裙装，腰部无分割，轮廓覆盖完整可见部分。",
+          "原图清晰显示该服饰为连体裙装，腰部无分割线，目标区域完整覆盖了可见的衣身部分。"
+        ]
+      },
+      {
+        "image_id": "validation/007869",
+        "index": 4,
+        "score": 0.15694373846054077,
+        "margin": 0.0513090118765831,
+        "credited": false,
+        "max_dress_iou": 0.1028248106866332,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.1028248106866332,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示蓝白花纹的裙身与上半部分为同一件衣物，腰部无接缝或分界，轮廓覆盖完整可见区域。",
+          "原图显示蓝白花纹的裙装与黑色上衣在腰部无缝连接，且花纹图案从胸部延伸至裙摆，表明为同一件连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/007959",
+        "index": 0,
+        "score": 0.18536591529846191,
+        "margin": 0.010669555515050888,
+        "credited": true,
+        "max_dress_iou": 0.5669189905924017,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.5669189905924017,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见黑色底花卉图案的衣物覆盖肩部至胸部区域，与头发及颈部皮肤相邻，未见腰部连接或下装结构。",
+          "图中可见黑色底布配花卉图案的衣物，包含肩部、胸部及腰部区域，花纹与颜色连贯，未见接缝或分体结构，符合连衣裙特征；但图像裁切至腰部以上，无法确认下装连接情况。"
+        ]
+      },
+      {
+        "image_id": "validation/008158",
+        "index": 1,
+        "score": 0.2262134552001953,
+        "margin": 0.031085548922419548,
+        "credited": false,
+        "max_dress_iou": 0.00045608027012754244,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.00045608027012754244,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为深色背景，无可见衣物结构；原图中白色蕾丝连衣裙为独立上衣部分，无法判断腰部连接或是否为一件式连衣裙。",
+          "目标区域为深色背景遮挡，无法看到腰部连接结构；原图显示上半身为蕾丝拼接纱裙连衣裙，推测为同一件，但被裁切和遮挡导致无法确认。"
+        ]
+      },
+      {
+        "image_id": "validation/008448",
+        "index": 1,
+        "score": 0.23608681559562683,
+        "margin": 0.013237571343779564,
+        "credited": true,
+        "max_dress_iou": 0.8669912916978159,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.8669912916978159,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "黑色衣物从肩部延伸至大腿，无可见腰部接缝或分体结构，符合连衣裙特征。",
+          "图中可见黑色衣物为短袖连体结构，从肩部延伸至大腿区域，未见腰部接缝或独立下装边界，符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/008480",
+        "index": 1,
+        "score": 0.16275137662887573,
+        "margin": 0.024313468486070633,
+        "credited": false,
+        "max_dress_iou": 0.0293242980997687,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0293242980997687,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "局部图显示衣物为连贯的碎花面料，无接缝或分体结构，符合连衣裙特征。",
+          "局部图显示衣物为连体结构，花纹一致，但腰部连接处被裁切遮挡，无法确认是否为一件式连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/009025",
+        "index": 4,
+        "score": 0.12735971808433533,
+        "margin": 0.027210846543312073,
+        "credited": false,
+        "max_dress_iou": 0.4422437427680889,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.4422437427680889,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "上衣与下装颜色花纹一致，腰部无接缝或腰带，为同一件连衣裙",
+          "图中可见黑色衣物下摆带有蕾丝花边，且与上衣图案风格一致，符合连衣裙特征；但目标轮廓未覆盖腰部连接处，无法确认是否为独立上下装搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/009321",
+        "index": 1,
+        "score": 0.22411487996578217,
+        "margin": 0.0049995421431958675,
+        "credited": false,
+        "max_dress_iou": 0.018166726404950102,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.2769567027477102,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为深蓝色背带裙的完整上半部分，包含肩带、胸前口袋及纽扣，轮廓覆盖该衣物可见的全部结构。",
+          "目标区域为深蓝色背带裙的肩带与胸前部分，可见其覆盖条纹上衣，且背带裙结构完整（含口袋、纽扣），符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/009375",
+        "index": 2,
+        "score": 0.15390175580978394,
+        "margin": 0.02432125061750412,
+        "credited": false,
+        "max_dress_iou": 0.013274362376529559,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.013274362376529559,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该衣物为高领碎花连衣裙，腰部有收褶设计，局部图中红色轮廓区域与上半身花纹、颜色一致且无接缝，符合一件式连衣裙特征；但因裁切遮挡，无法确认下摆是否完整。",
+          "原图显示该衣物为高领碎花连衣裙，腰部有收褶设计。目标区域位于右侧袖口处，轮廓被裁切不完整，无法判断是否覆盖整件衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/009376",
+        "index": 0,
+        "score": 0.4411807954311371,
+        "margin": 0.04618404433131218,
+        "credited": true,
+        "max_dress_iou": 0.9537795556042631,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9537795556042631,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "红色衣物从胸部延伸至大腿，无腰部接缝或分体结构，符合连衣裙特征；但图像裁切至大腿中部，无法确认下摆是否完整。",
+          "红色衣物从胸部延伸至大腿区域，无接缝或分体结构，呈现连衣裙特征；但图像裁切导致腰部及下摆完整度无法确认。"
+        ]
+      },
+      {
+        "image_id": "validation/009566",
+        "index": 1,
+        "score": 0.20938049256801605,
+        "margin": 0.0023679733276367188,
+        "credited": false,
+        "max_dress_iou": 0.34153347957797975,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.34153347957797975,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为黑色连衣裙的上半部分，包含袖子和印有“MICKEY”字样及胡子图案的胸部区域。由于该衣物为连体设计且轮廓完整覆盖了可见部分，故判定为一件式连衣裙。",
+          "图中可见人物穿着黑色连衣裙，上半身有白色文字和胡子图案，轮廓覆盖该衣物完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/009709",
+        "index": 1,
+        "score": 0.23046308755874634,
+        "margin": 0.03647354245185852,
+        "credited": false,
+        "max_dress_iou": 0.04357955791679868,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.04357955791679868,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "separate",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示白色上衣与印花裙装为同一件连衣裙，腰部有接缝；标记区域为裙摆部分，轮廓完整。",
+          "原图显示白色上衣与印花裙装为同一件连衣裙，腰部无接缝；目标区域为裙摆部分，轮廓未覆盖整件衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/010512",
+        "index": 1,
+        "score": 0.45259493589401245,
+        "margin": 0.02671974152326584,
+        "credited": false,
+        "max_dress_iou": 0.4452118629963719,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.4452118629963719,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见衣物为黑白米奇图案，上半身与下半身在视觉上属于同一款式的连续设计，但腰部连接处被手臂遮挡且无明确接缝或腰带区分，无法确认是否为独立上下装搭配。",
+          "图中可见衣物为黑白米奇图案，上半身和下半身在原图中呈现连续结构，无接缝或分体迹象。目标轮廓覆盖了该连衣裙的肩部、胸部及下摆部分，但腰部连接处被手臂遮挡且裁切不完整，无法确认是否覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/010512",
+        "index": 0,
+        "score": 0.4154067039489746,
+        "margin": 0.005790901370346546,
+        "credited": true,
+        "max_dress_iou": 0.7350822600628115,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.7350822600628115,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见衣物为黑白米奇图案，花纹与款式在上下身一致，且无腰带或明显接缝，符合连衣裙特征；但腰部区域被手臂遮挡，无法确认是否为一件式。",
+          "图中可见两人穿着同款黑白米奇图案的衣物，标记区域为左侧人物的躯干部分，包含肩带和胸部花纹。由于视角限制，腰部及下摆不可见，无法判断是否为连衣裙或独立上衣与下装的搭配，故判定为不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/010547",
+        "index": 3,
+        "score": 0.1484067440032959,
+        "margin": 0.03638816997408867,
+        "credited": true,
+        "max_dress_iou": 0.5281710789519981,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.5281710789519981,
+        "native_class": 2,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见黑色下装与带有猫咪图案的上衣在腰部区域存在视觉重叠，且猫咪图案跨越了黑白分界线，表明两者属于同一件连衣裙。由于裁切原因，腰部具体连接结构不可见，故判定为完整度不确定。",
+          "图中可见黑色下装与带有波点图案的裙摆相连，且该裙摆向上延伸至白色网纱上衣区域，表明上下部分属于同一件连衣裙。由于裁切遮挡了腰部连接处，无法确认轮廓是否完整覆盖整件衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/010609",
+        "index": 1,
+        "score": 0.18484172224998474,
+        "margin": 0.043916091322898865,
+        "credited": false,
+        "max_dress_iou": 0.005999318972006165,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.005999318972006165,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为带有卡通图案的透明防尘罩，仅覆盖在蓝色牛仔无袖连衣裙的下半部分。由于防尘罩遮挡了腰部及上半身结构，无法判断该衣物是否为独立下装或连衣裙的一部分，且轮廓未包含完整可见部分。",
+          "目标区域为带有卡通图案的衣物，仅显示其下半部分（裙摆），无法看到腰部连接结构。右侧可见一件蓝色牛仔无袖连衣裙，但根据规则颜色花纹相同不等于同一件衣物，且目标区域未展示完整结构，故判定为不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/010673",
+        "index": 1,
+        "score": 0.19487491250038147,
+        "margin": 0.005570258945226669,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.00010485367669417328,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为带有花卉图案的布料，根据原图可见其位于人物下半身，且花纹与上半身的蕾丝镂空部分一致，属于同一件连衣裙的下摆部分。",
+          "目标区域为带有花卉图案的布料，根据原图可见其位于人物下半身，且花纹与上半身的蕾丝镂空部分一致，属于同一件连衣裙的下摆部分。"
+        ]
+      },
+      {
+        "image_id": "validation/010683",
+        "index": 0,
+        "score": 0.29746806621551514,
+        "margin": 0.020802155137062073,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.8422975255158235,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见衣物为上下连体结构，无接缝或腰带分隔，花纹与材质一致。",
+          "可见衣物为白色镂空上衣与黑白花纹下装，两者在腰部无接缝或分界线，呈现一体式结构。"
+        ]
+      },
+      {
+        "image_id": "validation/010769",
+        "index": 1,
+        "score": 0.21619437634944916,
+        "margin": 0.0008502197451889515,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为紫色衣物局部，仅见侧面轮廓，无法判断腰部连接结构及完整形态。",
+          "局部图中仅显示紫色衣物的侧面，无法观察到腰部连接结构或整体轮廓，不能判断是连衣裙还是分体式上下装。"
+        ]
+      },
+      {
+        "image_id": "validation/010855",
+        "index": 2,
+        "score": 0.21555466949939728,
+        "margin": 0.02883400022983551,
+        "credited": false,
+        "max_dress_iou": 0.016629421594089106,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.016629421594089106,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "该区域为连衣裙的下摆部分，花纹与上身一致且无接缝，轮廓覆盖可见下装部分。",
+          "目标区域为黑色手提包，非服饰类衣物；原图中人物穿着花纹连衣裙，腰部连接处被手和包遮挡，无法判断是否为一件式。"
+        ]
+      },
+      {
+        "image_id": "validation/010929",
+        "index": 3,
+        "score": 0.13832971453666687,
+        "margin": 0.00964000727981329,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.08418158418158418,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "白色衣物从肩部自然垂落至腿部，无腰部接缝或独立下装结构，呈现连衣裙特征。",
+          "白色长款衣物覆盖躯干至大腿，与黑色内搭在视觉上形成叠穿效果，但轮廓连续且无明确分界，符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/011270",
+        "index": 0,
+        "score": 0.29960334300994873,
+        "margin": 0.020502585917711258,
+        "credited": false,
+        "max_dress_iou": 0.09781548290835358,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.09781548290835358,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见连衣裙的躯干与裙摆为同一件衣物，腰部无接缝或分体结构。",
+          "可见衣物为上下连体的碎花裙装，腰部无接缝或分体结构；目标轮廓仅覆盖该连衣裙的左半部分，右侧及下摆被裁切，无法确认整体完整性。"
+        ]
+      },
+      {
+        "image_id": "validation/012334",
+        "index": 1,
+        "score": 0.22661331295967102,
+        "margin": 0.026534728705883026,
+        "credited": false,
+        "max_dress_iou": 0.06786603967122704,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.06786603967122704,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "原图显示该衣物为蓝白佩斯利花纹的无袖长裙，腰部有收褶设计，上下部分花纹与结构一致，表明为一件式连衣裙。目标区域仅覆盖上半身及肩部，未包含裙摆底部，故轮廓不完整。",
+          "原图显示该服饰为蓝白佩斯利花纹的长款连衣裙，目标区域仅覆盖了上半身部分，无法判断腰部连接情况。"
+        ]
+      },
+      {
+        "image_id": "validation/012489",
+        "index": 1,
+        "score": 0.16827630996704102,
+        "margin": 0.02536972053349018,
+        "credited": false,
+        "max_dress_iou": 0.1952488219312171,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.1952488219312171,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "红色镂空蕾丝材质从肩部延伸至裙摆，花纹与颜色一致，无接缝或腰带分隔，符合连衣裙特征。",
+          "图中可见红色镂空连衣裙的上半身及裙摆部分，面料花纹与颜色一致，无接缝或腰带分隔，符合一件式连衣裙特征；但目标轮廓未覆盖腰部连接处，且裁切至大腿位置，无法确认是否包含完整下装区域。"
+        ]
+      },
+      {
+        "image_id": "validation/014113",
+        "index": 1,
+        "score": 0.2310653030872345,
+        "margin": 0.050545044243335724,
+        "credited": false,
+        "max_dress_iou": 0.010807975456380792,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.5955013975275363,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "separate",
+          "separate"
+        ],
+        "evidence": [
+          "白色衬衫与蓝色背带裙在腰部通过肩带连接，构成一件式连衣裙结构。",
+          "白色衬衫与蓝色背带裙在腰部通过肩带连接，构成一件式连衣裙结构；目标轮廓仅覆盖上半身及部分裙摆，未包含完整可见区域。"
+        ]
+      },
+      {
+        "image_id": "validation/014765",
+        "index": 2,
+        "score": 0.23692378401756287,
+        "margin": 0.005078506655991077,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "该区域为黑色底白色雏菊图案的连衣裙下半部分，花纹与上半身一致且无接缝，腰部连接连续，轮廓覆盖可见完整部分。",
+          "局部图显示该区域为黑色底白色雏菊花纹的布料，与主图中连衣裙的下半部分图案、颜色及纹理完全一致，且轮廓完整覆盖了可见的裙摆部分。"
+        ]
+      },
+      {
+        "image_id": "validation/014939",
+        "index": 2,
+        "score": 0.20689591765403748,
+        "margin": 0.10209792852401733,
+        "credited": false,
+        "max_dress_iou": 0.4395261582563973,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.4395261582563973,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示黑色无袖长裙为上下连体结构，腰部无分割线，轮廓覆盖完整可见部分。",
+          "原图显示黑色无袖长裙为上下连体结构，目标区域完整覆盖可见部分"
+        ]
+      },
+      {
+        "image_id": "validation/014992",
+        "index": 0,
+        "score": 0.42988160252571106,
+        "margin": 0.02097797393798828,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.5267984103255916,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "红色V领上衣与印花下装通过自然褶皱在腰部无缝连接，无接缝或腰带分隔，且第二张图完整展示了该连衣裙的可见部分。",
+          "原图显示红色上衣与印花下装为同一件连衣裙，目标轮廓完整覆盖了该连衣裙的可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/014994",
+        "index": 0,
+        "score": 0.46432486176490784,
+        "margin": 0.04572494328022003,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.5440844247144505,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示黑色上衣与印花下装为同一件连衣裙，腰部无接缝或分界；局部图完整覆盖可见部分。",
+          "原图显示黑色上衣与印花下装为同一件连衣裙，腰部无接缝；目标轮廓覆盖上半身及部分裙摆，但底部被裁切，无法确认是否包含完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/015205",
+        "index": 1,
+        "score": 0.1707787811756134,
+        "margin": 0.012374382466077805,
+        "credited": false,
+        "max_dress_iou": 0.26736885405616057,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.26736885405616057,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见衣物为白色长袖连衣裙，腰部无接缝或分体结构，轮廓覆盖完整可见部分。",
+          "可见衣物为白色长袖连衣裙，腰部无接缝或腰带分隔，裙摆自然垂落至小腿，轮廓完整覆盖整件衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/015645",
+        "index": 3,
+        "score": 0.16383323073387146,
+        "margin": 0.0050943754613399506,
+        "credited": false,
+        "max_dress_iou": 0.0013170307961030833,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0013170307961030833,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "标记区域为白色碎花图案，与人物所穿白色连衣裙的袖口及整体风格一致，且无独立下装结构特征，符合一件式连衣裙局部表现。",
+          "目标区域为白色连衣裙的下摆部分，花纹与上身一致且无接缝，符合一件式连衣裙特征；轮廓覆盖该可见部分的完整范围。"
+        ]
+      },
+      {
+        "image_id": "validation/015671",
+        "index": 2,
+        "score": 0.1624719798564911,
+        "margin": 0.00694618234410882,
+        "credited": false,
+        "max_dress_iou": 0.0330504903046971,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0330504903046971,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该女子穿着一件完整的灰色连衣裙，腰部有蝴蝶结装饰，上下部分为同一件衣物。",
+          "原图中可见该衣物为无袖连衣裙，腰部有蝴蝶结装饰且上下部分面料花纹一致，表明为一件式；目标区域仅覆盖上半身，无法确认下装是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/015766",
+        "index": 1,
+        "score": 0.18621748685836792,
+        "margin": 0.0051733399741351604,
+        "credited": false,
+        "max_dress_iou": 0.40454545454545454,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.40454545454545454,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该衣物为无袖连身裙，腰部无接缝，上下部分颜色与结构一致，标记区域覆盖完整可见部分。",
+          "原图显示该服饰为上下连体设计，无腰部接缝或独立下装边界，目标区域完整覆盖可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/015772",
+        "index": 0,
+        "score": 0.31211796402931213,
+        "margin": 0.007056503091007471,
+        "credited": false,
+        "max_dress_iou": 0.33414487833206763,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.33414487833206763,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为粉色、紫色拼接的紧身连衣裙，腰部无接缝或腰带分隔，上下部分属于同一件衣物。",
+          "原图显示该服饰为粉色、紫色拼接的紧身款式，腰部无接缝且线条连贯，符合连衣裙特征；目标区域仅覆盖上半身及部分裙摆，未包含完整轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/016425",
+        "index": 4,
+        "score": 0.24297326803207397,
+        "margin": 0.017225302755832672,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "该区域为深色衣物，仅显示侧面轮廓，无腰部连接或完整结构可见，无法判断是否为一件式连衣裙。",
+          "目标区域为深色衣物局部，仅可见侧面轮廓，无腰部连接或整体结构信息，无法判断是否为一件式连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/016774",
+        "index": 0,
+        "score": 0.42217713594436646,
+        "margin": 0.024439392611384392,
+        "credited": true,
+        "max_dress_iou": 0.8480875196074488,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.8480875196074488,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该衣物为上下连体结构，无腰部接缝或分界，且第二张局部图完整覆盖了可见部分。",
+          "原图中可见该衣物为深蓝色连体款式，白色条纹从肩部延伸至下摆，腰部无接缝或分界，轮廓覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/016951",
+        "index": 2,
+        "score": 0.13060152530670166,
+        "margin": 0.0008458900265395641,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为无袖连身裙，腰部无接缝或分体结构，上下部分颜色与材质一致，轮廓覆盖完整可见区域。",
+          "图中可见米色无袖连衣裙的躯干部分及裙摆，腰部线条流畅且颜色花纹一致，表明为同一件衣物；但目标轮廓未覆盖裙摆底部，无法确认是否为完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/017299",
+        "index": 0,
+        "score": 0.3003917634487152,
+        "margin": 0.09916839748620987,
+        "credited": false,
+        "max_dress_iou": 0.0864415716294329,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.577327854064348,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "牛仔背带裙的肩带与上衣部分通过纽扣连接，且下摆为同一件衣物的裙摆，构成完整连衣裙。",
+          "原图中可见牛仔背带裙的肩带、胸袋及腰部结构，与白色T恤为两件独立衣物搭配；目标区域仅覆盖上半身，无法判断下装是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/017383",
+        "index": 0,
+        "score": 0.202947199344635,
+        "margin": 0.04878215864300728,
+        "credited": true,
+        "max_dress_iou": 0.7284928359833142,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.7284928359833142,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "粉色镂空连衣裙，腰部无接缝，上下部分为同一件衣物",
+          "粉色镂空连衣裙从肩部延伸至大腿，腰部无接缝或分体结构，轮廓覆盖可见部分完整。"
+        ]
+      },
+      {
+        "image_id": "validation/017890",
+        "index": 1,
+        "score": 0.24413055181503296,
+        "margin": 0.03788970783352852,
+        "credited": false,
+        "max_dress_iou": 0.32171667299658185,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.32171667299658185,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "局部图显示粉色无袖连衣裙的完整上半身结构，原图中该衣物为单一面料且颜色花纹一致，符合一件式连衣裙特征。",
+          "原图显示该粉色衣物为无袖连身款式，从肩部延伸至裙摆，整体结构一致；局部图仅展示上半部分，无法判断腰部连接情况。"
+        ]
+      },
+      {
+        "image_id": "validation/018132",
+        "index": 2,
+        "score": 0.15731269121170044,
+        "margin": 0.033827971667051315,
+        "credited": false,
+        "max_dress_iou": 0.015540973739646984,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.015540973739646984,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示红色花卉图案的吊带长裙为同一件，腰部无接缝；局部图为该连衣裙上半部分裁切，无法判断完整轮廓。",
+          "原图显示红色花卉图案的吊带长裙为同一件，腰部无接缝；目标区域仅覆盖上半身，无法判断轮廓是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/018535",
+        "index": 1,
+        "score": 0.4001387357711792,
+        "margin": 0.04192524030804634,
+        "credited": true,
+        "max_dress_iou": 0.6937238961292936,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.6937238961292936,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图及局部图均显示该衣物为上下连体结构，腰部无断开，且轮廓覆盖完整可见部分。",
+          "原图及局部图均显示该服饰为上下连体结构，腰部无断开，且轮廓覆盖可见部分完整。"
+        ]
+      },
+      {
+        "image_id": "validation/018539",
+        "index": 0,
+        "score": 0.543566882610321,
+        "margin": 0.06416019797325134,
+        "credited": true,
+        "max_dress_iou": 0.6778035513232681,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.6778035513232681,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为上下连体设计，腰部无断开，且轮廓覆盖完整可见部分。",
+          "原图显示该服饰为黑白拼接设计的连体裙，腰部无接缝且与下装一体成型，目标轮廓完整覆盖了可见的躯干及裙摆部分。"
+        ]
+      },
+      {
+        "image_id": "validation/018750",
+        "index": 1,
+        "score": 0.1685429811477661,
+        "margin": 0.05326313152909279,
+        "credited": false,
+        "max_dress_iou": 0.6077916793815482,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.6077916793815482,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见白色波点连衣裙的上半身，包含泡泡袖和圆领设计。由于画面裁切至胸部以上，无法看到腰部及下摆结构，因此无法判断该衣物是否为完整的一件式连衣裙，还是上衣与下装的搭配。",
+          "图中可见白色波点连衣裙的上半身，包括泡泡袖和圆领设计。由于画面裁切至胸部以上，无法看到腰部及下摆结构，因此无法判断该衣物是否为连体裙或上下装搭配，轮廓也未覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/018754",
+        "index": 0,
+        "score": 0.1428583413362503,
+        "margin": 0.011259117163717747,
+        "credited": false,
+        "max_dress_iou": 0.28502316307981,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.28502316307981,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为黑色波点透视纱裙，与模特上半身穿着的相同材质和花纹衣物在视觉结构上连贯，符合一件式连衣裙特征。",
+          "图中可见黑色波点透视纱裙，与上半身同材质花纹的衣物相连，符合连衣裙特征；但目标区域仅覆盖下半部分，腰部连接处被遮挡且裁切不完整，无法确认整体结构。"
+        ]
+      },
+      {
+        "image_id": "validation/018906",
+        "index": 2,
+        "score": 0.1799851953983307,
+        "margin": 0.051454924046993256,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 4.7267169799429644e-05,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "局部图显示该衣物为无袖吊带款式，下摆有装饰性花纹，轮廓完整覆盖可见部分；原图中人物穿着白色短袖上衣外搭此黑色吊带裙，但根据规则，颜色/花纹相同不等于同一件衣物，且无法从腰部结构判断是否为两件搭配，故保守判定为一件式连衣裙。",
+          "目标区域为黑色吊带裙的完整可见部分，包含领口、肩带及下摆花纹。原图中该衣物与白色短袖上衣明显为两件搭配，且连衣裙下摆呈百褶状延伸至腿部，轮廓覆盖了整件连衣裙的可见范围。"
+        ]
+      },
+      {
+        "image_id": "validation/019086",
+        "index": 1,
+        "score": 0.21417689323425293,
+        "margin": 0.04380889981985092,
+        "credited": false,
+        "max_dress_iou": 0.24008913736916576,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.24008913736916576,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "粉色面料从领口一直延伸至裙摆，腰部系有同色蝴蝶结，无接缝或分体结构。",
+          "粉色面料从领口一直延伸至大腿，腰部有系带设计，上下部分颜色材质一致且无接缝，表明为同一件连衣裙；但图像裁切至大腿处，未显示裙摆完整形态。"
+        ]
+      },
+      {
+        "image_id": "validation/019114",
+        "index": 2,
+        "score": 0.15351194143295288,
+        "margin": 0.0010835266439244151,
+        "credited": false,
+        "max_dress_iou": 0.0012843516857115875,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0012843516857115875,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "局部图显示为带熊图案的短袖上衣，原图中该上衣与下装无可见腰部连接或接缝，无法确认是否为连衣裙。",
+          "目标区域为手机壳上的文字，非衣物本身；原图中可见连衣裙整体结构（含熊图案与文字），无腰部接缝或分体迹象，但局部图未覆盖完整腰部连接处。"
+        ]
+      },
+      {
+        "image_id": "validation/019289",
+        "index": 1,
+        "score": 0.20738521218299866,
+        "margin": 0.057009123265743256,
+        "credited": false,
+        "max_dress_iou": 0.1727984209680751,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.5459388482461077,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "牛仔背带裙为典型连体结构，肩带与裙身一体成型，腰部无接缝或独立上衣边缘，轮廓覆盖完整可见部分。",
+          "牛仔背带裙为典型连体结构，肩带与裙身一体成型，腰部无接缝或独立上衣边缘，轮廓覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/019310",
+        "index": 1,
+        "score": 0.17169392108917236,
+        "margin": 0.001160678919404745,
+        "credited": false,
+        "max_dress_iou": 0.0001713942925700574,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0001713942925700574,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "该区域为白色蕾丝连衣裙的裙摆部分，与上半身在原图中清晰连接且材质花纹一致，轮廓覆盖可见部分。",
+          "目标区域为花束，非服饰；原图中人物穿着白色蕾丝连衣裙，裙身与上身无接缝，腰部连接连续，构成一件式连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/019702",
+        "index": 0,
+        "score": 0.3179161250591278,
+        "margin": 0.09737502783536911,
+        "credited": true,
+        "max_dress_iou": 0.9119723395803994,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9119723395803994,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "连衣裙为黑白锯齿纹，从肩部延伸至大腿中部，腰部无接缝或分体结构，属于一件式连衣裙。",
+          "图中可见女孩穿着一件黑白锯齿纹的无袖连衣裙，腰部连接处自然流畅，上下部分为同一块布料，且轮廓覆盖了该衣物的完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/020438",
+        "index": 2,
+        "score": 0.3548303544521332,
+        "margin": 0.01971839927136898,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.022732727584433395,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "牛仔背带裙为上下连体结构，腰部无接缝或独立上衣边缘，轮廓覆盖完整可见部分。",
+          "目标区域为牛仔背带裙的肩带部分，从原图可见其连接至躯干主体，属于一件式连衣裙结构；局部裁剪导致腰部及下摆不可见，无法确认轮廓完整性。"
+        ]
+      },
+      {
+        "image_id": "validation/020946",
+        "index": 1,
+        "score": 0.1735226958990097,
+        "margin": 0.06893722712993622,
+        "credited": false,
+        "max_dress_iou": 0.14332332265154438,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.14332332265154438,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示蓝色衣物为无袖连身设计，腰部无接缝或分体结构，轮廓覆盖可见部分完整。",
+          "原图显示蓝色衣物为无袖连身款式，腰部无接缝或分体结构，上下部分颜色材质一致，轮廓覆盖可见完整区域。"
+        ]
+      },
+      {
+        "image_id": "validation/020954",
+        "index": 3,
+        "score": 0.14853164553642273,
+        "margin": 0.012832488864660263,
+        "credited": false,
+        "max_dress_iou": 0.08926911157024793,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.08926911157024793,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该粉色衣物为无袖V领连衣裙，腰部有横向拼接缝线但上下部分颜色、材质一致且结构连贯，符合一件式连衣裙特征；局部图完整呈现了目标区域（手提包）的轮廓。",
+          "原图中可见粉色V领无袖连衣裙，腰部有横向拼接缝线但整体为同一件衣物；目标区域为灰色手提包，非服饰类物品。"
+        ]
+      },
+      {
+        "image_id": "validation/021304",
+        "index": 1,
+        "score": 0.14547847211360931,
+        "margin": 0.0037673187907785177,
+        "credited": false,
+        "max_dress_iou": 0.0010106734333659396,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0010106734333659396,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为白色手提包，非服饰类物品；原图中可见连衣裙从肩部至腰部的完整结构，花纹与颜色一致，无接缝或分体迹象，符合一件式连衣裙特征。",
+          "原图显示该服饰为浅蓝色底配紫色花卉图案，从可见的肩部、胸部至腰部区域均为同一面料与花纹，无接缝或分体迹象，符合连衣裙特征；但目标轮廓仅覆盖上半身及部分裙摆，未包含完整下装，故region_complete为uncertain。"
+        ]
+      },
+      {
+        "image_id": "validation/021625",
+        "index": 1,
+        "score": 0.2617194354534149,
+        "margin": 0.0186684038490057,
+        "credited": false,
+        "max_dress_iou": 0.2874674600223131,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.2874674600223131,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该衣物为上下同色同花纹的无袖连衣裙，腰部有褶皱设计但属于同一件衣物的结构特征；局部图完整覆盖了可见的上半身部分。",
+          "原图显示该服饰为上下同色同花纹的连体裙，腰部有褶皱设计，轮廓覆盖上半身及部分下摆，因裁切未展示完整下装，故区域不完整。"
+        ]
+      },
+      {
+        "image_id": "validation/022383",
+        "index": 2,
+        "score": 0.2704101800918579,
+        "margin": 0.05155544355511665,
+        "credited": false,
+        "max_dress_iou": 0.42475137656338807,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.42475137656338807,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见的裙身与上身部分花纹、颜色及面料完全一致，且无接缝或腰带分隔，表明为同一件连衣裙。",
+          "可见的腰部区域无接缝或分界线，上下身花纹与颜色一致且图案连贯，表明为同一件连衣裙；但目标轮廓未覆盖衣物完整部分（如领口、裙摆末端等），故完整性不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/022388",
+        "index": 2,
+        "score": 0.14281952381134033,
+        "margin": 0.02172924019396305,
+        "credited": false,
+        "max_dress_iou": 0.01650373456064322,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.01650373456064322,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见的连衣裙从肩部延伸至脚踝，腰部无接缝或断开，花纹和颜色一致。",
+          "可见的连衣裙从肩部一直延伸到脚踝，腰部无接缝或断开，轮廓完整覆盖了整件衣物。"
+        ]
+      },
+      {
+        "image_id": "validation/022415",
+        "index": 1,
+        "score": 0.22616398334503174,
+        "margin": 0.03046058677136898,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.3213078910753329,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "原图显示上衣与下装为同款格纹且腰部无接缝，轮廓覆盖可见部分完整。",
+          "图中可见上下装为同款格纹面料，但腰部连接处被黑色包袋遮挡，无法确认是连衣裙还是分体搭配；且目标区域仅覆盖了下半身部分，未包含完整可见的衣物结构。"
+        ]
+      },
+      {
+        "image_id": "validation/022443",
+        "index": 1,
+        "score": 0.2253606617450714,
+        "margin": 0.014559363946318626,
+        "credited": false,
+        "max_dress_iou": 0.19461017086732416,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.19461017086732416,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示红色无袖连衣裙为上下连体结构，腰部连接处被手臂遮挡无法确认；局部图仅展示上半身轮廓，未覆盖完整可见部分。",
+          "原图中红色衣物为无袖连身裙，腰部无接缝或分体结构，轮廓从肩部延伸至大腿，为一件式连衣裙；局部图仅展示上半部分，无法确认下摆完整度。"
+        ]
+      },
+      {
+        "image_id": "validation/023028",
+        "index": 2,
+        "score": 0.14015460014343262,
+        "margin": 0.052339743822813034,
+        "credited": false,
+        "max_dress_iou": 0.46743933446888347,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.46743933446888347,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该绿色衣物为上下连体结构，无腰部接缝或分界，轮廓覆盖完整可见部分。",
+          "原图显示该绿色衣物为无腰节设计的连身款式，从领口至裙摆颜色与面料一致，目标区域完整覆盖了可见的连衣裙部分。"
+        ]
+      },
+      {
+        "image_id": "validation/023164",
+        "index": 1,
+        "score": 0.20158007740974426,
+        "margin": 0.02459915168583393,
+        "credited": false,
+        "max_dress_iou": 0.45763405648792466,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.45763405648792466,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见深色连衣裙的短袖与裙身，颜色花纹一致且无接缝，轮廓覆盖该衣物完整可见部分。",
+          "可见深色连衣裙的短袖与裙身，颜色花纹一致且无接缝，轮廓覆盖该衣物所有可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/023224",
+        "index": 0,
+        "score": 0.19240154325962067,
+        "margin": 0.012816810980439186,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.025219717233473445,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "图中可见浅蓝色牛仔背带裙，肩带、胸袋及下摆完整呈现，为典型一件式连衣裙结构。",
+          "图中可见浅蓝色牛仔背带裙，包含肩带、胸部及下摆口袋，为典型连衣裙结构。目标区域为黑色手拿包，非衣物部分，故无法判断该衣物的完整轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/023226",
+        "index": 1,
+        "score": 0.18278314173221588,
+        "margin": 0.054569169878959656,
+        "credited": false,
+        "max_dress_iou": 0.02759094203359229,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.5505349276274386,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见浅蓝色背带裙完整覆盖躯干，肩带与裙身结构一致，无腰部接缝或独立上衣边缘，符合连衣裙特征。",
+          "原图显示该服饰为浅蓝色背带裙，内搭白色上衣。目标区域仅包含上半身，无法看到腰部连接处，因此无法判断是连衣裙还是分体式搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/024039",
+        "index": 0,
+        "score": 0.34089308977127075,
+        "margin": 0.0009638214251026511,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.7308982616027699,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图与局部图均显示该服饰为上下连体结构，腰部无接缝或断开，花纹一致且轮廓完整覆盖可见部分。",
+          "原图显示该服饰为上下同花色、无接缝的连体结构，目标区域完整覆盖了可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/025108",
+        "index": 0,
+        "score": 0.605279803276062,
+        "margin": 0.033600881695747375,
+        "credited": false,
+        "max_dress_iou": 0.0017395439641578856,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0017395439641578856,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该衣物为无袖V领紧身款式，从胸部自然延伸至大腿中部，腰部无接缝或分体结构，符合一件式连衣裙特征。",
+          "原图显示该服饰为无袖V领紧身款式，从胸部延伸至大腿中部，腰部线条流畅且无接缝或腰带，表明上下部分属于同一件连衣裙。目标区域仅覆盖了连衣裙的下半部分（裙身），未包含完整的可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/025669",
+        "index": 2,
+        "score": 0.17731696367263794,
+        "margin": 0.0014387512346729636,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.4143957994019982,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "separate",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见粉色褶皱裙摆与上衣通过腰部系带连接，且轮廓覆盖完整下装部分。",
+          "原图显示粉色下装与上衣花纹一致且为同一色系，符合连衣裙特征；但目标区域仅包含下半部分，腰部连接处被裁切遮挡，无法确认是否为一件式结构。"
+        ]
+      },
+      {
+        "image_id": "validation/025675",
+        "index": 0,
+        "score": 0.20111030340194702,
+        "margin": 0.01930820383131504,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.8586777245285367,
+        "native_class": 2,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见粉色荷叶边上衣与同色系下装，颜色花纹一致且无明确分界，无法确认腰部连接情况。",
+          "原图显示该服饰为粉色系连衣裙，上半部分有荷叶边装饰，下半部分为纯色裙摆。目标区域仅覆盖了连衣裙的腰部至大腿部分的裙摆区域，未包含完整的上衣和裙摆，且被身体遮挡，无法判断腰部连接情况。"
+        ]
+      },
+      {
+        "image_id": "validation/025783",
+        "index": 2,
+        "score": 0.14336946606636047,
+        "margin": 0.0070414734072983265,
+        "credited": false,
+        "max_dress_iou": 0.02026255707762557,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.02026255707762557,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "separate",
+          "continuous"
+        ],
+        "evidence": [
+          "标记区域为深色下装，原图显示其通过独立腰带与白色上衣连接，构成两件式搭配。",
+          "目标区域为深色裙装部分，从原图可见其与白色上衣通过领口和肩部结构无缝连接，属于同一件连衣裙；局部图完整展示了该裙装的可见轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/026084",
+        "index": 0,
+        "score": 0.25106081366539,
+        "margin": 0.014701309613883495,
+        "credited": false,
+        "max_dress_iou": 0.029364094426247295,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.029364094426247295,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示粉色衣物为无袖高领设计，且裙摆有多层荷叶边结构，腰部与下装自然连接无分割线，符合连衣裙特征；局部图仅覆盖上半部分，无法确认整体完整性。",
+          "可见粉色连衣裙的无袖上衣部分与多层荷叶边裙摆，两者为同一件衣物；目标区域仅覆盖上半身及肩部，未包含完整裙摆。"
+        ]
+      },
+      {
+        "image_id": "validation/026146",
+        "index": 2,
+        "score": 0.17876598238945007,
+        "margin": 0.009310226887464523,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "图中可见蓝色连衣裙的完整上半身与下半身，腰部无接缝或分体结构，为同一件衣物。",
+          "图中可见蓝色连衣裙的躯干部分与腰部通过连续的布料连接，无接缝或分体结构，符合一件式连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/026197",
+        "index": 1,
+        "score": 0.2098965346813202,
+        "margin": 0.006612834986299276,
+        "credited": false,
+        "max_dress_iou": 0.13253054202991515,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.13253054202991515,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见条纹连衣裙的躯干部分，下摆延伸至大腿中部，但腰部连接处被手和饮品遮挡，无法确认是否为独立上衣与下装搭配。",
+          "图中可见条纹衣物从肩部延伸至大腿中部，未见腰部接缝或独立下装边缘，符合连衣裙特征；但目标区域未覆盖至脚部，无法确认是否为完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/026360",
+        "index": 1,
+        "score": 0.4544502794742584,
+        "margin": 0.003934402484446764,
+        "credited": false,
+        "max_dress_iou": 0.0013286248732561799,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0013286248732561799,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见白色V领无袖连衣裙，腰部有同色系腰带及飘带，上下部分为同一件衣物。",
+          "原图中可见白色V领无袖连衣裙，腰部有系带设计，裙身自然垂落至腿部，整体为同一件衣物；目标区域为该连衣裙的右侧部分，轮廓未覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/026988",
+        "index": 1,
+        "score": 0.19886349141597748,
+        "margin": 0.055103834718465805,
+        "credited": false,
+        "max_dress_iou": 0.27436915336844586,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.27436915336844586,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为上下同花色且无接缝的连衣裙，局部图轮廓覆盖可见部分完整。",
+          "原图中可见该衣物为无袖连身裙，花纹与颜色在躯干和腿部连续一致，腰部无接缝或分体结构；目标区域仅覆盖上半部分，无法判断下半部分是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/027256",
+        "index": 1,
+        "score": 0.13927817344665527,
+        "margin": 0.049440689384937286,
+        "credited": false,
+        "max_dress_iou": 0.14226696300169958,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.14226696300169958,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示黑色衣物从肩部自然垂落至脚踝，腰部无接缝或分体结构，为同一件连衣裙。",
+          "原图显示黑色衣物为连体结构，无腰部接缝或分界；目标区域仅覆盖上半身，无法确认是否包含完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/027450",
+        "index": 2,
+        "score": 0.20101042091846466,
+        "margin": 0.12484794855117798,
+        "credited": false,
+        "max_dress_iou": 0.3522120936837599,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.7251246734742341,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "粉色背带裙为独立完整衣物，覆盖躯干至大腿上部，与白色T恤明显分离。",
+          "可见粉色背带裙完整覆盖躯干，肩带与裙身结构一致，虽腰部被遮挡但整体为同一件连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/027620",
+        "index": 2,
+        "score": 0.15768840909004211,
+        "margin": 0.001536788884550333,
+        "credited": false,
+        "max_dress_iou": 0.03406220054011674,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.03406220054011674,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "目标区域为连衣裙的胸部及腰部，可见胸下与腰部的蕾丝面料无缝连接，且无独立腰带或接缝，符合一件式连衣裙特征。",
+          "目标区域为手机遮挡的连衣裙上半部分，可见其无袖、圆领及蕾丝拼接结构；原图中该结构与腰部蝴蝶结及下摆同属一件灰色连衣裙，但局部图未显示完整轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/028159",
+        "index": 1,
+        "score": 0.2600918114185333,
+        "margin": 0.0015962410252541304,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示白色连衣裙为上下连体结构，腰部无接缝或分界；局部图仅展示上半部分轮廓，属于同一件连衣裙。",
+          "原图中可见白色连衣裙为上下连体结构，腰部无接缝；目标区域仅覆盖上半部分，无法判断轮廓是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/028168",
+        "index": 1,
+        "score": 0.1943311095237732,
+        "margin": 0.012802963145077229,
+        "credited": true,
+        "max_dress_iou": 0.5190455341506129,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.5190455341506129,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "continuous"
+        ],
+        "evidence": [
+          "局部图显示为黑色底白色花卉图案的衣物，与原图中连衣裙的花纹、颜色及面料质感一致，且轮廓覆盖该区域可见部分。",
+          "局部图显示为无袖上衣结构，但原图中该区域与下装花纹、颜色一致且无明显接缝，符合连衣裙特征；目标轮廓仅覆盖上半部分，未包含完整可见的下摆。"
+        ]
+      },
+      {
+        "image_id": "validation/029055",
+        "index": 1,
+        "score": 0.25644198060035706,
+        "margin": 0.040702857077121735,
+        "credited": false,
+        "max_dress_iou": 0.1263859910581222,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.1263859910581222,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "该区域为深蓝色碎花连衣裙的下摆部分，花纹与上半身一致且无接缝，轮廓覆盖可见下装完整部分。",
+          "局部图中可见的衣物为带有白色碎花图案的深蓝色面料，与第1张图原图中的连衣裙花纹和颜色一致。目标区域仅覆盖了该连衣裙的下摆部分，无法观察到腰部连接结构或整体形态，因此无法判断轮廓是否完整以及具体的腰部连接方式。"
+        ]
+      },
+      {
+        "image_id": "validation/029067",
+        "index": 0,
+        "score": 0.5156509280204773,
+        "margin": 0.06778064370155334,
+        "credited": true,
+        "max_dress_iou": 0.9511018554469192,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9511018554469192,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见粉色无袖连衣裙的上半部分，由于画面裁切未显示腰部及下摆，无法判断是否为独立上衣或连衣裙的局部。",
+          "图中可见粉色无袖连衣裙的上半部分，腰部被手臂和包遮挡，无法判断是否连接下装。"
+        ]
+      },
+      {
+        "image_id": "validation/029142",
+        "index": 2,
+        "score": 0.23010587692260742,
+        "margin": 0.06909625977277756,
+        "credited": false,
+        "max_dress_iou": 0.00299902309725989,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.032047390785590185,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为白色波点吊带裙，从肩带至裙摆完整可见，虽被局部裁切但轮廓清晰属于同一件连衣裙。",
+          "图中可见白色波点吊带裙完整覆盖下半身，且与灰色短袖上衣在腰部无接缝连接，符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/029260",
+        "index": 1,
+        "score": 0.21182522177696228,
+        "margin": 0.026644058525562286,
+        "credited": false,
+        "max_dress_iou": 0.3239354778728152,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.3239354778728152,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示黑色蕾丝连衣裙为上下连体结构，无腰部接缝或分界，标记区域完整覆盖可见部分。",
+          "原图中可见黑色蕾丝连衣裙为上下连体结构，无分界；目标区域仅覆盖上半身，无法判断轮廓是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/029374",
+        "index": 1,
+        "score": 0.14217199385166168,
+        "margin": 0.0377466194331646,
+        "credited": false,
+        "max_dress_iou": 0.0645118255798441,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0645118255798441,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见白色短袖上衣与深蓝色裙身通过腰部自然连接，无接缝或独立腰带，符合连衣裙结构特征。",
+          "可见白色短袖上衣与深蓝色裙装通过肩带和腰部结构无缝连接，无接缝或分体迹象，符合连衣裙特征；但目标区域未覆盖完整衣物（如背部、下摆等），故完整性为不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/030033",
+        "index": 1,
+        "score": 0.26885122060775757,
+        "margin": 0.020947150886058807,
+        "credited": false,
+        "max_dress_iou": 0.07252850593628776,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.07252850593628776,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示蓝色连衣裙为上下连体结构，腰部无接缝；局部图仅展示裙身部分，轮廓完整。",
+          "原图显示为蓝底白蕾丝领的连衣裙，目标区域为红色手提包，非服饰本体。"
+        ]
+      },
+      {
+        "image_id": "validation/030370",
+        "index": 3,
+        "score": 0.1741674244403839,
+        "margin": 0.009076690301299095,
+        "credited": false,
+        "max_dress_iou": 0.05666537116206762,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.33595069618808493,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "轮廓覆盖黑色背带裙的完整可见部分，从肩部延伸至大腿中部，且与内搭白色高领上衣在腰部无接缝连接，符合连衣裙特征。",
+          "目标区域为黑色背带裙，其肩带与裙身结构相连，且内部叠穿白色高领上衣。由于裁剪原因，无法看到裙摆下沿及腰部完整连接处，故轮廓完整性判定为不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/030756",
+        "index": 3,
+        "score": 0.16597628593444824,
+        "margin": 0.028472404927015305,
+        "credited": false,
+        "max_dress_iou": 0.23171630412685504,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.23171630412685504,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "黄色针织开衫内搭的蓝绿色衣物，其腰部与下摆部分在图中连续且无接缝，符合连衣裙特征。",
+          "黄色针织开衫内搭的蓝绿色衣物，其腰部与下摆处无接缝或分体结构，呈现一体式连衣裙特征；但目标区域裁切不完整，无法确认整体轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/031388",
+        "index": 3,
+        "score": 0.21641814708709717,
+        "margin": 0.025662917643785477,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.18126752664049356,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示粉色衣物为上下连体结构，腰部无接缝或分界，且轮廓覆盖可见部分。",
+          "可见粉色衣物从胸部延伸至大腿上部，面料与花纹一致且无接缝，符合连衣裙特征；但目标轮廓未覆盖下摆，无法确认是否为完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/031569",
+        "index": 1,
+        "score": 0.2065565586090088,
+        "margin": 0.006557617336511612,
+        "credited": false,
+        "max_dress_iou": 0.08469996272828922,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.12385773666079024,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "局部图显示黑色手拿包，轮廓完整覆盖该物品可见部分；原图中该物品为手持配饰，非衣物。",
+          "目标区域为黑色手拿包，非服饰类物品；原图中人物穿着白色连衣裙与黑色打底裤，腰部连接处被手和手拿包遮挡，无法判断是连衣裙还是分体搭配。"
+        ]
+      }
+    ],
+    "removed_events": [
+      {
+        "image_id": "validation/000244",
+        "native_index": 1,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.005934638902544975,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.3407633304595947,
+        "correct_before": true,
+        "correct_after": false,
+        "baseline_target": 1,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "标记区域完整覆盖了一件深色花纹长袖上衣，下摆位于腰部以下，未包含独立下装。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域完整覆盖了深色花纹上衣的躯干和袖子部分，下摆位于腰部以下。虽然轮廓线在腰部位置截断了与蓝色裤子的连接处，但根据可见结构判断，该衣物为独立的上装。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/001397",
+        "native_index": 0,
+        "row_index": 2,
+        "kind": "existing",
+        "margin": -0.021627044305205345,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.2742384076118469,
+        "correct_before": true,
+        "correct_after": false,
+        "baseline_target": 0,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "图中仅显示人物上半身及衣物上部，无腰部或下摆可见，无法判断是否为一件式连衣裙。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "图中仅显示人物上半身及衣物胸部区域，可见白色长袖上衣带有黑色字母印花。目标轮廓未覆盖腰部及以下部分，无法判断该上衣是否为连衣裙或独立上衣，故腰部连接关系及区域完整性均判定为不确定。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/001750",
+        "native_index": 2,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.0008745574741624296,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.13932818174362183,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "lower_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "目标区域为深色下装局部，原图中该衣物与白色上衣无腰部连接结构可见，无法确认是否为一件式连衣裙或独立下装。"
+          },
+          {
+            "garment_type": "lower_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "目标区域为深色下装局部，仅见侧边轮廓，腰部连接处被遮挡且无完整结构可见。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/002689",
+        "native_index": 1,
+        "row_index": 2,
+        "kind": "existing",
+        "margin": -0.005154571495950222,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.21492314338684082,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "图中仅显示深色上衣的胸部及肩部区域，可见'DROP OUT'文字印花，未展示腰部或下摆结构，无法判断是否连接下装。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "图中仅显示深色上衣的胸部及肩部区域，可见'DROP OUT'字样，未包含腰部或下摆，无法判断是否为连衣裙或与下装的连接关系。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/007119",
+        "native_index": 1,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.04929324984550476,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.1965608298778534,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "separates_outfit",
+            "waist_connection": "separate",
+            "region_complete": "yes",
+            "evidence_cn": "原图清晰显示红色上衣与黑色下装为两件独立衣物，腰部存在明显接缝且无连接结构；局部图完整呈现了该黑色下装的可见部分。"
+          },
+          {
+            "garment_type": "separates_outfit",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "原图中红色上衣与黑色下装颜色差异明显，腰部连接处被遮挡无法判断是否缝合；局部图仅展示下半部分轮廓，无法确认是否为连衣裙或独立下装。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/007299",
+        "native_index": 0,
+        "row_index": 1,
+        "kind": "existing",
+        "margin": -0.014265365898609161,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.21437770128250122,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "图中仅显示人物上半身，可见黑色上衣及胸前金色字母图案，无腰部或下装信息。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "uncertain",
+            "evidence_cn": "图中仅显示人物上半身及肩部，可见黑色上衣带有金色图案，未展示腰部或下装，无法判断是否为连衣裙或上下装搭配。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/014552",
+        "native_index": 1,
+        "row_index": 2,
+        "kind": "existing",
+        "margin": -0.023033371195197105,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.1845748871564865,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "lower_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "该区域为黑色蕾丝下装，轮廓完整覆盖可见部分；腰部连接处被手臂遮挡，无法判断是否独立上衣或连衣裙的一部分。"
+          },
+          {
+            "garment_type": "lower_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域为黑色蕾丝下装，轮廓完整覆盖可见部分。原图中该衣物与白色上衣在腰部无连接结构，且两者颜色花纹明显不同，确认为独立下装搭配。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/019912",
+        "native_index": 1,
+        "row_index": 2,
+        "kind": "existing",
+        "margin": -0.03035854361951351,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.38279226422309875,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域为深色长袖上衣，可见袖口条纹及胸前字母印花，轮廓覆盖完整上半身衣物；腰部与下装连接处被手遮挡，无法判断是否连体。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域完整覆盖了上衣的可见部分，包括衣身、袖子和斜挎包。虽然上衣下摆与裤子在腰部有接触，但无法从当前视角判断是两件独立衣物还是连衣裙的一部分，因此腰部连接状态为不确定。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/028184",
+        "native_index": 0,
+        "row_index": 2,
+        "kind": "existing",
+        "margin": -0.0019206238212063909,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.2713344693183899,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域完整覆盖了一件黑白格纹长袖上衣，下摆位于大腿中部，未显示腰部与下装的连接结构。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "图中可见一件黑白格纹长袖上衣，轮廓完整覆盖该衣物。虽然下摆延伸至大腿位置，但无法判断其是否与白色裤子为同一件连衣裙，因此腰部连接关系不确定，归类为独立上衣。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/028528",
+        "native_index": 1,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.027651138603687286,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.19909211993217468,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域为白色长袖上衣，轮廓完整覆盖可见部分，下摆呈弧形且两侧有开衩设计，未显示腰部连接结构。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "可见白色长袖上衣覆盖躯干和手臂，下摆呈弧形且两侧有开衩，轮廓完整。该衣物独立于深色裤装存在，腰部连接处被身体遮挡无法判断是否连体，故判定为独立上衣。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/029089",
+        "native_index": 0,
+        "row_index": 4,
+        "kind": "existing",
+        "margin": -0.011150054633617401,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.45699208974838257,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域完整覆盖了图中人物上半身的衣物，包含短袖和胸前印花图案，为独立上衣。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域完整覆盖了一件浅蓝色短袖T恤，包含完整的衣身和袖口。虽然下装条纹短裤在图像中可见，但目标轮廓未包含下装，且无法从该局部视图中确认腰部连接处的具体结构（如是否有腰带或明显接缝），因此判定为独立上衣，腰部连接状态为不确定。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/029796",
+        "native_index": 2,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.03412265703082085,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.19605138897895813,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "局部图显示黑色上衣完整轮廓，原图中该衣物与白色短裤在腰部无连接，且为独立穿着，故判定为独立上衣。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "图中可见黑色长袖上衣的完整轮廓，包含衣身、袖子和下摆。该区域未覆盖腰部以下部分，无法判断是否与下装相连，但根据可见结构可确认为一件独立的上衣。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/029922",
+        "native_index": 1,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.009150314144790173,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.2149689495563507,
+        "correct_before": true,
+        "correct_after": false,
+        "baseline_target": 0,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "标记区域为黑白条纹长袖上衣，轮廓完整覆盖可见部分；下摆处虽有白色布料垂落，但无法确认是同一件连衣裙的下摆还是独立下装，故腰部连接判定为不确定。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域完整覆盖了条纹上衣的可见部分（包括衣身、袖子和下摆），该衣物为独立的上装，与下方的白色裤子在视觉上属于分开的两件衣物。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/029992",
+        "native_index": 1,
+        "row_index": 2,
+        "kind": "existing",
+        "margin": -0.016690367832779884,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.3475108742713928,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "图中可见一件式长袖上衣，下摆延伸至大腿中部，与蓝色破洞牛仔裤搭配。由于人物坐姿及衣物褶皱遮挡，腰部连接处不可见，无法判断是否为连衣裙或分体装，但根据常规穿搭逻辑及视觉呈现，该区域为独立上衣。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "图中可见一件完整的棕色长袖上衣，覆盖躯干和手臂，下摆位于大腿处。人物穿着蓝色破洞牛仔裤作为独立下装，两者在腰部区域无连接结构（如腰带或接缝），且上下装颜色、材质明显不同，可判断为真正分开的上下装搭配。目标轮廓完整覆盖了该上衣的可见部分。"
+          }
+        ]
+      }
+    ],
+    "new_score_ordered_matches": {
+      "0.5": {
+        "new_actual_ap_matching_tp": 20,
+        "new_actual_ap_matching_fp": 111,
+        "tp_ranks": [
+          303,
+          410,
+          610,
+          717,
+          819,
+          843,
+          919,
+          984,
+          1061,
+          1435,
+          1545,
+          1666,
+          1727,
+          2191,
+          2523,
+          2574,
+          2641,
+          2780,
+          2936,
+          3575
+        ],
+        "fp_ranks": [
+          133,
+          614,
+          658,
+          668,
+          782,
+          828,
+          1131,
+          1181,
+          1246,
+          1275,
+          1485,
+          1569,
+          1580,
+          1600,
+          1821,
+          1838,
+          1896,
+          1920,
+          1929,
+          1962,
+          2023,
+          2090,
+          2104,
+          2125,
+          2183,
+          2211,
+          2248,
+          2260,
+          2261,
+          2267,
+          2282,
+          2297,
+          2303,
+          2305,
+          2315,
+          2337,
+          2344,
+          2453,
+          2457,
+          2468,
+          2485,
+          2514,
+          2542,
+          2547,
+          2582,
+          2587,
+          2592,
+          2618,
+          2661,
+          2669,
+          2671,
+          2708,
+          2771,
+          2821,
+          2920,
+          2942,
+          2976,
+          3014,
+          3032,
+          3050,
+          3053,
+          3115,
+          3125,
+          3132,
+          3161,
+          3164,
+          3177,
+          3221,
+          3229,
+          3235,
+          3265,
+          3308,
+          3311,
+          3333,
+          3339,
+          3373,
+          3377,
+          3416,
+          3422,
+          3432,
+          3437,
+          3439,
+          3448,
+          3454,
+          3479,
+          3487,
+          3493,
+          3499,
+          3500,
+          3519,
+          3520,
+          3573,
+          3590,
+          3612,
+          3615,
+          3623,
+          3632,
+          3640,
+          3648,
+          3650,
+          3664,
+          3689,
+          3700,
+          3713,
+          3728,
+          3734,
+          3738,
+          3746,
+          3750,
+          3751,
+          3754
+        ],
+        "top100_new_tp": 0,
+        "top100_new_fp": 0,
+        "top500_new_tp": 2,
+        "top500_new_fp": 1
+      },
+      "0.75": {
+        "new_actual_ap_matching_tp": 10,
+        "new_actual_ap_matching_fp": 121,
+        "tp_ranks": [
+          410,
+          717,
+          819,
+          984,
+          1061,
+          1435,
+          1545,
+          1666,
+          1727,
+          2191
+        ],
+        "fp_ranks": [
+          133,
+          303,
+          610,
+          614,
+          658,
+          668,
+          782,
+          828,
+          843,
+          919,
+          1131,
+          1181,
+          1246,
+          1275,
+          1485,
+          1569,
+          1580,
+          1600,
+          1821,
+          1838,
+          1896,
+          1920,
+          1929,
+          1962,
+          2023,
+          2090,
+          2104,
+          2125,
+          2183,
+          2211,
+          2248,
+          2260,
+          2261,
+          2267,
+          2282,
+          2297,
+          2303,
+          2305,
+          2315,
+          2337,
+          2344,
+          2453,
+          2457,
+          2468,
+          2485,
+          2514,
+          2523,
+          2542,
+          2547,
+          2574,
+          2582,
+          2587,
+          2592,
+          2618,
+          2641,
+          2661,
+          2669,
+          2671,
+          2708,
+          2771,
+          2780,
+          2821,
+          2920,
+          2936,
+          2942,
+          2976,
+          3014,
+          3032,
+          3050,
+          3053,
+          3115,
+          3125,
+          3132,
+          3161,
+          3164,
+          3177,
+          3221,
+          3229,
+          3235,
+          3265,
+          3308,
+          3311,
+          3333,
+          3339,
+          3373,
+          3377,
+          3416,
+          3422,
+          3432,
+          3437,
+          3439,
+          3448,
+          3454,
+          3479,
+          3487,
+          3493,
+          3499,
+          3500,
+          3519,
+          3520,
+          3573,
+          3575,
+          3590,
+          3612,
+          3615,
+          3623,
+          3632,
+          3640,
+          3648,
+          3650,
+          3664,
+          3689,
+          3700,
+          3713,
+          3728,
+          3734,
+          3738,
+          3746,
+          3750,
+          3751,
+          3754
+        ],
+        "top100_new_tp": 0,
+        "top100_new_fp": 0,
+        "top500_new_tp": 1,
+        "top500_new_fp": 2
+      },
+      "0.9": {
+        "new_actual_ap_matching_tp": 6,
+        "new_actual_ap_matching_fp": 125,
+        "tp_ranks": [
+          410,
+          717,
+          1435,
+          1545,
+          1666,
+          1727
+        ],
+        "fp_ranks": [
+          133,
+          303,
+          610,
+          614,
+          658,
+          668,
+          782,
+          819,
+          828,
+          843,
+          919,
+          984,
+          1061,
+          1131,
+          1181,
+          1246,
+          1275,
+          1485,
+          1569,
+          1580,
+          1600,
+          1821,
+          1838,
+          1896,
+          1920,
+          1929,
+          1962,
+          2023,
+          2090,
+          2104,
+          2125,
+          2183,
+          2191,
+          2211,
+          2248,
+          2260,
+          2261,
+          2267,
+          2282,
+          2297,
+          2303,
+          2305,
+          2315,
+          2337,
+          2344,
+          2453,
+          2457,
+          2468,
+          2485,
+          2514,
+          2523,
+          2542,
+          2547,
+          2574,
+          2582,
+          2587,
+          2592,
+          2618,
+          2641,
+          2661,
+          2669,
+          2671,
+          2708,
+          2771,
+          2780,
+          2821,
+          2920,
+          2936,
+          2942,
+          2976,
+          3014,
+          3032,
+          3050,
+          3053,
+          3115,
+          3125,
+          3132,
+          3161,
+          3164,
+          3177,
+          3221,
+          3229,
+          3235,
+          3265,
+          3308,
+          3311,
+          3333,
+          3339,
+          3373,
+          3377,
+          3416,
+          3422,
+          3432,
+          3437,
+          3439,
+          3448,
+          3454,
+          3479,
+          3487,
+          3493,
+          3499,
+          3500,
+          3519,
+          3520,
+          3573,
+          3575,
+          3590,
+          3612,
+          3615,
+          3623,
+          3632,
+          3640,
+          3648,
+          3650,
+          3664,
+          3689,
+          3700,
+          3713,
+          3728,
+          3734,
+          3738,
+          3746,
+          3750,
+          3751,
+          3754
+        ],
+        "top100_new_tp": 0,
+        "top100_new_fp": 0,
+        "top500_new_tp": 1,
+        "top500_new_fp": 2
+      }
+    }
+  },
+  "confirmation": {
+    "metrics": {
+      "baseline": {
+        "ground_truth": 293,
+        "predictions": 716,
+        "ap": 0.4621815758695593,
+        "ap50": 0.6668619355179115,
+        "ap75": 0.5180150407037971
+      },
+      "candidate": {
+        "ground_truth": 293,
+        "predictions": 738,
+        "ap": 0.4591173627057642,
+        "ap50": 0.6642556854368966,
+        "ap75": 0.5125248921190648
+      },
+      "new_only_no_demote": {
+        "ground_truth": 293,
+        "predictions": 740,
+        "ap": 0.45881970329404653,
+        "ap50": 0.6637726553133911,
+        "ap75": 0.5122204073697014
+      },
+      "demote_only_no_new": {
+        "ground_truth": 293,
+        "predictions": 714,
+        "ap": 0.46247531723059715,
+        "ap50": 0.6673531403902605,
+        "ap75": 0.5183150430035284
+      },
+      "new_gt_supported_oracle": {
+        "ground_truth": 293,
+        "predictions": 721,
+        "ap": 0.46657875846716845,
+        "ap50": 0.6743384523561805,
+        "ap75": 0.5219454413773004
+      }
+    },
+    "summary": {
+      "credited": {
+        "count": 5,
+        "score_quantiles": [
+          0.181638702750206,
+          0.2125101387500763,
+          0.2330172210931778,
+          0.2438022792339325,
+          0.3570351004600525
+        ],
+        "margin_quantiles": [
+          0.0014970398042351007,
+          0.01169509906321764,
+          0.013186034746468067,
+          0.02117381989955902,
+          0.02884521521627903
+        ],
+        "native_classes": {
+          "1": 5
+        },
+        "complete_pairs": {
+          "uncertain/uncertain": 1,
+          "yes/uncertain": 1,
+          "yes/yes": 2,
+          "uncertain/yes": 1
+        },
+        "waist_pairs": {
+          "uncertain/uncertain": 1,
+          "continuous/continuous": 4
+        },
+        "gt_best_classes": {
+          "3": 5
+        }
+      },
+      "uncredited": {
+        "count": 19,
+        "score_quantiles": [
+          0.12863855063915253,
+          0.15604083985090256,
+          0.2307610958814621,
+          0.2723741978406906,
+          0.6620543599128723
+        ],
+        "margin_quantiles": [
+          0.0021897887345403433,
+          0.009737147949635983,
+          0.022261429578065872,
+          0.04979362338781357,
+          0.07335036993026733
+        ],
+        "native_classes": {
+          "1": 16,
+          "2": 3
+        },
+        "complete_pairs": {
+          "yes/yes": 5,
+          "uncertain/uncertain": 3,
+          "yes/uncertain": 11
+        },
+        "waist_pairs": {
+          "continuous/uncertain": 1,
+          "uncertain/uncertain": 8,
+          "continuous/continuous": 9,
+          "separate/continuous": 1
+        },
+        "gt_best_classes": {
+          "3": 14,
+          "2": 3,
+          "1": 2
+        }
+      }
+    },
+    "new_events": [
+      {
+        "image_id": "validation/000687",
+        "index": 0,
+        "score": 0.2330172210931778,
+        "margin": 0.0014970398042351007,
+        "credited": true,
+        "max_dress_iou": 0.8583015289738897,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.8583015289738897,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见深色衣物主体，顶部有白色领口结构，底部裁切处无明确腰部连接或下装分界特征，无法判断是否为一件式连衣裙。",
+          "图中可见深色衣物主体与浅色衣领相连，虽腰部连接处被裁切遮挡无法确认，但基于可见结构判断为连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/000820",
+        "index": 0,
+        "score": 0.2125101387500763,
+        "margin": 0.02884521521627903,
+        "credited": true,
+        "max_dress_iou": 0.9373124939514178,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.9373124939514178,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示腰部镂空处上下花纹与款式完全一致，且无接缝或腰带分隔，表明为同一件连衣裙。",
+          "原图显示腰部有镂空设计，且上下装花纹一致，表明为同一件连衣裙；但目标轮廓未包含裙摆部分，无法确认是否覆盖完整可见区域。"
+        ]
+      },
+      {
+        "image_id": "validation/001540",
+        "index": 0,
+        "score": 0.3570351004600525,
+        "margin": 0.013186034746468067,
+        "credited": true,
+        "max_dress_iou": 0.694868579577586,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.694868579577586,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见白色上衣与黑色下装通过自然褶皱无缝连接，无接缝或腰带分隔，符合连衣裙特征。",
+          "可见白色上衣与黑色下装通过自然褶皱无缝连接，无腰带或接缝分隔，符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/001719",
+        "index": 0,
+        "score": 0.274994432926178,
+        "margin": 0.07335036993026733,
+        "credited": false,
+        "max_dress_iou": 0.43303388829134537,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.43303388829134537,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "uncertain"
+        ],
+        "evidence": [
+          "可见黑色开衫完整覆盖条纹连衣裙，腰部无接缝或分界，为典型上下连体结构。",
+          "黑色开衫覆盖在黑白条纹连衣裙外，轮廓包含完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/002994",
+        "index": 0,
+        "score": 0.22048670053482056,
+        "margin": 0.022261429578065872,
+        "credited": false,
+        "max_dress_iou": 0.13477279463736064,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.13477279463736064,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见衣物为连体结构，无明确分界，腰部连接不可见。",
+          "原图显示为带有荷叶边的连衣裙，目标区域仅覆盖上半部分，腰部连接处被裁切不可见。"
+        ]
+      },
+      {
+        "image_id": "validation/003016",
+        "index": 0,
+        "score": 0.36998307704925537,
+        "margin": 0.04388877749443054,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.9825366604042416,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "黑色衣物呈A字裙摆状，轮廓完整覆盖可见部分，无腰部接缝或独立上衣结构，符合连衣裙特征。",
+          "图中仅显示黑色衣物主体部分，无腰部连接可见，无法判断是否为一件式连衣裙或上下装搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/003028",
+        "index": 3,
+        "score": 0.12863855063915253,
+        "margin": 0.002484550466760993,
+        "credited": false,
+        "max_dress_iou": 0.0015816155522037874,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.0015816155522037874,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为黑色布料，位于原图右侧边缘，轮廓完整无裁切。因该区域未显示腰部连接结构或与其他衣物的接缝，无法判断是连衣裙的下摆部分还是独立下装，故腰部连接判定为uncertain；但红色轮廓已覆盖该可见区域的完整边界，故region_complete为yes。",
+          "局部图显示黑色衣物为独立下装，原图中该区域被白色连衣裙遮挡，无法判断腰部连接关系。"
+        ]
+      },
+      {
+        "image_id": "validation/011620",
+        "index": 1,
+        "score": 0.26975396275520325,
+        "margin": 0.031980134546756744,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.07245405572595819,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "局部图显示粉色连衣裙的完整可见部分，包括裙身、腰带和褶皱，且原图中该区域与黑色下装无连接，为独立连衣裙。",
+          "局部图显示粉色衣物为上下连体结构，无腰部接缝或分界，符合连衣裙特征。"
+        ]
+      },
+      {
+        "image_id": "validation/014115",
+        "index": 0,
+        "score": 0.21860039234161377,
+        "margin": 0.009998016059398651,
+        "credited": false,
+        "max_dress_iou": 0.008850451615510518,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.522843304097395,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "separate",
+          "continuous"
+        ],
+        "evidence": [
+          "目标区域完整覆盖连衣裙上半部分，可见白色上衣与蓝色背带裙通过肩带连接为同一件衣物。",
+          "原图显示白色上衣与蓝色裙装为同一件连衣裙，腰部无接缝；目标区域仅覆盖上半部分，无法判断轮廓是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/014970",
+        "index": 1,
+        "score": 0.1425614058971405,
+        "margin": 0.04828681796789169,
+        "credited": false,
+        "max_dress_iou": 0.29548186553662714,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.29548186553662714,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为上下连体结构，腰部无接缝或独立腰带，轮廓覆盖完整可见部分。",
+          "原图显示该服饰为上下连体结构，腰部无接缝，符合连衣裙特征；但目标区域轮廓未覆盖裙摆底部，无法确认是否为完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/016466",
+        "index": 0,
+        "score": 0.33500880002975464,
+        "margin": 0.060427892953157425,
+        "credited": false,
+        "max_dress_iou": 0.0,
+        "gt_best_class": 2,
+        "gt_best_iou": 0.7144489147171311,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "连衣裙为连体结构，蓝色上衣与印花裙身无缝连接，无独立腰部分隔。",
+          "连衣裙为连体结构，腰部无接缝或分界，图案与颜色上下连贯。"
+        ]
+      },
+      {
+        "image_id": "validation/017381",
+        "index": 1,
+        "score": 0.14217102527618408,
+        "margin": 0.01280849426984787,
+        "credited": false,
+        "max_dress_iou": 4.0618209143158876e-05,
+        "gt_best_class": 3,
+        "gt_best_iou": 4.0618209143158876e-05,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "图中可见白色蕾丝连衣裙的上半部分，包括短袖和胸部区域，未见腰部连接或下装，无法判断是否为完整连衣裙。",
+          "图中可见人物穿着带有蕾丝镂空花纹的浅色服装，上半身与手臂部分结构连贯，符合连衣裙特征；但目标区域仅包含手持花束的手臂及部分躯干，腰部以下不可见，无法确认是否为完整连衣裙或上下装搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/017387",
+        "index": 1,
+        "score": 0.20521782338619232,
+        "margin": 0.009476279839873314,
+        "credited": false,
+        "max_dress_iou": 0.020525207406553257,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.020525207406553257,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "原图显示粉色镂空花纹从肩部延伸至裙摆，为同一件连衣裙；局部图轮廓覆盖可见部分完整。",
+          "图中可见粉色镂空蕾丝连衣裙的上半身，腰部被手和花束遮挡，无法判断是否连接下装。"
+        ]
+      },
+      {
+        "image_id": "validation/019083",
+        "index": 1,
+        "score": 0.24839527904987335,
+        "margin": 0.05155044421553612,
+        "credited": false,
+        "max_dress_iou": 0.29490256506901835,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.29490256506901835,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见粉色无袖连衣裙，腰部有同色系蝴蝶结装饰，上下部分颜色材质一致且为同一裁片结构",
+          "可见粉色无袖连衣裙的领口、腰部蝴蝶结及裙摆，整体为同一面料与颜色，腰部连接连续；但图像裁切至大腿处，无法确认下装是否结束或延续，故完整度不确定。"
+        ]
+      },
+      {
+        "image_id": "validation/020255",
+        "index": 1,
+        "score": 0.1448962539434433,
+        "margin": 0.0021897887345403433,
+        "credited": false,
+        "max_dress_iou": 0.07972955231718525,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.07972955231718525,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示黄色上衣与下装为同一面料且腰部无接缝，构成连衣裙；局部图完整覆盖可见部分。",
+          "原图中可见黄色裙装与上衣为同一件连衣裙，腰部无接缝；目标区域仅覆盖上半部分，无法判断轮廓是否完整。"
+        ]
+      },
+      {
+        "image_id": "validation/025209",
+        "index": 2,
+        "score": 0.13305635750293732,
+        "margin": 0.05130042880773544,
+        "credited": false,
+        "max_dress_iou": 0.39728000845867145,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.39728000845867145,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "原图显示该服饰为上下连体且花纹一致，局部图完整覆盖可见部分，无裁切或遮挡。",
+          "原图中可见黑色底白色花卉图案的衣物从肩部一直延伸至腿部，花纹和款式连贯，表明为同一件连衣裙。目标区域仅覆盖了该连衣裙的上半部分，未包含完整轮廓。"
+        ]
+      },
+      {
+        "image_id": "validation/025993",
+        "index": 1,
+        "score": 0.257570743560791,
+        "margin": 0.026187477633357048,
+        "credited": false,
+        "max_dress_iou": 0.3166852602650268,
+        "gt_best_class": 1,
+        "gt_best_iou": 0.7736097794822627,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "红色开衫覆盖条纹连衣裙，腰部连接处被遮挡无法判断，但可见部分为同一件连衣裙。",
+          "目标区域为红色开衫，覆盖模特上半身至大腿中部。原图显示该开衫穿在黑白条纹连衣裙外，腰部被遮挡无法判断连接关系，但可见部分确认为独立上衣结构。"
+        ]
+      },
+      {
+        "image_id": "validation/030298",
+        "index": 2,
+        "score": 0.2307610958814621,
+        "margin": 0.052047502249479294,
+        "credited": false,
+        "max_dress_iou": 0.03389436488748373,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.03389436488748373,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "目标区域为蓝底白碎花图案，与人物上半身所穿衣物的花纹、颜色及材质完全一致，且无接缝或分体结构，表明该衣物为一件式连衣裙。",
+          "原图显示该服饰为无袖连身裙，腰部无接缝或分体结构，上下部分花纹与颜色一致，目标区域完整覆盖可见的连衣裙主体。"
+        ]
+      },
+      {
+        "image_id": "validation/030655",
+        "index": 0,
+        "score": 0.5468487739562988,
+        "margin": 0.005157279781997204,
+        "credited": false,
+        "max_dress_iou": 0.16471828583832057,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.16471828583832057,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "该区域为黑色连衣裙的上半部分，可见其背部镂空设计与肩带结构，且与下半身裙装颜色、材质一致，无接缝或分体迹象，符合一件式连衣裙特征。",
+          "原图中可见黑色裙装与上衣为同一件，腰部无接缝；目标区域仅覆盖上半身，无法判断是否包含完整连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/030755",
+        "index": 3,
+        "score": 0.16718542575836182,
+        "margin": 0.021495399996638298,
+        "credited": false,
+        "max_dress_iou": 0.18764317528034188,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.18764317528034188,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "局部图显示黄色针织开衫与深绿色裙装通过自然褶皱连接，未见独立腰部接缝或分体结构，符合连衣裙特征。",
+          "原图中可见黄色针织开衫覆盖在蓝绿色衣物之上，该蓝绿色衣物从躯干延伸至腿部。目标区域仅包含蓝绿色衣物的下半部分，且被裁切遮挡，无法观察到腰部连接处的结构，因此无法判断其是连衣裙的下摆还是独立下装。"
+        ]
+      },
+      {
+        "image_id": "validation/030755",
+        "index": 0,
+        "score": 0.6620543599128723,
+        "margin": 0.015673942863941193,
+        "credited": false,
+        "max_dress_iou": 0.10769064676079798,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.10769064676079798,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "uncertain"
+        ],
+        "waist": [
+          "uncertain",
+          "uncertain"
+        ],
+        "evidence": [
+          "目标区域为深绿色衣物，从胸部延伸至大腿，被黄色开衫覆盖。因裁切和遮挡无法判断腰部连接结构，且颜色与开衫不同，故判定为一件式连衣裙但轮廓不完整。",
+          "目标区域为深绿色衣物，从颈部延伸至大腿处。原图中该衣物与黄色开衫叠穿，且被裁切至腿部，无法观察到腰部是否有接缝或结构变化，因此无法判断是连衣裙还是分体式上下装搭配。"
+        ]
+      },
+      {
+        "image_id": "validation/031463",
+        "index": 0,
+        "score": 0.181638702750206,
+        "margin": 0.02117381989955902,
+        "credited": true,
+        "max_dress_iou": 0.8728854742785735,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.8728854742785735,
+        "native_class": 1,
+        "complete": [
+          "uncertain",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "粉色衣物从肩部延伸至大腿，腰部无接缝或分体结构，呈现一体式连衣裙特征；轮廓未覆盖至脚部，无法确认是否为完整全身。",
+          "粉色衣物从肩部延伸至大腿中部，腰部无接缝或断开，面料与花纹一致，为同一件连衣裙。"
+        ]
+      },
+      {
+        "image_id": "validation/031615",
+        "index": 0,
+        "score": 0.2438022792339325,
+        "margin": 0.01169509906321764,
+        "credited": true,
+        "max_dress_iou": 0.7476045364581697,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.7476045364581697,
+        "native_class": 1,
+        "complete": [
+          "yes",
+          "yes"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "可见黑色连衣裙的躯干与袖子为同一件，腰部无接缝或分体结构，轮廓覆盖完整。",
+          "可见黑色连衣裙的躯干与袖子为同一件，腰部无接缝或分体结构，轮廓覆盖完整可见部分。"
+        ]
+      },
+      {
+        "image_id": "validation/031615",
+        "index": 1,
+        "score": 0.23168109357357025,
+        "margin": 0.00827789306640625,
+        "credited": false,
+        "max_dress_iou": 0.1465779228933819,
+        "gt_best_class": 3,
+        "gt_best_iou": 0.1465779228933819,
+        "native_class": 2,
+        "complete": [
+          "yes",
+          "uncertain"
+        ],
+        "waist": [
+          "continuous",
+          "continuous"
+        ],
+        "evidence": [
+          "该区域为黑色连衣裙的下摆部分，可见与上半身同色、同材质且带有相同白色字母印花的裙摆，腰部无接缝或腰带分隔，符合一件式连衣裙特征。",
+          "原图中可见该衣物为黑白字母印花的短袖连衣裙，腰部无接缝或腰带分隔，上下部分属于同一件。目标区域仅包含下半身裙摆部分，未覆盖完整轮廓。"
+        ]
+      }
+    ],
+    "removed_events": [
+      {
+        "image_id": "validation/013013",
+        "native_index": 1,
+        "row_index": 3,
+        "kind": "existing",
+        "margin": -0.008730392903089523,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.24793744087219238,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "目标区域仅包含一件印有“Acne Studios”字样的白色T恤，轮廓完整覆盖该上衣可见部分。虽然下装为黑色紧身裤且颜色与上衣不同，但腰部连接处被遮挡无法判断是否属于同一件连衣裙，因此归类为独立上衣。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "图中可见白色T恤下摆位于大腿中部，与黑色紧身裤在视觉上分离，且轮廓完整覆盖了该上衣的可见部分。"
+          }
+        ]
+      },
+      {
+        "image_id": "validation/028676",
+        "native_index": 0,
+        "row_index": 4,
+        "kind": "existing",
+        "margin": -0.004978675860911608,
+        "teacher_label": "non_dress",
+        "evidence_failed": false,
+        "decision": "supplemental",
+        "reason": "semantic_non_dress",
+        "final_score": 0.31699562072753906,
+        "correct_before": false,
+        "correct_after": false,
+        "baseline_target": null,
+        "candidate_target": null,
+        "responses": [
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "可见红色格纹衬衫背部，下摆位于大腿上方，未显示腰部连接或下装结构。"
+          },
+          {
+            "garment_type": "upper_garment",
+            "waist_connection": "uncertain",
+            "region_complete": "yes",
+            "evidence_cn": "图中可见红色格纹衬衫的完整背部，包含衣领、肩部及下摆，无腰部连接结构可见。"
+          }
+        ]
+      }
+    ],
+    "new_score_ordered_matches": {
+      "0.5": {
+        "new_actual_ap_matching_tp": 5,
+        "new_actual_ap_matching_fp": 19,
+        "tp_ranks": [
+          246,
+          423,
+          449,
+          499,
+          598
+        ],
+        "fp_ranks": [
+          12,
+          64,
+          224,
+          277,
+          365,
+          367,
+          392,
+          414,
+          453,
+          456,
+          481,
+          485,
+          514,
+          649,
+          710,
+          716,
+          717,
+          733,
+          737
+        ],
+        "top100_new_tp": 0,
+        "top100_new_fp": 2,
+        "top500_new_tp": 4,
+        "top500_new_fp": 12
+      },
+      "0.75": {
+        "new_actual_ap_matching_tp": 3,
+        "new_actual_ap_matching_fp": 21,
+        "tp_ranks": [
+          449,
+          499,
+          598
+        ],
+        "fp_ranks": [
+          12,
+          64,
+          224,
+          246,
+          277,
+          365,
+          367,
+          392,
+          414,
+          423,
+          453,
+          456,
+          481,
+          485,
+          514,
+          649,
+          710,
+          716,
+          717,
+          733,
+          737
+        ],
+        "top100_new_tp": 0,
+        "top100_new_fp": 2,
+        "top500_new_tp": 2,
+        "top500_new_fp": 14
+      },
+      "0.9": {
+        "new_actual_ap_matching_tp": 1,
+        "new_actual_ap_matching_fp": 23,
+        "tp_ranks": [
+          499
+        ],
+        "fp_ranks": [
+          12,
+          64,
+          224,
+          246,
+          277,
+          365,
+          367,
+          392,
+          414,
+          423,
+          449,
+          453,
+          456,
+          481,
+          485,
+          514,
+          598,
+          649,
+          710,
+          716,
+          717,
+          733,
+          737
+        ],
+        "top100_new_tp": 0,
+        "top100_new_fp": 2,
+        "top500_new_tp": 1,
+        "top500_new_fp": 15
+      }
+    }
+  },
+  "parent_score_floor_audit": {
+    "calibration": {
+      "total": 753,
+      "minimum": 0.12745912373065948,
+      "maximum": 0.6995300054550171,
+      "native_min": 0.13127686083316803,
+      "supp_min": 0.12745912373065948,
+      "below_0125": 0,
+      "below_01": 0,
+      "tail_bound_strict_allparent": true
+    },
+    "development": {
+      "total": 379,
+      "minimum": 0.1272132694721222,
+      "maximum": 0.6962995529174805,
+      "native_min": 0.1272132694721222,
+      "supp_min": 0.14190687239170074,
+      "below_0125": 0,
+      "below_01": 0,
+      "tail_bound_strict_allparent": true
+    },
+    "formal": {
+      "total": 3637,
+      "minimum": 0.1284814029932022,
+      "maximum": 0.7475517988204956,
+      "native_min": 0.1284814029932022,
+      "supp_min": 0.1302615851163864,
+      "below_0125": 0,
+      "below_01": 0,
+      "tail_bound_strict_allparent": true
+    },
+    "confirmation": {
+      "total": 716,
+      "minimum": 0.12816879153251648,
+      "maximum": 0.7450700998306274,
+      "native_min": 0.13166913390159607,
+      "supp_min": 0.12816879153251648,
+      "below_0125": 0,
+      "below_01": 0,
+      "tail_bound_strict_allparent": true
+    }
+  }
+}

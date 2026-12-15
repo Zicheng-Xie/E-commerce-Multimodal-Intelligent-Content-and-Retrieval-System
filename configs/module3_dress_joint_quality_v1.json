@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "experiment_only": true,
+  "output_root": "artifacts/module3_dress_joint_quality_v1",
+  "baseline_release": "configs/module3_selected_hard_verifier.json",
+  "current_release": "configs/module3_selected_semantic_tiers.json",
+  "source_study": "artifacts/module3_semantic_tiers_v3",
+  "counts": {
+    "train": 2048,
+    "calibration": 1024,
+    "development": 500,
+    "formal": 5000,
+    "confirmation": 1000
+  },
+  "arms": [
+    "A",
+    "B",
+    "C"
+  ],
+  "device_policy": {
+    "sam": "benchmark_cpu_mps",
+    "semantic": "cpu",
+    "quality": "cpu",
+    "threads": 2
+  },
+  "local_budget_hours": 24,
+  "cuda_allowed": false,
+  "external_gpu_allowed": false,
+  "benchmark_images": 20,
+  "max_repair_candidates": 4,
+  "max_supplements": 2,
+  "semantic_policy": {
+    "head": "free",
+    "alpha": 4.0,
+    "beta": 5.0,
+    "threshold": 0.0,
+    "allow_new": true,
+    "cap": 2
+  },
+  "refiner": {
+    "iterations": [
+      1,
+      2
+    ],
+    "gamma": 4.0,
+    "strength": 30,
+    "margin": 0.0,
+    "hq_token_only": true
+  },
+  "quality": {
+    "epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "hidden_dim": 32,
+    "input_dim": 2596,
+    "device": "cpu",
+    "hard_negative_weight": 2.0,
+    "seeds": [
+      42,
+      7
+    ]
+  },
+  "lora": {
+    "rank": 8,
+    "epochs": 5,
+    "max_updates": 1500,
+    "micro_batch": 4,
+    "gradient_accumulation": 2,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "seeds": [
+      42,
+      7
+    ]
+  },
+  "admission_thresholds": [
+    0.5,
+    0.7,
+    0.85
+  ],
+  "score_rule": "all_dress:0.5*old_score+0.5*predicted_mask_iou; upper_lower_unchanged",
+  "reference_policy": "per-metric maximum of frozen complete same-image real-model evaluations, excluding GT-assisted diagnostics",
+  "automatic_adoption": false,
+  "official_test_used": false,
+  "model_files": [
+    ".cache/module3_grounded/dino/model.safetensors",
+    ".cache/module3_grounded/dino/config.json",
+    ".cache/module3_grounded/dino/preprocessor_config.json",
+    ".cache/module3_grounded/dino/tokenizer.json",
+    ".cache/module3_grounded/hqsam_native/sam_hq_vit_b.pth",
+    ".cache/open_source_models/fg-clip2-base/430fbc8a912c86fd4de601381b6245a0edab22f0/model.safetensors",
+    ".cache/module3_grounded/dino/tokenizer_config.json",
+    ".cache/module3_grounded/dino/special_tokens_map.json",
+    ".cache/module3_grounded/dino/vocab.txt"
+  ],
+  "source_files": [
+    "scripts/module3_joint_protocol.py",
+    "scripts/module3_joint_data.py",
+    "scripts/module3_joint_evaluation.py",
+    "scripts/module3_joint_predict.py",
+    "scripts/module3_joint_benchmark.py",
+    "scripts/module3_dress_joint_quality.py",
+    "src/multimodal_ecommerce/dress_joint_quality.py",
+    "src/multimodal_ecommerce/dress_joint_refinement.py",
+    "src/multimodal_ecommerce/dress_joint_runtime.py",
+    "artifacts/module3_dress_joint_quality_v1/benchmark_source_before_resume_fix.py",
+    "artifacts/module3_dress_joint_quality_v1/benchmark_training_resume_fix.json"
+  ]
+}

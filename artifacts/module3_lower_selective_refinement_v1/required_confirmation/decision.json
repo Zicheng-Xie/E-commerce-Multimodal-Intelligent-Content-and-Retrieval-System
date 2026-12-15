@@ -1,0 +1,34 @@
+{
+  "user_request": "启动后续5,000／1,000图及新增确认集",
+  "scope": "local_inference_only",
+  "variant": "B1",
+  "seed": 42,
+  "threshold": null,
+  "known_cohorts": {
+    "formal": 5000,
+    "confirmation": 1000
+  },
+  "new_confirmation_images": 1000,
+  "run_even_if_metrics_fail": true,
+  "original_development_eligible": false,
+  "original_failed_conditions_preserved": true,
+  "automatic_adoption": false,
+  "baseline_release_sha256": "097a8f6c21708c73ffc852a97c48de495abb2369ddd366525174a053b32dfda7",
+  "frozen": {
+    "variant": "B1",
+    "threshold": null,
+    "seed": 42,
+    "execution_id": "0176e3887d5436bc5f89e1c5ee77739ddacc0f5cc1ecb31d82fe8c5940aa4f02",
+    "model_sha256": null,
+    "automatic_adoption": false
+  },
+  "execution_id": "0176e3887d5436bc5f89e1c5ee77739ddacc0f5cc1ecb31d82fe8c5940aa4f02",
+  "files": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_lower_required_confirmation.py": "559454319389bea7769229dd84c7860bdc6785a70dc39942346f2be1b85c69d2",
+    "artifacts/module3_lower_selective_refinement_v1/development_selection.json": "1d1ea5e7964469a76a924cd88817cd6582bf5fc48c92a556e3ceea265ea9a012",
+    "artifacts/module3_lower_selective_refinement_v1/calibration_selection.json": "c009e3b4192f154fcba7aa29353996341daa995e888398e06e675e1172f9692a",
+    "artifacts/module3_lower_selective_refinement_v1/verification.json": "532b5a4902b0b86222a2885f36b078663d97e168430ec087c1b1c9aa2536d743",
+    "scripts/module3_lower_selective_fresh.py": "a151811ecfefbf1cfc94d8fae02b255660594768957e0683e0c1bc657ce93aea",
+    "scripts/module3_lower_selective_runtime.py": "c2d3389a1084aa3b79bc66fb74c6ef6f4e37d6319df05b5da413f7ae871f1cca"
+  }
+}

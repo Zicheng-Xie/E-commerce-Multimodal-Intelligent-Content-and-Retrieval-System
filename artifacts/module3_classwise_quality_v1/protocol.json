@@ -1,0 +1,67 @@
+{
+  "baseline_sha256": "9b3931fb2c818c25b182ce6e1708ecf2760f57096d9456e2e17dbd227889279c",
+  "manifests": {
+    "train": {
+      "path": "artifacts/module3_dress_hard_verifier_v1/subsets/train.jsonl",
+      "sha256": "674ee16ed32307e12e95966fe35583e6139d3166d8f1dc6479334d807eca6014",
+      "images": 2048
+    },
+    "calibration": {
+      "path": "artifacts/module3_dress_hard_verifier_v1/subsets/calibration.jsonl",
+      "sha256": "11d5ffc1b490f67bf0d1611a066f103d48853ee369aee8c22b6039b8ba4d76bc",
+      "images": 1024
+    },
+    "development": {
+      "path": "artifacts/module3_dress_hard_verifier_v1/subsets/development.jsonl",
+      "sha256": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94",
+      "images": 500
+    },
+    "formal": {
+      "path": "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl",
+      "sha256": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce",
+      "images": 5000
+    },
+    "confirmation": {
+      "path": "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl",
+      "sha256": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795",
+      "images": 1000
+    }
+  },
+  "files": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_classwise_study.py": "d320171cf02906366187ab1e86e2780a7399f89df379b03f3b5b568ad3b6682e",
+    "scripts/module3_classwise_rank.py": "0463f44982fab0fc5784a914f556d36b4a773339f84379cb3ae97a7898c645d9",
+    "src/multimodal_ecommerce/classwise_quality.py": "8c78b64fef5b3315f87a75250d41c3d43d5aadb8688a5de9dab3a6e75e2dc973",
+    "src/multimodal_ecommerce/upper_lower_quality.py": "668c2b0bb3b464a5a46c9d0eb751e2db6508a59682fb4eb77c7e525394c3f10a",
+    "src/multimodal_ecommerce/regression_metrics.py": "456bb125c47aae60440349cce9c36250845ed5e5d910bfdf70fd310b9d893983"
+  },
+  "alpha": [
+    0.0,
+    0.25,
+    0.5
+  ],
+  "training": {
+    "epochs": 60,
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "hidden_dim": 32,
+    "threads": 2
+  },
+  "seeds": [
+    42,
+    7
+  ],
+  "upper_quality_weights": [
+    0.5,
+    0.25,
+    0.25
+  ],
+  "rank_weight": 0.25,
+  "rank_minimum_iou_gap": 0.2,
+  "rank_minimum_better_iou": 0.5,
+  "train_hard_negative_weight": 2.0,
+  "official_test_used": false,
+  "new_confirmation_used": false,
+  "reserve_bytes": 25000000000,
+  "early_pause_free_bytes": 28000000000
+}

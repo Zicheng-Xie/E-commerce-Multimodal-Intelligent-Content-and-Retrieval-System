@@ -1,0 +1,141 @@
+{
+  "binding": {
+    "protocol_id": "8f658134c0586717e0922d6e8030e1e40e95fed63fe45e1929e3e1bfa757f3b1",
+    "source_sha256": "0491f62a537b1bdbee59b208d31b0cff2384be75e59e4921d5bd491ea7120418",
+    "initial_results_sha256": "5072bab5734d6641c1ed2d6081553a96e479a443970a3ecaedc996a328ad6a0a",
+    "scope": "one preplanned new feature set; no recalibration of L-A"
+  },
+  "calibration_trials": [
+    {
+      "alpha": 0.0,
+      "delta": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5656594046536493,
+          "ap50": 0.8480837111521277,
+          "ap75": 0.6548443804075527
+        },
+        "2": {
+          "ap": 0.4751622904400944,
+          "ap50": 0.7675628972537828,
+          "ap75": 0.5150772831313718
+        },
+        "3": {
+          "ap": 0.5722016932044705,
+          "ap50": 0.8269363790997818,
+          "ap75": 0.6906983458125696
+        }
+      },
+      "eligible": false,
+      "meets_target": false,
+      "all_three_increase": false,
+      "curve_hash": "a886cacc1ca7a4e48668004cebb3fe194e88ece5eef16a709577d90b5e6e397f",
+      "protected_curves_exact": true,
+      "changed_scores": 0
+    },
+    {
+      "alpha": 0.25,
+      "delta": {
+        "ap": 0.0026589521152423634,
+        "ap50": 0.001780925365426178,
+        "ap75": 0.004330461556224741
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5656594046536493,
+          "ap50": 0.8480837111521277,
+          "ap75": 0.6548443804075527
+        },
+        "2": {
+          "ap": 0.47782124255533676,
+          "ap50": 0.769343822619209,
+          "ap75": 0.5194077446875965
+        },
+        "3": {
+          "ap": 0.5722016932044705,
+          "ap50": 0.8269363790997818,
+          "ap75": 0.6906983458125696
+        }
+      },
+      "eligible": true,
+      "meets_target": false,
+      "all_three_increase": true,
+      "curve_hash": "7db581d0b26cb3900cc10cb838ffc5497dc70d43ae263a40e7e8fb5cee7a3321",
+      "protected_curves_exact": true,
+      "changed_scores": 787
+    },
+    {
+      "alpha": 0.5,
+      "delta": {
+        "ap": 0.002588961887298069,
+        "ap50": 0.0011916005453896927,
+        "ap75": 0.004963084702073961
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5656594046536493,
+          "ap50": 0.8480837111521277,
+          "ap75": 0.6548443804075527
+        },
+        "2": {
+          "ap": 0.47775125232739246,
+          "ap50": 0.7687544977991725,
+          "ap75": 0.5200403678334458
+        },
+        "3": {
+          "ap": 0.5722016932044705,
+          "ap50": 0.8269363790997818,
+          "ap75": 0.6906983458125696
+        }
+      },
+      "eligible": true,
+      "meets_target": false,
+      "all_three_increase": true,
+      "curve_hash": "8a90f23769631b54a120585fb73ac0a75eb0158442e7ff7ad92d51318cf48265",
+      "protected_curves_exact": true,
+      "changed_scores": 787
+    }
+  ],
+  "method": "L-B",
+  "category": 2,
+  "eligible": false,
+  "checkpoint": "artifacts/module3_classwise_quality_v1/models/L-B_42.pt",
+  "checkpoint_sha256": "d76c51f1052cfc89bd6bb990337ededb2f9dc3231018c7f14ba515d8063ec940",
+  "alpha": 0.25,
+  "calibration": {
+    "alpha": 0.25,
+    "delta": {
+      "ap": 0.0026589521152423634,
+      "ap50": 0.001780925365426178,
+      "ap75": 0.004330461556224741
+    },
+    "metrics": {
+      "1": {
+        "ap": 0.5656594046536493,
+        "ap50": 0.8480837111521277,
+        "ap75": 0.6548443804075527
+      },
+      "2": {
+        "ap": 0.47782124255533676,
+        "ap50": 0.769343822619209,
+        "ap75": 0.5194077446875965
+      },
+      "3": {
+        "ap": 0.5722016932044705,
+        "ap50": 0.8269363790997818,
+        "ap75": 0.6906983458125696
+      }
+    },
+    "eligible": true,
+    "meets_target": false,
+    "all_three_increase": true,
+    "curve_hash": "7db581d0b26cb3900cc10cb838ffc5497dc70d43ae263a40e7e8fb5cee7a3321",
+    "protected_curves_exact": true,
+    "changed_scores": 787
+  },
+  "seed": 42
+}

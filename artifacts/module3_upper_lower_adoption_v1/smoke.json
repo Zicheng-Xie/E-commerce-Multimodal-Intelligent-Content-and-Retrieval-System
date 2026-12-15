@@ -1,0 +1,77 @@
+{
+  "images": 3,
+  "results": [
+    {
+      "image_id": "validation/000044",
+      "default_without_config": true,
+      "formal_and_supplemental_exact": true,
+      "non_score_fields_and_dress_exact": true,
+      "final_score_error_vs_evaluated_features": 1.1920928955078125e-07,
+      "receipt_path": "artifacts/module3_upper_lower_adoption_v1/smoke_predictions/a0830f8f645ff50f906f9e4aebc690f56eb524ae9e11d870d39dee92b9d23155.json",
+      "actual_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1,
+          "fg_regions": 1
+        },
+        "semantic_fg_regions": 2,
+        "teacher_prompts": 0
+      }
+    },
+    {
+      "image_id": "validation/000068",
+      "default_without_config": true,
+      "formal_and_supplemental_exact": true,
+      "non_score_fields_and_dress_exact": true,
+      "final_score_error_vs_evaluated_features": 4.172325134277344e-07,
+      "receipt_path": "artifacts/module3_upper_lower_adoption_v1/smoke_predictions/b89cdb833baa6b225fb00277464e50828854a3b416daee9cd3062180aceae147.json",
+      "actual_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 2
+        },
+        "capture": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 7,
+          "fg_regions": 7
+        },
+        "semantic_fg_regions": 5,
+        "teacher_prompts": 0
+      }
+    },
+    {
+      "image_id": "validation/000091",
+      "default_without_config": true,
+      "formal_and_supplemental_exact": true,
+      "non_score_fields_and_dress_exact": true,
+      "final_score_error_vs_evaluated_features": 4.470348358154297e-08,
+      "receipt_path": "artifacts/module3_upper_lower_adoption_v1/smoke_predictions/948b55e85ff1bfd98aad263d7b33f481c59e63fe990228a50431487097393267.json",
+      "actual_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 0,
+          "sam_encode": 0,
+          "sam_decode": 0,
+          "fg_regions": 0
+        },
+        "semantic_fg_regions": 1,
+        "teacher_prompts": 0
+      }
+    }
+  ],
+  "passed": true,
+  "real_inference": true,
+  "release_sha256": "097a8f6c21708c73ffc852a97c48de495abb2369ddd366525174a053b32dfda7"
+}

@@ -1,0 +1,13 @@
+{
+  "user_request": "那就按你建议的顺序和规划去一步一步推进吧",
+  "annotation_id": "a3ecaed1-bb7a-47bf-8425-0b04d48c6399",
+  "rule": "Adopt upper-only when upper passes the AP no-regression gate on both cohorts and the lower branch does not qualify",
+  "default_local_cli": "scripts/module3_predict.py",
+  "parent_cli": "scripts/module3_infer.py",
+  "lower_feature_recheck_passed": false,
+  "lower_boundary_development_passed": false,
+  "fixed_cohorts_previously_exposed": true,
+  "official_test_used": false,
+  "fresh_confirmation_completed": false,
+  "scope": "local_only"
+}

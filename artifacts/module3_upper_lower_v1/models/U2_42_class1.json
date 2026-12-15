@@ -1,0 +1,258 @@
+{
+  "status": "complete",
+  "seed": 42,
+  "updates": 1380,
+  "epochs": 60,
+  "best_epoch": 4,
+  "best_calibration_loss": 0.5976419448852539,
+  "train_examples": 2942,
+  "calibration_examples": 1416,
+  "hard_examples": 624,
+  "hard_weight": 2.0,
+  "normalization_fit": "train_only",
+  "checkpoint": "artifacts/module3_upper_lower_v1/models/U2_42_class1.pt",
+  "checkpoint_sha256": "f2346f148e31b68134b2be5efcb6284ab39658addfe5856bf997ca1ee56488c8",
+  "binding_sha256": "72eb338622b969b9e3573cdc6fa954b86efa9ca698833d29eb8a51c894e0cbad",
+  "history": [
+    {
+      "epoch": 1,
+      "calibration_loss": 0.706414520740509
+    },
+    {
+      "epoch": 2,
+      "calibration_loss": 0.6194832921028137
+    },
+    {
+      "epoch": 3,
+      "calibration_loss": 0.6211408376693726
+    },
+    {
+      "epoch": 4,
+      "calibration_loss": 0.5976419448852539
+    },
+    {
+      "epoch": 5,
+      "calibration_loss": 0.5981472730636597
+    },
+    {
+      "epoch": 6,
+      "calibration_loss": 0.620966911315918
+    },
+    {
+      "epoch": 7,
+      "calibration_loss": 0.6328873038291931
+    },
+    {
+      "epoch": 8,
+      "calibration_loss": 0.6612191200256348
+    },
+    {
+      "epoch": 9,
+      "calibration_loss": 0.6831514835357666
+    },
+    {
+      "epoch": 10,
+      "calibration_loss": 0.7058253884315491
+    },
+    {
+      "epoch": 11,
+      "calibration_loss": 0.7289804816246033
+    },
+    {
+      "epoch": 12,
+      "calibration_loss": 0.7551312446594238
+    },
+    {
+      "epoch": 13,
+      "calibration_loss": 0.7640875577926636
+    },
+    {
+      "epoch": 14,
+      "calibration_loss": 0.799906313419342
+    },
+    {
+      "epoch": 15,
+      "calibration_loss": 0.8019115328788757
+    },
+    {
+      "epoch": 16,
+      "calibration_loss": 0.8311333060264587
+    },
+    {
+      "epoch": 17,
+      "calibration_loss": 0.8323094248771667
+    },
+    {
+      "epoch": 18,
+      "calibration_loss": 0.8629891872406006
+    },
+    {
+      "epoch": 19,
+      "calibration_loss": 0.8742312788963318
+    },
+    {
+      "epoch": 20,
+      "calibration_loss": 0.8830118775367737
+    },
+    {
+      "epoch": 21,
+      "calibration_loss": 0.888935387134552
+    },
+    {
+      "epoch": 22,
+      "calibration_loss": 0.9014596939086914
+    },
+    {
+      "epoch": 23,
+      "calibration_loss": 0.9190549850463867
+    },
+    {
+      "epoch": 24,
+      "calibration_loss": 0.9463354349136353
+    },
+    {
+      "epoch": 25,
+      "calibration_loss": 0.9251453876495361
+    },
+    {
+      "epoch": 26,
+      "calibration_loss": 0.9551481008529663
+    },
+    {
+      "epoch": 27,
+      "calibration_loss": 0.9494897127151489
+    },
+    {
+      "epoch": 28,
+      "calibration_loss": 0.9781179428100586
+    },
+    {
+      "epoch": 29,
+      "calibration_loss": 0.9715114235877991
+    },
+    {
+      "epoch": 30,
+      "calibration_loss": 0.9934091567993164
+    },
+    {
+      "epoch": 31,
+      "calibration_loss": 1.000184178352356
+    },
+    {
+      "epoch": 32,
+      "calibration_loss": 1.0213863849639893
+    },
+    {
+      "epoch": 33,
+      "calibration_loss": 1.0106492042541504
+    },
+    {
+      "epoch": 34,
+      "calibration_loss": 1.021844744682312
+    },
+    {
+      "epoch": 35,
+      "calibration_loss": 1.0150954723358154
+    },
+    {
+      "epoch": 36,
+      "calibration_loss": 1.0431764125823975
+    },
+    {
+      "epoch": 37,
+      "calibration_loss": 1.029650330543518
+    },
+    {
+      "epoch": 38,
+      "calibration_loss": 1.053531289100647
+    },
+    {
+      "epoch": 39,
+      "calibration_loss": 1.0427123308181763
+    },
+    {
+      "epoch": 40,
+      "calibration_loss": 1.0708202123641968
+    },
+    {
+      "epoch": 41,
+      "calibration_loss": 1.057778000831604
+    },
+    {
+      "epoch": 42,
+      "calibration_loss": 1.0694483518600464
+    },
+    {
+      "epoch": 43,
+      "calibration_loss": 1.0764845609664917
+    },
+    {
+      "epoch": 44,
+      "calibration_loss": 1.080788254737854
+    },
+    {
+      "epoch": 45,
+      "calibration_loss": 1.0846502780914307
+    },
+    {
+      "epoch": 46,
+      "calibration_loss": 1.0891739130020142
+    },
+    {
+      "epoch": 47,
+      "calibration_loss": 1.098421573638916
+    },
+    {
+      "epoch": 48,
+      "calibration_loss": 1.1044578552246094
+    },
+    {
+      "epoch": 49,
+      "calibration_loss": 1.1032847166061401
+    },
+    {
+      "epoch": 50,
+      "calibration_loss": 1.1123480796813965
+    },
+    {
+      "epoch": 51,
+      "calibration_loss": 1.1217039823532104
+    },
+    {
+      "epoch": 52,
+      "calibration_loss": 1.117904782295227
+    },
+    {
+      "epoch": 53,
+      "calibration_loss": 1.1267187595367432
+    },
+    {
+      "epoch": 54,
+      "calibration_loss": 1.1207419633865356
+    },
+    {
+      "epoch": 55,
+      "calibration_loss": 1.1352237462997437
+    },
+    {
+      "epoch": 56,
+      "calibration_loss": 1.1341116428375244
+    },
+    {
+      "epoch": 57,
+      "calibration_loss": 1.1410704851150513
+    },
+    {
+      "epoch": 58,
+      "calibration_loss": 1.1431984901428223
+    },
+    {
+      "epoch": 59,
+      "calibration_loss": 1.1490464210510254
+    },
+    {
+      "epoch": 60,
+      "calibration_loss": 1.1467009782791138
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "config": {
+    "schema_version": 1,
+    "experiment_only": true,
+    "output_root": "artifacts/module3_upper_lower_v1",
+    "baseline_release": "configs/module3_selected_joint_quality.json",
+    "source_study": "artifacts/module3_dress_joint_quality_v1",
+    "counts": {
+      "train": 2048,
+      "calibration": 1024,
+      "development": 500,
+      "formal": 5000,
+      "confirmation": 1000
+    },
+    "categories": [
+      1,
+      2
+    ],
+    "protected_category": 3,
+    "variants": {
+      "U1": 1.0,
+      "U2": 2.0
+    },
+    "alphas": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "seeds": [
+      42,
+      7
+    ],
+    "quality": {
+      "epochs": 60,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_dim": 32,
+      "threads": 2
+    },
+    "feature_definition": "frozen_C_G0:2304_semantic+36_geometry+256_mask_thumbnail",
+    "hard_negative_definition": "same_class_iou<0.5 AND (same_class_iou>=0.1 OR different_class_iou>=0.5)",
+    "selection": "max_worst_delta_across_calibration_and_development_six_metrics_then_mean_then_U1",
+    "required_regressions": [
+      "formal",
+      "confirmation"
+    ],
+    "repeat_failure_cancels_regression": false,
+    "reserve_bytes": 25000000000,
+    "automatic_adoption": false,
+    "official_test_used": false,
+    "cuda_allowed": false,
+    "runtime_smoke_images": 20
+  },
+  "config_sha256": "6d3b4a87bd812fe1452737a99327aa8b8fbf6fc4887d04c17b482776b42a3468",
+  "current_release_sha256": "0664f2f03d7b4b6409ed6c3ed5bdc5a83da071b411b2dfe6009203ad361e476a",
+  "current_candidate": "C",
+  "old_execution": "cac7e05b5e952531dc82156473f39ce3559d1b11d423ed99ceac5036eb3b05ef",
+  "cohorts": {
+    "train": {
+      "images": 2048,
+      "split": "train",
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/train.jsonl",
+      "manifest_sha256": "674ee16ed32307e12e95966fe35583e6139d3166d8f1dc6479334d807eca6014",
+      "image_identity_sha256": "ca89260ffbc2bafbe5abdf642193dd9b92e181fde507ecfae2167733d0e925a3",
+      "unique_product_groups": 2040,
+      "group_scope": "train"
+    },
+    "calibration": {
+      "images": 1024,
+      "split": "train",
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/calibration.jsonl",
+      "manifest_sha256": "11d5ffc1b490f67bf0d1611a066f103d48853ee369aee8c22b6039b8ba4d76bc",
+      "image_identity_sha256": "6b643789c0a6a43727e2c22a4b55a7c8bfb8a3f737ab5f21bc9f0eec78bb1588",
+      "unique_product_groups": 1024,
+      "group_scope": "train"
+    },
+    "development": {
+      "images": 500,
+      "split": "validation",
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/development.jsonl",
+      "manifest_sha256": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94",
+      "image_identity_sha256": "ac8a95324608156a037c4886f22f737a4a2905ea7be2fb599f7c241024d870c8",
+      "unique_product_groups": 0,
+      "group_scope": "validation"
+    },
+    "formal": {
+      "images": 5000,
+      "split": "validation",
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl",
+      "manifest_sha256": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce",
+      "image_identity_sha256": "3ee7fa3b32d1fc6f8daae842eded7d444eed0974de7e057256fc89344cce15d2",
+      "unique_product_groups": 0,
+      "group_scope": "validation"
+    },
+    "confirmation": {
+      "images": 1000,
+      "split": "validation",
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl",
+      "manifest_sha256": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795",
+      "image_identity_sha256": "888fed1335e252f946d8a16d23376ca199656beadf076a8e350a96720d02acfa",
+      "unique_product_groups": 0,
+      "group_scope": "validation"
+    }
+  },
+  "catalog_sha256": {
+    "train": "5b372c60d709cb2b1bbb19e3168ad77de855bd5adfaf9bf2d47672b71dee8741",
+    "calibration": "6f89672a76ab9843f27028dd12ab6d8d27285adcb426c8bc09a4e6379d86dd24",
+    "development": "463629fbad2efaa4d3a1a41fed32d302d8da123887140b5c6b473572985e4235",
+    "formal": "226d9c7f4dc6103d86583b1a7e9cb475e0a91d3db2e1e2d59b79d09aa2de4529",
+    "confirmation": "70fc26d2708159bb7fe4a8a91e287621c3c9f2df6218c2496eff15f401d6989b"
+  },
+  "sources": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_upper_lower.py": "3ce7fc8695a2f18a0e7168e93543f674ada80efb1a61258c8b4537f0de799553",
+    "scripts/module3_upper_lower_data.py": "f362c916e754c99997a61a8dabc77912d91e715facbdcf74763c300076bbd190",
+    "scripts/module3_upper_lower_runtime.py": "cbe74ed178c65d99a275af1a97c7da714e687a950d45c267de164182a4966f4b",
+    "src/multimodal_ecommerce/upper_lower_quality.py": "668c2b0bb3b464a5a46c9d0eb751e2db6508a59682fb4eb77c7e525394c3f10a"
+  },
+  "official_test_used": false,
+  "automatic_adoption": false,
+  "frozen_output_contract": "all fields, masks, labels, count and order unchanged; only scores of categories 1/2",
+  "evaluation": "same-image frozen C replay; separate real image-only runtime checks",
+  "required_regressions": [
+    "formal",
+    "confirmation"
+  ]
+}

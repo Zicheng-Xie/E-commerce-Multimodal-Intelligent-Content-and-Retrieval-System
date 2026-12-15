@@ -1,0 +1,18 @@
+{
+  "threshold": 0.5,
+  "fixed_seed42_threshold": 0.5,
+  "checks": {
+    "checks": {
+      "dress_history_exceeded": true,
+      "protected_exact": true,
+      "correct_targets_retained": true,
+      "precision_retained": true
+    },
+    "eligible": true,
+    "delta": {
+      "ap": 0.11184109859792474,
+      "ap50": 0.14998841725207557,
+      "ap75": 0.1372729879865633
+    }
+  }
+}

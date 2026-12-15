@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "images": 6000,
+  "cohorts": {
+    "formal": {
+      "images": 5000,
+      "exact": true,
+      "upper_lower_exact": true,
+      "parts_sha256": "d3dcda3f72acaf3564a67ec7ee39ae5625d5076a7676ade868b2878d2bb6415c",
+      "metrics": {
+        "images": 5000,
+        "dress": {
+          "ap": 0.5698371146285128,
+          "ap50": 0.80135209895634,
+          "ap75": 0.6551498242374704
+        },
+        "supplements": {
+          "predicted": 166,
+          "correct": 106,
+          "false_positives": 60,
+          "lost_correct": 0,
+          "new_accepted": 4,
+          "new_correct": 3,
+          "precision": 0.6385542168674698
+        },
+        "upper_lower_exact": true,
+        "previously_exposed": true
+      }
+    },
+    "confirmation": {
+      "images": 1000,
+      "exact": true,
+      "upper_lower_exact": true,
+      "parts_sha256": "98d40cf4506adc196127a5973517d93bfc32b0a29ad04c073d81d8ae088da797",
+      "metrics": {
+        "images": 1000,
+        "dress": {
+          "ap": 0.5624970694695748,
+          "ap50": 0.8153867243979193,
+          "ap75": 0.613385689763794
+        },
+        "supplements": {
+          "predicted": 34,
+          "correct": 19,
+          "false_positives": 15,
+          "lost_correct": 0,
+          "new_accepted": 1,
+          "new_correct": 0,
+          "precision": 0.5588235294117647
+        },
+        "upper_lower_exact": true,
+        "previously_exposed": true
+      }
+    }
+  },
+  "actual_model_calls": 0,
+  "cache_replay_is_real_inference": false,
+  "new_model_training": false,
+  "gt_only_in_comparison": true,
+  "selection_sha256": "0664f2f03d7b4b6409ed6c3ed5bdc5a83da071b411b2dfe6009203ad361e476a"
+}

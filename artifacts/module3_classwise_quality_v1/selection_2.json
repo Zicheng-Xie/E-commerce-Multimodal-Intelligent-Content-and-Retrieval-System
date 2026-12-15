@@ -1,0 +1,169 @@
+{
+  "protocol_id": "8f658134c0586717e0922d6e8030e1e40e95fed63fe45e1929e3e1bfa757f3b1",
+  "category": 2,
+  "eligible": false,
+  "calibration_trials": {
+    "L-A": [
+      {
+        "alpha": 0.0,
+        "delta": {
+          "ap": 0.0,
+          "ap50": 0.0,
+          "ap75": 0.0
+        },
+        "metrics": {
+          "1": {
+            "ap": 0.5656594046536493,
+            "ap50": 0.8480837111521277,
+            "ap75": 0.6548443804075527
+          },
+          "2": {
+            "ap": 0.4751622904400944,
+            "ap50": 0.7675628972537828,
+            "ap75": 0.5150772831313718
+          },
+          "3": {
+            "ap": 0.5722016932044705,
+            "ap50": 0.8269363790997818,
+            "ap75": 0.6906983458125696
+          }
+        },
+        "eligible": false,
+        "meets_target": false,
+        "all_three_increase": false,
+        "curve_hash": "a886cacc1ca7a4e48668004cebb3fe194e88ece5eef16a709577d90b5e6e397f",
+        "protected_curves_exact": true,
+        "changed_scores": 0
+      },
+      {
+        "alpha": 0.25,
+        "delta": {
+          "ap": 0.0031228332472803544,
+          "ap50": 0.0006833898250254711,
+          "ap75": 0.0039176696863555405
+        },
+        "metrics": {
+          "1": {
+            "ap": 0.5656594046536493,
+            "ap50": 0.8480837111521277,
+            "ap75": 0.6548443804075527
+          },
+          "2": {
+            "ap": 0.47828512368737475,
+            "ap50": 0.7682462870788083,
+            "ap75": 0.5189949528177273
+          },
+          "3": {
+            "ap": 0.5722016932044705,
+            "ap50": 0.8269363790997818,
+            "ap75": 0.6906983458125696
+          }
+        },
+        "eligible": true,
+        "meets_target": true,
+        "all_three_increase": true,
+        "curve_hash": "25f8e9be0ab27258661ed15ca5907ecaec11f7f9ae07269ab8a6adf5f7518307",
+        "protected_curves_exact": true,
+        "changed_scores": 787
+      },
+      {
+        "alpha": 0.5,
+        "delta": {
+          "ap": 0.0032635452455639924,
+          "ap50": -0.0011326266188396161,
+          "ap75": 0.003727980309872425
+        },
+        "metrics": {
+          "1": {
+            "ap": 0.5656594046536493,
+            "ap50": 0.8480837111521277,
+            "ap75": 0.6548443804075527
+          },
+          "2": {
+            "ap": 0.4784258356856584,
+            "ap50": 0.7664302706349432,
+            "ap75": 0.5188052634412442
+          },
+          "3": {
+            "ap": 0.5722016932044705,
+            "ap50": 0.8269363790997818,
+            "ap75": 0.6906983458125696
+          }
+        },
+        "eligible": false,
+        "meets_target": false,
+        "all_three_increase": false,
+        "curve_hash": "1427c0de5d4936275e25d10c0898cede4307c7a2bb3d0dd2f6a6288e45c07cd5",
+        "protected_curves_exact": true,
+        "changed_scores": 787
+      }
+    ]
+  },
+  "method": "L-A",
+  "alpha": 0.25,
+  "seed": 42,
+  "checkpoint": "artifacts/module3_classwise_quality_v1/models/L-A_42.pt",
+  "checkpoint_sha256": "03ab6f07de977e88788e9bf2d3954e76dfbf23bb3a14398bd8f1d32d568308e5",
+  "calibration": {
+    "alpha": 0.25,
+    "delta": {
+      "ap": 0.0031228332472803544,
+      "ap50": 0.0006833898250254711,
+      "ap75": 0.0039176696863555405
+    },
+    "metrics": {
+      "1": {
+        "ap": 0.5656594046536493,
+        "ap50": 0.8480837111521277,
+        "ap75": 0.6548443804075527
+      },
+      "2": {
+        "ap": 0.47828512368737475,
+        "ap50": 0.7682462870788083,
+        "ap75": 0.5189949528177273
+      },
+      "3": {
+        "ap": 0.5722016932044705,
+        "ap50": 0.8269363790997818,
+        "ap75": 0.6906983458125696
+      }
+    },
+    "eligible": true,
+    "meets_target": true,
+    "all_three_increase": true,
+    "curve_hash": "25f8e9be0ab27258661ed15ca5907ecaec11f7f9ae07269ab8a6adf5f7518307",
+    "protected_curves_exact": true,
+    "changed_scores": 787
+  },
+  "development": {
+    "alpha": 0.25,
+    "delta": {
+      "ap": 0.004997730398360156,
+      "ap50": -0.0011902098486197277,
+      "ap75": 0.00774654726120938
+    },
+    "metrics": {
+      "1": {
+        "ap": 0.573907572407828,
+        "ap50": 0.8032103795391715,
+        "ap75": 0.6368007608971448
+      },
+      "2": {
+        "ap": 0.542692265719402,
+        "ap50": 0.7814860019445333,
+        "ap75": 0.5814705720875095
+      },
+      "3": {
+        "ap": 0.5674909783429471,
+        "ap50": 0.789626440166204,
+        "ap75": 0.6460276229927914
+      }
+    },
+    "eligible": false,
+    "meets_target": false,
+    "all_three_increase": false,
+    "curve_hash": "c10560ddb6e00a3c922640dd93ab385b861f3d56485ee6d2bbe390726c0f4d8d",
+    "protected_curves_exact": true,
+    "changed_scores": 400
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pid": 42043,
+  "started_utc": "2026-12-12T19:12:58.312009+00:00",
+  "command": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/macbook/Documents/Multimodal_E-commerce/.venv-mac/bin/python",
+    "-u",
+    "scripts/module3_joint_storage_recover.py",
+    "run"
+  ],
+  "sam_device": "mps",
+  "lora_device": "cpu",
+  "cuda_used": false,
+  "reserve_bytes": 25000000000,
+  "ab_preserved": true,
+  "previous_pid": 38908,
+  "seed7_g0_cache_aligned": true,
+  "seed7_training_complete": true,
+  "regression_required_even_if_repeat_fails": true
+}

@@ -1,0 +1,27 @@
+{
+  "protocol_id": "af2770da9ce7f8ebcd8855b3736df2ab1cec64a9fa631a922d3befd8d424f88e",
+  "files": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_lower_selective_pipeline.py": "04a4f0523996f8fc371fb46bcd40508b51c7043b9853d9c092561b33a5e2353e",
+    "scripts/module3_lower_selective_collect.py": "65ebea7db7e6ae9306f05539243b6a9b2cab3b93d7aab3c29fed887981c97248",
+    "src/multimodal_ecommerce/lower_gain_selector.py": "a9ceeea0877e055989a3428b9183aa9fd3dabb5f36baf8aebf8bdffeae429cd6",
+    "configs/module3_upper_lower_refinement_v1.json": "64c5f2fd62ee186b087a77b089d0ef2dbfd8fcad3f7b81e727d19f8f8b7c011b",
+    "src/multimodal_ecommerce/upper_lower_refinement.py": "422c09cac3bc39c676fe63f262c5db2b44f840a15dbdeb3cbaec172c27d1943d",
+    "src/multimodal_ecommerce/dress_joint_refinement.py": "9e67b71b44d00cfec53ecf88b52d358552f8e8c1cf682d463082ebc75ab6e962"
+  },
+  "previous_pilot_id": "bfebbec9ae422f21b17da564b95d128c88dd4f36c186d04db8950186a6bf950b",
+  "C_execution_id": "cac7e05b5e952531dc82156473f39ce3559d1b11d423ed99ceac5036eb3b05ef",
+  "selector_policy": {
+    "kind": "L2_linear_logistic",
+    "l2": 0.01,
+    "max_iterations": 100,
+    "harm_weight": 3.0,
+    "seeds": [
+      42,
+      7
+    ]
+  },
+  "keep_all_U2_scores": true,
+  "calibration_eligibility": "all_AP_and_geometry_non_decrease_one_AP_increase_at_least_five_changes_harm_fraction_at_most_0.1",
+  "complete_frozen_regression_even_if_seed_repeat_fails": true,
+  "automatic_adoption": false
+}

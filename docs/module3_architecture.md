@@ -1,5 +1,151 @@
 # 模块三技术架构与运行逻辑
 
+## 当前默认：B1＋上装质量评分
+
+原入口先完整执行 B1，随后只修改上装分数。当前入口为 `scripts/module3_predict.py`。[同图回归、真实验证和运行方式](module3_upper_lower_classwise_results.md)
+
+```mermaid
+flowchart LR
+    I[输入原图] --> B[完整 B1 推理]
+    B --> U[上装 G0 特征与原分数]
+    U --> H[原 U2 质量头<br/>预计 IoU、P50、P75]
+    H --> S[联合质量分与 B1 分数各占一半]
+    S --> O[按原实例位置写回上装分数]
+    B --> L[保持下装与连衣裙预测及补充候选]
+    L --> O
+    O --> E[三大类正式结果、补充结果和收据]
+```
+
+## 父版本：完整C＋U2＋B1下装边界带
+
+默认入口为`scripts/module3_infer.py`，配置为`configs/module3_selected_lower_refinement.json`。两批下装AP三项均提高，上装与连衣裙完整曲线不变；边界F1退步与用户采用取舍留痕。旧U2与C入口保持。
+
+```mermaid
+flowchart LR
+    I[输入原图] --> C[完整C链路<br/>检测 HQ-SAM 连衣裙核验与修复]
+    C --> U[U2上下装质量评分<br/>沿用固定权重和混合比例]
+    U --> P[保护上装与连衣裙<br/>全部字段和排序不变]
+    U --> L[下装原框与原掩码]
+    L --> HQ[原生HQ-SAM<br/>原框 单次掩码提示修复]
+    HQ --> BAND[B1边界带替换<br/>仅原轮廓附近短边0.5% 至少2像素]
+    L --> BAND
+    BAND --> O[三大类正式结果<br/>分数 框 类别 数量 顺序不变]
+    P --> O
+    C --> SIDE[补充候选与来源收据]
+    O --> E[离线评测<br/>三类AP AP50 AP75 与边界F1]
+    GT[GT仅评测侧读取] --> E
+    classDef locked fill:#edf2fa,stroke:#607eab,color:#162f50;
+    classDef active fill:#e4f3ed,stroke:#418c72,color:#173e30;
+    class C,U,P locked;
+    class HQ,BAND,O active;
+```
+
+```mermaid
+flowchart TB
+    CLI[scripts/module3_infer.py<br/>当前默认入口] --> REL[module3_lower_release<br/>身份验证与采用收据]
+    REL --> CONF[configs/module3_selected_lower_refinement.json<br/>B1默认标记]
+    REL --> RUN[冻结 LowerSelectivePredictor]
+    RUN --> U2[冻结 CurrentUpperLowerPredictor<br/>完整U2父链]
+    RUN --> HQ[NativeUpperLowerRefiner<br/>原生HQ-SAM 无下装LoRA]
+    HQ --> BAND[lower_selective_refinement<br/>下装窄带替换及空掩码回退]
+    U2 --> BAND
+    BAND --> SAVE[正式NPZ 补充NPZ JSON收据]
+    CHECK[6000图回放 3张真实入口检查<br/>单元测试与证据哈希] --> REL
+    FALLBACK[scripts/module3_main.py<br/>U2历史回退入口] --> U2
+```
+
+[全部指标、采用依据及运行方式](module3_lower_boundary_adoption.md)
+
+
+## 父版本：C＋U2（保留原入口回退）
+
+父版本U2入口`scripts/module3_main.py`读取`configs/module3_selected_mainline.json`。完整运行C版后，冻结所有连衣裙输出，对上下装原有实例分别执行U2质量评分和固定比例混合。类别、框、掩码和顺序不变。原C实现与入口保留回退；下方C图为当前主线的父链。[完整采用与保护说明](module3_upper_lower_adoption.md)
+
+```mermaid
+flowchart LR
+    IMG[输入原图] --> DEFAULT[统一入口 module3_main]
+    DEFAULT --> BIND[核对U2和C的权重 源码与配置]
+    BIND --> C[完整C链路 检测 分割 核验 连衣裙修复]
+    C --> D[冻结连衣裙原生结果与补报]
+    C --> G[上下装G0原区域特征]
+    G --> Q[U2 两类独立MLP32质量评分]
+    Q --> MIX[上装0.75 下装0.50分数混合]
+    MIX --> O[三大类正式结果]
+    D --> O
+    C --> SIDE[补充候选和JSON收据]
+```
+
+### 当前工程结构
+
+```mermaid
+flowchart TB
+    MAIN[scripts/module3_main.py] --> REL[module3_upper_lower_release]
+    REL --> CONFIG[configs/module3_selected_mainline.json]
+    REL --> U[冻结 UpperLowerPredictor]
+    U --> C[冻结 CurrentJointPredictor]
+    C --> PIPE[既有检测 HQ-SAM 双核验与连衣裙适配]
+    C --> G[G0图像与区域特征]
+    G --> HEAD[U2上装头 U2下装头]
+    HEAD --> SCORE[仅更新上下装分数]
+    PIPE --> KEEP[连衣裙及所有非分数字段保护]
+    SCORE --> OUT[正式NPZ 补充NPZ 来源JSON]
+    KEEP --> OUT
+    QA[回放与真实默认入口检查] --> REL
+    GT[GT仅训练和离线评测] --> EVAL[九项指标与逐实例保护核验]
+    OUT --> EVAL
+```
+
+
+## 父版本 C组（2026-12-13）
+
+当前统一入口`module3_current.py`采用C组质量头和种子42的rank8 HQ-SAM解码器适配器，追加准入阈值0.50。上装、下装保持，连衣裙重新计分并在原框候选中选择轮廓。历史源码与父版本图保留。[当前采用、指标及运行方式](module3_joint_quality_adoption.md)
+
+```mermaid
+flowchart LR
+    I[输入原图] --> CLI[统一默认入口 module3_current]
+    CLI --> V[校验C方案与冻结权重]
+    V --> P[既有检测分割与难例核验父链]
+    P --> U[保护上装和下装的全部实例字段]
+    P --> E[FG-CLIP2语义与服饰记忆库]
+    E --> Q[原区域9B双提示核验]
+    P --> M[候选原掩码G0]
+    P --> L[原框提示修复 R1与R2]
+    L --> H[HQ-SAM解码器 rank8 LoRA]
+    M --> F[2596维区域特征]
+    H --> F
+    F --> S[质量头 预测IoU与两档合格概率]
+    S --> A[连衣裙质量评分与候选选择]
+    Q --> A
+    A --> D[准入0.50 去重 补报总上限两件]
+    U --> O[正式三大类结果]
+    D --> O
+    D --> X[补充候选及决策收据]
+```
+
+### 当前工程结构
+
+```mermaid
+flowchart TB
+    CLI[scripts/module3_current.py] --> RELEASE[module3_joint_release 加载当前采用记录]
+    RELEASE --> BIND[configs/module3_selected_joint_quality.json]
+    RELEASE --> RUN[已冻结 JointQualityPredictor]
+    RUN --> P[父链 HardVerifierPredictor]
+    RUN --> SEM[语义编码器与服饰记忆库]
+    RUN --> CAP[JointCapture 原生HQ-SAM与LoRA]
+    RUN --> T[本地视觉模型双提示核验]
+    RUN --> POST[dress_joint_runtime.apply_quality]
+    POST --> F[正式预测 NPZ]
+    POST --> SIDE[补充候选 NPZ]
+    POST --> RECEIPT[JSON 来源与模型调用收据]
+    STUDY[原实验与两批回归记录] --> BIND
+    QA[module3_joint_adoption 回放验证] --> POST
+    QA --> REPORT[采用报告与回放收据]
+    GT[官方标注 仅训练及独立评测] --> EVAL[指标与保护检查]
+    F --> EVAL
+```
+
+## 历史父阶段架构
+
 当前架构在双核验、单向去重与条件 LoRA 后，使用难例加权核验器以 0.50 追加连衣裙实例，作为本阶段定稿。新增可显式调用的补报分级分支，配有面积和独立上下装重叠检查、正式与低置信双出口。中文逻辑图、工程结构图及完整回归结论见[补报分级与主线收尾](module3_supplement_tiers.md)。主线入口见[模块三当前主线](module3_mainline.md)，以下保留各父阶段架构。
 
 <!-- quality-rendered-overview:begin -->

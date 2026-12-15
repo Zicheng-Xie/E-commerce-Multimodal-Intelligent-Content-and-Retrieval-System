@@ -1,0 +1,33 @@
+{
+  "split": "pilot",
+  "rows": 32,
+  "workers": 2,
+  "batch_size": 4,
+  "upstream_identity": "8d6f940de963e1359e372b74cf830f4edb7a323f7706dc8db831cb94ca87c65c",
+  "device": "cpu",
+  "image_identities": "8790e68e41011bdb0018ff60e73e1e48cd5f7e5fdb3a3769a9ffe1442ac36084",
+  "evidence": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_dress_conditional_lora_capture.py": "4bd52eb7cdc914b89d18bd6a67e75aaf14d3a7acd82509d3aa05b84b081fa005",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_conditional_lora_capture.py": "f850981bf5c0ee155d4d297c4e227b6c2fa26b01ebf139073ed695c3bf72fe13",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/dress_conditional_lora.py": "e4abb6a75d4fb33986d3e701dca5ba908be4b6de977939331fad5c43c34b59aa",
+    "artifacts/module3_dress_guard_edges_v1/pilot_manifest.json": "c328be0e39f8ec0f474c25bea6de6f8ab3f27db714723d06e03c21752b64e565",
+    "artifacts/module3_dress_guard_edges_v1/result.json": "44a9dd92741bae9141688f05cafe68d2388fcdbbca43c2c8fea6f1586ab943c9",
+    "configs/module3_selected_guard.json": "1325b36eb5d73145c793722d2da06b6ed99399d83aca639213861682cd393ea5",
+    "artifacts/module3_dress_class_v1/subsets/development.jsonl": "69b8864512ca26dd4a1e544751f6e1a5ed6247a5cd757704c59c38485a60a8d2"
+  },
+  "adapter_sha256": "c1b87549ddc3d26cd5b5f442e367142d7cae322d8ef78ca141b69f07d4fa7330",
+  "historical_adapter_status": "pilot_gate_failed",
+  "encoder_mode": "shared_native_hq_only",
+  "target_scope": "all_dress_predictions",
+  "pilot_selective_timing": true,
+  "strict_cutoffs": [
+    0.85,
+    0.9
+  ],
+  "loose_cutoffs": [
+    0.95,
+    0.95
+  ],
+  "logit_offset": 1.0,
+  "annotation_free_inference": true
+}

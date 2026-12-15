@@ -1,0 +1,133 @@
+{
+  "dataset": "original 5000",
+  "ranking": "global upper class prediction rank, stable ties",
+  "overlap_definition": "best same-class mask IoU, not a one-to-one AP match",
+  "cases": {
+    "good_ranked_earlier": [
+      {
+        "image_id": "validation/017995",
+        "index": 1,
+        "best_same_class_iou": 0.8120821309392331,
+        "B1_score": 0.3981761708855629,
+        "upper_score": 0.5290112495422363,
+        "B1_rank": 3602,
+        "upper_rank": 2910,
+        "rank_gain": 692
+      },
+      {
+        "image_id": "validation/027895",
+        "index": 1,
+        "best_same_class_iou": 0.8073087650877496,
+        "B1_score": 0.3652927875518799,
+        "upper_score": 0.4522193372249603,
+        "B1_rank": 3759,
+        "upper_rank": 3191,
+        "rank_gain": 568
+      },
+      {
+        "image_id": "validation/005430",
+        "index": 2,
+        "best_same_class_iou": 0.959982567151415,
+        "B1_score": 0.7442328669130802,
+        "upper_score": 0.8535977005958557,
+        "B1_rank": 1798,
+        "upper_rank": 1289,
+        "rank_gain": 509
+      },
+      {
+        "image_id": "validation/025181",
+        "index": 1,
+        "best_same_class_iou": 0.777898074394865,
+        "B1_score": 0.3729674816131592,
+        "upper_score": 0.4437859356403351,
+        "B1_rank": 3724,
+        "upper_rank": 3224,
+        "rank_gain": 500
+      }
+    ],
+    "good_ranked_later": [
+      {
+        "image_id": "validation/023938",
+        "index": 0,
+        "best_same_class_iou": 0.8487766048177701,
+        "B1_score": 0.864683598279953,
+        "upper_score": 0.8338882923126221,
+        "B1_rank": 452,
+        "upper_rank": 1490,
+        "rank_gain": -1038
+      },
+      {
+        "image_id": "validation/024223",
+        "index": 0,
+        "best_same_class_iou": 0.7866309537673227,
+        "B1_score": 0.878224328160286,
+        "upper_score": 0.8819704055786133,
+        "B1_rank": 277,
+        "upper_rank": 973,
+        "rank_gain": -696
+      },
+      {
+        "image_id": "validation/021758",
+        "index": 2,
+        "best_same_class_iou": 0.8844805369931977,
+        "B1_score": 0.8278217762708664,
+        "upper_score": 0.8091340065002441,
+        "B1_rank": 981,
+        "upper_rank": 1673,
+        "rank_gain": -692
+      },
+      {
+        "image_id": "validation/023959",
+        "index": 0,
+        "best_same_class_iou": 0.7712008403101733,
+        "B1_score": 0.8380860686302185,
+        "upper_score": 0.8342143297195435,
+        "B1_rank": 851,
+        "upper_rank": 1488,
+        "rank_gain": -637
+      }
+    ],
+    "low_quality_ranked_later": [
+      {
+        "image_id": "validation/013542",
+        "index": 1,
+        "best_same_class_iou": 0.0,
+        "B1_score": 0.783100813627243,
+        "upper_score": 0.7485721111297607,
+        "B1_rank": 1466,
+        "upper_rank": 2051,
+        "rank_gain": -585
+      },
+      {
+        "image_id": "validation/001687",
+        "index": 0,
+        "best_same_class_iou": 0.4463898018125685,
+        "B1_score": 0.6573776006698608,
+        "upper_score": 0.5255171060562134,
+        "B1_rank": 2345,
+        "upper_rank": 2928,
+        "rank_gain": -583
+      },
+      {
+        "image_id": "validation/016388",
+        "index": 0,
+        "best_same_class_iou": 0.0,
+        "B1_score": 0.7616312503814697,
+        "upper_score": 0.728195309638977,
+        "B1_rank": 1655,
+        "upper_rank": 2164,
+        "rank_gain": -509
+      },
+      {
+        "image_id": "validation/006351",
+        "index": 0,
+        "best_same_class_iou": 0.0,
+        "B1_score": 0.7110781073570251,
+        "upper_score": 0.6372888088226318,
+        "B1_rank": 2021,
+        "upper_rank": 2508,
+        "rank_gain": -487
+      }
+    ]
+  }
+}

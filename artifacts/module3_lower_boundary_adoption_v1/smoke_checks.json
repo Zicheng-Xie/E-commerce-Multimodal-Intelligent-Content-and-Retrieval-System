@@ -1,0 +1,248 @@
+{
+  "images": 3,
+  "default_cli": true,
+  "all_passed": true,
+  "checks": [
+    {
+      "image_id": "validation/000068",
+      "protected_fields_exact": true,
+      "lower_masks_match_measured": true,
+      "saved_output_exact": true,
+      "real_calls": {
+        "image_sha256": "b89cdb833baa6b225fb00277464e50828854a3b416daee9cd3062180aceae147",
+        "ids": [
+          0,
+          1
+        ],
+        "abstentions": [],
+        "actual_calls": {
+          "sam_encode": 1,
+          "sam_decode": 2
+        },
+        "original_boxes_unchanged": true,
+        "scores_unchanged": true,
+        "classes_unchanged": true,
+        "prediction_gt_used": false,
+        "native_HQ_only": true,
+        "adapter_loaded": false,
+        "device": "mps",
+        "prompts": {
+          "image_encoder_calls": 1,
+          "mask_decoder_calls": 2,
+          "requested_iterations": [
+            1
+          ],
+          "nonempty_initial_masks": 2,
+          "image_sha256": "b2e5cd6aa0423efeffda91cc1e59c3ff91c5e1e48cc8f6ec662f4791b5034cf5",
+          "hq_token_only": true,
+          "multimask_output": false,
+          "gt_used": false,
+          "prompts": [
+            {
+              "index": 0,
+              "iteration": 1,
+              "point_coords": [
+                [
+                  247.0,
+                  499.0
+                ],
+                [
+                  190.0,
+                  435.0
+                ]
+              ],
+              "point_labels": [
+                1,
+                0
+              ],
+              "originalbox": [
+                157.8723907470703,
+                435.8134460449219,
+                280.24102783203125,
+                602.4605712890625
+              ],
+              "provenance": {
+                "recipe": "distance_gaussian_hq_only_v1",
+                "gamma": 4.0,
+                "strength": 30.0,
+                "sigma": 5.297405025104273,
+                "original_size": [
+                  624,
+                  468
+                ],
+                "resized_size": [
+                  1024,
+                  768
+                ],
+                "padded_size": [
+                  1024,
+                  1024
+                ],
+                "empty": false,
+                "box_expanded": false,
+                "gt_used": false
+              }
+            },
+            {
+              "index": 1,
+              "iteration": 1,
+              "point_coords": [
+                [
+                  160.0,
+                  402.0
+                ],
+                [
+                  77.0,
+                  504.0
+                ]
+              ],
+              "point_labels": [
+                1,
+                0
+              ],
+              "originalbox": [
+                77.4930191040039,
+                308.97186279296875,
+                246.47959899902344,
+                504.30401611328125
+              ],
+              "provenance": {
+                "recipe": "distance_gaussian_hq_only_v1",
+                "gamma": 4.0,
+                "strength": 30.0,
+                "sigma": 18.420437019788647,
+                "original_size": [
+                  624,
+                  468
+                ],
+                "resized_size": [
+                  1024,
+                  768
+                ],
+                "padded_size": [
+                  1024,
+                  1024
+                ],
+                "empty": false,
+                "box_expanded": false,
+                "gt_used": false
+              }
+            }
+          ]
+        },
+        "native_quality": [
+          0.9141131043434143,
+          0.952214241027832
+        ],
+        "native_quality_is_not_HQ_mask_IoU": true,
+        "seconds": 0.8943293750053272
+      }
+    },
+    {
+      "image_id": "validation/000274",
+      "protected_fields_exact": true,
+      "lower_masks_match_measured": true,
+      "saved_output_exact": true,
+      "real_calls": {
+        "image_sha256": "ede5c6cc3167cdabce212332334ab55f5da316a516cbcd5d10900496b707d64d",
+        "ids": [
+          0
+        ],
+        "abstentions": [],
+        "actual_calls": {
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "original_boxes_unchanged": true,
+        "scores_unchanged": true,
+        "classes_unchanged": true,
+        "prediction_gt_used": false,
+        "native_HQ_only": true,
+        "adapter_loaded": false,
+        "device": "mps",
+        "prompts": {
+          "image_encoder_calls": 1,
+          "mask_decoder_calls": 1,
+          "requested_iterations": [
+            1
+          ],
+          "nonempty_initial_masks": 1,
+          "image_sha256": "e3a28f2c09eedf4031e47eb387617068f5cffd7dc837fa8b188ffc5fcb953841",
+          "hq_token_only": true,
+          "multimask_output": false,
+          "gt_used": false,
+          "prompts": [
+            {
+              "index": 0,
+              "iteration": 1,
+              "point_coords": [
+                [
+                  234.0,
+                  567.0
+                ],
+                [
+                  437.0,
+                  500.0
+                ]
+              ],
+              "point_labels": [
+                1,
+                0
+              ],
+              "originalbox": [
+                154.43785095214844,
+                500.03570556640625,
+                437.28790283203125,
+                623.9246215820312
+              ],
+              "provenance": {
+                "recipe": "distance_gaussian_hq_only_v1",
+                "gamma": 4.0,
+                "strength": 30.0,
+                "sigma": 14.128871150944791,
+                "original_size": [
+                  624,
+                  468
+                ],
+                "resized_size": [
+                  1024,
+                  768
+                ],
+                "padded_size": [
+                  1024,
+                  1024
+                ],
+                "empty": false,
+                "box_expanded": false,
+                "gt_used": false
+              }
+            }
+          ]
+        },
+        "native_quality": [
+          0.9970879554748535
+        ],
+        "native_quality_is_not_HQ_mask_IoU": true,
+        "seconds": 0.8324329999741167
+      }
+    },
+    {
+      "image_id": "validation/000044",
+      "protected_fields_exact": true,
+      "lower_masks_match_measured": true,
+      "saved_output_exact": true,
+      "real_calls": {
+        "image_sha256": "a0830f8f645ff50f906f9e4aebc690f56eb524ae9e11d870d39dee92b9d23155",
+        "actual_calls": {
+          "sam_encode": 0,
+          "sam_decode": 0
+        },
+        "ids": [],
+        "abstentions": [],
+        "prediction_gt_used": false,
+        "seconds": 0.00038733298424631357
+      }
+    }
+  ],
+  "release_sha256": "9b3931fb2c818c25b182ce6e1708ecf2760f57096d9456e2e17dbd227889279c"
+}

@@ -1,0 +1,49 @@
+{
+  "related_tests": {
+    "passed": 153,
+    "failed": 0,
+    "stdout": "153 passed in 2.07s"
+  },
+  "black_checked_files": 8,
+  "black_passed": true,
+  "flake8_passed": true,
+  "test_source_sha256": "5dc5954be84e2f303b8dade43bac0328fcdca0eb83b360651f36ad575401ac06",
+  "io_check": {
+    "existing_reader_roundtrip_exact": true,
+    "lossless_packed_masks": true,
+    "protected_dress_score_exact": true
+  },
+  "float32_score_check": {
+    "development": {
+      "all_curves_exact_after_float32_cast": true
+    },
+    "formal": {
+      "all_curves_exact_after_float32_cast": true
+    },
+    "confirmation": {
+      "all_curves_exact_after_float32_cast": true
+    }
+  },
+  "historical_preservation": {
+    "ab_files": 14310,
+    "all_ab_hashes_exact": true,
+    "current_candidate": "C",
+    "current_release_sha256": "0664f2f03d7b4b6409ed6c3ed5bdc5a83da071b411b2dfe6009203ad361e476a",
+    "new_experiment_only": true
+  },
+  "runtime_completed_images": 20,
+  "runtime_score_tolerance": 1e-06,
+  "runtime_score_max_abs_error": 5.364418029785156e-07,
+  "runtime_feature_max_abs_error": 2.4810433387756348e-06,
+  "runtime_features_exact_at_1e6": false,
+  "runtime_dress_exact": true,
+  "runtime_non_score_fields_exact": true,
+  "audit_sources": {
+    "scripts/module3_upper_lower_smoke.py": "c2fa5b8932b4d7989775017c718037f68002e6d394663c961a83a126bf78bad7",
+    "scripts/module3_upper_lower_predict.py": "3d8cc69ba8398bb05ae6b69395bea95f04b022ae25acd198896c980affc8246a",
+    "scripts/module3_upper_lower_report.py": "36cf336bfa9f8a3b7e598572b243d40d3ea406427a6bea79ae8c2fd6043bce53"
+  },
+  "feature_only_receipt_kept": true,
+  "first_check_restarted_to_add_output_score_audit": true,
+  "mainline_changed": false
+}

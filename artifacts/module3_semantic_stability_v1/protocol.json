@@ -1,0 +1,78 @@
+{
+  "config": {
+    "schema_version": 1,
+    "experiment_only": true,
+    "parent_release": "configs/module3_selected_hard_verifier.json",
+    "current_release": "configs/module3_selected_semantic_tiers.json",
+    "source_study": "artifacts/module3_semantic_tiers_v3",
+    "regression_study": "artifacts/module3_semantic_expanded_regression_v1",
+    "policy": {
+      "head": "free",
+      "alpha": 4.0,
+      "beta": 5.0,
+      "threshold": 0.0,
+      "allow_new": true,
+      "cap": 2
+    },
+    "arms": [
+      "type_only",
+      "complete",
+      "connected",
+      "type_only_tail",
+      "complete_tail"
+    ],
+    "tail_rule": "New additions only: final_score=0.1*raw_supplement_score. Parent dress score lower bound 0.125 is verified from frozen .25 detection threshold and .5raw+.5quality scoring; violation defers new hypotheses. Scores are ordering priorities, not calibrated probabilities.",
+    "preserve_all_parent_predictions": true,
+    "selection_roles": [
+      "calibration",
+      "development"
+    ],
+    "selection_rule": "Both roles: all three dress metrics >= HARD parent; full protected curves exact; lost_correct=0; total credited precision >= expanded_2. Rank by min(AP delta vs parent across roles), then sum AP delta, then simpler gate.",
+    "evaluation_order": [
+      "calibration",
+      "development",
+      "formal",
+      "confirmation"
+    ],
+    "historical_selection_prohibited": true,
+    "if_no_arm_passes": "freeze the best selection-role diagnostic candidate only; evaluate for diagnosis, no adoption",
+    "official_test_used": false,
+    "fresh_cohorts_used": false,
+    "new_model_calls": false,
+    "cache_mode": "hash-validated actual model predictions, semantic features and full two-prompt responses"
+  },
+  "input_sha256": {
+    "configs/module3_semantic_stability_v1.json": "9a556d0ff79eb0ba25faf9dcb526fa70d72853c387e182e34137b5b41bdaa0b1",
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_semantic_stability.py": "12c8636202072f36ebf5004556a47858e6d71bcc74050d58ba10cbeb06931a30",
+    "configs/module3_selected_semantic_tiers.json": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+    "configs/module3_selected_hard_verifier.json": "a331308fd357c28145ef507366cf148b2d53fcd0df8513b45d6040b31d248007",
+    "src/multimodal_ecommerce/semantic_stability_policy.py": "4c0e601442e4ea09b59b7ca1861b6eb62ce6db8a3221b84ceca9fbd3a37871ce",
+    "src/multimodal_ecommerce/dress_quality.py": "531bf9269a647e1edefedc3912d3b7df52fd78c763214cad728217c22114a349",
+    "src/multimodal_ecommerce/dress_protected_study.py": "4537500adc1664139b48b2c10e52b4e60ff54cc7fb8f3bf7e0a15e60c4fc5a4f",
+    "configs/module3_grounded_v1.json": "95bc9aa1e0de59cdd4c1e6e69872b26c04b71560ed5641c37d2fa7aa1650d6c6",
+    "artifacts/module3_semantic_tiers_v3/feature_protocol.json": "a84d0f90ab0238e10d8f3fcaf0cbcc63d4c5b2744a1647148c376c219b8d007e",
+    "artifacts/module3_semantic_tiers_v3/models/free.npz": "60b36881a9d28fd7d289f493761df82825dc33b8b2c36e4fd2e7328d496d06e7",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/calibration.jsonl": "11d5ffc1b490f67bf0d1611a066f103d48853ee369aee8c22b6039b8ba4d76bc",
+    "artifacts/module3_semantic_tiers_v3/catalog/calibration.json": "ea8b07c12578ecba90682a7ed0300394aa5157fd634b409cb36f2f8ff69708be",
+    "artifacts/module3_semantic_tiers_v3/catalog/calibration.jsonl": "6f89672a76ab9843f27028dd12ab6d8d27285adcb426c8bc09a4e6379d86dd24",
+    "artifacts/module3_semantic_tiers_v3/calibration_features.json": "d333819363a2aa0fe157560d0ec1b969adbb251099aa93f773a9786dc9b97d0b",
+    "artifacts/module3_semantic_tiers_v3/calibration_expanded.json": "5ae1ba007174915ad168063dcbea2f9796b5c23da925655c32525f493754b9b8",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/development.jsonl": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94",
+    "artifacts/module3_semantic_tiers_v3/catalog/development.json": "45a7de9c66ed79e8a7142195bd63ffa8dfdfb68d15137b373224c8f15e13cd6f",
+    "artifacts/module3_semantic_tiers_v3/catalog/development.jsonl": "463629fbad2efaa4d3a1a41fed32d302d8da123887140b5c6b473572985e4235",
+    "artifacts/module3_semantic_tiers_v3/development_features.json": "5756c58718e933a566c4acd2b41d9bc287a49ecb85c6ee8d24ec75f3fe434e76",
+    "artifacts/module3_semantic_tiers_v3/development_expanded.json": "cd9a05ad5792119bb9e87672c3f3898542067b72861d6a7ec9755b19bc926513",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce",
+    "artifacts/module3_semantic_tiers_v3/catalog/formal.json": "188c35804a793e75d946dfe3ce5978c3e21a2f1fe4a2b5869c13580b266e150e",
+    "artifacts/module3_semantic_tiers_v3/catalog/formal.jsonl": "226d9c7f4dc6103d86583b1a7e9cb475e0a91d3db2e1e2d59b79d09aa2de4529",
+    "artifacts/module3_semantic_tiers_v3/formal_features.json": "a9180bcb54157119c18694e894528d47d9918913c05def06fc01d58db52c50bb",
+    "artifacts/module3_semantic_expanded_regression_v1/formal.json": "9764fd35e0328dda3f9f485077dedc4b455adaf6ce31933bff1cf3fc7eed0881",
+    "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795",
+    "artifacts/module3_semantic_tiers_v3/catalog/confirmation.json": "316a6d1af60889d42cbc90fcc8035f649f8c982b54088ba1f690e434aa2ca22a",
+    "artifacts/module3_semantic_tiers_v3/catalog/confirmation.jsonl": "70fc26d2708159bb7fe4a8a91e287621c3c9f2df6218c2496eff15f401d6989b",
+    "artifacts/module3_semantic_tiers_v3/confirmation_features.json": "6d83d7dc545df55514bd8329caf4debde56f6f7797a8b9b0f3a52a1b6f7f0610",
+    "artifacts/module3_semantic_expanded_regression_v1/confirmation.json": "1bc62edc65c61d5a7387c465c9214dfa37060b6832b0bf34bb2fb7cb5233268f"
+  },
+  "known_regression_only": true,
+  "inference_gt_used": false
+}

@@ -1,0 +1,35 @@
+{
+  "reason": "Completed LoRA resume must not reserialize last.pt or change adapter SHA bound by feature caches",
+  "previous_module_snapshot": "artifacts/module3_dress_joint_quality_v1/benchmark_source_before_resume_fix.py",
+  "previous_module_sha256": "805cb9bf3c7f65d6b48dc7cfb46b5dae340964607059b196fbd8b6320bd48738",
+  "current_module": "src/multimodal_ecommerce/dress_joint_refinement.py",
+  "current_module_sha256": "9e67b71b44d00cfec53ecf88b52d358552f8e8c1cf682d463082ebc75ab6e962",
+  "unchanged_inference_pilot_functions": {
+    "_image": true,
+    "_mask_box": true,
+    "construct_prompts": true,
+    "refine": true,
+    "LowRankLinear": true,
+    "attach_lora": true,
+    "cache_image": true,
+    "decode_train": true,
+    "segmentation_loss": true,
+    "_digest": true,
+    "_frozen_sha": true,
+    "_atomic_torch": true,
+    "_budget_remaining": true,
+    "load_lora": true
+  },
+  "changed_function_only": "train_lora",
+  "real_benchmark_rerun_required": false,
+  "benchmark_timing_inference_and_gradient_paths_unchanged": true,
+  "tests": {
+    "passed": 14,
+    "black": "passed",
+    "flake8": "passed",
+    "cases": [
+      "completed epochs resume SHA+mtime stable, nooptimizerstep",
+      "maxupdate terminal resume SHA+mtime stable, nooptimizerstep"
+    ]
+  }
+}

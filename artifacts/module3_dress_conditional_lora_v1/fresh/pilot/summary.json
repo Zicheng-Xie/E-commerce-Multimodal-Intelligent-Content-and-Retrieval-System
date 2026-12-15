@@ -1,0 +1,39 @@
+{
+  "split": "pilot",
+  "images": 32,
+  "expected": 32,
+  "dress_instances": 33,
+  "calls": {
+    "dino": 0,
+    "sam_encode": 32,
+    "native_decode": 32,
+    "lora_decode": 33,
+    "lora_full_decode": 32,
+    "lora_strict_decode": 0,
+    "lora_loose_decode": 1
+  },
+  "timing_seconds": {
+    "encoding_seconds": 86.82442762493156,
+    "native_seconds": 6.018817332165781,
+    "lora_seconds": 4.046428663132247,
+    "feature_seconds": 0.021956621843855828,
+    "strict_trigger_seconds": 0.0008156660478562117,
+    "strict_lora_seconds": 0.00027620798209682107,
+    "loose_trigger_seconds": 0.00028416578425094485,
+    "loose_lora_seconds": 0.11918337497627363,
+    "total_seconds": 97.08185925189173
+  },
+  "selected": {
+    "strict": 0,
+    "loose": 1
+  },
+  "subset_parity_mismatched_images": {
+    "strict": 0,
+    "loose": 0
+  },
+  "receipts_sha256": "cc8531e424e97492339185e48d177a1243673286c7fafdc1c88d2deb77362de6",
+  "original_payload_parity": true,
+  "adapter_training_updates": 0,
+  "inference_gt_used": false,
+  "max_rss_bytes": 6233784320
+}

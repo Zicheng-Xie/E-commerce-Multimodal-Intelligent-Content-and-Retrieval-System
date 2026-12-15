@@ -1,0 +1,14 @@
+{
+  "pid": 67119,
+  "log": "artifacts/module3_lower_selective_refinement_v1/required_confirmation/run.log",
+  "detached": true,
+  "candidate": "B1",
+  "mainline_changed": false,
+  "resume_command": "PYTHONPATH=src:scripts PYTORCH_ENABLE_MPS_FALLBACK=1 .venv-mac/bin/python scripts/module3_lower_confirmation_resume.py",
+  "required_images": {
+    "formal": 5000,
+    "confirmation": 1000,
+    "fresh": 1000
+  },
+  "fresh_isolation_change_authorized": false
+}

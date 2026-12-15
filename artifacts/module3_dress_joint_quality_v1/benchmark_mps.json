@@ -1,0 +1,44 @@
+{
+  "identity": "73ef31beaa973bd048d380d2fc6b97a89bffe40ebf08290f72a9ad0d9dd67113",
+  "device": "mps",
+  "status": "complete",
+  "images": 20,
+  "model_load_seconds": 1.1373958750009479,
+  "per_image_seconds": [
+    1.464255167000374,
+    0.8734153749974212,
+    1.3646879160005483,
+    1.0486103750008624,
+    1.1484434580015659,
+    1.1519773750005697,
+    1.1034594580014527,
+    0.9900306660019851,
+    0.9922362079996674,
+    1.3223874169998453,
+    1.3051354579984036,
+    1.0262642499983485,
+    0.9822013749981124,
+    0.8103442089995951,
+    0.9096622920005757,
+    1.1722482080003829,
+    1.094496292000258,
+    0.9677146670001093,
+    0.8053934589988785,
+    1.0219509579983423
+  ],
+  "summed_image_seconds": 21.5549145829973,
+  "elapsed_this_resume_seconds": 21.691985625002417,
+  "actual_calls": {
+    "image_encoder_calls": 20,
+    "mask_decoder_calls": 106
+  },
+  "new_actual_calls_this_resume": {
+    "image_encoder_calls": 20,
+    "mask_decoder_calls": 106
+  },
+  "median_image_seconds": 1.0374373124996055,
+  "max_process_peak_rss_bytes": 1159774208,
+  "cases_sha256": "7a21c8c248ff5e1b1ba6c1f64cc37c709460cf9fd227b1418472589fcf85cd74",
+  "inference_gt_used": false,
+  "actual_dino_calls": 0
+}

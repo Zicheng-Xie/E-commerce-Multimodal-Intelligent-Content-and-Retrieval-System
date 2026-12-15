@@ -1,0 +1,31 @@
+{
+  "status": "adopted",
+  "created_utc": "2026-12-13T04:57:16.530988+00:00",
+  "basis": "explicit_user_acceptance",
+  "user_request": "并入开发主线",
+  "marker": "configs/module3_selected_joint_quality.json",
+  "marker_sha256": "0664f2f03d7b4b6409ed6c3ed5bdc5a83da071b411b2dfe6009203ad361e476a",
+  "public_cli": "scripts/module3_current.py",
+  "legacy_cli_preserved": "scripts/module3_selected.py",
+  "candidate": "C",
+  "seed": 42,
+  "threshold": 0.5,
+  "cache_replayed_images": 6000,
+  "real_default_images": 3,
+  "tests_passed": 109,
+  "protected_ab_files": 14310,
+  "ab_hashes_unchanged": true,
+  "previous_release_unchanged": true,
+  "original_experiment_sources_unchanged": true,
+  "default_changed": true,
+  "official_test_used": false,
+  "github_uploaded": false,
+  "business_precision_80_met": false,
+  "free_bytes": 44577308672,
+  "evidence": {
+    "artifacts/module3_joint_quality_adoption_v1/user_decision.json": "c48fd2ba658412353d792eaa8cb52d815d7d110a948accefeaa50da31e35725e",
+    "artifacts/module3_joint_quality_adoption_v1/replay.json": "2be3dc4b3a91ff688b6754cb8fcdfbad005778aeda9287be62dbe4fadb22f77a",
+    "artifacts/module3_joint_quality_adoption_v1/smoke.json": "378e637cfc9bc50cc491ac5f8556347030b5929876b74a9888ad56842e6281d5",
+    "artifacts/module3_joint_quality_adoption_v1/real_vs_evaluated_cache.json": "ba205d87dd27b03994d1772498f6d9d80e214af6b227d127010acec303c2e951"
+  }
+}

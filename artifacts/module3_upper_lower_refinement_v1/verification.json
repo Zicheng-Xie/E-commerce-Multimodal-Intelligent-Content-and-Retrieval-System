@@ -1,0 +1,31 @@
+{
+  "images": 96,
+  "pilot_complete": true,
+  "pilot_passed": false,
+  "true_native_HQ_calls": {
+    "sam_encode": 96,
+    "sam_decode": 244
+  },
+  "cached_upstream_reused": true,
+  "train_update_steps": 0,
+  "large_scale_started": false,
+  "default_U2_unchanged": true,
+  "same_release_sha256": "097a8f6c21708c73ffc852a97c48de495abb2369ddd366525174a053b32dfda7",
+  "protected_dress_curves_exact": true,
+  "related_tests_passed": 164,
+  "black_passed": true,
+  "flake8_passed": true,
+  "free_bytes": 37318807552,
+  "official_test_used": false,
+  "github_uploaded": false,
+  "evidence": {
+    "artifacts/module3_upper_lower_refinement_v1/protocol.json": "a431e129baa8f099d5e6745804de37259ea3ba1e3b027a94a5b5f49d38a4fd65",
+    "artifacts/module3_upper_lower_refinement_v1/pilot_report.json": "8ea73a51034c91cc2a56be1022b2073b6b12c720332b843af28afc400a3c8323",
+    "artifacts/module3_upper_lower_refinement_v1/pilot_decision.json": "daaea64f8df3f0216cc0fa2fc55f05f19a533b52b99d4e65a2416fcfbf461351",
+    "artifacts/module3_upper_lower_refinement_v1/cache_integrity.json": "864422d0f66ac4d8bc751256556f8f15cc587edd5e93e1b26ba5c30df0d20f85",
+    "artifacts/module3_upper_lower_refinement_v1/metrics.csv": "f51b3b4458b3533b71e22b7fdc2abb6febe48a8718e2c829c6f7060a782ef9bb",
+    "configs/module3_upper_lower_refinement_v1.json": "64c5f2fd62ee186b087a77b089d0ef2dbfd8fcad3f7b81e727d19f8f8b7c011b"
+  },
+  "report_sha256": "a783dd4dcf27cb0771f42739ed725fefe139eeb0ca1b3b8412a89a45dcd3b2c2",
+  "black_checked_files": 4
+}

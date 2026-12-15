@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "cohorts": {
+    "formal": {
+      "checks": {
+        "dress_history_exceeded": true,
+        "protected_exact": true,
+        "correct_targets_retained": true,
+        "precision_retained": true
+      },
+      "eligible": true,
+      "delta": {
+        "ap": 0.10147589862914158,
+        "ap50": 0.1519155761814257,
+        "ap75": 0.10901035198734943
+      }
+    },
+    "confirmation": {
+      "checks": {
+        "dress_history_exceeded": true,
+        "protected_exact": true,
+        "correct_targets_retained": true,
+        "precision_retained": true
+      },
+      "eligible": true,
+      "delta": {
+        "ap": 0.10002175223897763,
+        "ap50": 0.14803358400765876,
+        "ap75": 0.09507064676026566
+      }
+    }
+  },
+  "selected_candidate": "C",
+  "automatic_adoption": false,
+  "seed_repeat_passed": true,
+  "user_required_regression": true,
+  "overall_upgrade_eligible": true
+}

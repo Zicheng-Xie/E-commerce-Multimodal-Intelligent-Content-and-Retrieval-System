@@ -1,0 +1,98 @@
+{
+  "updated_utc": "2026-12-13T01:15:10.728502+00:00",
+  "pid": 42043,
+  "progress": {
+    "stage": "complete",
+    "updated_utc": "2026-12-13T01:15:10.053164+00:00",
+    "status": "complete",
+    "passed": true,
+    "default_changed": false
+  },
+  "cohorts": {
+    "A": {
+      "train": {
+        "completed_images": 2048,
+        "expected_images": 2048
+      },
+      "calibration": {
+        "completed_images": 1024,
+        "expected_images": 1024
+      },
+      "development": {
+        "completed_images": 500,
+        "expected_images": 500
+      },
+      "formal": {
+        "completed_images": 0,
+        "expected_images": 5000
+      },
+      "confirmation": {
+        "completed_images": 0,
+        "expected_images": 1000
+      }
+    },
+    "B": {
+      "train": {
+        "completed_images": 2048,
+        "expected_images": 2048
+      },
+      "calibration": {
+        "completed_images": 1024,
+        "expected_images": 1024
+      },
+      "development": {
+        "completed_images": 500,
+        "expected_images": 500
+      },
+      "formal": {
+        "completed_images": 0,
+        "expected_images": 5000
+      },
+      "confirmation": {
+        "completed_images": 0,
+        "expected_images": 1000
+      }
+    },
+    "C": {
+      "train": {
+        "completed_images": 2048,
+        "expected_images": 2048
+      },
+      "calibration": {
+        "completed_images": 1024,
+        "expected_images": 1024
+      },
+      "development": {
+        "completed_images": 500,
+        "expected_images": 500
+      },
+      "formal": {
+        "completed_images": 5000,
+        "expected_images": 5000
+      },
+      "confirmation": {
+        "completed_images": 1000,
+        "expected_images": 1000
+      }
+    }
+  },
+  "seed7_cohorts": {
+    "train": {
+      "completed_images": 2048,
+      "expected_images": 2048
+    },
+    "calibration": {
+      "completed_images": 1024,
+      "expected_images": 1024
+    },
+    "development": {
+      "completed_images": 500,
+      "expected_images": 500
+    }
+  },
+  "disk_free_bytes": 44995129344,
+  "reserve_bytes": 25000000000,
+  "cuda_used": false,
+  "default_changed": false,
+  "status": "complete"
+}

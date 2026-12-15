@@ -1,0 +1,12 @@
+{
+  "original_diagnostic_gate_passed": false,
+  "continue_training": true,
+  "original_diagnostic_preserved": true,
+  "reason": "B1 has real AP/AP75 gains and train contains joint-positive candidates; the restrictive GT filter is not a global AP upper bound",
+  "measured_B1_delta": {
+    "ap": 0.007002700270026918,
+    "ap50": 0.0,
+    "ap75": 0.02527752775277531
+  },
+  "release_acceptance_not_changed": true
+}

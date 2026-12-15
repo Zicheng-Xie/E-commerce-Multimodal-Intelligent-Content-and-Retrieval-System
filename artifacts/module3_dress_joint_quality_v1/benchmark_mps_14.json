@@ -1,0 +1,128 @@
+{
+  "identity": "73ef31beaa973bd048d380d2fc6b97a89bffe40ebf08290f72a9ad0d9dd67113",
+  "case": {
+    "image_id": "train/001339",
+    "split": "train",
+    "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/train/image/001339.jpg",
+    "image_sha256": "7b1e1fc79799bd80ff4139ba8bd740a9d878423251f948abc368527e81688470",
+    "prediction_path": "artifacts/module3_dress_hard_verifier_v1/inputs/train/train_001339.npz",
+    "prediction_sha256": "c17dde9ba618014c4784efd9c84fed93705068bfc81642617172116e8c11a28a",
+    "candidate_ids": [
+      1
+    ],
+    "catalog_sha256": "331325513d6a8f602fee742d70f58f402b5781d3ec60313ebc7f72ef1bbcea28"
+  },
+  "seconds": 0.8103442089995951,
+  "actual_calls": {
+    "image_encoder_calls": 1,
+    "mask_decoder_calls": 2
+  },
+  "receipt": {
+    "image_encoder_calls": 1,
+    "mask_decoder_calls": 2,
+    "requested_iterations": [
+      1,
+      2
+    ],
+    "nonempty_initial_masks": 1,
+    "image_sha256": "0e14c9bbfdb586132afb2a586ee9ca840874b5f22e68de2fa24cc4040d0cd364",
+    "hq_token_only": true,
+    "multimask_output": false,
+    "gt_used": false,
+    "prompts": [
+      {
+        "index": 0,
+        "iteration": 1,
+        "point_coords": [
+          [
+            276.0,
+            74.0
+          ],
+          [
+            291.0,
+            35.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          261.737060546875,
+          35.68224334716797,
+          291.56982421875,
+          92.98649597167969
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 3.5,
+          "original_size": [
+            482,
+            700
+          ],
+          "resized_size": [
+            705,
+            1024
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 0,
+        "iteration": 2,
+        "point_coords": [
+          [
+            276.0,
+            74.0
+          ],
+          [
+            291.0,
+            35.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          261.737060546875,
+          35.68224334716797,
+          291.56982421875,
+          92.98649597167969
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 3.5,
+          "original_size": [
+            482,
+            700
+          ],
+          "resized_size": [
+            705,
+            1024
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      }
+    ]
+  },
+  "arrays_sha256": "ce105b21e6d6fd92f77c43668658829babcc7ac7305cef3d85c52daaf4b6e59f",
+  "process_peak_rss_bytes": 1159774208,
+  "mps_driver_allocated_bytes": 3934208000
+}

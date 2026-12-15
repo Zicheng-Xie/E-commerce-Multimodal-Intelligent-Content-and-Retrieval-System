@@ -1,0 +1,120 @@
+{
+  "selected": "C",
+  "eligible": true,
+  "candidates": {
+    "A": {
+      "calibration": {
+        "checks": {
+          "dress_history_exceeded": true,
+          "protected_exact": true,
+          "correct_targets_retained": true,
+          "precision_retained": true
+        },
+        "eligible": true,
+        "delta": {
+          "ap": 0.09855674825052191,
+          "ap50": 0.13634707263598322,
+          "ap75": 0.12387544730051614
+        }
+      },
+      "development": {
+        "checks": {
+          "dress_history_exceeded": true,
+          "protected_exact": true,
+          "correct_targets_retained": true,
+          "precision_retained": true
+        },
+        "eligible": true,
+        "delta": {
+          "ap": 0.12956038850283547,
+          "ap50": 0.17346825137786293,
+          "ap75": 0.15517175833156754
+        }
+      },
+      "eligible": true,
+      "score": [
+        0.09855674825052191,
+        0.5654328067359714,
+        0.6521439156728894,
+        -65
+      ]
+    },
+    "B": {
+      "calibration": {
+        "checks": {
+          "dress_history_exceeded": true,
+          "protected_exact": true,
+          "correct_targets_retained": true,
+          "precision_retained": true
+        },
+        "eligible": true,
+        "delta": {
+          "ap": 0.10283327843447126,
+          "ap50": 0.14034220958542298,
+          "ap75": 0.12748178575943137
+        }
+      },
+      "development": {
+        "checks": {
+          "dress_history_exceeded": true,
+          "protected_exact": true,
+          "correct_targets_retained": true,
+          "precision_retained": true
+        },
+        "eligible": true,
+        "delta": {
+          "ap": 0.13123870974313,
+          "ap50": 0.1849170045873011,
+          "ap75": 0.1486371932533352
+        }
+      },
+      "eligible": true,
+      "score": [
+        0.10283327843447126,
+        0.567111127976266,
+        0.6456093505946571,
+        -66
+      ]
+    },
+    "C": {
+      "calibration": {
+        "checks": {
+          "dress_history_exceeded": true,
+          "protected_exact": true,
+          "correct_targets_retained": true,
+          "precision_retained": true
+        },
+        "eligible": true,
+        "delta": {
+          "ap": 0.10325495129194556,
+          "ap50": 0.14385149157986765,
+          "ap75": 0.1262227836429779
+        }
+      },
+      "development": {
+        "checks": {
+          "dress_history_exceeded": true,
+          "protected_exact": true,
+          "correct_targets_retained": true,
+          "precision_retained": true
+        },
+        "eligible": true,
+        "delta": {
+          "ap": 0.1316185601098112,
+          "ap50": 0.1862624537018187,
+          "ap75": 0.1490554656514695
+        }
+      },
+      "eligible": true,
+      "score": [
+        0.10325495129194556,
+        0.5674909783429471,
+        0.6460276229927914,
+        -67
+      ]
+    }
+  },
+  "unavailable_arms": {},
+  "regression_used_for_selection": false,
+  "default_changed": false
+}

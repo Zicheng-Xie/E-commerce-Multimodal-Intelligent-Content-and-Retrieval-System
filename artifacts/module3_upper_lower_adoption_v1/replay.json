@@ -1,0 +1,24 @@
+{
+  "release_sha256": "097a8f6c21708c73ffc852a97c48de495abb2369ddd366525174a053b32dfda7",
+  "images": 6000,
+  "results": {
+    "formal": {
+      "images": 5000,
+      "complete_curves_exact": true,
+      "non_score_fields_and_dress_exact": true,
+      "curve_sha256": "1e2e7c56c0b72ab0f45f0a8e137981972170e81323c42679e61ce2bc678ceb6f",
+      "seconds": 2.1999527500011027,
+      "new_model_calls": 0
+    },
+    "confirmation": {
+      "images": 1000,
+      "complete_curves_exact": true,
+      "non_score_fields_and_dress_exact": true,
+      "curve_sha256": "d8fae2ef588f5e2f80789b46f2e0cd56e9e73a146502f10546c77062d2fd1a37",
+      "seconds": 0.4192254170193337,
+      "new_model_calls": 0
+    }
+  },
+  "source": "verified_frozen_real_prediction_replay",
+  "all_exact": true
+}

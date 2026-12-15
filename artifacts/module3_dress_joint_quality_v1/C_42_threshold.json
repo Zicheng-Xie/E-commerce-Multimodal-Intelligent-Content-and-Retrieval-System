@@ -1,0 +1,49 @@
+{
+  "threshold": 0.5,
+  "eligible": true,
+  "candidates": {
+    "0.5": {
+      "checks": {
+        "dress_history_exceeded": true,
+        "protected_exact": true,
+        "correct_targets_retained": true,
+        "precision_retained": true
+      },
+      "eligible": true,
+      "delta": {
+        "ap": 0.10325495129194556,
+        "ap50": 0.14385149157986765,
+        "ap75": 0.1262227836429779
+      }
+    },
+    "0.7": {
+      "checks": {
+        "dress_history_exceeded": true,
+        "protected_exact": true,
+        "correct_targets_retained": true,
+        "precision_retained": true
+      },
+      "eligible": true,
+      "delta": {
+        "ap": 0.10227304887942207,
+        "ap50": 0.14119629170839398,
+        "ap75": 0.12668177085347254
+      }
+    },
+    "0.85": {
+      "checks": {
+        "dress_history_exceeded": true,
+        "protected_exact": true,
+        "correct_targets_retained": true,
+        "precision_retained": true
+      },
+      "eligible": true,
+      "delta": {
+        "ap": 0.10227304887942207,
+        "ap50": 0.14119629170839398,
+        "ap75": 0.12668177085347254
+      }
+    }
+  },
+  "selection_role": "calibration"
+}

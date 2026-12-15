@@ -1,0 +1,39 @@
+{
+  "images_processed": 3572,
+  "counts": {
+    "train": 2048,
+    "calibration": 1024,
+    "development": 500
+  },
+  "real_new_sam_encodes": 2462,
+  "real_new_sam_decodes": 2794,
+  "reused_pilot_images": 96,
+  "original_train_normalization_verified": true,
+  "seed42_seed7_curves_exact": true,
+  "upper_dress_complete_curves_exact_all_evaluations": true,
+  "selected_B2_threshold": 0.7,
+  "calibration_eligible": false,
+  "development_joint_eligible": false,
+  "related_tests_passed": 175,
+  "black_checked_files": 14,
+  "black_passed": true,
+  "flake8_passed": true,
+  "old_A_B_files_preserved": 14310,
+  "old_A_B_hashes_exact": true,
+  "current_default": "U2",
+  "mainline_changed": false,
+  "known_regressions_started": false,
+  "new_1000_started": false,
+  "official_test_used": false,
+  "github_uploaded": false,
+  "free_bytes": 37717938176,
+  "evidence": {
+    "artifacts/module3_lower_selective_refinement_v1/protocol.json": "bc497afe0d7a14a1967f8d2d2388ce92d07ae112ea2ee85198217d2ec97efd02",
+    "artifacts/module3_lower_selective_refinement_v1/execution.json": "1773055a5367590a836c628bca81e6aa693f79e4db0ab100dbd2041cc0353eb1",
+    "artifacts/module3_lower_selective_refinement_v1/calibration_selection.json": "c009e3b4192f154fcba7aa29353996341daa995e888398e06e675e1172f9692a",
+    "artifacts/module3_lower_selective_refinement_v1/development_selection.json": "1d1ea5e7964469a76a924cd88817cd6582bf5fc48c92a556e3ceea265ea9a012",
+    "artifacts/module3_lower_selective_refinement_v1/seed_repeat.json": "099f595625bddc342fc2e93cb7c55671c336d4345a057a118538e5ad993b4bb8",
+    "artifacts/module3_lower_selective_refinement_v1/resume_check.json": "c5cd4da29fa304877cc1bb2663caa9a7e2e164b4597de871150d35a0249e4adc",
+    "artifacts/module3_lower_selective_refinement_v1/report.md": "91c2230c261f13a3097c12e818c74d8196ad1b61ef01350c6510157376fbfbb9"
+  }
+}

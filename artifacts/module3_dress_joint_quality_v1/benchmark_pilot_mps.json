@@ -1,0 +1,54 @@
+{
+  "status": "complete",
+  "identity": "73ef31beaa973bd048d380d2fc6b97a89bffe40ebf08290f72a9ad0d9dd67113",
+  "device": "mps",
+  "images": 2,
+  "updates": 2,
+  "actual_image_encoder_calls": 2,
+  "actual_gradient_decoder_calls": 2,
+  "actual_parity_decoder_calls": 2,
+  "model_load_seconds": 1.0537603340017085,
+  "rank": 8,
+  "projections": [
+    "mask_decoder.transformer.layers.0.self_attn.q_proj",
+    "mask_decoder.transformer.layers.0.self_attn.v_proj",
+    "mask_decoder.transformer.layers.0.cross_attn_token_to_image.q_proj",
+    "mask_decoder.transformer.layers.0.cross_attn_token_to_image.v_proj",
+    "mask_decoder.transformer.layers.0.cross_attn_image_to_token.q_proj",
+    "mask_decoder.transformer.layers.0.cross_attn_image_to_token.v_proj",
+    "mask_decoder.transformer.layers.1.self_attn.q_proj",
+    "mask_decoder.transformer.layers.1.self_attn.v_proj",
+    "mask_decoder.transformer.layers.1.cross_attn_token_to_image.q_proj",
+    "mask_decoder.transformer.layers.1.cross_attn_token_to_image.v_proj",
+    "mask_decoder.transformer.layers.1.cross_attn_image_to_token.q_proj",
+    "mask_decoder.transformer.layers.1.cross_attn_image_to_token.v_proj",
+    "mask_decoder.transformer.final_attn_token_to_image.q_proj",
+    "mask_decoder.transformer.final_attn_token_to_image.v_proj"
+  ],
+  "zero_adapter_max_abs_error": 0.0,
+  "trainable_parameters": 47104,
+  "frozen_backbone_unchanged": true,
+  "steps": [
+    {
+      "image_id": "train/000659",
+      "loss": 0.7748271226882935,
+      "update_seconds": 0.43160679200082086,
+      "encoder_seconds": 1.0610908749986265,
+      "all_adapter_gradients_finite": true,
+      "frozen_gradients_absent": true
+    },
+    {
+      "image_id": "train/000703",
+      "loss": 0.11005551367998123,
+      "update_seconds": 0.09821466700304882,
+      "encoder_seconds": 0.7318039999991015,
+      "all_adapter_gradients_finite": true,
+      "frozen_gradients_absent": true
+    }
+  ],
+  "mean_update_seconds": 0.26491072950193484,
+  "max_process_peak_rss_bytes": 1791246336,
+  "inference_gt_used": false,
+  "training_loss_gt_used": true,
+  "full_training_completed": false
+}

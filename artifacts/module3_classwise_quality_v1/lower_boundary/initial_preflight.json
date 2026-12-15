@@ -1,0 +1,26 @@
+{
+  "initial_protocol": {
+    "score_trial_sha256": "e4f87d7fc2a0f5fc623933d6207cf27ec44f16c7931cb4f1c8ce6ddb3f69e5e0",
+    "baseline_sha256": "9b3931fb2c818c25b182ce6e1708ecf2760f57096d9456e2e17dbd227889279c",
+    "source_sha256": "2f3df7fa88c1315bda6795de4d716ba0a0ae4a632576fcf58b133474ea02e2f6",
+    "thresholds": [
+      0.65,
+      0.8,
+      0.95
+    ],
+    "train_groups": {
+      "hard": 256,
+      "ordinary": 256
+    },
+    "epochs": 4,
+    "pilot_budget_images": 20,
+    "model": "32-unit CPU MLP, RGB/local mean/gradients/mask/distance/position",
+    "editable_band": "inside or outside up to short side 0.5%, minimum 2 pixels"
+  },
+  "initial_decision": {
+    "eligible": false,
+    "reason": "insufficient_unambiguous_training_pairs",
+    "selected_images": 511
+  },
+  "resolution": "Use 255 unambiguous hard images and 256 ordinary images. No rule or split changed. No boundary model had run."
+}

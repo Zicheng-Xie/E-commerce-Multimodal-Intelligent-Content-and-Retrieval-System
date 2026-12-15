@@ -1,0 +1,49 @@
+{
+  "containment": {
+    "passed": false,
+    "checks": {
+      "protected_arrays_exact": true,
+      "protected_class_curves_exact": true,
+      "dress_ap_gain_vs_v4": true,
+      "dress_ap50_gain_vs_v4": true,
+      "dress_ap75_vs_v4": true,
+      "new_candidate_precision": false,
+      "recovery_count": true,
+      "whole_wrong_class_recovered": true,
+      "dress_ap_vs_dual": true,
+      "dress_ap50_vs_dual": true,
+      "dress_ap75_vs_dual": true
+    },
+    "deltas_vs_v4": {
+      "1": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "2": {
+        "ap": 0.0,
+        "ap50": 0.0,
+        "ap75": 0.0
+      },
+      "3": {
+        "ap": 0.019981961689191863,
+        "ap50": 0.023220861913617163,
+        "ap75": 0.022408926206083035
+      }
+    },
+    "deltas_vs_dual": {
+      "ap": 1.0786186476763326e-06,
+      "ap50": 5.489589936291672e-06,
+      "ap75": 0.0
+    },
+    "all_three_improved": false,
+    "incremental_precision": 0.75,
+    "rank": [
+      0,
+      0.4556157165095714,
+      0.6152714223525773,
+      0.5435148005796524,
+      0.75
+    ]
+  }
+}

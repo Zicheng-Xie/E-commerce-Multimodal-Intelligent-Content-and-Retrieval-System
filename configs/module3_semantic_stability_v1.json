@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "experiment_only": true,
+  "parent_release": "configs/module3_selected_hard_verifier.json",
+  "current_release": "configs/module3_selected_semantic_tiers.json",
+  "source_study": "artifacts/module3_semantic_tiers_v3",
+  "regression_study": "artifacts/module3_semantic_expanded_regression_v1",
+  "policy": {"head": "free", "alpha": 4.0, "beta": 5.0, "threshold": 0.0, "allow_new": true, "cap": 2},
+  "arms": ["type_only", "complete", "connected", "type_only_tail", "complete_tail"],
+  "tail_rule": "New additions only: final_score=0.1*raw_supplement_score. Parent dress score lower bound 0.125 is verified from frozen .25 detection threshold and .5raw+.5quality scoring; violation defers new hypotheses. Scores are ordering priorities, not calibrated probabilities.",
+  "preserve_all_parent_predictions": true,
+  "selection_roles": ["calibration", "development"],
+  "selection_rule": "Both roles: all three dress metrics >= HARD parent; full protected curves exact; lost_correct=0; total credited precision >= expanded_2. Rank by min(AP delta vs parent across roles), then sum AP delta, then simpler gate.",
+  "evaluation_order": ["calibration", "development", "formal", "confirmation"],
+  "historical_selection_prohibited": true,
+  "if_no_arm_passes": "freeze the best selection-role diagnostic candidate only; evaluate for diagnosis, no adoption",
+  "official_test_used": false,
+  "fresh_cohorts_used": false,
+  "new_model_calls": false,
+  "cache_mode": "hash-validated actual model predictions, semantic features and full two-prompt responses"
+}

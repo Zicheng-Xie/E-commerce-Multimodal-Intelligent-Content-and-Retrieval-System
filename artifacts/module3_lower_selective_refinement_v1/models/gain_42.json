@@ -1,0 +1,21 @@
+{
+  "binding_sha256": "197e07aa52ca44cb4d5e78b2c82a0e1e4a5cec95eaf47c93e49686ba437dcd17",
+  "sha256": "07e4a71c5395b0cd8aec56e20f48a452122bc40da8b590268edcfb9db8d5d60e",
+  "seed": 42,
+  "rows": 1714,
+  "positives": 159,
+  "harmful": 862,
+  "iterations": 59,
+  "loss": 0.05746340751647949,
+  "normalization": "train_only",
+  "settings": {
+    "kind": "L2_linear_logistic",
+    "l2": 0.01,
+    "max_iterations": 100,
+    "harm_weight": 3.0,
+    "seeds": [
+      42,
+      7
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "kind": "module3_classwise_candidate",
+  "baseline_sha256": "9b3931fb2c818c25b182ce6e1708ecf2760f57096d9456e2e17dbd227889279c",
+  "branches": [
+    {
+      "category": 1,
+      "method": "U-A",
+      "alpha": 0.5,
+      "seed": 42,
+      "checkpoint": "artifacts/module3_upper_lower_v1/models/U2_42_class1.pt",
+      "checkpoint_sha256": "f2346f148e31b68134b2be5efcb6284ab39658addfe5856bf997ca1ee56488c8"
+    }
+  ],
+  "evidence": {
+    "artifacts/module3_classwise_quality_v1/results.json": "5072bab5734d6641c1ed2d6081553a96e479a443970a3ecaedc996a328ad6a0a",
+    "artifacts/module3_classwise_quality_v1/selection_1.json": "c6ee888b203dad4baa332abf904c4d1836f64014b3751f65ac8d20c78fc321dc",
+    "artifacts/module3_classwise_quality_v1/regression_formal.json": "8dc6b74d25b0627852a8282ca9cc572a228cd214a8026e3d81c8d55aa251fcb7",
+    "artifacts/module3_classwise_quality_v1/regression_confirmation.json": "abe0ca4cd603168a26b94e62be6ade8267066e94a17cedfaab51ef7bc3ebb1ea",
+    "src/multimodal_ecommerce/classwise_quality.py": "8c78b64fef5b3315f87a75250d41c3d43d5aadb8688a5de9dab3a6e75e2dc973",
+    "scripts/module3_classwise_predict.py": "bd8a2ddb90c41c7914863995f58b111fe46b5f6df2ceffa490465206a091ba6f",
+    "artifacts/module3_classwise_quality_v1/candidate_upper_smoke.json": "9aff92e6e572ef8793f9e53a7657cb0caee3bd396c422991cc2c4a7c9e499ca7",
+    "artifacts/module3_classwise_quality_v1/lower_followup_selection.json": "e4f87d7fc2a0f5fc623933d6207cf27ec44f16c7931cb4f1c8ce6ddb3f69e5e0",
+    "artifacts/module3_classwise_quality_v1/lower_boundary/decision.json": "817ea2b38677b29c5586f3d4a36d2605447390284973699ebeef7c40cd2a5301",
+    "artifacts/module3_classwise_quality_v1/adoption.json": "718deba7ae4df138ce2660dff0e48a41c9fda05764d1496cdc22405be4a23243",
+    "scripts/module3_predict.py": "07f3bd04700e69aca94d8686672e44aa4e439206f817eb6ea391f2d49e1643bc",
+    "artifacts/module3_classwise_quality_v1/candidate_upper.json": "5759c230ae40bbd9fe13c84ea277dd7e22a91ab5df95a92126f0f29a17baf829"
+  },
+  "metrics": {
+    "formal": {
+      "images": 5000,
+      "per_class": {
+        "1": {
+          "ap": 0.6014659886777258,
+          "ap50": 0.8216779657286363,
+          "ap75": 0.6674490708378568
+        },
+        "2": {
+          "ap": 0.5211931528475516,
+          "ap50": 0.7821029922322245,
+          "ap75": 0.5549179032014924
+        },
+        "3": {
+          "ap": 0.5698371146285128,
+          "ap50": 0.80135209895634,
+          "ap75": 0.6551498242374704
+        }
+      },
+      "upper_delta": {
+        "ap": 0.0036717643506407605,
+        "ap50": 0.0014463931171204703,
+        "ap75": 0.003820097534884437
+      },
+      "all_three_increase": true,
+      "reaches_effect_target": true
+    },
+    "confirmation": {
+      "images": 1000,
+      "per_class": {
+        "1": {
+          "ap": 0.6263730199489476,
+          "ap50": 0.8264637838676483,
+          "ap75": 0.703717970642966
+        },
+        "2": {
+          "ap": 0.4961283872336043,
+          "ap50": 0.7676079608527812,
+          "ap75": 0.5128219729405821
+        },
+        "3": {
+          "ap": 0.5624970694695748,
+          "ap50": 0.8153867243979193,
+          "ap75": 0.613385689763794
+        }
+      },
+      "upper_delta": {
+        "ap": 0.0026804487468909954,
+        "ap50": 0.0016370885251000278,
+        "ap75": 0.003272355341754851
+      },
+      "all_three_increase": true,
+      "reaches_effect_target": false
+    }
+  },
+  "adoption": {
+    "user_request": "那就按你建议的顺序和规划去一步一步推进吧",
+    "annotation_id": "a3ecaed1-bb7a-47bf-8425-0b04d48c6399",
+    "rule": "Adopt upper-only when upper passes the AP no-regression gate on both cohorts and the lower branch does not qualify",
+    "default_local_cli": "scripts/module3_predict.py",
+    "parent_cli": "scripts/module3_infer.py",
+    "lower_feature_recheck_passed": false,
+    "lower_boundary_development_passed": false,
+    "fixed_cohorts_previously_exposed": true,
+    "official_test_used": false,
+    "fresh_confirmation_completed": false,
+    "scope": "local_only"
+  }
+}

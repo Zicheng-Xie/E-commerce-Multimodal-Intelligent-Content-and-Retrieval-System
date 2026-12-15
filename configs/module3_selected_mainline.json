@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "kind": "module3_upper_lower_quality",
+  "selected_candidate": "U2",
+  "study_root": "artifacts/module3_upper_lower_v1",
+  "artifact_root": "artifacts/module3_upper_lower_adoption_v1",
+  "previous_default": "configs/module3_selected_joint_quality.json",
+  "seed": 42,
+  "alphas": {
+    "1": 0.75,
+    "2": 0.5
+  },
+  "models": {
+    "artifacts/module3_upper_lower_v1/models/U2_42_class1.pt": "f2346f148e31b68134b2be5efcb6284ab39658addfe5856bf997ca1ee56488c8",
+    "artifacts/module3_upper_lower_v1/models/U2_42_class2.pt": "160e03fc3c5fae12aad296ce0345ba05177a9e53df82386cac02d70799a9aed5"
+  },
+  "metrics": {
+    "formal": {
+      "images": 5000,
+      "mean_ap": 0.5598013785786454,
+      "ap50": 0.8008546827538049,
+      "per_class": {
+        "1": {
+          "ap": 0.5977942243270851,
+          "ap50": 0.8202315726115158,
+          "ap75": 0.6636289733029723,
+          "ground_truth": 3637,
+          "predictions": 6758
+        },
+        "2": {
+          "ap": 0.5117727967803384,
+          "ap50": 0.7809803766935588,
+          "ap75": 0.5452625445488375,
+          "ground_truth": 3157,
+          "predictions": 4016
+        },
+        "3": {
+          "ap": 0.5698371146285128,
+          "ap50": 0.80135209895634,
+          "ap75": 0.6551498242374704,
+          "ground_truth": 1398,
+          "predictions": 3641
+        }
+      },
+      "upper_lower_delta": {
+        "1": {
+          "ap": 0.07628476355589275,
+          "ap50": 0.08215057489735078,
+          "ap75": 0.08992728382468951
+        },
+        "2": {
+          "ap": 0.0557449831014285,
+          "ap50": 0.037692625792500656,
+          "ap75": 0.07288183037222629
+        }
+      },
+      "dress_exact": true,
+      "previously_exposed": true
+    },
+    "confirmation": {
+      "images": 1000,
+      "mean_ap": 0.5575156053484428,
+      "ap50": 0.7994575675090382,
+      "per_class": {
+        "1": {
+          "ap": 0.6236925712020566,
+          "ap50": 0.8248266953425483,
+          "ap75": 0.7004456153012112,
+          "ground_truth": 723,
+          "predictions": 1350
+        },
+        "2": {
+          "ap": 0.48635717537369716,
+          "ap50": 0.7581592827866471,
+          "ap75": 0.5035268166630829,
+          "ground_truth": 630,
+          "predictions": 818
+        },
+        "3": {
+          "ap": 0.5624970694695748,
+          "ap50": 0.8153867243979193,
+          "ap75": 0.613385689763794,
+          "ground_truth": 293,
+          "predictions": 717
+        }
+      },
+      "upper_lower_delta": {
+        "1": {
+          "ap": 0.07404323942558733,
+          "ap50": 0.07128505159429899,
+          "ap75": 0.09122803644868116
+        },
+        "2": {
+          "ap": 0.049639311780190765,
+          "ap50": 0.03579985726069013,
+          "ap75": 0.06480433770868832
+        }
+      },
+      "dress_exact": true,
+      "previously_exposed": true
+    }
+  },
+  "evidence": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_upper_lower.py": "3ce7fc8695a2f18a0e7168e93543f674ada80efb1a61258c8b4537f0de799553",
+    "scripts/module3_upper_lower_data.py": "f362c916e754c99997a61a8dabc77912d91e715facbdcf74763c300076bbd190",
+    "scripts/module3_upper_lower_runtime.py": "cbe74ed178c65d99a275af1a97c7da714e687a950d45c267de164182a4966f4b",
+    "src/multimodal_ecommerce/upper_lower_quality.py": "668c2b0bb3b464a5a46c9d0eb751e2db6508a59682fb4eb77c7e525394c3f10a",
+    "artifacts/module3_upper_lower_v1/models/U2_42_class1.pt": "f2346f148e31b68134b2be5efcb6284ab39658addfe5856bf997ca1ee56488c8",
+    "artifacts/module3_upper_lower_v1/models/U2_42_class2.pt": "160e03fc3c5fae12aad296ce0345ba05177a9e53df82386cac02d70799a9aed5",
+    "configs/module3_selected_joint_quality.json": "0664f2f03d7b4b6409ed6c3ed5bdc5a83da071b411b2dfe6009203ad361e476a",
+    "artifacts/module3_upper_lower_v1/protocol.json": "db93c6e863b1709178166de1b44ee9f074b6b269f36a1db391131cfb5771c710",
+    "artifacts/module3_upper_lower_v1/frozen_candidate.json": "e8d2c2caf5e11c6694f16db905c8117dd8380e545f56854ef1ddf518f984b879",
+    "artifacts/module3_upper_lower_v1/verification.json": "199c91c5d5b0eec90bf05cda718f2d518ad4b1469b7dd52c332993de5d47e35d",
+    "artifacts/module3_upper_lower_v1/regression.json": "6d25b50f857ec226c3e5b7c6fb751c70418e44bf4ad09f25a3ec713baa3c15b1",
+    "artifacts/module3_upper_lower_v1/seed_repeat.json": "883112b5a7dc5082ed216afd3b7fdbd60713916afdb031f39b4a672b8a2a9ec1",
+    "artifacts/module3_upper_lower_v1/runtime_checks.json": "f0b1c6598945e7a9072faceb8624a393281c87584401f446824bf50d383e38e6",
+    "artifacts/module3_upper_lower_v1/engineering_checks.json": "38318068763f0cc2bab7a46478a25185ebcc949bb22f825dce423df675f9bb99",
+    "artifacts/module3_upper_lower_v1/row_protection_audit.json": "c2e2cf674ec61d798c0a69b2732958883072d7f3df8d3e3f0bb93ddd21de3974",
+    "artifacts/module3_upper_lower_v1/historical_preservation.json": "1358a88ae47c2e9ca07c7dc2b05f62a9fb6c776ac1eb658f0d7cd7e31814c8ab",
+    "artifacts/module3_upper_lower_v1/float32_score_audit.json": "f0c9be27de59e87305f4141141342d01f63c6b8b3554f9bbf657d7fc014f0cfc",
+    "artifacts/module3_upper_lower_adoption_v1/user_decision.json": "cc11ed9d11be554177e39176f57d272a7c76cabce9e3fac1ff0bbb664f2b0047",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/module3_upper_lower_release.py": "09d2b537d61a77d0ad73ee50feba2ae100d6b0490c87e30032d977fb8a1a8a02",
+    "scripts/module3_main.py": "902885417762d480ba8a4800feeba8d39942a6e03d56ad73f49fbc7f753a95e1",
+    "scripts/module3_upper_lower_predict.py": "3d8cc69ba8398bb05ae6b69395bea95f04b022ae25acd198896c980affc8246a"
+  },
+  "adoption": {
+    "basis": "user_accepted_metric_based_adoption",
+    "user_request": "既然指标都提升了，是否考虑可以并入开发主线了呢?",
+    "automatic_adoption": false,
+    "experiment_gate_passed": true,
+    "official_test_used": false,
+    "regression_is_previously_exposed": true,
+    "scope": "local_only"
+  }
+}

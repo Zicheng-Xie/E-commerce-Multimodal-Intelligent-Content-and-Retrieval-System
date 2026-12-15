@@ -1,0 +1,22 @@
+{
+  "selected_candidate": "B1",
+  "local_default": "scripts/module3_infer.py",
+  "config": "configs/module3_selected_lower_refinement.json",
+  "release_sha256": "9b3931fb2c818c25b182ce6e1708ecf2760f57096d9456e2e17dbd227889279c",
+  "parent_U2_unchanged_and_loadable": true,
+  "previous_gate_passed": false,
+  "adoption_basis": "explicit_user_accepts_AP_gain_boundary_F1_tradeoff",
+  "replay_images": 6000,
+  "real_default_images": 3,
+  "related_tests_passed": 48,
+  "code_style_passed": true,
+  "fresh_confirmation_run": false,
+  "official_test_used": false,
+  "github_uploaded": false,
+  "free_bytes": 37222735872,
+  "evidence": {
+    "artifacts/module3_lower_boundary_adoption_v1/replay.json": "59fdafee006a937d47c8ea0667611285f955a469880df0bd94cad878fa03397a",
+    "artifacts/module3_lower_boundary_adoption_v1/smoke_checks.json": "c443bfa4c32aa3e6e63a4c265ff6481ad0af5236f25367e83aba2418fc4b90ef",
+    "artifacts/module3_lower_boundary_adoption_v1/user_decision.json": "c499ee05d0edd870e986539c1c0e7fa7bff0b6e9eb68544627322a7e262ddc1c"
+  }
+}

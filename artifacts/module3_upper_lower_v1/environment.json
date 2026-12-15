@@ -1,0 +1,18 @@
+{
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "torch": "2.8.0",
+  "quality_device": "cpu",
+  "threads": 2,
+  "cuda_used": false,
+  "cuda_available": false,
+  "real_C_devices": {
+    "protocol_sha256": "0c16d099f28d1e8b8a13d3fd2ec6ccccae5213408149fdf23f47e09455aaa238",
+    "benchmark_sha256": "ae41b4d933921380951489e2c5b36ec831d626719db9002b9b2ab75a4924f78a",
+    "sam_device": "mps",
+    "lora_device": "cpu",
+    "semantic_device": "cpu",
+    "quality_device": "cpu"
+  },
+  "free_bytes": 45013323776
+}

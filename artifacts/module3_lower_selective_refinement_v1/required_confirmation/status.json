@@ -1,0 +1,16 @@
+{
+  "stage": "known_complete_fresh_awaiting_isolation_decision",
+  "error": "Insufficient fresh images under frozen product/duplicate isolation",
+  "fresh_availability": {
+    "required": 1000,
+    "available": 0,
+    "excluded_product_overlap": 17829,
+    "excluded_visual_near_duplicate": 0,
+    "missing_exposed_product_metadata": 0,
+    "relaxed_exclusions": false,
+    "model_calls": 0
+  },
+  "mainline_changed": false,
+  "free_bytes": 37249617920,
+  "updated_unix": 1797318441.704222
+}

@@ -1,14 +1,113 @@
+> GitHub 同步：2026-12-15。当前默认为 B1＋上装专用评分；模块三工程同步到 `module3-dev`，`main` 更新项目说明。历史“本地 / 未上传”描述对应阶段当时状态；原协议与证据哈希保留。
+
 # 模块三当前主线：HQ-only＋服饰评分与连衣裙适配
 
-> 同步日期：2026-12-07。本次模块三工程与紧凑实验材料同步至 `module3-dev`，`main` 更新项目说明。后文“未上传”若出现在旧阶段记录中，表示该阶段当时状态。
+## 当前默认：B1＋上装质量评分
 
-当前 `expanded_2` 原 5,000／1,000 图已知回归已完成，默认配置和算法不变；上下装六项精确一致，连衣裙实际指标与补报取舍见[完整同图报告](../artifacts/module3_semantic_expanded_regression_v1/report.md)。本轮真实补齐缺失双提示区域核验，检测、掩码及语义特征复用情况单列。
+原入口先完整执行 B1，随后只修改上装分数。当前入口为 `scripts/module3_predict.py`。[同图回归、真实验证和运行方式](module3_upper_lower_classwise_results.md)
 
-## 当前默认　V3 扩候选 `expanded_2`（2026-12-04，接入完成）
+```mermaid
+flowchart LR
+    I[输入原图] --> B[完整 B1 推理]
+    B --> U[上装 G0 特征与原分数]
+    U --> H[原 U2 质量头<br/>预计 IoU、P50、P75]
+    H --> S[联合质量分与 B1 分数各占一半]
+    S --> O[按原实例位置写回上装分数]
+    B --> L[保持下装与连衣裙预测及补充候选]
+    L --> O
+    O --> E[三大类正式结果、补充结果和收据]
+```
+
+## 父版本：完整C＋U2＋B1下装边界修复
+
+按用户明确指令采用。默认入口`scripts/module3_infer.py`，配置`configs/module3_selected_lower_refinement.json`；原`scripts/module3_main.py`保持U2回退。两批下装AP、AP50、AP75提高，上装与连衣裙完整曲线保持；边界F1略降，原联合条件未通过的记录不修改。
+
+```mermaid
+flowchart LR
+    I[输入原图] --> C[完整C链路<br/>检测 HQ-SAM 连衣裙核验与修复]
+    C --> U[U2上下装质量评分<br/>沿用固定权重和混合比例]
+    U --> P[保护上装与连衣裙<br/>全部字段和排序不变]
+    U --> L[下装原框与原掩码]
+    L --> HQ[原生HQ-SAM<br/>原框 单次掩码提示修复]
+    HQ --> BAND[B1边界带替换<br/>仅原轮廓附近短边0.5% 至少2像素]
+    L --> BAND
+    BAND --> O[三大类正式结果<br/>分数 框 类别 数量 顺序不变]
+    P --> O
+    C --> SIDE[补充候选与来源收据]
+    O --> E[离线评测<br/>三类AP AP50 AP75 与边界F1]
+    GT[GT仅评测侧读取] --> E
+    classDef locked fill:#edf2fa,stroke:#607eab,color:#162f50;
+    classDef active fill:#e4f3ed,stroke:#418c72,color:#173e30;
+    class C,U,P locked;
+    class HQ,BAND,O active;
+```
+
+[当前九项指标、工程图与取舍](module3_lower_boundary_adoption.md)
+
+
+## 父版本：完整C链路＋U2上下装质量评分（保留回退）
+
+按本轮用户采用意向接入已评测U2，固定种子42、上装混合比例0.75、下装0.50。两批上下装六项均提高，连衣裙完整曲线精确一致。默认入口为`scripts/module3_main.py`，配置为`configs/module3_selected_mainline.json`；原`module3_current.py`及C配置保留显式回退。原实验与采用阶段分别留存记录。[采用、九项指标及运行方式](module3_upper_lower_adoption.md)
+
+```mermaid
+flowchart LR
+    I[输入原图] --> C[运行完整C检测分割与连衣裙适配链路]
+    C --> D[冻结连衣裙全部结果]
+    C --> F[提取已有上下装区域特征]
+    F --> H[U2 两个MLP32质量头 难负例权重2]
+    H --> S[上装混合0.75 下装混合0.50]
+    S --> U[只更新上下装分数]
+    U --> O[三大类正式结果]
+    D --> O
+    C --> R[补充候选与来源收据]
+```
+
+
+## 后续试验：下装边界带＋收益选择器已完成（2026-12-15）
+
+承接R1试验，完成原2,048／1,024／500图的候选、训练、校准与开发检查。B1在500图提升下装AP和AP75，但边界F1略降、校准AP50下降；B2固定阈值0.70只修改4件，开发AP三项不变。两条方案上装和连衣裙完整曲线均保持。历史开发联合条件未通过；随后用户要求完成两批回归并明确采用B1，结果与入口见页首。原开发判定保留。[完整结果与采用边界](module3_lower_selective_refinement_v1.md)
+
+## 后续试验：R1原框修复暂不采用（2026-12-15）
+
+96张真实HQ-SAM试验完成。下装平均覆盖略升，但边界F1下降、上装AP下降；未通过小批几何门槛，因此没有启动开发扩容、两批回归或新确认集。当前U2默认及原九项成绩保留。后续若继续，应另行验证“仅困难下装触发”，不能按GT或数据集身份决定是否修复。[完整试验与案例](module3_upper_lower_refinement_v1.md)
+
+## 父版本　C组质量评分与LoRA候选修复（2026-12-13）
+
+按用户明确决定采用已完成复验、原5,000／1,000图回归的C组，固定种子42、阈值0.50。统一默认入口为`module3_current.py`，历史`module3_selected.py`及其哈希保持；expanded_2作为父阶段保留。两批连衣裙三项均提高，上下装六项精确一致，补报精度仍为63.86%／55.88%。[采用与完整指标](module3_joint_quality_adoption.md)
+
+```mermaid
+flowchart LR
+    I[输入原图] --> CLI[统一默认入口 module3_current]
+    CLI --> V[校验C方案与冻结权重]
+    V --> P[既有检测分割与难例核验父链]
+    P --> U[保护上装和下装的全部实例字段]
+    P --> E[FG-CLIP2语义与服饰记忆库]
+    E --> Q[原区域9B双提示核验]
+    P --> M[候选原掩码G0]
+    P --> L[原框提示修复 R1与R2]
+    L --> H[HQ-SAM解码器 rank8 LoRA]
+    M --> F[2596维区域特征]
+    H --> F
+    F --> S[质量头 预测IoU与两档合格概率]
+    S --> A[连衣裙质量评分与候选选择]
+    Q --> A
+    A --> D[准入0.50 去重 补报总上限两件]
+    U --> O[正式三大类结果]
+    D --> O
+    D --> X[补充候选及决策收据]
+```
+
+## 历史实验与父版本
+
+2026-12-07 独立完成统一稳定规则 `complete_tail` 对照：先用原train内校准集与开发集选型，再在原5,000／1,000图统一回归。它保留所有父链预测，完整性核验仅作用于新增补报，并使用保守排序带；两批均守住0.50父链三项连衣裙指标，但没有全面超过当前expanded_2。**当前默认不变，尚未采用该实验规则。** [完整对照与边界](../artifacts/module3_semantic_stability_v1/report.md)
+
+父版本 `expanded_2` 原 5,000／1,000 图已知回归已完成，当时默认配置和算法不变；上下装六项精确一致，连衣裙实际指标与补报取舍见[完整同图报告](../artifacts/module3_semantic_expanded_regression_v1/report.md)。本轮真实补齐缺失双提示区域核验，检测、掩码及语义特征复用情况单列。
+
+## 父版本　V3 扩候选 `expanded_2`（2026-12-04，接入完成）
 
 用户明确采用 `expanded_2`，在原 0.50 难例核验父链后接入完整 FG-CLIP2 图文语义、免训练服饰记忆库和 9B 双提示区域核验。固定 α=4、β=5、τ=0、`allow_new=true`、每图新旧正式补报合计最多两件。原生实例、上装下装输出及旧双核验补报完整保留；已有难例补报可降为补充，新区域通过核验后追加为连衣裙。
 
-该方案在 1,024／3,072／500 张同图对照中连衣裙三项 AP 均提高，上下装六项精确一致，原正确补回目标保留。新增回收精度未达到原 80% 线，采用依据单列为用户接受，自动判定不改。默认标记 `configs/module3_selected_semantic_tiers.json` 已激活，默认入口沿用 `scripts/module3_selected.py`；4,596 张缓存回放、241 项相关测试及三张真实默认入口核查通过。恢复检查保持 3 份启动、6 份教师提示和全部成功输出哈希不变，新增模型调用为 0。该完整方案的原 5,000／1,000 图已知回归现已完成，实际涨跌见本页顶部最新报告。[采用说明与完整数据](module3_semantic_expanded_adoption.md)
+该方案在 1,024／3,072／500 张同图对照中连衣裙三项 AP 均提高，上下装六项精确一致，原正确补回目标保留。新增回收精度未达到原 80% 线，采用依据单列为用户接受，自动判定不改。默认标记 `configs/module3_selected_semantic_tiers.json` 已激活，默认入口沿用 `scripts/module3_selected.py`；4,596 张缓存回放、241 项相关测试及三张真实默认入口核查通过。恢复检查保持 3 份启动、6 份教师提示和全部成功输出哈希不变，新增模型调用为 0。该完整方案尚无 5,000／1,000 图回归成绩，未上传 GitHub。[采用说明与完整数据](module3_semantic_expanded_adoption.md)
 
 ```mermaid
 flowchart LR
@@ -161,10 +260,10 @@ v4 配置采用已评测的原框 HQ-only 与种子 42 质量评分头。两图�
 在项目根目录运行，输入一张或多张图片：
 
 ```bash
-PYTHONPATH=src:scripts .venv-mac/bin/python scripts/module3_selected.py /path/to/image.jpg
+PYTHONPATH=src:scripts .venv-mac/bin/python scripts/module3_current.py /path/to/image.jpg
 ```
 
-默认优先读取 `configs/module3_selected_semantic_tiers.json`，选择 `expanded_2`；正式结果默认输出到 `artifacts/module3_semantic_expanded_adoption_v1/predictions/`，补充候选位于其中的 `supplemental/`，可通过 `--output` 指定其他目录。收据记录采用依据、各补报决策、正式与补充结果、配置和预测哈希，推理只接收图像。工程验证状态见[采用说明](module3_semantic_expanded_adoption.md#接入验证与后续边界)。
+新入口默认读取 `configs/module3_selected_joint_quality.json`，选择C组种子42、阈值0.50；正式结果默认输出到 `artifacts/module3_joint_quality_adoption_v1/predictions/`，补充候选位于其中的 `supplemental/`，可通过 `--output` 指定其他目录。收据记录采用依据、各补报决策、正式与补充结果、配置和预测哈希，推理只接收图像。工程验证状态见[采用说明](module3_semantic_expanded_adoption.md#接入验证与后续边界)。
 
 显式调用 0.50 难例核验父链：
 

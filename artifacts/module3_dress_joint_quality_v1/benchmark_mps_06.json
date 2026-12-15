@@ -1,0 +1,401 @@
+{
+  "identity": "73ef31beaa973bd048d380d2fc6b97a89bffe40ebf08290f72a9ad0d9dd67113",
+  "case": {
+    "image_id": "train/000826",
+    "split": "train",
+    "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/train/image/000826.jpg",
+    "image_sha256": "b9ce0abf859a25443d17aebbb73ff9634baa8fc9bde22c32d50e05c94c81c3eb",
+    "prediction_path": "artifacts/module3_dress_hard_verifier_v1/inputs/train/train_000826.npz",
+    "prediction_sha256": "56d41869499b4bd279ae601a3986d601d35a5ec4deb7f1a327389117a0dde28a",
+    "candidate_ids": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "catalog_sha256": "2ff2542f3ef5a709e5584a1f4d5ab10a0a67cd67f41cac5cd2ada6fca77012ad"
+  },
+  "seconds": 1.1519773750005697,
+  "actual_calls": {
+    "image_encoder_calls": 1,
+    "mask_decoder_calls": 8
+  },
+  "receipt": {
+    "image_encoder_calls": 1,
+    "mask_decoder_calls": 8,
+    "requested_iterations": [
+      1,
+      2
+    ],
+    "nonempty_initial_masks": 4,
+    "image_sha256": "caed6deda19895ee98545f53663df6e6988ea7ff87145c000b22737530f85d5f",
+    "hq_token_only": true,
+    "multimask_output": false,
+    "gt_used": false,
+    "prompts": [
+      {
+        "index": 0,
+        "iteration": 1,
+        "point_coords": [
+          [
+            283.0,
+            680.0
+          ],
+          [
+            200.0,
+            651.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          139.97396850585938,
+          651.2677001953125,
+          345.82720947265625,
+          701.2578125
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 5.5,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 0,
+        "iteration": 2,
+        "point_coords": [
+          [
+            281.0,
+            680.0
+          ],
+          [
+            200.0,
+            651.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          139.97396850585938,
+          651.2677001953125,
+          345.82720947265625,
+          701.2578125
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 5.5,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 1,
+        "iteration": 1,
+        "point_coords": [
+          [
+            111.0,
+            29.0
+          ],
+          [
+            123.0,
+            516.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          69.51654815673828,
+          18.382125854492188,
+          123.86962890625,
+          578.1929321289062
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 2.5,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 1,
+        "iteration": 2,
+        "point_coords": [
+          [
+            111.0,
+            29.0
+          ],
+          [
+            123.0,
+            578.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          69.51654815673828,
+          18.382125854492188,
+          123.86962890625,
+          578.1929321289062
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 2.462214450449026,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 2,
+        "iteration": 1,
+        "point_coords": [
+          [
+            374.0,
+            120.0
+          ],
+          [
+            174.0,
+            404.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          40.2567138671875,
+          16.846757888793945,
+          444.3492126464844,
+          404.2421875
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 12.298373876248844,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 2,
+        "iteration": 2,
+        "point_coords": [
+          [
+            360.0,
+            134.0
+          ],
+          [
+            228.0,
+            404.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          40.2567138671875,
+          16.846757888793945,
+          444.3492126464844,
+          404.2421875
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 16.433578429544795,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 3,
+        "iteration": 1,
+        "point_coords": [
+          [
+            355.0,
+            577.0
+          ],
+          [
+            424.0,
+            548.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          339.16583251953125,
+          548.7608642578125,
+          424.36712646484375,
+          612.1162719726562
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 3.25,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      },
+      {
+        "index": 3,
+        "iteration": 2,
+        "point_coords": [
+          [
+            355.0,
+            577.0
+          ],
+          [
+            424.0,
+            548.0
+          ]
+        ],
+        "point_labels": [
+          1,
+          0
+        ],
+        "originalbox": [
+          339.16583251953125,
+          548.7608642578125,
+          424.36712646484375,
+          612.1162719726562
+        ],
+        "provenance": {
+          "recipe": "distance_gaussian_hq_only_v1",
+          "gamma": 4.0,
+          "strength": 30.0,
+          "sigma": 3.3541019662496847,
+          "original_size": [
+            702,
+            468
+          ],
+          "resized_size": [
+            1024,
+            683
+          ],
+          "padded_size": [
+            1024,
+            1024
+          ],
+          "empty": false,
+          "box_expanded": false,
+          "gt_used": false
+        }
+      }
+    ]
+  },
+  "arrays_sha256": "0bafc6d2ef967f7eafa128ef370e4b85315818800a523fa6eb6839ec530a840f",
+  "process_peak_rss_bytes": 1159774208,
+  "mps_driver_allocated_bytes": 3934158848
+}

@@ -1,0 +1,169 @@
+{
+  "cases": [
+    {
+      "case": "new_addition",
+      "image_id": "validation/006531",
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/006531.jpg",
+      "image_sha256": "6f59e3b33a3dd724d4312e34b0c3c4bb23e76dcc95d76fdb8f2f49265ed472c5",
+      "formal": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "supplemental": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "actual_default_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 0,
+          "sam_encode": 1,
+          "sam_decode": 2,
+          "fg_regions": 2
+        },
+        "semantic_fg_regions": 3,
+        "teacher_prompts": 2
+      },
+      "actual_reference_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 0,
+          "sam_encode": 1,
+          "sam_decode": 2,
+          "fg_regions": 2
+        },
+        "semantic_fg_regions": 3,
+        "teacher_prompts": 0
+      },
+      "prediction_gt_used": false
+    },
+    {
+      "case": "refined_deferred",
+      "image_id": "validation/000008",
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000008.jpg",
+      "image_sha256": "a836632ffb2111a3dbc55573969df82905542e8b3e942b76c61672cb43bf4f02",
+      "formal": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "supplemental": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "actual_default_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 3,
+          "fg_regions": 3
+        },
+        "semantic_fg_regions": 1,
+        "teacher_prompts": 2
+      },
+      "actual_reference_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 3,
+          "fg_regions": 3
+        },
+        "semantic_fg_regions": 1,
+        "teacher_prompts": 0
+      },
+      "prediction_gt_used": false
+    },
+    {
+      "case": "no_new_proposal",
+      "image_id": "validation/000082",
+      "image_path": "/Users/macbook/Documents/Multimodal_E-commerce/Alibaba阿里算法实习/服饰分割/validation/image/000082.jpg",
+      "image_sha256": "f610933ec69c4e90ba1f41d1bdbf769c6971d0cbf44870837d46510e45bc3143",
+      "formal": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "supplemental": {
+        "passed": true,
+        "bitwise_exact": true,
+        "float_atol": 1e-06,
+        "errors": {
+          "boxes": 0.0,
+          "scores": 0.0
+        }
+      },
+      "actual_default_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 0,
+          "sam_encode": 0,
+          "sam_decode": 0,
+          "fg_regions": 0
+        },
+        "semantic_fg_regions": 1,
+        "teacher_prompts": 0
+      },
+      "actual_reference_model_calls": {
+        "parent": {
+          "dino": 1,
+          "sam_encode": 1,
+          "sam_decode": 1
+        },
+        "capture": {
+          "dino": 0,
+          "sam_encode": 0,
+          "sam_decode": 0,
+          "fg_regions": 0
+        },
+        "semantic_fg_regions": 1,
+        "teacher_prompts": 0
+      },
+      "prediction_gt_used": false
+    }
+  ]
+}

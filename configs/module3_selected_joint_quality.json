@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "module3_joint_quality",
+  "selected_candidate": "C",
+  "study_root": "artifacts/module3_dress_joint_quality_v1",
+  "experiment_config": "configs/module3_dress_joint_quality_v1.json",
+  "artifact_root": "artifacts/module3_joint_quality_adoption_v1",
+  "previous_default": "configs/module3_selected_semantic_tiers.json",
+  "checkpoint": "artifacts/module3_dress_joint_quality_v1/models/C_42.pt",
+  "lora_checkpoint": "artifacts/module3_dress_joint_quality_v1/models/lora_42/last.pt",
+  "seed": 42,
+  "threshold": 0.5,
+  "metrics": {
+    "formal": {
+      "images": 5000,
+      "dress": {
+        "ap": 0.5698371146285128,
+        "ap50": 0.80135209895634,
+        "ap75": 0.6551498242374704
+      },
+      "supplements": {
+        "predicted": 166,
+        "correct": 106,
+        "false_positives": 60,
+        "lost_correct": 0,
+        "new_accepted": 4,
+        "new_correct": 3,
+        "precision": 0.6385542168674698
+      },
+      "upper_lower_exact": true,
+      "previously_exposed": true
+    },
+    "confirmation": {
+      "images": 1000,
+      "dress": {
+        "ap": 0.5624970694695748,
+        "ap50": 0.8153867243979193,
+        "ap75": 0.613385689763794
+      },
+      "supplements": {
+        "predicted": 34,
+        "correct": 19,
+        "false_positives": 15,
+        "lost_correct": 0,
+        "new_accepted": 1,
+        "new_correct": 0,
+        "precision": 0.5588235294117647
+      },
+      "upper_lower_exact": true,
+      "previously_exposed": true
+    }
+  },
+  "evidence": {
+    "configs/module3_dress_joint_quality_v1.json": "b11fd7941d43211d2453ff8031e6977e99a719530b6d76c31cab8db8bc24d256",
+    "artifacts/module3_dress_joint_quality_v1/protocol.json": "a16067c94a2cae3f8fd8b69d82b1c6443766b8c2cb19470df9046fd42229a432",
+    "artifacts/module3_dress_joint_quality_v1/execution_identity.json": "c76860fa0529ebd756b340f37846a897b55c55336a8542c0a326105fa1c6e4c0",
+    "artifacts/module3_dress_joint_quality_v1/benchmark.json": "ae41b4d933921380951489e2c5b36ec831d626719db9002b9b2ab75a4924f78a",
+    "artifacts/module3_dress_joint_quality_v1/frozen_candidate.json": "96bf14e007cdba2ade667fede7f10d94692d8286b27c8d2679e248e85b7cd455",
+    "artifacts/module3_dress_joint_quality_v1/development_selection.json": "0871adec6bd05b79dcbb2e9c17578dffc9356b6bac293fafd5b4d3a9432cc230",
+    "artifacts/module3_dress_joint_quality_v1/seed_repeat_verification.json": "a3b2a382b335e8c7af24fb510c99de4c81d297db146f873457afcd51f2a91950",
+    "artifacts/module3_dress_joint_quality_v1/regression_acceptance.json": "0a33399361ae3a593bc2ac319747648a2483cb039cf90499106756f75266836e",
+    "artifacts/module3_dress_joint_quality_v1/models/C_42.pt": "c57d97cbfeb8bd483fd0c0079b57bc8caca70b5db86d6f8f61db447961521d4a",
+    "artifacts/module3_dress_joint_quality_v1/models/lora_42/last.pt": "1132297116e5d33b30cf5040a658847b78790d0e59a8d152af35f9400fc666e0",
+    "configs/module3_selected_semantic_tiers.json": "e968d841da63abe712867915eeab783be2d1f64a67c2d698e43f5ece9fd403e7",
+    "artifacts/module3_dress_joint_quality_v1/evaluation/C_formal_42.json": "ebba658df3f783eeb738aba8086f61fbd8bec71abf4f4182b187407fa9c0246a",
+    "artifacts/module3_dress_joint_quality_v1/evaluation/C_formal_42.replay.jsonl": "c82713a75f338839212242d32aa019a8f3092fc496b433752cbd47b16d006aff",
+    "artifacts/module3_dress_joint_quality_v1/evaluation/C_confirmation_42.json": "1ae38029382ae3c5649467f1208d221d59a3a481f6c2149f34a01f8a6fd68ad3",
+    "artifacts/module3_dress_joint_quality_v1/evaluation/C_confirmation_42.replay.jsonl": "027a7c6e4ad0f1cb6950072c254d5b0fd2c9b529280593ee713df6b064876435",
+    "artifacts/module3_joint_quality_adoption_v1/user_decision.json": "c48fd2ba658412353d792eaa8cb52d815d7d110a948accefeaa50da31e35725e",
+    "/Users/macbook/Documents/Multimodal_E-commerce/src/multimodal_ecommerce/module3_joint_release.py": "92e36eecf4d6b96cf53afdf11b696343d9cfadcad1e5f69c0bba9670864a121a",
+    "scripts/module3_current.py": "e198d73f720f94f6e87c66c613ea83116bd060242ec8563f5357d2eefe7df130"
+  },
+  "adoption": {
+    "basis": "explicit_user_acceptance",
+    "user_request": "并入开发主线",
+    "experiment_gate_passed": true,
+    "automatic_adoption": false,
+    "supplement_precision_80_met": false,
+    "test_used": false,
+    "regression_is_previously_exposed": true
+  }
+}

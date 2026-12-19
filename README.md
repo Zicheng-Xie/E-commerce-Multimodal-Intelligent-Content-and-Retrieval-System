@@ -36,6 +36,19 @@
 > [!NOTE]
 > 各模块使用独立环境；请先切换到相应分支再运行命令。模块 1 + 2 已开展源码集成实验，统一网页中的文案生成入口仍待接入。
 
+
+<a id="latest"></a>
+## 三个模块的最新进度
+
+| 分支 | 当前能力 | 关键证据与边界 |
+| :--- | :--- | :--- |
+| [`shz-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) | Mac / Ollama 本机文案工作台，支持商品事实整理、9B / 27B 模型分流、生成、规则校验和网页查看 | 本机工作台代码、示例输入和 Web 资源已同步，输出记录按运行目录保存 |
+| [`module2-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) | 默认商品图库接入 **1,209 件**，保留 1,022 件回退入口，支持文搜、图搜、网页展示和人工审核保存 | 188 件候选中抽查 19 件，18 件合格、1 件证据不足，实际接入 187 件，尚无新图库正式 P@10 / R@10 达标结论 |
+| [`module3-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) | C 连衣裙质量适配 → U2 上下装评分 → B1 下装边界修复 → 上装专用质量评分 | 5,000 / 1,000 张已知回归中上装三项均提高，下装与连衣裙保留 B1 曲线，确认集和官方 test 继续按原协议隔离 |
+
+三个分支的 README、源码、配置、测试和紧凑实验材料已分别同步。原始图片、完整模型权重和大规模逐样本缓存需要按各分支说明在本地准备。
+
+
 <a id="design"></a>
 ## 系统如何工作
 
@@ -661,7 +674,7 @@ python scripts/retrieve_regions.py search --index data/index_regions --image dat
 
 真实运行不会静默退回 CPU。上述是基础区域检索入口；可选后排序查看 `scripts/retrieve_postrank.py --help`。常驻 HTTP 页面、历史业务学习和角色实验还需要原有完整特征库、冻结协议与相关数据，不能只靠公开回放包启动。详见[模块 2 运行说明](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/README.md)与[复现文档](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/blob/module2-dev/docs/reproduction.md)。
 
-### 4.5 模块 3：运行当前默认版本
+### 4.5 模块 3：运行当前 B1＋上装评分版本
 
 ```bash
 PYTHONPATH=src:scripts PYTORCH_ENABLE_MPS_FALLBACK=1 \
@@ -680,7 +693,7 @@ PYTHONPATH=src:scripts PYTORCH_ENABLE_MPS_FALLBACK=1 \
 | 内容生成 | 三类中文内容、品类适配、属性规则、局部修复、批量与续跑 | 完成独立样本质量评分，报告相关度/通顺度与分品类结果 |
 | 多模态检索 | 文本/图片/ROI、区域解释、独立模型精排、历史评测回放 | 提高图片查询 P@10，在新的独立数据上检验当前业务目标 |
 | 主体与业务学习 | 检测/分割适配、双图匹配、主售/道具对照 | 改进结构保留和语义核验；对有退步的方法继续保留原策略 |
-| 服饰语义理解 | 默认 B1＋上装专用评分；C 连衣裙质量修复、U2 评分与 B1 边界带；两批已知回归、正式与补充双出口 | 优先下装候选覆盖、边界质量与跨种子复验；保留确认集隔离；13类、鞋包帽与属性问答后续推进 |
+| 服饰语义理解 | C 连衣裙质量适配、U2 评分、B1 下装边界修复、上装专用质量评分，支持正式与补充双出口 | 优先下装候选覆盖、边界质量与跨种子复验，保留确认集隔离，13 类、鞋包帽与属性问答后续推进 |
 | 性能与交付 | Mac MPS/CUDA 路径、单次真实推理记录、单元/集成验证 | 用明确的硬件、样本和冷热启动条件补充端到端时延与吞吐统计 |
 
 

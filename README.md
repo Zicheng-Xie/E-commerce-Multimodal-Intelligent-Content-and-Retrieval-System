@@ -44,7 +44,7 @@
 | :--- | :--- | :--- |
 | [`shz-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/shz-dev) | Mac / Ollama 本机文案工作台，支持商品事实整理、9B / 27B 模型分流、生成、规则校验和网页查看 | 本机工作台代码、示例输入和 Web 资源已同步，输出记录按运行目录保存 |
 | [`module2-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module2-dev) | 默认商品图库接入 **1,209 件**，保留 1,022 件回退入口，支持文搜、图搜、网页展示和人工审核保存 | 188 件候选中抽查 19 件，18 件合格、1 件证据不足，实际接入 187 件，尚无新图库正式 P@10 / R@10 达标结论 |
-| [`module3-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) | C 连衣裙质量适配 → U2 上下装评分 → B1 下装边界修复 → 上装专用质量评分 | 5,000 / 1,000 张已知回归中上装三项均提高，下装与连衣裙保留 B1 曲线，确认集和官方 test 继续按原协议隔离 |
+| [`module3-dev`](https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System/tree/module3-dev) | C 连衣裙质量适配 → U2 上下装评分 → B1 下装边界修复 → 上装专用质量评分，新增下装独立补检研究 | 开发集下装 AP / AP50 / AP75 提高 2.2164 / 2.8203 / 2.3293 个百分点，14/71 命中；5,000 图正式回归在 1,640 张处因存储阈值暂停，尚未替换默认主线 |
 
 三个分支的 README、源码、配置、测试和紧凑实验材料已分别同步。原始图片、完整模型权重和大规模逐样本缓存需要按各分支说明在本地准备。
 
@@ -437,6 +437,8 @@ flowchart TB
 </details>
 
 ## 模块 3：细粒度服饰语义理解
+
+最新开发实验已补充下装独立补检，开发集新增 71 条预测、14 条命中，precision 为 19.72%。5,000 图正式回归完成 1,640/5,000 后因 28 GB 存储余量阈值暂停，当前默认主线保持 B1＋上装专用质量评分。
 
 当前默认是 **B1＋上装专用质量评分**：先完整执行已采用的 C、U2 与 B1 父链，再只更新上装分数。下装、连衣裙及补充候选保留 B1 输出；旧入口与冻结配置可独立回退。最新入口为 `scripts/module3_predict.py`，读取 `configs/module3_selected_classwise.json`。
 

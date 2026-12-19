@@ -1,0 +1,91 @@
+{
+  "role": "paired_development_functional_comparison_not_quality_acceptance",
+  "baseline_products": 1022,
+  "trial_products": 1210,
+  "new_candidates": 188,
+  "queries": [
+    {
+      "query_id": "smoke_text_1",
+      "mode": "text",
+      "baseline_searched": 1022,
+      "trial_searched": 1210,
+      "top10_overlap": 9,
+      "new_candidate_top10": 1,
+      "baseline_seconds": 39.80103304202203,
+      "trial_seconds": 33.55802808300359,
+      "self_match_count": 0,
+      "formal_metrics": null
+    },
+    {
+      "query_id": "smoke_image_1",
+      "mode": "image",
+      "baseline_searched": 1022,
+      "trial_searched": 1209,
+      "top10_overlap": 8,
+      "new_candidate_top10": 2,
+      "baseline_seconds": 88.15283291699598,
+      "trial_seconds": 58.640661625016946,
+      "self_match_count": 0,
+      "formal_metrics": null
+    },
+    {
+      "query_id": "smoke_text_2",
+      "mode": "text",
+      "baseline_searched": 1022,
+      "trial_searched": 1210,
+      "top10_overlap": 10,
+      "new_candidate_top10": 0,
+      "baseline_seconds": 36.259961792005925,
+      "trial_seconds": 32.241953042015666,
+      "self_match_count": 0,
+      "formal_metrics": null
+    },
+    {
+      "query_id": "smoke_image_2",
+      "mode": "image",
+      "baseline_searched": 1022,
+      "trial_searched": 1209,
+      "top10_overlap": 9,
+      "new_candidate_top10": 0,
+      "baseline_seconds": 69.84530641700258,
+      "trial_seconds": 62.40963429099065,
+      "self_match_count": 0,
+      "formal_metrics": null
+    },
+    {
+      "query_id": "smoke_text_3",
+      "mode": "text",
+      "baseline_searched": 1022,
+      "trial_searched": 1210,
+      "top10_overlap": 6,
+      "new_candidate_top10": 4,
+      "baseline_seconds": 32.525614707992645,
+      "trial_seconds": 42.86370541600627,
+      "self_match_count": 0,
+      "formal_metrics": null
+    },
+    {
+      "query_id": "smoke_image_3",
+      "mode": "image",
+      "baseline_searched": 1022,
+      "trial_searched": 1209,
+      "top10_overlap": 7,
+      "new_candidate_top10": 2,
+      "baseline_seconds": 58.192391291988315,
+      "trial_seconds": 73.54270429100143,
+      "self_match_count": 0,
+      "formal_metrics": null
+    }
+  ],
+  "formal_metrics": null,
+  "active_platform_changed": false,
+  "manual_catalog_review": {
+    "population": 188,
+    "sample": 19,
+    "fraction": 0.10106382978723404
+  },
+  "inputs": {
+    "baseline_results_sha256": "7124e308af4e46591d4b785478d02bc0ec7dbeb2525e563ef0b005dfcf741d88",
+    "trial_results_sha256": "1f0c34a6941f94261aa01c38aa196ea9ea9f8e9c2b8e35bd1100af71afcf66bf"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "prior_review": {
+    "answers": 20,
+    "candidate_population": 200,
+    "sampling_fraction": 0.1,
+    "complete": true,
+    "new_manual_tasks_assigned": 0
+  },
+  "new_acquisition": {
+    "role": "development_only_catalog_acquisition",
+    "plan_sha256": "c9ffaec19695f38f007ecbba689479b7288c13a8b96a2a6d13be0bef8669e42d",
+    "accepted": 188,
+    "target": 200,
+    "per_type": {
+      "T恤": 6,
+      "单个书柜": 8,
+      "卫衣/绒衫": 6,
+      "双肩包": 6,
+      "吸管杯": 8,
+      "婴童枕头/枕芯": 8,
+      "平板电脑保护套/壳": 6,
+      "懒人沙发": 8,
+      "手机": 6,
+      "手机保护套/壳": 6,
+      "换鞋凳": 8,
+      "时装靴": 6,
+      "智能手表": 6,
+      "有线鼠标": 6,
+      "棉花被": 8,
+      "汉服": 6,
+      "牛仔裤": 6,
+      "硬盘盒": 6,
+      "移动电源": 6,
+      "羽绒服": 6,
+      "耳机/耳麦": 6,
+      "茶几": 8,
+      "蚕丝被": 8,
+      "装饰台灯": 8,
+      "西装": 6,
+      "跑步鞋": 6,
+      "车载充电器": 6,
+      "餐边柜": 8
+    },
+    "shortfalls": {
+      "笔记本电脑": 6,
+      "帆布鞋": 6
+    },
+    "attempted": 191,
+    "models_run": false,
+    "active_platform_changed": false,
+    "formal_metrics": null,
+    "catalog_sha256": "b6dd5529b45e5d17af74a39ee5b474ee8c1d8ed4715c2c2b32b9e9a7bd90e1af"
+  },
+  "source_scan": {
+    "scanned": 4418550,
+    "in_scope": 71787,
+    "excluded_identity_or_invalid": 616,
+    "excluded_family": 1770,
+    "invalid_url": 13
+  },
+  "checks": {
+    "input_snapshot_unchanged": true,
+    "all_candidate_image_hashes_and_decoding_valid": true,
+    "public_runtime_schema_validated": 188,
+    "real_resume_passed": true,
+    "targeted_checks": {
+      "black": {
+        "exit_code": 0,
+        "passed": true
+      },
+      "isort": {
+        "exit_code": 0,
+        "passed": true
+      },
+      "flake8": {
+        "exit_code": 0,
+        "passed": true
+      },
+      "mypy": {
+        "exit_code": 0,
+        "passed": true
+      },
+      "pylint": {
+        "exit_code": 0,
+        "passed": true
+      },
+      "pytest": {
+        "exit_code": 0,
+        "passed": true
+      }
+    },
+    "full_project_pytest": "1293 passed",
+    "full_project_quality_gate": "checks_failed",
+    "full_project_failed_checks": [
+      "black",
+      "isort",
+      "flake8",
+      "mypy",
+      "pylint",
+      "pdf_rules"
+    ]
+  },
+  "serving": {
+    "configured_products": 1022,
+    "index_not_changed": true,
+    "health_probe": "connection refused; no server started this turn"
+  },
+  "heldout_media_opened": false,
+  "models_run": false,
+  "metrics_improvement_claimed": false
+}

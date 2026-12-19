@@ -1,0 +1,38 @@
+{
+  "role": "catalog_quality_sample_not_retrieval_ground_truth",
+  "population": 188,
+  "sample": 19,
+  "fraction": 0.10106382978723404,
+  "seed": 20261213,
+  "sampling": "uniform_without_replacement_sorted_catalog",
+  "selection_uses_model_scores": false,
+  "candidate_catalog_sha256": "b6dd5529b45e5d17af74a39ee5b474ee8c1d8ed4715c2c2b32b9e9a7bd90e1af",
+  "task_csv_sha256": "46c98e7fb89a342286f974cf66a6cae2db0b71111d9beec783ffab574f3225b1",
+  "task_ids": [
+    "ecommerce_20261213_001",
+    "ecommerce_20261213_002",
+    "ecommerce_20261213_003",
+    "ecommerce_20261213_004",
+    "ecommerce_20261213_005",
+    "ecommerce_20261213_006",
+    "ecommerce_20261213_007",
+    "ecommerce_20261213_008",
+    "ecommerce_20261213_009",
+    "ecommerce_20261213_010",
+    "ecommerce_20261213_011",
+    "ecommerce_20261213_012",
+    "ecommerce_20261213_013",
+    "ecommerce_20261213_014",
+    "ecommerce_20261213_015",
+    "ecommerce_20261213_016",
+    "ecommerce_20261213_017",
+    "ecommerce_20261213_018",
+    "ecommerce_20261213_019"
+  ],
+  "answers_required": [
+    "human_decision",
+    "reason",
+    "reviewer",
+    "reviewed_at"
+  ]
+}

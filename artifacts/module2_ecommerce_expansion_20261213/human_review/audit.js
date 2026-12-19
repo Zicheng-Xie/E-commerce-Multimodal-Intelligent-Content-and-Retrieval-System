@@ -1,0 +1,25 @@
+'use strict';
+const tasks=JSON.parse(document.getElementById('tasks').textContent),key='ecommerce-audit-20261213-928c3e36ec35';
+let answers={}, reviewer='';
+const $=id=>document.getElementById(id);
+try{const old=JSON.parse(localStorage.getItem(key)||'{}');answers=old.answers||{};reviewer=old.reviewer||'';}catch(_){$('notice').textContent='暂存读取失败，请使用导入恢复已导出的 CSV。';}
+$('reviewer').value=reviewer;
+function valid(a){return a&&['1','0','uncertain'].includes(a.human_decision)&&a.reason?.trim()&&a.reviewer?.trim();}
+function save(){reviewer=$('reviewer').value.trim();try{localStorage.setItem(key,JSON.stringify({answers,reviewer}));}catch(_){$('notice').textContent='浏览器暂存不可用，请及时导出 CSV。';}const n=tasks.filter(t=>valid(answers[t.task_id])).length;$('status').textContent=`已完整填写 ${n}/${tasks.length} 件（含证据不足）；可随时导出已完成答案。`;}
+function render(){ $('cards').replaceChildren(); for(const [i,t] of tasks.entries()){
+ const section=document.createElement('section');section.id=t.task_id;
+ const label=document.createElement('small');label.textContent=`第 ${i+1}/${tasks.length} 件 · ${t.product_id}`;section.append(label);
+ const pair=document.createElement('div');pair.className='pair';const link=document.createElement('a');link.href=t.image;link.target='_blank';link.rel='noopener';const img=document.createElement('img');img.src=t.image;img.alt=t.title;link.append(img);pair.append(link);
+ const right=document.createElement('div'),title=document.createElement('h2');title.textContent=t.title;right.append(title);
+ const fields=document.createElement('fieldset'),legend=document.createElement('legend');legend.textContent='你的判断（必选）';fields.append(legend);
+ const reason=document.createElement('textarea');reason.placeholder='判断理由（必填，例如：图中为香薰套装，与标题一致）';reason.setAttribute('aria-label',`第${i+1}件判断理由`);reason.value=answers[t.task_id]?.reason||'';
+ function update(){const selected=fields.querySelector('input:checked');const name=$('reviewer').value.trim();const previous=answers[t.task_id];answers[t.task_id]={human_decision:selected?.value||'',reason:reason.value,reviewer:name||previous?.reviewer||'',reviewed_at:new Date().toISOString()};for(const l of fields.querySelectorAll('label'))l.classList.toggle('selected',l.querySelector('input').checked);save();}
+ for(const [value,text]of [['1','合格：标题与主图基本一致'],['0','不合格：明显不符或不可用'],['uncertain','证据不足：不能可靠判断']]){const l=document.createElement('label'),radio=document.createElement('input');radio.type='radio';radio.name=t.task_id;radio.value=value;radio.checked=answers[t.task_id]?.human_decision===value;l.classList.toggle('selected',radio.checked);radio.onchange=update;l.append(radio,document.createTextNode(' '+text));fields.append(l);}
+ reason.oninput=update;right.append(fields,reason);pair.append(right);section.append(pair);$('cards').append(section);
+ }save();}
+$('reviewer').onchange=()=>{const name=$('reviewer').value.trim();for(const a of Object.values(answers)){if(!a.reviewer)a.reviewer=name;}save();};
+const columns=['task_id','product_id','title','image_path','human_decision','reason','reviewer','reviewed_at'];
+function exportCsv(){save();const selected=tasks.filter(t=>valid(answers[t.task_id]));if(!selected.length){$('notice').textContent='请先填写审核者，并完成至少一件的判断和理由。';return;}$('notice').textContent='';const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';const content='\uFEFF'+[columns,...selected.map(t=>columns.map(k=>({...t,...answers[t.task_id]})[k]))].map(row=>row.map(quote).join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([content],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='ecommerce_expansion_20261213_human_answers.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('notice').textContent=`已导出 ${selected.length}/${tasks.length} 件答案；请保存到本目录 answers 文件夹。`;}
+function parseCsv(text){const rows=[];let row=[],cell='',quoted=false;for(let i=0;i<text.length;i++){const ch=text[i];if(ch==='"'){if(quoted&&text[i+1]==='"'){cell+='"';i++;}else quoted=!quoted;}else if(ch===','&&!quoted){row.push(cell);cell='';}else if((ch==='\n'||ch==='\r')&&!quoted){if(ch==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(Boolean))rows.push(row);row=[];cell='';}else cell+=ch;}if(quoted)throw Error('CSV 引号不完整');if(cell||row.length){row.push(cell);rows.push(row);}return rows;}
+$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;const rows=parseCsv((await file.text()).replace(/^\uFEFF/,'')),header=rows.shift();if(!columns.every(k=>header.includes(k)))throw Error('请导入本页面导出的答案 CSV');const pending={},seen=new Set();for(const row of rows){const a=Object.fromEntries(header.map((k,i)=>[k,row[i]||''])),t=tasks.find(t=>t.task_id===a.task_id);if(!t||seen.has(a.task_id)||['product_id','title','image_path'].some(k=>t[k]!==a[k])||!valid(a))throw Error('存在任务身份不符、重复或未完整填写的答案');seen.add(a.task_id);pending[a.task_id]=a;}answers={...answers,...pending};render();$('notice').textContent=`已恢复 ${seen.size} 件答案。`;}catch(err){$('notice').textContent='导入失败：'+err.message;}};
+$('export').onclick=$('exportBottom').onclick=exportCsv;render();

@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-16",
+  "branch": "module2-dev",
+  "base_commit": "fc323f4821a59b160978ca0052f5704b84c175aa",
+  "files": [
+    {
+      "path": "scripts/module2_expansion_relevance.py",
+      "bytes": 1177,
+      "sha256": "dfb8bf3f628cd12b518f5064c9633a64d74fe1868574bee3c1e78761d9f3ce37"
+    },
+    {
+      "path": "scripts/module2_catalog_trial.py",
+      "bytes": 1996,
+      "sha256": "e86a2d275e732ca56b88a5162984aecca172ed7c3594f568a8fe2f0b34fe7196"
+    },
+    {
+      "path": "scripts/acquire_ecommerce_catalog.py",
+      "bytes": 910,
+      "sha256": "48a7b8133d1830f4bf9b28787f3bfa58c1122577ae15e2e4c167a7901ca175dc"
+    },
+    {
+      "path": "scripts/configure_relevance_export.py",
+      "bytes": 3486,
+      "sha256": "824a670bd9157a73e477338ad876003b3e19854a8b8d28e2b964ef8b8dfa6223"
+    },
+    {
+      "path": "scripts/serve_relevance_export.py",
+      "bytes": 2301,
+      "sha256": "676f456b655e6aed5231272ce94c14351ef305c61073231aaf3375ec3ff2629e"
+    },
+    {
+      "path": "src/multimodal_ecommerce/expansion_relevance.py",
+      "bytes": 16197,
+      "sha256": "b97c56356dbed146d1ab4fa4c1bba0856cb2468e89d3ba062ab8f1bb48862a79"
+    },
+    {
+      "path": "src/multimodal_ecommerce/catalog_publication.py",
+      "bytes": 9216,
+      "sha256": "49af3afc320c47de6a20962314d0738c46d775328bc5cbc43457ce730920e62c"
+    },
+    {
+      "path": "src/multimodal_ecommerce/catalog_trial.py",
+      "bytes": 10486,
+      "sha256": "5d2e9aa1df6bae0419dc8f19ec1296f0d58186741da17e0d560e09276a1985a4"
+    },
+    {
+      "path": "src/multimodal_ecommerce/catalog_acquisition.py",
+      "bytes": 19262,
+      "sha256": "507482e1fefa13c6cd06330c7742261db2fd1357108bc98c1927dc9c864405f2"
+    },
+    {
+      "path": "src/multimodal_ecommerce/review_save_server.py",
+      "bytes": 12331,
+      "sha256": "84ce51a56f06bee56a40a84628145bd7293862b8dee2de91b4c64f5d212adb32"
+    },
+    {
+      "path": "src/multimodal_ecommerce/web_assets/review_export_save.js",
+      "bytes": 2522,
+      "sha256": "88064c118a4fb90655a2c7e33a1364629bd3577de04dfe9b9b485c64f2df33df"
+    },
+    {
+      "path": "docs/module2_expansion_relevance_20261213.md",
+      "bytes": 5239,
+      "sha256": "0ed872e4c0e9c690af11450abd20865bac97f34758353bfdf14a70068bd6c938"
+    },
+    {
+      "path": "docs/relevance_review_auto_save.md",
+      "bytes": 2096,
+      "sha256": "0abec091fb72e1239b375430a748bf80bae1c52d3e0dad4c0013f8b27d69ebcd"
+    },
+    {
+      "path": "docs/module2_ecommerce_expansion_20261213.md",
+      "bytes": 4109,
+      "sha256": "8ce54dc35eb321e01fccce8b412c1d657c255fb2fea1e02b653c0851a3b2dc68"
+    },
+    {
+      "path": "docs/module2_ecommerce_index_validation_20261213.md",
+      "bytes": 4814,
+      "sha256": "82e37e6acce7fd71c9a1bc7d851bde701ec166364b26b2c923eb308495274721"
+    },
+    {
+      "path": "docs/module2_catalog_publication_20261213.md",
+      "bytes": 4013,
+      "sha256": "ac5dd528d1ee4f11e74f48fa041faa4d8c6158b14244eae519f98e1880dc6d5b"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/human_review/index.html",
+      "bytes": 2196011,
+      "sha256": "8ca670efbcd84b76c4ee9726b89fa28ebd52a8834086813d27a9bd5efdbcf04c"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/human_review/audit.js",
+      "bytes": 5583,
+      "sha256": "aa508cdad6933c28ac2facec9bd7589bcec2dd70bec3b918d81d3072bc640164"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/human_review/tasks.csv",
+      "bytes": 4141,
+      "sha256": "46c98e7fb89a342286f974cf66a6cae2db0b71111d9beec783ffab574f3225b1"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/human_review/sampling_manifest.json",
+      "bytes": 1134,
+      "sha256": "18a6aeacc3a1db829047628140e43b09f7910e8c2981291bc5965c991f66d738"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/human_review/answers/ecommerce_expansion_20261213_human_answers.csv",
+      "bytes": 6000,
+      "sha256": "20eb8451e5d24de9c213eed48734511f3b5f560c898e1d3de5045016a0bf3fff"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/retrieval_comparison.json",
+      "bytes": 2587,
+      "sha256": "435e103bdd9772ae2d16ffbfb52f937e4ef4033ce1c9db1f6901834d1e430a8f"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/full_quality_summary.json",
+      "bytes": 91183,
+      "sha256": "6b55f8cf7c49ba3d339d18e04ef51cc6db869bfc66a331bcbe3d518a4fab3730"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/verification.json",
+      "bytes": 2671,
+      "sha256": "78536fc0aea041ee2dca835aaf2f8affdc1b5d2a9997fdebbd873c880e667fa7"
+    },
+    {
+      "path": "artifacts/module2_ecommerce_expansion_20261213/检索对照.html",
+      "bytes": 43527,
+      "sha256": "dfdcc3bd66218b6d21b801ae3f81eac21c4ce3438bb9b2223476abc205623ca8"
+    },
+    {
+      "path": "artifacts/module2_review_auto_save/verification.json",
+      "bytes": 581,
+      "sha256": "678be262243a24c41337ae8769e5fc75d82ed34e4f80b59189eab65473b54c84"
+    },
+    {
+      "path": "artifacts/module2_review_auto_save/full_pytest.log",
+      "bytes": 1622,
+      "sha256": "9fc8cfe0c0408a6213a1f44947573c9c1227d51f48b4de690690979bbb240c21"
+    },
+    {
+      "path": "README.md",
+      "bytes": 21643,
+      "sha256": "aa27ed1a755e3c8004aa09fa669ae3295cd2e4f90989438f80d1954ec4f86a52"
+    }
+  ],
+  "excluded": [
+    "data/module2_ecommerce_expansion_20261213/",
+    "trial_showcase/cache/",
+    "trial_showcase/uploads/",
+    "trial_showcase/public_index/vectors.npz"
+  ],
+  "scope": "Module-two code, docs, compact CSV/JSON/HTML review materials and verification receipts. Raw catalogue images, full vectors and per-item caches remain local."
+}

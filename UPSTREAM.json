@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/Zicheng-Xie/E-commerce-Multimodal-Intelligent-Content-and-Retrieval-System",
+  "branch": "shz-dev",
+  "commit": "61d0c16a29ff5f34ccdc480be2da50d463c95932",
+  "download_started_date": "2026-11-18",
+  "adapted_date": "2026-11-19",
+  "local_directory": "Module One",
+  "backend": "ollama",
+  "original_rule_file": "scripts/test_copywriting_batch.py",
+  "mac_adapter": "scripts/local_copywriting.py",
+  "web_directory": "web",
+  "remote_changes_pushed": false,
+  "original_rule_sha256": "05366f3325f3a7b1a0c702ead0068450e51346907c38e0f1a389b3ec12e28d65",
+  "models": {
+    "daily": "qwen3.5:9b-q8_0",
+    "complex": "qwen3.5:27b-q4_K_M"
+  },
+  "routing_version": "daily9b_complex27b_v1"
+}

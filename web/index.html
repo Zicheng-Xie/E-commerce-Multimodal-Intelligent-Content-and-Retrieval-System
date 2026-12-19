@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>商品文案工作台 · 模块一</title>
+  <link rel="stylesheet" href="/showcase.css">
+  <link rel="stylesheet" href="/module-one/style.css">
+  <script src="/module-one/app.js" defer></script>
+  <script src="/module-one/review.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="商品检索首页"><span class="brand-mark">M</span><span>商品检索<small>MULTIMODAL COMMERCE</small></span></a>
+    <div class="nav-label">工作空间</div>
+    <a class="nav-item" href="/"><span>⌕</span> 多模态检索</a>
+    <a class="nav-item" href="/#catalog"><span>▦</span> 商品图库 <em id="navCount">—</em></a>
+    <a class="nav-item active" href="/module-one" aria-current="page"><span>✎</span> 商品文案</a>
+    <div class="side-note"><span class="live-dot"></span>本地模型服务<small>图片与文字，连接同一商品图库。</small></div>
+    <div class="side-footer">阿里电商 · 模块一 + 模块二<br><span>本地开发演示</span></div>
+  </aside>
+  <div class="workspace">
+  <header class="topbar"><span>工作空间 <i>/</i> <strong>商品文案</strong></span><span class="local-badge"><span class="live-dot"></span> 本地运行</span></header>
+  <main>
+    <nav class="view-tabs" aria-label="商品文案功能"><button id="generatorTab" class="selected" aria-pressed="true">生成文案</button><button id="evaluationTab" aria-pressed="false">质量评测</button></nav>
+    <section id="generatorView">
+    <div class="page-heading"><div><div class="eyebrow">MODULE 01 · PRODUCT COPYWRITING</div><h1>让商品事实，变成好文案<span>。</span></h1><p>整理真实属性，一次生成标题、详情与核心卖点。</p></div><span class="step-label">商品信息 <b>→</b> 事实检查 <b>→</b> 文案草稿</span></div>
+    <div class="workbench">
+      <section class="panel input-panel" aria-labelledby="inputHeading">
+        <div class="panel-heading"><h2 id="inputHeading"><span>01</span> 商品与表达</h2><button class="text-button" id="clearForm" type="button">清空</button></div>
+        <div id="linkedProduct" class="linked-product" hidden><img id="productImage" alt="带入的商品原图"><div><small>来自模块二商品图库</small><b id="productTitle"></b><p>已带入标题；请补充已确认的商品属性。图片仅作参考。</p></div></div>
+        <form id="copyForm">
+          <label for="title">原始商品标题 <span>必填</span></label><textarea id="title" rows="2" maxlength="512" required placeholder="例如：示例品牌黑色无线蓝牙耳机"></textarea>
+          <label for="label">商品类型</label><input id="label" list="productTypes" maxlength="80" placeholder="选择或输入具体类型，如蓝牙耳机、休闲裤"><datalist id="productTypes"></datalist>
+          <label for="attributes">已确认的商品属性 <span>每行一项</span></label><textarea id="attributes" rows="7" maxlength="6000" placeholder="品牌：示例品牌&#10;型号：A1&#10;连接方式：蓝牙&#10;颜色：黑色"></textarea><p class="field-note">也支持官方 pv 格式。未知属性留空；多规格与矛盾属性会单独检查。</p>
+          <div class="form-row"><div><label for="style">表达风格</label><select id="style"><option value="">按品类自动适配</option>专业简洁</option>自然生活</option>简约穿搭</option>清晰客观</option></select></div><div><label for="length">文案长度</label><select id="length"><option value="short">简短</option><option value="medium" selected>标准</option><option value="long">详细</option></select></div></div>
+          <p class="field-note">日常文案使用 9B；复杂属性、详细文案和疑难修复自动使用 27B。</p>
+          <div class="examples"><small>使用示例</small><button type="button" data-example="tech">蓝牙耳机</button><button type="button" data-example="fashion">休闲长裤</button><button type="button" data-example="home">收纳盒</button></div>
+          <div class="actions"><button type="button" class="secondary" id="checkFacts">先检查事实</button><button type="submit" class="primary" id="generate">生成商品文案 <span>↗</span></button></div>
+        </form>
+        <div class="error" id="error" role="alert" hidden></div>
+        <section id="factPanel" class="fact-panel" hidden><h3 id="factHeading">本次使用的事实</h3><dl id="facts"></dl><div id="inputIssues"></div><details id="sourceAudit" hidden><summary>查看每项输入的处理情况与来源</summary><dl id="sourceAttributes"></dl></details><p class="field-note" id="factNote"></p></section>
+      </section>
+      <section class="panel output-panel" aria-labelledby="outputHeading">
+        <div class="panel-heading"><h2 id="outputHeading"><span>02</span> 文案草稿</h2><span class="output-badge" id="outputBadge">等待生成</span></div>
+        <div id="empty" class="empty"><div class="paper-icon">✎</div><h3>每一段表达，都从真实信息开始</h3><p>填写商品信息，或从左侧示例开始。<br>生成后可复制文案、查看规则检查和导出记录。</p><div class="empty-types"><span>商品标题</span><span>详情文案</span><span>核心卖点</span></div></div>
+        <div class="progress" id="progress" role="status" aria-live="polite" hidden><span class="spinner"></span><div><b id="progressText">正在排队…</b><small id="elapsed">0 秒</small></div></div>
+        <div id="output" hidden>
+          <div class="copy-section"><div class="section-label">商品标题 <button type="button" data-copy="title">复制</button></div><h3 id="outTitle"></h3></div>
+          <div class="copy-section"><div class="section-label">详情文案 <button type="button" data-copy="description">复制</button></div><p id="outDescription"></p></div>
+          <div class="copy-section"><div class="section-label">核心卖点 <button type="button" data-copy="selling_points">复制</button></div><ol id="outPoints"></ol></div>
+          <div id="validation" class="validation"><b id="validationTitle"></b><p id="validationNote"></p><ul id="validationIssues"></ul></div>
+          <details id="coveragePanel" hidden><summary>查看已知属性的文案覆盖情况</summary><dl id="attributeCoverage"></dl></details>
+          <details id="tags" hidden><summary>服饰结构化标签</summary><dl id="fashionTags"></dl></details>
+          <div class="export-actions"><button class="primary" id="copyAll" type="button">复制全部文案</button><button class="secondary" id="exportJson" type="button">导出 JSON ↓</button><span id="resultTiming"></span></div>
+          <p class="field-note">规则检查不能代替人工核对，发布前请确认商品事实。</p>
+        </div>
+      </section>
+    </div>
+    </section>
+    <section id="evaluationView" hidden aria-labelledby="evalHeading">
+      <div class="page-heading"><div><div class="eyebrow">COPYWRITING QUALITY REVIEW</div><h1 id="evalHeading">对照来源，逐项评审<span>。</span></h1><p>开发批次 · 人工确认评分 · 未评分不计为通过。合成诊断与真实商品分别统计。</p></div><button class="secondary" id="refreshEvaluations">刷新批次</button></div>
+      <section class="panel">
+        <div class="form-row"><div><label for="evalBatch">评测批次</label><select id="evalBatch"></select></div><div><label for="evalRun">运行版本</label><select id="evalRun"></select></div></div>
+        <div class="eval-toolbar"><button class="secondary" id="freezeEvaluation">建立当前代码的新运行</button><button class="primary" id="startEvaluation">继续未开始的条目</button><button class="secondary" id="exportEvaluation">导出报告 ↓</button></div>
+        <p id="evalStatus" role="status" class="field-note"></p><div id="evalError" class="error" role="alert" hidden></div><div id="evalSummary" class="eval-summary"></div>
+      </section>
+      <div class="evaluation-layout">
+        <section class="panel eval-cases"><h2>固定样本清单</h2><p class="field-note">失败和拦截条目保留，不自动重试。</p><div id="evalCases"></div></section>
+        <section class="panel" id="reviewPanel" hidden>
+          <div class="panel-heading"><h2 id="reviewHeading">逐项评审</h2><span id="reviewStatus" class="output-badge"></span></div>
+          <h3>商品来源</h3><p id="reviewTitle"></p><pre id="reviewAttributes"></pre><p id="reviewInputNote" class="field-note"></p>
+          <h3 id="reviewCopyHeading">实际文案</h3><div id="reviewOutput"></div><p id="reviewNoOutput" class="field-note"></p>
+          <details><summary>查看公共属性、可选规格与未采用字段</summary><pre id="reviewFacts"></pre></details>
+          <form id="humanReviewForm">
+            <label for="reviewer">评审人</label><input id="reviewer" maxlength="100" placeholder="填写你的姓名或稳定代号；请勿冒用他人">
+            <div id="qualityFields"><label for="relevanceScore">相关度是否通过</label><select id="relevanceScore"><option value="">未判断 / 无法判断</option><option value="true">通过</option><option value="false">不通过</option></select>
+            <label for="fluencyScore">通顺度是否通过</label><select id="fluencyScore"><option value="">未判断 / 无法判断</option><option value="true">通过</option><option value="false">不通过</option></select>
+            <label for="factualScore">是否存在事实错误</label><select id="factualScore"><option value="">未判断 / 无法判断</option><option value="false">未发现</option><option value="true">存在</option></select>
+            <div id="fashionScores" hidden><div class="form-row"><div><label for="tagsCorrect">服饰标签正确项数</label><input id="tagsCorrect" type="number" min="0" step="1"></div><div><label for="tagsTotal">服饰标签总项数</label><input id="tagsTotal" type="number" min="1" step="1"></div></div><label for="sellingScore">卖点评分（0–100）</label><input id="sellingScore" type="number" min="0" max="100"></div></div>
+            <label for="reviewNote">判断依据与备注</label><textarea id="reviewNote" maxlength="4000" rows="3" placeholder="不通过、无法判断或无输出时，说明原文、来源依据及原因"></textarea>
+            <p class="field-note">相关度：类型及关键属性符合来源，无无依据承诺。通顺度：自然、完整、可读。评分以整件商品的完整输出为单位；未判断保留空值。</p>
+            <div class="eval-toolbar"><button class="secondary" id="saveReviewDraft" type="button">保存草稿</button><button class="primary" type="submit">提交人工评分</button></div>
+          </form>
+          <details id="reviewDiagnostics" hidden><summary>评分已提交：查看模型与规则诊断</summary><pre id="reviewDiagnosticsText"></pre></details>
+        </section>
+      </div>
+    </section>
+    <footer><span><i></i>模块一 · 本地千问生成 · 属性解析与事实约束</span><span>与图搜 / 文搜共用工作空间</span></footer>
+    <div id="toast" class="toast" role="status" hidden></div>
+  </main>
+  </div>
+</body>
+</html>

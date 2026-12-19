@@ -12,6 +12,59 @@
 
 ---
 
+**公共文案更新：** 真实商品主体与属性处理、同一30件的新运行见 [本机公共事实策略](../docs/module1_common_facts.md)。
+
+**本机评测更新（2026-11-19）：** 商品文案页新增质量评测入口，固定批次和评分历史保存在主项目 `artifacts/module1_evaluations/`。[使用与验证](../docs/module1_evaluation.md)。
+
+# E-commerce Multimodal Intelligent Content and Retrieval System
+
+## Mac 本地适配与模块二接入（2026-11-19）
+
+**本轮属性优化：** 新增明确字段映射、未识别字段提示、型号／尺码歧义检查、
+逐项属性覆盖与来源／版本记录。网页可展开查看输入处理情况和文案覆盖。
+新记录自动附带空白人工评分模板；工程汇总入口为上级目录 `scripts/evaluate_module_one.py`。
+使用方法及实际限制见上级 `docs/module1_grounding.md`。
+
+此目录下载自 `shz-dev`，原始提交为 `61d0c16a29ff5f34ccdc480be2da50d463c95932`。
+原 CUDA 批处理脚本保留；新增 `scripts/local_copywriting.py`，复用原属性解析、
+事实检查、品类规则、服饰标签与修复函数，通过本机 Ollama 生成。
+不需要下载第二份权重，也不需要安装 CUDA、BitsAndBytes 或升级现有 Transformers。
+
+双击上级目录的 `启动商品检索平台.command`，在侧栏点击“商品文案”，
+会打开独立窗口。也可在任意商品详情中点击“为这件商品生成文案”，
+带入原始标题、商品编号与参考图。已确认的商品属性需自行补充；图片不参与本次文案推理。
+
+- 检索首页：<http://127.0.0.1:8766/>
+- 文案工作台：<http://127.0.0.1:8766/module-one>
+- 本机生成接口：Ollama `http://127.0.0.1:11434/api/chat`
+- 日常生成：`qwen3.5:9b-q8_0`
+- 复杂属性、详细文案及修复：`qwen3.5:27b-q4_K_M`
+- 模块一本机入口仅允许上述两个模型，缺失时明确报错。
+- 输出记录：`outputs/local/<运行编号>/record.json`，保留每次生成、修复与规则结果。
+
+命令行在上级 `Multimodal_E-commerce` 目录运行：
+
+```bash
+.venv-mac/bin/python "Module One/scripts/local_copywriting.py"
+.venv-mac/bin/python "Module One/scripts/local_copywriting.py" --input "Module One/examples/local_product.json" --check
+.venv-mac/bin/python "Module One/scripts/local_copywriting.py" --input "Module One/examples/local_product.json"
+```
+
+第一条只检查模型是否安装，第二条只检查输入，第三条实际生成。
+网页支持普通“属性名：属性值”逐行输入及原始 pv 格式，生成标题、详情和卖点，
+并提供复制、JSON 导出、事实预览和待核对项。发现冲突时停止生成。
+图搜、文搜与文案请求共用串行队列，生成前释放检索模型，生成后卸载 Ollama 模型。
+规则通过不代表完成独立质量验收，发布前仍需核对商品事实。
+
+模型会自动分流：普通简短／标准文案使用 9B；选择“详细”、源属性达到 8 项、
+属性文本达到 800 字、多规格组合达到 4 种或含至少 3 类关键规格时，使用 27B。
+首次输出未通过规则检查时，由 27B 做一次修复；输入本身存在冲突时仍先停止生成。
+输出记录保存初始分流原因及每次实际使用的模型、摘要；网页显示实际使用的 9B／27B。
+
+下面保留原分支说明，其 Windows/CUDA 环境不作为当前 Mac 的启动要求。
+
+---
+
 
 输入品牌、规格、材质等商品属性，生成**标题、详情文案与核心卖点**。面向 3C 数码、服饰穿搭和家居日用，用品类规则约束模型，再检查事实与属性覆盖；发现问题时进行有限局部修复，并保留每次尝试。
 

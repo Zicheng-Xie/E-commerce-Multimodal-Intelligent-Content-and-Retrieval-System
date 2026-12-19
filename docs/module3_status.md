@@ -1,6 +1,8 @@
-> GitHub 同步：2026-12-15。当前默认为 B1＋上装专用评分；模块三工程同步到 `module3-dev`，`main` 更新项目说明。历史“本地 / 未上传”描述对应阶段当时状态；原协议与证据哈希保留。
-
 <!-- lower-boundary-adopted -->
+
+<!-- module3-lower-prompt-study -->
+**下装独立补检已通过原500图开发筛选。** 下装 AP／AP50／AP75 提高2.2164／2.8203／2.3293个百分点，找回14件原未覆盖目标，上装与连衣裙完整曲线一致。冻结后进入原5,000／1,000图回归。[开发结果和恢复方式](module3_lower_prompt_study.md)
+<!-- /module3-lower-prompt-study -->
 
 <!-- module3-classwise-adoption -->
 **模块三当前本地默认采用上装专用评分。** 原5,000图上装 AP／AP50／AP75 为60.1466%／82.1678%／66.7449%，原1,000图为62.6373%／82.6464%／70.3718%，两批三项均提高。下装、连衣裙保留 B1 的完整输出。下装候选未通过复验或边界条件。默认入口为 `scripts/module3_predict.py`，B1 入口 `scripts/module3_infer.py` 可独立回退。[全部结果与运行方式](module3_upper_lower_classwise_results.md)

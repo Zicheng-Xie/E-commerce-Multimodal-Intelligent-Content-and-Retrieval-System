@@ -1,0 +1,616 @@
+{
+  "groups": {
+    "box_covered_no_mask": {
+      "images": 15,
+      "delta": {
+        "iou": -0.007211777608512604,
+        "dice": -0.007062087522184413,
+        "boundary_f1": -0.038428855311205504
+      },
+      "crossings_50": 0
+    },
+    "ordinary": {
+      "images": 16,
+      "delta": {
+        "iou": -0.005936217469152176,
+        "dice": -0.0035440537324408355,
+        "boundary_f1": 0.01286985681327742
+      },
+      "crossings_50": 0
+    }
+  },
+  "rows": [
+    {
+      "image_id": "validation/010502",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.524568412798652,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.4841903545193229,
+        "dice": 0.6524639552399397,
+        "boundary_f1": 0.6081705776028921
+      },
+      "cropped": {
+        "iou": 0.46995135728856113,
+        "dice": 0.6394107600341589,
+        "boundary_f1": 0.5413695418579662
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/028956",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.7606145252497716,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.47776218167234813,
+        "dice": 0.6466022579244464,
+        "boundary_f1": 0.5675738889280769
+      },
+      "cropped": {
+        "iou": 0.4762039660056657,
+        "dice": 0.6451736710804069,
+        "boundary_f1": 0.56475999829635
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/018937",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.6271633361712836,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.3418664184314638,
+        "dice": 0.5095386749913285,
+        "boundary_f1": 0.5721881171100331
+      },
+      "cropped": {
+        "iou": 0.34122046205644596,
+        "dice": 0.5088208414793564,
+        "boundary_f1": 0.575893470074711
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/027171",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.6554759867657302,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.3665165685255744,
+        "dice": 0.5364246244317894,
+        "boundary_f1": 0.40291970802919713
+      },
+      "cropped": {
+        "iou": 0.36917680845554485,
+        "dice": 0.5392682759094973,
+        "boundary_f1": 0.3040746405381738
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/030004",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.5333107622244582,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.3298605824651456,
+        "dice": 0.49608295307721245,
+        "boundary_f1": 0.5312679651026893
+      },
+      "cropped": {
+        "iou": 0.3392053973013493,
+        "dice": 0.5065771060733277,
+        "boundary_f1": 0.5872880879544924
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/012751",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.6612145342814437,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.4508239985924579,
+        "dice": 0.6214730374322904,
+        "boundary_f1": 0.6013316343836586
+      },
+      "cropped": {
+        "iou": 0.4492635342582877,
+        "dice": 0.6199887372288221,
+        "boundary_f1": 0.4165540872588375
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/027555",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.5961578517191676,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.3445603658369616,
+        "dice": 0.5125249480672885,
+        "boundary_f1": 0.5720834704460608
+      },
+      "cropped": {
+        "iou": 0.34484885027544054,
+        "dice": 0.5128440273489642,
+        "boundary_f1": 0.563323201621074
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/011170",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.7649716648782081,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.43716629381058913,
+        "dice": 0.6083725950063303,
+        "boundary_f1": 0.4802351554198317
+      },
+      "cropped": {
+        "iou": 0.4515743562167652,
+        "dice": 0.6221856349043012,
+        "boundary_f1": 0.49109000988485824
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/013730",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.6400536973034233,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.4297605284888522,
+        "dice": 0.6011643487501733,
+        "boundary_f1": 0.49909830842660835
+      },
+      "cropped": {
+        "iou": 0.4125360520490979,
+        "dice": 0.5841069351124196,
+        "boundary_f1": 0.5161328993664324
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/011748",
+      "index": 2,
+      "target": 0,
+      "box_iou": 0.5627726001227401,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.41156691324815065,
+        "dice": 0.5831348261076704,
+        "boundary_f1": 0.3035208740380398
+      },
+      "cropped": {
+        "iou": 0.39570736536897566,
+        "dice": 0.5670348601540333,
+        "boundary_f1": 0.20330823355141342
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/026437",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.8873389905982235,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.43155477220530897,
+        "dice": 0.6029175838525538,
+        "boundary_f1": 0.303536888982828
+      },
+      "cropped": {
+        "iou": 0.37845522898154477,
+        "dice": 0.549100501814864,
+        "boundary_f1": 0.24308707080573558
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/019659",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.6908886035808045,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.4954698597705336,
+        "dice": 0.662627677225884,
+        "boundary_f1": 0.5863986923085363
+      },
+      "cropped": {
+        "iou": 0.4702480283460967,
+        "dice": 0.639685303812426,
+        "boundary_f1": 0.4673976232644287
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/019658",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.6164080573298193,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.362495927012056,
+        "dice": 0.5321057036948463,
+        "boundary_f1": 0.34702465388669196
+      },
+      "cropped": {
+        "iou": 0.3701915207071534,
+        "dice": 0.5403500388268324,
+        "boundary_f1": 0.35426854604148683
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/015478",
+      "index": 2,
+      "target": 0,
+      "box_iou": 0.6279720123301303,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.44631204633770805,
+        "dice": 0.6171725492681072,
+        "boundary_f1": 0.0906595340325192
+      },
+      "cropped": {
+        "iou": 0.4576136699143785,
+        "dice": 0.627894317074097,
+        "boundary_f1": 0.08553580009610766
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/029310",
+      "index": 1,
+      "target": 1,
+      "box_iou": 0.5299006931237936,
+      "group": "box_covered_no_mask",
+      "baseline": {
+        "iou": 0.3903598732052955,
+        "dice": 0.5615235029839737,
+        "boundary_f1": 0.2685956360405234
+      },
+      "cropped": {
+        "iou": 0.3658934227687721,
+        "dice": 0.5357569143675612,
+        "boundary_f1": 0.24408906445803627
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/023816",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.9268608867986535,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9449068809820828,
+        "dice": 0.9716731327568249,
+        "boundary_f1": 0.8443902194441194
+      },
+      "cropped": {
+        "iou": 0.9318459877653832,
+        "dice": 0.96472078381701,
+        "boundary_f1": 0.8142803403725418
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/017323",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.7932694946317475,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9008870756447206,
+        "dice": 0.9478596463592328,
+        "boundary_f1": 0.885263769629473
+      },
+      "cropped": {
+        "iou": 0.8898568290281039,
+        "dice": 0.9417187750521084,
+        "boundary_f1": 0.8713345550992779
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/018966",
+      "index": 2,
+      "target": 0,
+      "box_iou": 0.9277707003021263,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.906864568320238,
+        "dice": 0.9511578151762475,
+        "boundary_f1": 0.6670632604498721
+      },
+      "cropped": {
+        "iou": 0.8858285674186871,
+        "dice": 0.9394582123986008,
+        "boundary_f1": 0.7370416078984484
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/017801",
+      "index": 1,
+      "target": 1,
+      "box_iou": 0.964142711244624,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.8358376124340904,
+        "dice": 0.910579025914906,
+        "boundary_f1": 0.6482452993925369
+      },
+      "cropped": {
+        "iou": 0.8376430543736867,
+        "dice": 0.9116493569086253,
+        "boundary_f1": 0.7092916283348666
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/000629",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.8463758639527958,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.8647600854028542,
+        "dice": 0.9274759709542318,
+        "boundary_f1": 0.8098870699256314
+      },
+      "cropped": {
+        "iou": 0.8469433288710397,
+        "dice": 0.9171297414834502,
+        "boundary_f1": 0.7599517490952956
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/014496",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.9851320036812174,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.8563538969625033,
+        "dice": 0.9226192250989746,
+        "boundary_f1": 0.5119010651497381
+      },
+      "cropped": {
+        "iou": 0.8399316923946362,
+        "dice": 0.9130031249165353,
+        "boundary_f1": 0.5451924259236216
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/017307",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.9033937986707704,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.7802561472019062,
+        "dice": 0.8765661597947726,
+        "boundary_f1": 0.49762691094219413
+      },
+      "cropped": {
+        "iou": 0.7678419178494408,
+        "dice": 0.8686771255922154,
+        "boundary_f1": 0.47192015492328315
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/021054",
+      "index": 2,
+      "target": 1,
+      "box_iou": 0.8923057527210241,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9476217407864819,
+        "dice": 0.9731065544624867,
+        "boundary_f1": 0.6686377106825764
+      },
+      "cropped": {
+        "iou": 0.9526467578379384,
+        "dice": 0.975749201962933,
+        "boundary_f1": 0.7099394568413769
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/010224",
+      "index": 0,
+      "target": 0,
+      "box_iou": 0.991447109797489,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9455634100847976,
+        "dice": 0.9720201409869084,
+        "boundary_f1": 0.691350710900474
+      },
+      "cropped": {
+        "iou": 0.9521433821804476,
+        "dice": 0.9754850907692554,
+        "boundary_f1": 0.7569840352703392
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/016910",
+      "index": 3,
+      "target": 1,
+      "box_iou": 0.9317153410665896,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.842637157899194,
+        "dice": 0.9145991160407203,
+        "boundary_f1": 0.7240653249700972
+      },
+      "cropped": {
+        "iou": 0.8377478753541077,
+        "dice": 0.9117114339666269,
+        "boundary_f1": 0.7634073766521348
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/021043",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.9398972443024077,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9850370718287651,
+        "dice": 0.9924621416982152,
+        "boundary_f1": 0.9984756097560976
+      },
+      "cropped": {
+        "iou": 0.9846247218288489,
+        "dice": 0.9922528032619775,
+        "boundary_f1": 1.0
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/020654",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.9397215219015013,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9130339358061015,
+        "dice": 0.9545402396862064,
+        "boundary_f1": 0.6570689571031184
+      },
+      "cropped": {
+        "iou": 0.9139196410120155,
+        "dice": 0.9550240474346833,
+        "boundary_f1": 0.6828710741431235
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/001760",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.9498961181025833,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.9704292527821939,
+        "dice": 0.9849927384218169,
+        "boundary_f1": 0.9725864123957092
+      },
+      "cropped": {
+        "iou": 0.9724967769660507,
+        "dice": 0.9860566448801744,
+        "boundary_f1": 0.9738095238095238
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/022883",
+      "index": 0,
+      "target": 1,
+      "box_iou": 0.9700467787006476,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.903409705935414,
+        "dice": 0.9492540708585294,
+        "boundary_f1": 0.706933793623834
+      },
+      "cropped": {
+        "iou": 0.9049862872499034,
+        "dice": 0.950123676277344,
+        "boundary_f1": 0.7099419200546635
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/013734",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.6975290982862542,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.7659231722428749,
+        "dice": 0.8674478983930952,
+        "boundary_f1": 0.33947939996346194
+      },
+      "cropped": {
+        "iou": 0.7478432647345653,
+        "dice": 0.8557326389882399,
+        "boundary_f1": 0.28493068267642957
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    },
+    {
+      "image_id": "validation/029012",
+      "index": 1,
+      "target": 0,
+      "box_iou": 0.9489999203221235,
+      "group": "ordinary",
+      "baseline": {
+        "iou": 0.968129673857719,
+        "dice": 0.9838067955757142,
+        "boundary_f1": 0.7588999012097606
+      },
+      "cropped": {
+        "iou": 0.9703718238006475,
+        "dice": 0.9849631547500498,
+        "boundary_f1": 0.7968965934562067
+      },
+      "sam_encode": 1,
+      "sam_decode": 1
+    }
+  ],
+  "diagnostic_only": true,
+  "new_hq_calls": 31,
+  "changes_current_predictions": false
+}

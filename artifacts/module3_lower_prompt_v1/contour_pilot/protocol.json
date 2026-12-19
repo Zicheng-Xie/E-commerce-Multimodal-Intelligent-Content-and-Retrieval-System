@@ -1,0 +1,8 @@
+{
+  "baseline_sha256": "e757e35222a8c44297ddab0236fcc1102c8b5c766169fd28493c2bf8eb4eb6f7",
+  "source_sha256": "dfb4c3a3a33a31a3d7e8fa2b3348c1f5d069c23646ddd623ca57b22247ddb00b",
+  "official_development_sha256": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94",
+  "method": "crop original box with 15% context, original prompt translated, native HQ-only",
+  "selection": "diagnostic: 16 box-covered lower misses, 16 high IoU controls",
+  "route_gt_controls_membership_only": true
+}

@@ -1,0 +1,185 @@
+{
+  "baseline_sha256": "e757e35222a8c44297ddab0236fcc1102c8b5c766169fd28493c2bf8eb4eb6f7",
+  "captions": [
+    [
+      "trousers",
+      2
+    ],
+    [
+      "denim jeans",
+      2
+    ],
+    [
+      "shorts",
+      2
+    ],
+    [
+      "separate skirt",
+      2
+    ],
+    [
+      "shirt",
+      1
+    ],
+    [
+      "dress",
+      3
+    ]
+  ],
+  "settings": {
+    "detector": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam_native",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 6,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false,
+      "sam_backend": "native",
+      "sam_source": "vendor/hq_sam",
+      "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+    },
+    "hq": {
+      "schema_version": 1,
+      "device": "cpu",
+      "threads": 2,
+      "dino_path": ".cache/module3_grounded/dino",
+      "sam_path": ".cache/module3_grounded/hqsam_native",
+      "dino_revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "sam_revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "legacy_checkpoint": "artifacts/module3_order_shuffle_v1/order_shuffle/epoch_09/checkpoint.pt",
+      "box_threshold": 0.25,
+      "text_threshold": 0.25,
+      "nms_threshold": 0.5,
+      "max_detections": 20,
+      "box_batch_size": 4,
+      "hq_token_only": false,
+      "multimask_output": false,
+      "formal_images": 5000,
+      "seed_tag": "module3-grounded-v1",
+      "test_used": false,
+      "sam_backend": "native",
+      "sam_source": "vendor/hq_sam",
+      "sam_weight_revision": "09b02a333b37772133eff3997bdba997867374b7"
+    },
+    "detector_device": "mps",
+    "sam_device": "mps"
+  },
+  "candidate_rules": [
+    {
+      "name": "novel_30",
+      "confidence": 0.3,
+      "margin": 0.03,
+      "score_scale": 0.5,
+      "cross_override": false
+    },
+    {
+      "name": "novel_35",
+      "confidence": 0.35,
+      "margin": 0.05,
+      "score_scale": 0.5,
+      "cross_override": false
+    },
+    {
+      "name": "verified_35",
+      "confidence": 0.35,
+      "margin": 0.05,
+      "score_scale": 0.5,
+      "cross_override": true
+    },
+    {
+      "name": "verified_40",
+      "confidence": 0.4,
+      "margin": 0.08,
+      "score_scale": 0.5,
+      "cross_override": true
+    }
+  ],
+  "cohorts": {
+    "development": {
+      "images": 500,
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/development.jsonl",
+      "sha256": "c37a2c5631057520a59822e3bf2b88f50a8772754d72338ef73eac850c6b8d94"
+    },
+    "formal": {
+      "images": 5000,
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/formal.jsonl",
+      "sha256": "b3324c1008d302a8cbfdb2c19ed4fe169027eb6023c844055e8039c7509484ce"
+    },
+    "confirmation": {
+      "images": 1000,
+      "manifest": "artifacts/module3_dress_hard_verifier_v1/subsets/confirmation.jsonl",
+      "sha256": "d4f644d54a668977aa6da44c92883dae3f91e8754b0bac860080d9922847c795"
+    }
+  },
+  "official_test_used": false,
+  "sources": {
+    "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_lower_prompt_capture.py": "c2cecc0e6a1b1e28e5b5a7dc4e3c741ba8dc1a1548413c5a3d48e82f3d06f89b",
+    "src/multimodal_ecommerce/lower_prompt_supplement.py": "1acd3527a06d7a64fb55d63971589965c35e86cb4d780cc60b408469824d3d86",
+    "src/multimodal_ecommerce/grounded_scoring.py": "e9803e2833b879b355ffca0857fd79809e2f6a00f0e2730e010f975f80589235"
+  },
+  "weights": {
+    "dino": {
+      "repository": "IDEA-Research/grounding-dino-tiny",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+      "origin": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+      "transport": "https://hf-mirror.com",
+      "files": {
+        "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+        "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+        "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+        "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+      },
+      "published_lfs_sha256": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3"
+    },
+    "sam": {
+      "repository": "https://github.com/SysCV/sam-hq",
+      "revision": "e696978d60352dc9a26b12631cd91781502c6546",
+      "weight_repository": "https://huggingface.co/lkeab/hq-sam",
+      "weight_revision": "09b02a333b37772133eff3997bdba997867374b7",
+      "published_lfs_sha256": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57",
+      "files": {
+        "sam_hq_vit_b.pth": "14a9d662cd6f5a9c2dba6d40ab0058d88d287e4a18fd6fdc6ad5fb1a3fdeaa57"
+      },
+      "source_dir": "vendor/hq_sam",
+      "source_files": {
+        "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "segment_anything/__init__.py": "d5765077c2f040ced187f309717d5233b387ab98",
+        "segment_anything/automatic_mask_generator.py": "427ebebd831f848dfff219f695c45302228e449a",
+        "segment_anything/build_sam.py": "8de5898f6987c0da311179fcbad6df4567fd1f9e",
+        "segment_anything/build_sam_baseline.py": "b1d34d702821ef49dd451daa20bb3897e76357f2",
+        "segment_anything/modeling/__init__.py": "aa0a07c7f8b75a3d1882bd4e7a4a3bc83e9da51c",
+        "segment_anything/modeling/common.py": "2bf15236a3eb24d8526073bc4fa2b274cccb3f96",
+        "segment_anything/modeling/image_encoder.py": "7048651eb05d44bb427601be26963d6232ce812a",
+        "segment_anything/modeling/mask_decoder.py": "242ecb769555913252ee8d60cdc88af5d1cdfb16",
+        "segment_anything/modeling/mask_decoder_hq.py": "1e365e33a0a34290645309a7df69acb51636fd41",
+        "segment_anything/modeling/prompt_encoder.py": "c3143f4f8e02ddd7ca8587b40ff5d47c3a6b7ef3",
+        "segment_anything/modeling/sam.py": "b928dfd40507b059908ef8676ac35b90779366ad",
+        "segment_anything/modeling/tiny_vit_sam.py": "65f04aa374599f6bb70fe69c81660df9d4e786e1",
+        "segment_anything/modeling/transformer.py": "28fafea52288603fea275f3a100790471825c34a",
+        "segment_anything/predictor.py": "31458fbe31d92947896a662c0664c2e83def44e1",
+        "segment_anything/utils/__init__.py": "5277f46157403e47fd830fc519144b97ef69d4ae",
+        "segment_anything/utils/amg.py": "be064071ef399fea96c673ad173689656c23534a",
+        "segment_anything/utils/onnx.py": "8013dc43d0373f1d84cd7ff7950822ff12b82a82",
+        "segment_anything/utils/transforms.py": "c08ba1e3db751f3a5483a003be38c69c2cf2df85"
+      }
+    }
+  },
+  "early_pause_bytes": 28000000000,
+  "guaranteed_reserve": 25000000000
+}

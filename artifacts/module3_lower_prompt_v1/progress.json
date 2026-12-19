@@ -1,0 +1,15 @@
+{
+  "stage": "real_supplement_inference",
+  "role": "formal",
+  "completed": 1640,
+  "total": 5000,
+  "calls": {
+    "dino": 1640,
+    "sam_encode": 1605,
+    "sam_decode": 1606,
+    "proposals": 2723
+  },
+  "resumed": 1640,
+  "seconds_this_run": 0.4981032499927096,
+  "free_bytes": 33634742272
+}

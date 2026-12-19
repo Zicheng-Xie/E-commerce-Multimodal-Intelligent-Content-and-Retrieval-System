@@ -1,0 +1,240 @@
+{
+  "role": "development",
+  "binding": {
+    "protocol_id": "d81c72c784049a42b2e8ff7b9e2ad553af19508687b27fe00e31a894b0447e14",
+    "sources": {
+      "/Users/macbook/Documents/Multimodal_E-commerce/scripts/module3_lower_prompt_evaluate.py": "814e20114afe3cec7b0150b8e04e1e6c038b193aaad6a502d405ad3a895bfe53",
+      "src/multimodal_ecommerce/lower_prompt_supplement.py": "1acd3527a06d7a64fb55d63971589965c35e86cb4d780cc60b408469824d3d86"
+    }
+  },
+  "images": 500,
+  "rules": [
+    {
+      "name": "novel_30",
+      "confidence": 0.3,
+      "margin": 0.03,
+      "score_scale": 0.5,
+      "cross_override": false
+    },
+    {
+      "name": "novel_35",
+      "confidence": 0.35,
+      "margin": 0.05,
+      "score_scale": 0.5,
+      "cross_override": false
+    },
+    {
+      "name": "verified_35",
+      "confidence": 0.35,
+      "margin": 0.05,
+      "score_scale": 0.5,
+      "cross_override": true
+    },
+    {
+      "name": "verified_40",
+      "confidence": 0.4,
+      "margin": 0.08,
+      "score_scale": 0.5,
+      "cross_override": true
+    }
+  ],
+  "reference": {
+    "1": {
+      "ap": 0.5777518482418114,
+      "ap50": 0.8050882324853593,
+      "ap75": 0.6418796995396954
+    },
+    "2": {
+      "ap": 0.5376945353210418,
+      "ap50": 0.782676211793153,
+      "ap75": 0.5737240248263001
+    },
+    "3": {
+      "ap": 0.5674909783429471,
+      "ap50": 0.789626440166204,
+      "ap75": 0.6460276229927914
+    }
+  },
+  "results": [
+    {
+      "rule": {
+        "name": "novel_30",
+        "confidence": 0.3,
+        "margin": 0.03,
+        "score_scale": 0.5,
+        "cross_override": false
+      },
+      "delta": {
+        "ap": 0.0011410376908826958,
+        "ap50": -3.060229852391849e-05,
+        "ap75": -3.239237804286699e-05
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5777518482418114,
+          "ap50": 0.8050882324853593,
+          "ap75": 0.6418796995396954
+        },
+        "2": {
+          "ap": 0.5388355730119245,
+          "ap50": 0.7826456094946291,
+          "ap75": 0.5736916324482573
+        },
+        "3": {
+          "ap": 0.5674909783429471,
+          "ap50": 0.789626440166204,
+          "ap75": 0.6460276229927914
+        }
+      },
+      "counts": {
+        "accepted": 61,
+        "recovered": 1,
+        "other_accepted": 60,
+        "contained_in_dress": 158,
+        "existing_lower_duplicate": 389,
+        "class_evidence": 147,
+        "protected_class_overlap": 46
+      },
+      "eligible": false,
+      "exact_protected_curves": true,
+      "retained_original_predictions": true,
+      "mean_ap": 0.5613594665322277,
+      "curve_sha256": "51ff9b767c63d2b6c512c7f60870b3d6db891e8c400a3d81053fb41585d13eb0"
+    },
+    {
+      "rule": {
+        "name": "novel_35",
+        "confidence": 0.35,
+        "margin": 0.05,
+        "score_scale": 0.5,
+        "cross_override": false
+      },
+      "delta": {
+        "ap": 0.0012216332281459463,
+        "ap50": -3.060229852391849e-05,
+        "ap75": -3.239237804286699e-05
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5777518482418114,
+          "ap50": 0.8050882324853593,
+          "ap75": 0.6418796995396954
+        },
+        "2": {
+          "ap": 0.5389161685491878,
+          "ap50": 0.7826456094946291,
+          "ap75": 0.5736916324482573
+        },
+        "3": {
+          "ap": 0.5674909783429471,
+          "ap50": 0.789626440166204,
+          "ap75": 0.6460276229927914
+        }
+      },
+      "counts": {
+        "accepted": 32,
+        "recovered": 1,
+        "other_accepted": 31,
+        "contained_in_dress": 100,
+        "existing_lower_duplicate": 361,
+        "class_evidence": 278,
+        "protected_class_overlap": 30
+      },
+      "eligible": false,
+      "exact_protected_curves": true,
+      "retained_original_predictions": true,
+      "mean_ap": 0.5613863317113154,
+      "curve_sha256": "963fb46c19af5f5cb1f29fa8f1acfcb875e9011d9b3cf1c9b6979833898748f1"
+    },
+    {
+      "rule": {
+        "name": "verified_35",
+        "confidence": 0.35,
+        "margin": 0.05,
+        "score_scale": 0.5,
+        "cross_override": true
+      },
+      "delta": {
+        "ap": 0.022110646018775215,
+        "ap50": 0.027939826059883988,
+        "ap75": 0.02329335021895307
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5777518482418114,
+          "ap50": 0.8050882324853593,
+          "ap75": 0.6418796995396954
+        },
+        "2": {
+          "ap": 0.559805181339817,
+          "ap50": 0.810616037853037,
+          "ap75": 0.5970173750452532
+        },
+        "3": {
+          "ap": 0.5674909783429471,
+          "ap50": 0.789626440166204,
+          "ap75": 0.6460276229927914
+        }
+      },
+      "counts": {
+        "accepted": 91,
+        "recovered": 14,
+        "other_accepted": 77,
+        "existing_lower_duplicate": 361,
+        "class_evidence": 278,
+        "contained_in_dress": 62,
+        "protected_class_overlap": 9
+      },
+      "eligible": true,
+      "exact_protected_curves": true,
+      "retained_original_predictions": true,
+      "mean_ap": 0.5683493359748585,
+      "curve_sha256": "195d46825dc199089bf9a5d290fdd4f151e9edfe8081d3a5772da0387a86d03e"
+    },
+    {
+      "rule": {
+        "name": "verified_40",
+        "confidence": 0.4,
+        "margin": 0.08,
+        "score_scale": 0.5,
+        "cross_override": true
+      },
+      "delta": {
+        "ap": 0.022163789635099906,
+        "ap50": 0.028202707715456743,
+        "ap75": 0.02329335021895307
+      },
+      "metrics": {
+        "1": {
+          "ap": 0.5777518482418114,
+          "ap50": 0.8050882324853593,
+          "ap75": 0.6418796995396954
+        },
+        "2": {
+          "ap": 0.5598583249561417,
+          "ap50": 0.8108789195086098,
+          "ap75": 0.5970173750452532
+        },
+        "3": {
+          "ap": 0.5674909783429471,
+          "ap50": 0.789626440166204,
+          "ap75": 0.6460276229927914
+        }
+      },
+      "counts": {
+        "accepted": 71,
+        "recovered": 14,
+        "other_accepted": 57,
+        "existing_lower_duplicate": 320,
+        "class_evidence": 391,
+        "contained_in_dress": 19
+      },
+      "eligible": true,
+      "exact_protected_curves": true,
+      "retained_original_predictions": true,
+      "mean_ap": 0.5683670505136335,
+      "curve_sha256": "59ae5e342ad8ecd7021fd47bf3814d46be85771fcfbac14fb40f3130578e9122"
+    }
+  ],
+  "decision_rows_sha256": "1ef35f7976db9ae40b14aeddc9dd29e153d04bfba67f13b3c4d614833c8d6587"
+}

@@ -34,6 +34,15 @@
 
 同一固定配置应用于两批已知回归；数值直接取自[当前采用配置](configs/module3_selected_classwise.json)。相对父版本的变化与取舍见验证部分，完整六行对照见[按类别结果](docs/module3_upper_lower_classwise_results.md)。
 
+<a id="latest-experiment"></a>
+## 最新实验状态 · 2026-12-16
+
+本地又完成了一轮**下装独立补检**的开发阶段验证。固定候选在 500 张开发图上将下装 AP／AP50／AP75 提高 **2.2164／2.8203／2.3293** 个百分点，新增预测 71 条，其中 14 条命中、57 条误报，补报精度为 **19.72%**。这组结果仍属于开发集证据，尚未替换当前默认主线。
+
+5,000 图正式回归已按同一冻结规则启动，当前收据显示完成 **1,640／5,000** 张。为保护本地存储余量，任务在 28 GB 余量阈值处暂停，因而本轮没有宣称正式回归通过。紧凑收据、规则、开发结果和暂停原因已上传，逐图捕获、特征缓存和运行日志继续保留本地。
+
+[补检研究说明](docs/module3_lower_prompt_study.md) · [冻结规则](artifacts/module3_lower_prompt_v1/selected.json) · [开发集摘要](artifacts/module3_lower_prompt_v1/development_added_precision.json) · [当前进度](artifacts/module3_lower_prompt_v1/progress.json)
+
 <a id="architecture"></a>
 ## 从图像到实例结果
 
@@ -138,7 +147,7 @@ B1 的下装三项 AP 提高，但边界 F1 在两批分别下降 **0.3785／0.4
 | 技术演进与下一步 | [架构](docs/module3_architecture.md) · [统一进度](docs/module3_status.md) · [原规划与结果入口](docs/module3_upper_lower_next_plan.md) |
 | 下载后有哪些材料 | [本次上传清单](docs/module3_upload_inventory_20261215.json) |
 
-同步范围为模块三代码、配置、测试、紧凑 JSON / CSV 报告、学习头和可视化。原始数据、完整预训练权重、逐图掩码与特征、逐样本教师 / 复核载荷和大规模回放保留本地；清单引用文件不表示这些文件已上传。旧协议、冻结配置与实验身份保持原字节，历史“未上传”指当时记录；本次同步日期为 **2026-12-15**。
+同步范围为模块三代码、配置、测试、紧凑 JSON / CSV 报告、学习头和可视化。原始数据、完整预训练权重、逐图掩码与特征、逐样本教师 / 复核载荷和大规模回放保留本地；清单引用文件不表示这些文件已上传。旧协议、冻结配置与实验身份保持原字节，历史“未上传”指当时记录；本次同步日期为 **2026-12-16**。
 
 ---
 
